@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-28T10:05:52.622Z",
+ "guncelleme": "2026-11-28T10:18:05.303Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -274,6 +274,93 @@
     "Askerlikle ilişiği olmamak"
    ],
    "ozet": "Özburun Belediye Başkanlığı, Bolvadin ilçesinde ikamet eden, lise mezunu 2 sürekli işçi (operatör) alımı yapacaktır. Başvurular İŞKUR üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-11-28",
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009914726&isyeriTuru=Kamu"
+  },
+  {
+   "id": "iskur-00009917457",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009917457&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009917457",
+   "kurum": "KASTAMONU SULAMA BİRLİĞİ BAŞKANLIĞI",
+   "baslik": "Kastamonu Sulama Birliği Başkanlığı · Ziraat Mühendisi",
+   "il": "Kastamonu",
+   "ilce": "Kastamonu Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Ziraat Mühendisi",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-01",
+   "ozet": "Kastamonu Sulama Birliği Başkanlığı, Kastamonu Merkez için 1 Ziraat Mühendisi alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Ziraat Mühendisi alanında 3 Yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "iskur-00009917749",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009917749&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009917749",
+   "kurum": "NİKSAR BELEDİYE BAŞKANLIĞI MERKEZ DOSYASI",
+   "baslik": "Niksar Belediye Başkanlığı Merkez Dosyası · Fatura ve Hesap Tahsilatçısı",
+   "il": "Tokat",
+   "ilce": "Niksar",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Fatura ve Hesap Tahsilatçısı",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-01",
+   "ozet": "Niksar Belediye Başkanlığı Merkez Dosyası, Niksar için 2 Fatura ve Hesap Tahsilatçısı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Fatura ve Hesap Tahsilatçısı alanında 1 Yıl deneyim",
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "16.12.2026 Tarihinde Yazılı Ve Sözlü Mülakat Yapılacaktır."
+   ],
+   "nitelik": null,
    "v": 2,
    "eklendi": "2026-11-28"
   },

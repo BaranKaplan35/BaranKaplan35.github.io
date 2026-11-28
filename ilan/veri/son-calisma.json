@@ -1,28 +1,20 @@
 {
- "basla": "2026-11-28T10:03:44.178Z",
+ "basla": "2026-11-28T10:07:12.185Z",
  "listelenen": 119,
  "yeni": 2,
  "okunan": 2,
- "hatalar": [
-  {
-   "kaynak": "iskur-kamu",
-   "hata": "TimeoutError: page.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('a:text-is(\"Ara\")')\n"
-  },
-  {
-   "kaynak": "iskur-ozel-İzmir",
-   "hata": "TimeoutError: page.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('a:text-is(\"Ara\")')\n"
-  }
- ],
+ "hatalar": [],
  "iskurKamu": {
-  "listelenen": 0,
-  "okunan": 0
+  "listelenen": 4,
+  "okunan": 2
  },
  "iskurOzel": {
   "İzmir": {
-   "listelenen": 0,
-   "okunan": 0
+   "listelenen": 900,
+   "okunan": 220,
+   "toplam": 220
   }
  },
- "bitir": "2026-11-28T10:05:52.623Z",
- "toplam": 47
+ "bitir": "2026-11-28T10:18:05.305Z",
+ "toplam": 49
 }
