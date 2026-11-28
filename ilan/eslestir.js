@@ -17,6 +17,7 @@
     if (max != null && max < p.egitim && max < 2) return ['x', 'en fazla ' + SEV_AD[max] + ' mezunu isteniyor'];
     if (p.cinsiyet && k.cinsiyet && k.cinsiyet !== 'farketmez' && k.cinsiyet !== p.cinsiyet)
       return ['x', (k.cinsiyet === 'erkek' ? 'erkek' : 'kadın') + ' adaylar için'];
+    if (p.ehliyet === 'yok' && /şoför|sürücü|kurye|operatör|forklift/i.test(k.unvan || '')) return ['x', 'ehliyet / sürücü belgesi gerektiren iş'];
     return ['ok', ''];
   }
 
