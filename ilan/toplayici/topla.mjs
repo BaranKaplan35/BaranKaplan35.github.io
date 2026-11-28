@@ -3,6 +3,7 @@
 // ilan/veri/ilanlar.json dosyasına yazar. Akademik kadro ilanları atlanır.
 import { chromium } from 'playwright';
 import fs from 'node:fs/promises';
+import * as iskur from './iskur.mjs';
 
 const BASE = 'https://www.ilan.gov.tr';
 const LIST = p => `${BASE}/ilan/tum-ilanlar/personel-alimi?ats=5&currentPage=${p}`;
@@ -13,7 +14,10 @@ const LOG = new URL('../veri/son-calisma.json', import.meta.url);
 const MAX_PAGES = 15;       // 12 ilan/sayfa
 const MAX_NEW = 80;         // bir çalışmada en fazla bu kadar yeni ilan okunur
 const PAUSE = 1500;
-const SURUM = 2;       // çıkarım şeması değişince eski ilanlar yeniden okunur
+const SURUM = 2;
+const OZEL_ILLER = ['İzmir'];   // özel sektör ilanları toplanan iller
+const MAX_OZEL_DETAY = 220;     // bir çalışmada en fazla bu kadar yeni özel sektör ilanı açılır
+const slug = s => s.toLocaleLowerCase('tr-TR').replace(/[çğıöşü]/g, c => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' }[c])).replace(/[^a-z0-9]+/g, '-');       // çıkarım şeması değişince eski ilanlar yeniden okunur
 
 const wait = ms => new Promise(r => setTimeout(r, ms));
 const today = () => new Date(Date.now() + 3 * 3600e3).toISOString().slice(0, 10); // TR tarihi
@@ -122,21 +126,72 @@ async function main() {
         yayim: trDate(meta(body, 'Resmî Gazete Yayım Tarihi') || meta(body, 'Yayım Tarihi') || meta(body, 'İlan Tarihi')),
       };
       const x = await extract(m, text);
-      known.set(id, { id, url, kurum: m.kurum, ilanNo: m.no, sehir: m.sehir, yayim: m.yayim, ...x, v: SURUM, eklendi: known.get(id)?.eklendi || today() });
+      known.set(id, { id, url, kaynak: 'ilan.gov.tr', kurum: m.kurum, ilanNo: m.no, sehir: m.sehir, yayim: m.yayim, ...x, v: SURUM, eklendi: known.get(id)?.eklendi || today() });
       log.okunan++;
     } catch (e) {
       log.hatalar.push({ id, hata: String(e).slice(0, 200) });
     }
     await wait(PAUSE);
   }
+
+  // 3) İŞKUR kamu işçi ilanları (tüm Türkiye)
+  log.iskurKamu = { listelenen: 0, okunan: 0 };
+  try {
+    const satir = await iskur.listele(page, { kamu: true });
+    log.iskurKamu.listelenen = satir.length;
+    const gorulen = new Set(satir.map(r => 'iskur-' + r.no));
+    for (const [id, i] of known) if (i.kaynak === 'İŞKUR' && !gorulen.has(id)) known.delete(id); // kapanan ilanlar
+    for (const r of satir) {
+      const id = 'iskur-' + r.no;
+      if (known.has(id)) continue;
+      try {
+        const x = await iskur.detay(page, r, true);
+        const es = [...known.values()].find(i => i.kaynak !== 'İŞKUR' && iskur.ayniMi(x, i));
+        if (es) { es.iskurUrl = x.url; continue; }
+        known.set(id, { ...x, v: SURUM, eklendi: today() });
+        log.iskurKamu.okunan++;
+      } catch (e) { log.hatalar.push({ id, hata: String(e).slice(0, 200) }); }
+      await wait(PAUSE);
+    }
+  } catch (e) { log.hatalar.push({ kaynak: 'iskur-kamu', hata: String(e).slice(0, 300) }); }
+
+  // 4) İŞKUR özel sektör ilanları (seçili iller, ayrı dosya)
+  log.iskurOzel = {};
+  for (const il of OZEL_ILLER) {
+    const dosya = new URL(`../veri/ozel-${slug(il)}.json`, import.meta.url);
+    let eski = { ilanlar: [] };
+    try { eski = JSON.parse(await fs.readFile(dosya, 'utf8')); } catch {}
+    const onceki = new Map(eski.ilanlar.map(i => [i.id, i]));
+    const st = log.iskurOzel[il] = { listelenen: 0, okunan: 0 };
+    try {
+      const satir = await iskur.listele(page, { kamu: false, il });
+      st.listelenen = satir.length;
+      const sonuc = [];
+      let acilan = 0;
+      for (const r of satir) {
+        const id = 'iskur-' + r.no;
+        if (onceki.has(id)) { sonuc.push(onceki.get(id)); continue; }
+        if (acilan >= MAX_OZEL_DETAY) continue;
+        try { sonuc.push({ ...(await iskur.detay(page, r, false)), eklendi: today() }); acilan++; st.okunan++; }
+        catch (e) { log.hatalar.push({ id, hata: String(e).slice(0, 160) }); }
+        await wait(800);
+      }
+      if (satir.length) {
+        const t = today();
+        const ilanlar = sonuc.filter(i => !i.sonBasvuru || i.sonBasvuru >= t).sort((a, b) => (b.eklendi || '').localeCompare(a.eklendi || '') || (a.sonBasvuru || '9').localeCompare(b.sonBasvuru || '9'));
+        await fs.writeFile(dosya, JSON.stringify({ guncelleme: new Date().toISOString(), kaynak: 'İŞKUR', il, ilanlar }, null, 1));
+        st.toplam = ilanlar.length;
+      }
+    } catch (e) { log.hatalar.push({ kaynak: 'iskur-ozel-' + il, hata: String(e).slice(0, 300) }); }
+  }
   await browser.close();
 
-  // 3) Süresi geçenleri at, tarihe göre sırala, kaydet
+  // 5) Süresi geçenleri at, tarihe göre sırala, kaydet
   const t = today();
   const ilanlar = [...known.values()]
     .filter(i => !i.sonBasvuru || i.sonBasvuru >= t)
     .sort((a, b) => (a.sonBasvuru || '9999').localeCompare(b.sonBasvuru || '9999'));
-  await fs.writeFile(OUT, JSON.stringify({ guncelleme: new Date().toISOString(), kaynak: 'ilan.gov.tr', ilanlar }, null, 1));
+  await fs.writeFile(OUT, JSON.stringify({ guncelleme: new Date().toISOString(), kaynaklar: ['ilan.gov.tr', 'İŞKUR'], ozelIller: OZEL_ILLER.map(il => ({ il, dosya: `ozel-${slug(il)}.json` })), ilanlar }, null, 1));
   log.bitir = new Date().toISOString();
   log.toplam = ilanlar.length;
   await fs.writeFile(LOG, JSON.stringify(log, null, 1));

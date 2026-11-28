@@ -1,0 +1,112 @@
+// İŞKUR e-Şube açık iş ilanları: herkese açık arama sayfası, normal bir ziyaretçi gibi kullanılır.
+// Kamu ilanları tüm Türkiye için, özel sektör ilanları seçilen iller için okunur.
+const ARA = 'https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx';
+const DETAY = (no, tur) => `https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=${no}&isyeriTuru=${encodeURIComponent(tur)}`;
+const wait = ms => new Promise(r => setTimeout(r, ms));
+
+const OGR = [
+  [/okur yazar olmayan|okur yazar|ilkokul/i, 'ilkokul'],
+  [/ilköğretim|ortaokul/i, 'ortaokul'],
+  [/ortaöğretim|lise/i, 'lise'],
+  [/önlisans|ön lisans/i, 'onlisans'],
+  [/yüksek lisans|doktora/i, 'yukseklisans'],
+  [/lisans/i, 'lisans'],
+];
+const ogr = s => { if (!s || !s.trim()) return null; for (const [re, v] of OGR) if (re.test(s)) return v; return null; };
+const trDate = s => { const m = s && s.match(/(\d{1,2})\.(\d{1,2})\.(\d{4})/); return m ? `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}` : null; };
+const bas = s => s ? s.toLocaleLowerCase('tr-TR').replace(/(^|\s)\S/g, c => c.toLocaleUpperCase('tr-TR')) : s;
+
+/** Arama sayfasında işyeri türü ve il seçip tüm sayfaları gezer. */
+export async function listele(page, { kamu, il = null, maxSayfa = 60 }) {
+  await page.goto(ARA, { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await page.waitForSelector('#ctl04_ctlIl', { timeout: 30000 });
+  const radio = kamu ? '#ctl04_kamuRadio' : '#ctl04_ozelSektorRadio';
+  if (!(await page.isChecked(radio))) {
+    await page.click(radio);
+    await page.waitForLoadState('networkidle').catch(() => {});
+    await wait(1500);
+  }
+  if (il) {
+    await page.selectOption('#ctl04_ctlIl', { label: il.toLocaleUpperCase('tr-TR') });
+    await wait(1500);
+  }
+  await Promise.all([
+    page.waitForNavigation({ timeout: 60000 }).catch(() => {}),
+    page.click('a:text-is("Ara")'),
+  ]);
+  const hepsi = new Map();
+  for (let s = 0; s < maxSayfa; s++) {
+    await page.waitForSelector('a[id*="_flag_"]', { timeout: 20000 }).catch(() => {});
+    const satirlar = await page.$$eval('a[id*="_flag_"]', as => as.map(a => {
+      const tr = a.closest('tr');
+      const q = suf => (tr.querySelector(`[id$="${suf}"]`) || {}).innerText || '';
+      return {
+        no: a.id.split('_flag_')[1], unvan: a.innerText.trim(),
+        isveren: q('ctlIsverenDL'), tur: q('ctlIsverenTurDL'), periyot: q('ctlCalismaPeriyotDL'), sekil: q('ctlCalismaSekliDL'),
+        sayi: q('Label9'), yer: q('ctlCalismaYeriDL'), son: q('ctlSonBasvuruTarihi'),
+      };
+    }));
+    let yeni = 0;
+    for (const r of satirlar) if (!hepsi.has(r.no)) { hepsi.set(r.no, r); yeni++; }
+    const sonraki = await page.$('#ctl04_ctlDataPagerDetay_btnNext');
+    if (!yeni || satirlar.length < 15 || !sonraki) break;
+    await Promise.all([page.waitForNavigation({ timeout: 60000 }).catch(() => {}), sonraki.click()]);
+    await wait(1200);
+  }
+  return [...hepsi.values()];
+}
+
+/** Liste satırını ve detay sayfasını uygulamanın ilan yapısına çevirir. */
+export async function detay(page, r, kamu) {
+  const url = DETAY(r.no, kamu ? 'Kamu' : 'Özel');
+  await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await page.waitForFunction(() => /Öğrenim|Meslek Bilgileri/.test(document.body.innerText), null, { timeout: 20000 }).catch(() => {});
+  const text = await page.evaluate(() => document.body.innerText);
+  const al = (re) => { const m = text.match(re); return m ? m[1].trim() : ''; };
+  const min = ogr(al(/En Az Öğrenim Seviyesi\s*:\s*([^\n]*)/));
+  const max = ogr(al(/En Fazla Öğrenim Seviyesi\s*:\s*([^\n]*)/));
+  const grup = al(/geçerli\s+"([^"]+)"\s+belgesi/i) || null;
+  const deneyim = al(/Meslek\s+Deneyim\s*\n[^\t\n]+\t\s*([^\n]*)/);
+  // Serbest metin: iş tanımı / özel şartlar (İŞKUR'un standart maddeleri hariç)
+  let serbest = al(/(?:İş Tanımı|Genel Hususlar ve Özel Şartlar)\s*\n([\s\S]*?)\n\s*Nitelik ve Beceriler/);
+  serbest = serbest.replace(/TALEBE BAŞVURACAK ADAYLARIN DİKKATİNE:[\s\S]*?(?:\n11\)[^\n]*\n|$)/, '').replace(/\n{2,}/g, '\n').trim();
+  const nitelik = al(/Nitelik ve Beceriler\s*\n([\s\S]*?)\n\s*Meslek Bilgileri/).trim();
+  const buyuk = serbest.toLocaleUpperCase('tr-TR');
+  const kadin = /\b(BAYAN|KADIN|KIZ)\b/.test(buyuk), erkek = /\bERKEK\b|\bBAY\b/.test(buyuk);
+  const yas = buyuk.match(/(\d{2})\s*[-–]\s*(\d{2})\s*YAŞ/);
+  const ym = r.yer.match(/Çalışma Yeri:\s*([^/)]+)\/\s*([^)]+)\)/);
+  const il = ym ? bas(ym[1].trim()) : null, ilce = ym ? bas(ym[2].trim()) : null;
+  const kapsam = /İlçe Geneli/i.test(r.yer) ? 'ilce' : /İl Geneli/i.test(r.yer) ? 'il' : /Bölge/i.test(r.yer) ? 'il' : 'yok';
+  const sayi = parseInt(r.sayi) || null;
+  const ek = [];
+  if (deneyim && /\d/.test(deneyim)) ek.push(`${r.unvan} alanında ${deneyim} deneyim`);
+  if (grup) ek.push(`Sadece "${grup}" belgesi olanlar başvurabilir`);
+  const mulakat = serbest.match(/[^\n]*(MÜLAKAT|SINAV|KURA)[^\n]*/i);
+  if (mulakat && kamu) ek.push(bas(mulakat[0]).slice(0, 140));
+  return {
+    id: 'iskur-' + r.no, url, kaynak: 'İŞKUR', ilanNo: r.no,
+    kurum: kamu ? r.isveren : null,
+    baslik: kamu ? `${bas(r.isveren)} · ${r.unvan}` : r.unvan,
+    il, ilce, tur: kamu ? 'isci' : 'ozel', sektor: kamu ? 'kamu' : 'ozel',
+    calisma: [r.periyot, r.sekil].filter(Boolean).join(' / '),
+    kadroSayisi: sayi,
+    kadrolar: [{ unvan: r.unvan, sayi, ogrenimMin: min || 'ilkokul', ogrenimMax: max, bolum: null, cinsiyet: kadin && !erkek ? 'kadin' : erkek && !kadin ? 'erkek' : 'farketmez' }],
+    kpss: { gerekli: false, puanTurleri: [], tabanPuan: null },
+    yasAlt: yas ? +yas[1] : null, yasUst: yas ? +yas[2] : null,
+    ikamet: kamu ? kapsam : 'belirsiz', ozelGrup: grup ? grup.toLocaleLowerCase('tr-TR') : null,
+    basvuruYolu: 'İŞKUR', sonBasvuru: trDate(r.son),
+    ozet: kamu
+      ? `${bas(r.isveren)}, ${ilce || il} için ${sayi || ''} ${r.unvan} alacak (${kapsam === 'ilce' ? 'sadece ilçede oturanlar' : kapsam === 'il' ? 'sadece ilde oturanlar' : 'ikamet şartı yok'}). Başvuru İŞKUR e-Şube'den, kura ile.`
+      : (serbest.split('\n').filter(s => s.trim()).slice(0, 4).join(' ').slice(0, 320) || `${ilce} bölgesinde ${r.unvan}.`),
+    ekSartlar: ek, nitelik: nitelik && nitelik.length > 2 ? nitelik.slice(0, 200) : null,
+  };
+}
+
+/** İŞKUR kamu ilanı ilan.gov.tr'de zaten var mı? (aynı kurum + aynı unvan) */
+export function ayniMi(iskur, ilan) {
+  const n = s => (s || '').toLocaleLowerCase('tr-TR').replace(/[^a-zçğıöşü0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+  const k1 = n(iskur.kurum).split(' ').filter(w => w.length > 3 && !/belediye|başkanlığı|kasabası|merkez|dosyası|müdürlüğü/.test(w))[0];
+  if (!k1 || !n(ilan.kurum).includes(k1)) return false;
+  const u = n(iskur.kadrolar[0].unvan);
+  return (ilan.kadrolar || []).some(k => n(k.unvan).includes(u.split(' ')[0]) || u.includes(n(k.unvan).split(' ')[0]));
+}
