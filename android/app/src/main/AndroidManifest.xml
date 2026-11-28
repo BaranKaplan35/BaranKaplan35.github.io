@@ -11,11 +11,26 @@
       android:supportsRtl="false">
     <activity android:name=".MainActivity" android:exported="true"
         android:configChanges="orientation|screenSize|keyboardHidden|uiMode"
-        android:windowSoftInputMode="adjustResize">
+        android:windowSoftInputMode="adjustResize"
+        android:launchMode="singleTask">
       <intent-filter>
         <action android:name="android.intent.action.MAIN" />
         <category android:name="android.intent.category.LAUNCHER" />
       </intent-filter>
+      <!-- Paylaşılan ilan bağlantıları (https://barankaplan35.github.io/ilan/...) uygulamada açılsın -->
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" android:host="barankaplan35.github.io" android:path="/ilan/" />
+      </intent-filter>
     </activity>
+    <provider
+        android:name="androidx.core.content.FileProvider"
+        android:authorities="tr.baran.ilanradar.dosyalar"
+        android:exported="false"
+        android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/paylasim_yollari" />
+    </provider>
   </application>
 </manifest>

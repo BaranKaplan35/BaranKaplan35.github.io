@@ -24,6 +24,7 @@
   let veri = store.get('veri', { ilanlar: [] });
   let ozel = store.get('ozel', { ilanlar: [] });
   let basvuru = store.get('basvuru', {});
+  let ekstra = [];
   let sekme = 'uygun', filtre = 'hepsi', ufiltre = 'hepsi';
   let taslak = null, adim = 0;
   let arama = '', hepsiniGoster = false;
@@ -44,6 +45,7 @@
       else ozel = { ilanlar: [] };
     } catch {}
     if (taslak) kurulumCiz(); else if (!$('#sheet').classList.contains('on')) ciz();
+    if (hashIlan() || bekleyen) bagliIlaniAc();
   }
 
   // ---------- Kurulum soruları ----------
@@ -98,7 +100,7 @@
       const ilDegisti = !profil || low(profil.il) !== low(s.il);
       profil = { ...s, puan: s.puan ? +s.puan : null, yas: s.yas ? +s.yas : null, ilce: String(s.ilce).trim() };
       store.set('profil', profil); taslak = null; sekme = 'uygun'; ufiltre = 'hepsi'; ciz(); window.scrollTo(0, 0);
-      if (ilDegisti) yukle();
+      if (ilDegisti) yukle().then(bagliIlaniAc); else bagliIlaniAc();
     };
     if ($('#isEkleBtn')) $('#isEkleBtn').onclick = () => { const v = $('#isEkle').value.trim(); if (v && !s.isler.includes(v)) s.isler.push(v); kurulumCiz(); };
     if ($('#geri')) $('#geri').onclick = () => { adim--; kurulumCiz(); };
@@ -238,7 +240,7 @@
 
   // ---------- Detay ----------
   function detay(id) {
-    const i = [...(veri.ilanlar || []), ...(ozel.ilanlar || [])].find(x => x.id === id) || basvuru[id]?.ilan; if (!i) return;
+    const i = [...(veri.ilanlar || []), ...(ozel.ilanlar || []), ...ekstra].find(x => x.id === id) || basvuru[id]?.ilan; if (!i) return;
     const s = E.eslestir(i, profil), b = basvuru[id];
     const iskur = i.kaynak === 'İŞKUR';
     const g = E.gun(i.sonBasvuru);
@@ -278,10 +280,40 @@
       toast(basvuru[id] ? 'Takip listesine eklendi' : 'Takipten çıkarıldı');
     });
     $('#paylas').onclick = async () => {
-      const metin = `${i.baslik}\n${i.ozet || ''}\nSon başvuru: ${i.sonBasvuru ? E.tarih(i.sonBasvuru) : '-'}\n${i.url}`;
-      try { if (window.RadarApp && window.RadarApp.paylas) window.RadarApp.paylas(metin); else if (navigator.share) await navigator.share({ title: i.baslik, text: metin }); else { await navigator.clipboard.writeText(metin); toast('Bağlantı kopyalandı'); } } catch {}
+      const link = `https://barankaplan35.github.io/ilan/#i=${encodeURIComponent(i.id)}`;
+      const metin = `${i.baslik}\n${yerAd(i)}${i.sonBasvuru ? ', son başvuru ' + E.tarih(i.sonBasvuru) : ''}\nİlan Radar'da aç: ${link}`;
+      let cv = null;
+      try { cv = await window.IlanKarti.ciz(i); } catch {}
+      try {
+        if (window.RadarApp && window.RadarApp.paylasGorsel && cv) { window.RadarApp.paylasGorsel(cv.toDataURL('image/png').split(',')[1], metin); return; }
+        if (window.RadarApp && window.RadarApp.paylas) { window.RadarApp.paylas(metin); return; }
+        const blob = cv && await new Promise(r => cv.toBlob(r, 'image/png'));
+        const dosya = blob && new File([blob], 'ilan-radar.png', { type: 'image/png' });
+        if (dosya && navigator.canShare && navigator.canShare({ files: [dosya] })) { await navigator.share({ files: [dosya], text: metin, title: i.baslik }); return; }
+        if (navigator.share) { await navigator.share({ title: i.baslik, text: metin }); return; }
+        if (blob) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'ilan-radar.png'; a.click(); }
+        await navigator.clipboard.writeText(metin); toast('Kart indirildi, bağlantı kopyalandı');
+      } catch {}
     };
   }
+  // Paylaşılan bağlantı (#i=<ilan id>) ile gelindiyse o ilanı aç; profil yoksa önce kurulum
+  let bekleyen = null;
+  const hashIlan = () => { const m = location.hash.match(/^#i=(.+)$/); return m ? decodeURIComponent(m[1]) : null; };
+  async function bagliIlaniAc() {
+    const id = bekleyen || hashIlan(); if (!id) return;
+    if (!profil || taslak) { bekleyen = id; return; }
+    bekleyen = null;
+    history.replaceState(null, '', location.pathname + location.search);
+    const var_ = () => [...(veri.ilanlar || []), ...(ozel.ilanlar || []), ...ekstra].some(x => x.id === id);
+    if (!var_()) {
+      for (const d of veri.ozelIller || []) {
+        try { const o = await fetch('veri/' + d.dosya).then(r => r.json()); const b = (o.ilanlar || []).find(x => x.id === id); if (b) { ekstra.push(b); break; } } catch {}
+      }
+    }
+    if (var_()) ac(id); else toast('Bu ilanın süresi dolmuş olabilir');
+  }
+  window.addEventListener('hashchange', bagliIlaniAc);
+
   // Detay geçmişe eklenir ki telefonun geri tuşu detayı kapatsın
   function ac(id) { history.pushState({ d: id }, ''); detay(id); $('#sheet').scrollTop = 0; }
   function kapat() { $('#sheet').classList.remove('on'); ciz(); }

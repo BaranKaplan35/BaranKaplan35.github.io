@@ -282,7 +282,7 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <div class="qr"><img src="img/qr.svg" alt="İndirme bağlantısının karekodu"></div>
         <div>
           <a class="dugme ana" href="../ilan/indir/ilan-radar.apk" download><svg class="i" aria-hidden="true"><use href="#i-indir"/></svg>İlan Radar'ı indir</a>
-          <p class="surum" id="surum">Sürüm 1.3, 310 KB, Android 8 ve üstü</p>
+          <p class="surum" id="surum">Sürüm 1.4, 320 KB, Android 8 ve üstü</p>
           <p class="surum">Bilgisayardaysan karekodu telefonunun kamerasıyla okut.</p>
         </div>
       </div>
@@ -389,7 +389,7 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     hesapla();
   }).catch(() => { $('#d-alt').textContent = 'İlanlar şu an yüklenemedi. Sayfayı yenileyip tekrar dene.'; $('#d-sayi').textContent = '–'; });
 
-  fetch('../ilan/indir/surum.json' + t).then(r => r.json()).then(s => { $('#surum').textContent = `Sürüm ${s.surum}, 310 KB, Android 8 ve üstü`; }).catch(() => {});
+  fetch('../ilan/indir/surum.json' + t).then(r => r.json()).then(s => { $('#surum').textContent = `Sürüm ${s.surum}, 320 KB, Android 8 ve üstü`; }).catch(() => {});
 })();
 </script>
 </body>

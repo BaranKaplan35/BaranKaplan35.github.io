@@ -54,7 +54,7 @@ public class MainActivity extends ComponentActivity {
             });
         }
         setContentView(web);
-        if (b != null) web.restoreState(b); else web.loadUrl(SITE + "?app=" + BuildConfigSurum.KOD);
+        if (b != null) web.restoreState(b); else web.loadUrl(baslangic(getIntent()));
 
         if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED)
             requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 1);
@@ -70,6 +70,20 @@ public class MainActivity extends ComponentActivity {
                 setEnabled(true);
             }
         });
+    }
+
+    /** Paylaşılan bir ilan bağlantısıyla açıldıysa o adrese, değilse ana sayfaya git. */
+    private String baslangic(Intent i) {
+        Uri u = i != null ? i.getData() : null;
+        if (u != null && "barankaplan35.github.io".equals(u.getHost()) && u.getPath() != null && u.getPath().startsWith("/ilan"))
+            return SITE + "?app=" + BuildConfigSurum.KOD + (u.getFragment() != null ? "#" + u.getFragment() : "");
+        return SITE + "?app=" + BuildConfigSurum.KOD;
+    }
+
+    @Override
+    protected void onNewIntent(Intent i) {
+        super.onNewIntent(i);
+        if (i != null && i.getData() != null) web.loadUrl(baslangic(i));
     }
 
     @Override protected void onSaveInstanceState(Bundle o) { super.onSaveInstanceState(o); web.saveState(o); }
