@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahalle Arena</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: canlı, sıcak, biraz komik; bir mahalle akşamı gibi
+   IDEA: içinde gezilebilen, kendi kendine yaşayan low-poly bir Türk mahallesi maketi
+   PICTURE: 3D sokak; kahvehane, bakkal, fırın, muhtarlık, evler, park; yürüyen, konuşan, oynayan komşular
+   COLOUR and TYPE: çay kırmızısı bant, beyaz, ince belli bardak amberi vurgu; Rubik + Inter
+   LAYOUT: sahne + olay akışı, komşu kartı + oyun masaları, olaylar + ekonomi + komşular */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#13151b);--ink:light-dark(#1b1d22,#ecebe8);--mut:light-dark(#5d6068,#a3a6ae);--panel:light-dark(#f3f3f1,#1d2029);--line:light-dark(#e2e1dd,#2c303b);--red:#b3261e;--amber:#f4a300;--hot:light-dark(#b3261e,#ff8a7f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,Inter,sans-serif;margin:0;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,48px);font-weight:800}h2{font-size:22px;margin-bottom:12px}h3{font-size:16px;margin:14px 0 8px}
+button{font-family:inherit}
+.top{background:var(--red);color:#fff;padding:22px max(5vw,16px) 20px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:flex-end;justify-content:space-between}
+.top p{margin:6px 0 0;max-width:62ch;color:#ffe9e4}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.live{display:flex;align-items:center;gap:10px;font-weight:600;background:rgba(0,0,0,.2);padding:8px 14px;border-radius:999px;white-space:nowrap;min-height:44px}
+.dot{width:10px;height:10px;border-radius:50%;background:#7dff8a;animation:p 1.6s infinite}
+@keyframes p{0%{box-shadow:0 0 0 0 #7dff8a}70%{box-shadow:0 0 0 8px transparent}}
+.seg{display:flex;background:rgba(0,0,0,.2);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;color:#fff;font-weight:600;font-size:15px;min-width:48px;min-height:38px;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;color:var(--red)}
+#ai{border:2px solid #fff;background:none;color:#fff;border-radius:14px;padding:6px 14px;text-align:left;cursor:pointer;font-weight:700;font-size:15px;min-height:44px}
+#ai small{display:block;font-weight:400;font-size:13px;opacity:.85}
+#ai[aria-pressed=true]{background:#fff;color:var(--red)}
+.seg button:focus-visible,#ai:focus-visible,.chip:focus-visible,.ev:focus-visible,.pp:focus-visible,.mini:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.band{padding:clamp(20px,3vw,36px) max(5vw,16px)}.band+.band{padding-top:0}
+.wrap{max-width:1280px;margin:0 auto}
+.main{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:20px}
+.fig{position:relative;height:clamp(380px,52vw,600px);border-radius:18px;overflow:hidden;background:#9fd8f5;touch-action:none}
+.fig canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block;cursor:grab}
+#labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.lab{position:absolute;left:0;top:0;display:flex;flex-direction:column;align-items:center;gap:5px;will-change:transform}
+.nm{display:flex;align-items:center;gap:5px;font:600 12px Inter,sans-serif;background:rgba(20,22,28,.74);color:#fff;padding:2px 8px 2px 6px;border-radius:999px;white-space:nowrap;transition:opacity .3s}
+.nm i{width:7px;height:7px;border-radius:50%}
+.lab.far .nm{opacity:.55;font-size:11px}.lab.sel .nm{background:var(--amber);color:#1b1d22;opacity:1}
+.bub{background:#fff;color:#1b1d22;font:500 13px/1.35 Inter,sans-serif;padding:7px 10px;border-radius:12px;border:2px solid;max-width:220px;width:max-content;box-shadow:0 6px 16px rgba(0,0,0,.22);opacity:0;transform:translateY(6px) scale(.96);transition:opacity .2s,transform .2s;text-align:center}
+.bub.on{opacity:1;transform:none}.bub.dots{letter-spacing:3px;font-weight:700;animation:bl 1s infinite}
+@keyframes bl{50%{opacity:.4}}
+.chips{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:8px;flex-wrap:wrap}
+.chip{font:600 14px Inter,sans-serif;min-height:40px;padding:8px 14px;border-radius:999px;border:0;background:rgba(255,255,255,.92);color:#1b1d22;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.chip:hover{background:var(--amber)}.chip.on{background:#1b1d22;color:#fff}
+.hint{position:absolute;left:12px;bottom:10px;font-size:13px;color:#fff;background:rgba(20,22,28,.55);padding:4px 10px;border-radius:999px}
+.alert{position:absolute;right:12px;bottom:10px;font:600 13px Inter,sans-serif;background:var(--red);color:#fff;padding:5px 12px;border-radius:999px}
+#nogl{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;background:#1d2029;color:#fff}
+.panel{background:var(--panel);border-radius:18px;padding:16px 18px}
+.feedp{display:flex;flex-direction:column;height:clamp(380px,52vw,600px)}
+#feed{list-style:none;margin:0;padding:0;overflow-y:auto;flex:1}
+#feed li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;animation:in .4s}
+#feed time{color:var(--mut);font-size:13px;margin-right:8px;font-variant-numeric:tabular-nums}
+#feed .hot{color:var(--hot);font-weight:600}
+.tag{font-size:11px;background:var(--amber);color:#1b1d22;border-radius:5px;padding:1px 5px;margin-right:6px;vertical-align:1px}
+@keyframes in{from{opacity:0;transform:translateY(-4px)}}
+.grid2{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.6fr);gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ih{display:flex;gap:12px;align-items:center}.ih>i{flex:none;width:18px;height:18px;border-radius:50%}.ih h2{margin:0;font-size:24px}.ih span{color:var(--mut);font-size:14px}.ih>div:nth-child(2){flex:1}
+.nav{display:flex;gap:6px}
+.mini{min-width:40px;min-height:40px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-size:18px;font-weight:700;cursor:pointer}.mini.wide{font-size:14px;padding:0 12px}.mini:hover{border-color:var(--amber)}
+.md{font-weight:600}.md2{color:#2e8b57}.md1{color:#c27c00}.md0{color:var(--hot)}
+.now{background:var(--bg);border-radius:12px;padding:10px 14px;margin:14px 0}.now span{font-size:13px;color:var(--mut)}.now p{margin:2px 0 0;font-style:italic}
+.stats{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}
+.nd{display:grid;grid-template-columns:5.6em minmax(0,1fr) 2.2em;gap:10px;align-items:center;font-size:14px;padding:3px 0}.nd b{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.bar{height:9px;background:var(--line);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;border-radius:5px;transition:width .6s}
+.money{text-align:right}.money small{display:block;color:var(--mut);font-size:13px}.money strong{font:800 28px Rubik,sans-serif;white-space:nowrap}
+.cols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px}
+.mem{list-style:none;margin:0;padding:0;font-size:14px}.mem li{padding:5px 0;border-bottom:1px solid var(--line)}.mem time{color:var(--mut);font-size:12px;margin-right:6px;font-variant-numeric:tabular-nums}.mem em{color:var(--mut);font-style:normal;font-size:13px}.emp{color:var(--mut)}
+.rl{display:grid;grid-template-columns:4.8em minmax(0,1fr) 2em;gap:8px;align-items:center;font-size:14px;padding:3px 0}.rl b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.cbar{position:relative;height:9px;background:var(--line);border-radius:5px}.cbar::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:2px;background:var(--mut);opacity:.5}.cbar i{position:absolute;top:0;bottom:0;border-radius:5px}
+.games{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px}
+.gh{display:flex;justify-content:space-between;align-items:center;gap:10px}.gh h3{margin:0}
+.gp{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--mut);margin:8px 0}.gp b{color:var(--ink)}
+.board{display:grid;grid-template-columns:repeat(8,1fr);aspect-ratio:1;border-radius:10px;overflow:hidden;box-shadow:0 5px 0 #6b3f22;max-width:340px}
+.sq{display:grid;place-items:center;font-size:clamp(18px,3.4vw,30px);line-height:1}.l{background:#f0d9b5}.d{background:#b58863}.sq.last{box-shadow:inset 0 0 0 999px rgba(244,163,0,.45)}
+.pw{color:#fff;text-shadow:0 0 2px #000,0 1px 1px #000}.pb{color:#1b1b1b;text-shadow:0 0 1px #fff8}
+.st{font-size:14px;color:var(--mut);margin:10px 0 4px}.mv{font-size:13px;color:var(--mut);margin:0;line-height:1.8;font-variant-numeric:tabular-nums}.mv .now{all:unset;color:var(--ink);font-weight:600;background:rgba(244,163,0,.3);border-radius:4px;padding:0 3px}
+.tchat{list-style:none;margin:8px 0 0;padding:0;font-size:14px}.tchat li{display:flex;gap:8px;padding:3px 0}.tchat b{flex:none;width:5.2em}
+.dice{font-size:58px;line-height:1;margin:10px 0 0;letter-spacing:6px}.dice.dim{opacity:.35}
+.pips{margin-top:6px}
+.evs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ev{font:600 15px Inter,sans-serif;min-height:48px;border-radius:12px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer;text-align:left;padding:8px 12px}
+.ev:hover{background:var(--amber);border-color:var(--amber);color:#1b1d22}.ev:disabled{opacity:.45;cursor:wait}
+.ev small{display:block;font-weight:400;font-size:13px;opacity:.75}
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:8px}.kp div{background:var(--bg);border-radius:12px;padding:10px}.kp strong{display:block;font:800 26px Rubik,sans-serif}.kp small{color:var(--mut);font-size:13px}
+.pr{font-size:13px;color:var(--mut);margin:8px 0}
+.pp{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;min-height:46px;padding:6px 6px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:14px Inter,sans-serif;text-align:left;cursor:pointer;border-radius:8px}
+.pp:hover,.pp.on{background:rgba(244,163,0,.16)}.pp i{width:14px;height:14px;border-radius:50%}.pp em{font-style:normal;color:var(--mut);display:block;font-size:13px}.pp b{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{font-size:13px;color:var(--mut);margin-top:6px}
+@media(max-width:1000px){.main,.grid2{grid-template-columns:minmax(0,1fr)}.feedp{height:340px}.grid3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.fig{height:460px}.hint{display:none}.games,.cols,.stats{grid-template-columns:minmax(0,1fr)}.money{text-align:left}.board{max-width:100%}}
+@media(prefers-reduced-motion:reduce){.dot,.bub.dots{animation:none}}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%233355ff%22/%3E%3Cstop offset=%221%22 stop-color=%22%237b5cff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22url(%23g)%22/%3E%3Ctext x=%2232%22 y=%2242%22 font-family=%22Arial,sans-serif%22 font-weight=%22800%22 font-size=%2226%22 fill=%22white%22 text-anchor=%22middle%22%3EBK%3C/text%3E%3C/svg%3E"><meta property="og:type" content="website"><meta property="og:title" content="Mahalle Arena · Baran Kaplan"><meta property="og:description" content="Sekiz yapay zekâ komşunun kendi hayatını yaşadığı 3D mahalle. Tarayıcıda canlı izle."><meta property="og:image" content="https://barankaplan35.github.io/img/arena-kahve.jpg"><meta property="og:url" content="https://barankaplan35.github.io/arena/"><meta name="twitter:card" content="summary_large_image"><style>.back{display:inline-block;color:#fff;opacity:.8;font-size:14px;font-weight:700;margin-bottom:10px;text-decoration:none;font-family:inherit}.back:hover{opacity:1;text-decoration:underline}</style></head>
+<body>
+<header class="top">
+  <div><a class="back" href="../">← Baran Kaplan · Projeler</a>
+    <h1>Mahalle Arena</h1>
+    <p>Sekiz komşu kendi hayatını yaşıyor. Acıkıyorlar, çalışıyorlar, borç alıp veriyorlar, dedikodu yayıyorlar, kahvede satranç ve tavla oynuyorlar. Hiçbir şey senaryo değil: her an, her ihtiyaç ve her ilişki yeni bir olay doğuruyor.</p>
+  </div>
+  <div class="ctrl">
+    <div class="live"><span class="dot"></span><span id="clock">Perşembe 16:40</span></div>
+    <div class="seg" role="group" aria-label="Zaman hızı"><button data-speed="1" aria-pressed="true">1×</button><button data-speed="4" aria-pressed="false">4×</button><button data-speed="12" aria-pressed="false">12×</button></div>
+    <button id="ai" aria-pressed="false">Gerçek yapay zekâ<small>kapalı · hazır diyaloglar</small></button>
+  </div>
+</header>
+
+<section class="band"><div class="wrap main">
+  <div class="fig" id="fig">
+    <div id="labels"></div>
+    <div class="chips">
+      <button class="chip on" data-view="over">Genel bakış</button>
+      <button class="chip" data-view="chess">Satranç</button>
+      <button class="chip" data-view="tavla">Tavla</button>
+      <button class="chip on" id="cFollow" hidden></button>
+    </div>
+    <div class="hint">Sürükle: döndür · Tekerlek ya da iki parmak: yakınlaş · Bir komşuya dokun: takip et</div>
+    <div class="alert" id="pw" hidden>Elektrik kesik</div>
+  </div>
+  <div class="panel feedp"><h2>Mahallede neler oluyor</h2><ul id="feed"></ul></div>
+</div></section>
+
+<section class="band"><div class="wrap grid2">
+  <div class="panel" id="ins"></div>
+  <div class="panel games"><div id="gChess"></div><div id="gTavla"></div></div>
+</div></section>
+
+<section class="band"><div class="wrap grid3">
+  <div class="panel"><h2>Mahalleye olay gönder</h2>
+    <div class="evs">
+      <button class="ev" data-ev="rain">Yağmur<small>Herkes kendini içeri atar</small></button>
+      <button class="ev" data-ev="power">Elektrik kesintisi<small>Işıklar söner</small></button>
+      <button class="ev" data-ev="water">Su kesintisi<small>Şikâyetler başlar</small></button>
+      <button class="ev" data-ev="match">Maç<small>Kahvede TV açılır</small></button>
+      <button class="ev" data-ev="rumor">Dedikodu<small>Bir söylenti doğar</small></button>
+      <button class="ev" data-ev="cat">Kedi kaçsın<small>Herkes aramaya çıkar</small></button>
+      <button class="ev" data-ev="zam">Zam gelsin<small>Fiyatlar artar</small></button>
+    </div>
+  </div>
+  <div class="panel"><h2>Mahalle ekonomisi</h2><div id="eco"></div></div>
+  <div class="panel"><h2>Komşular</h2><div id="people"></div></div>
+</div>
+<p class="wrap note">Komşular ihtiyaçlarına, mesai saatlerine, paralarına, anılarına ve birbirleriyle ilişkilerine göre kendi kararlarını veriyor. Satranç gerçek kurallarla, tavla gerçek zarlarla oynanıyor. "Gerçek yapay zekâ" açıkken sohbetleri, komşunun o anki durumunu bilen Claude yazıyor.</p>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="chess.js"></script>
+<script src="sim.js"></script>
+<script src="world.js"></script>
+<script src="ui.js"></script>
+<script>if(!(window.claude&&window.claude.use)){const b=document.getElementById("ai");if(b)b.hidden=true}</script></body>
+</html>

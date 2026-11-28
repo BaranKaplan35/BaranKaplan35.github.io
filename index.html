@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baran Kaplan · Projeler</title>
+<meta name="description" content="Baran Kaplan: donanımı konuşturan, dünyaları yaşatan yazılımlar. KAPTORIX, Devre Doktoru, Mahalle Arena, Mahkeme Simülatörü, Ders Kütüphanesi ve daha fazlası.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%233355ff%22/%3E%3Cstop offset=%221%22 stop-color=%22%237b5cff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22url(%23g)%22/%3E%3Ctext x=%2232%22 y=%2242%22 font-family=%22Arial,sans-serif%22 font-weight=%22800%22 font-size=%2226%22 fill=%22white%22 text-anchor=%22middle%22%3EBK%3C/text%3E%3C/svg%3E"><meta property="og:type" content="website"><meta property="og:title" content="Baran Kaplan · Projeler"><meta property="og:description" content="Donanımı konuşturan, dünyaları yaşatan yazılımlar. KAPTORIX, Devre Doktoru, Mahalle Arena, Mahkeme Simülatörü ve daha fazlası."><meta property="og:image" content="https://barankaplan35.github.io/img/og.jpg"><meta property="og:url" content="https://barankaplan35.github.io/"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: büyük bir yazılım şirketinin ürün sitesi; güven veren, enerjik, net
+   IDEA: Baran'ı bir ürün gibi tanıtmak: gerçek ekran görüntüleri, rakamlar, öne çıkanlar, SSS
+   PICTURE: tarayıcı çerçevelerinde projelerin gerçek ekranları, üstünde yüzen rakam rozetleri
+   COLOUR and TYPE: beyaz ve açık mavi-gri zemin, lacivert metin, tek canlı mavi; Plus Jakarta Sans
+   LAYOUT: duyuru şeridi, menü, iki sütunlu kahraman, teknoloji şeridi, öne çıkanlar, avantajlar, ürün satırları, katalog, rakam bandı, yolculuk, SSS, çağrı, büyük alt bilgi */
+:root{color-scheme:light;--ink:#0b1533;--ink2:#46516e;--mut:#7a849c;--bg:#fff;--soft:#f5f7fc;--soft2:#edf1ff;--line:#e3e8f2;--pri:#3355ff;--prid:#2140e6;--up:#12a150;--ease:cubic-bezier(.22,.8,.2,1);--f:"Plus Jakarta Sans",Inter,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--f);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{margin:0;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+:focus-visible{outline:3px solid #9fb0ff;outline-offset:2px;border-radius:8px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:12px;font-weight:700;font-size:16px;border:0;transition:transform .25s var(--ease),box-shadow .25s,background .2s}
+.btn.p{background:var(--pri);color:#fff;box-shadow:0 10px 24px -10px rgba(51,85,255,.7)}.btn.p:hover{background:var(--prid);transform:translateY(-2px)}
+.btn.s{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}.btn.s:hover{box-shadow:inset 0 0 0 1.5px var(--ink);transform:translateY(-2px)}
+.btn svg{transition:transform .25s var(--ease)}.btn:hover svg{transform:translateX(3px)}
+.lnk{color:var(--pri);font-weight:700;display:inline-flex;align-items:center;gap:6px}.lnk:hover{gap:10px}.lnk{transition:gap .2s var(--ease)}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;background:var(--soft2);color:var(--pri)}
+.sec{padding:110px 0}.sec.soft{background:var(--soft)}
+.sh{text-align:center;max-width:760px;margin:0 auto 52px}.sh .chip{margin-bottom:14px}.sh h2{font-size:clamp(32px,4vw,46px);font-weight:500}.sh h2 b{font-weight:800}.sh p{color:var(--ink2);font-size:18px;margin:14px 0 0}
+/* duyuru ve menü */
+.ann{background:var(--ink);color:#dfe5ff;font-size:14px;text-align:center;padding:10px 16px}.ann b{color:#fff}.ann a{color:#9fb3ff;font-weight:700;margin-left:8px;white-space:nowrap}
+.hd{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}.hd.sc{border-bottom-color:var(--line);box-shadow:0 6px 20px -16px rgba(11,21,51,.4)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:-.02em;white-space:nowrap}.logo i{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#3355ff,#7b5cff);color:#fff;display:grid;place-items:center;font-style:normal;font-size:14px}
+.nav{display:flex;gap:4px}.nav a{padding:10px 14px;border-radius:10px;font-weight:600;color:var(--ink2);font-size:15px;transition:background .2s,color .2s}.nav a:hover{background:var(--soft);color:var(--ink)}
+.hr{display:flex;align-items:center;gap:10px}.hr .gh{font-weight:700;font-size:15px;padding:10px 12px}.hr .btn{min-height:44px;padding:0 18px;font-size:15px}
+.burger{display:none;width:44px;height:44px;border-radius:10px;border:1.5px solid var(--line);background:#fff;place-items:center}
+.mnav{display:none}
+@media(max-width:960px){.nav,.hr .gh{display:none}.burger{display:grid}.hr .btn{display:none}
+ .mnav{display:block;position:fixed;top:0;right:0;bottom:0;width:min(360px,88vw);background:#fff;z-index:60;padding:22px;transform:translateX(100%);transition:transform .35s var(--ease);box-shadow:-20px 0 60px -20px rgba(11,21,51,.3)}.mnav.open{transform:none}
+ .mnav a{display:flex;justify-content:space-between;align-items:center;padding:16px 4px;border-bottom:1px solid var(--line);font-weight:700}.mnav .btn{width:100%;margin-top:22px}}
+/* kahraman */
+.hero{position:relative;padding:72px 0 90px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 70% 30%,#000 10%,transparent 65%);-webkit-mask-image:radial-gradient(ellipse at 70% 30%,#000 10%,transparent 65%);opacity:.6;z-index:-1}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;z-index:-1}.b1{width:520px;height:520px;background:#c9d3ff;right:-120px;top:-120px}.b2{width:380px;height:380px;background:#e3d9ff;right:280px;bottom:-160px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:56px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 8px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--line),0 4px 14px -8px rgba(11,21,51,.25);font-size:14px;font-weight:600;color:var(--ink2)}.badge em{font-style:normal;background:var(--up);color:#fff;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700}
+.hero h1{font-size:clamp(40px,5.2vw,64px);font-weight:500;margin-top:22px;letter-spacing:-.03em}.hero h1 b{font-weight:800}
+.hero .sub{font-size:19px;color:var(--ink2);margin:20px 0 0;max-width:560px}
+.checks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px}.checks li{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink)}.checks svg{flex:none}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.shots{position:relative;aspect-ratio:1.08/1}
+.frame{position:absolute;border-radius:14px;background:#fff;box-shadow:0 30px 70px -30px rgba(11,21,51,.45),0 0 0 1px rgba(11,21,51,.06);overflow:hidden}
+.frame .bar{height:30px;display:flex;align-items:center;gap:6px;padding:0 12px;background:#f3f5fa;border-bottom:1px solid var(--line)}.frame .bar i{width:9px;height:9px;border-radius:50%;background:#ff5f57}.frame .bar i:nth-child(2){background:#febc2e}.frame .bar i:nth-child(3){background:#28c840}.frame .bar span{margin-left:10px;font-size:11.5px;color:var(--mut);background:#fff;border-radius:6px;padding:2px 10px;box-shadow:inset 0 0 0 1px var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.frame img{display:block;width:100%;height:auto}
+.f1{left:0;top:0;width:88%;animation:fl1 7s ease-in-out infinite}.f2{right:0;bottom:2%;width:56%;animation:fl2 8s ease-in-out infinite}
+@keyframes fl1{50%{transform:translateY(-8px)}}@keyframes fl2{50%{transform:translateY(8px)}}
+.stat{position:absolute;display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 16px 40px -18px rgba(11,21,51,.45),0 0 0 1px rgba(11,21,51,.05);font-size:13px;color:var(--ink2);white-space:nowrap}
+.stat b{display:block;font-size:20px;color:var(--ink);line-height:1.1}.stat .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:#e7f7ee;color:var(--up)}
+.s1{left:-22px;bottom:30%;animation:fl2 6s ease-in-out infinite}.s2{right:-10px;top:-18px;animation:fl1 6.5s ease-in-out infinite}.s2 .ic{background:var(--soft2);color:var(--pri)}
+@media(max-width:960px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.shots{max-width:620px;margin:20px auto 0;width:100%}.s1{left:-6px}.s2{right:-6px}}
+@media(max-width:520px){.stat{font-size:12px;padding:8px 10px}.stat b{font-size:16px}.stat .ic{width:30px;height:30px}}
+/* teknoloji şeridi */
+.tech{border-block:1px solid var(--line);padding:26px 0;overflow:hidden;background:#fff}
+.tech p{text-align:center;color:var(--mut);font-size:14px;font-weight:600;margin:0 0 16px}
+.mq{display:flex;gap:56px;width:max-content;animation:mq 40s linear infinite}.mq span{font-size:22px;font-weight:800;color:#b3bbcf;letter-spacing:-.02em;white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* öne çıkanlar */
+.car{position:relative;background:#fff;border-radius:28px;box-shadow:0 30px 80px -40px rgba(11,21,51,.35),0 0 0 1px var(--line);overflow:hidden}
+.slides{display:flex;transition:transform .7s var(--ease)}
+.sl{flex:0 0 100%;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:44px;align-items:center;padding:44px}
+.sl .img{border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px var(--line);background:#0b0b0c}.sl .img img{display:block;width:100%;height:auto}
+.sl .cap{font-size:12.5px;color:var(--mut);margin-top:10px}
+.sl h3{font-size:34px;margin-top:12px;font-weight:800}.sl .q{font-size:18px;color:var(--ink2);margin:14px 0 0}
+.rows{margin-top:24px;display:grid;gap:0;border-top:1px solid var(--line)}.rows div{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.rows b{font-size:22px;font-weight:800;min-width:64px}.rows span{color:var(--ink2);font-size:15px}.rows i{width:28px;height:28px;border-radius:8px;background:#e7f7ee;color:var(--up);display:grid;place-items:center;flex:none}
+.sl .btns{display:flex;flex-wrap:wrap;gap:16px;margin-top:24px;align-items:center}
+.cnav{display:flex;align-items:center;justify-content:space-between;padding:0 44px 30px}.dots{display:flex;gap:8px}.dots button{width:10px;height:10px;border-radius:999px;border:0;background:var(--line);padding:0;transition:width .3s var(--ease),background .3s}.dots button.on{width:28px;background:var(--pri)}
+.arrows{display:flex;gap:10px}.arrows button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:#fff;display:grid;place-items:center;transition:border-color .2s,background .2s}.arrows button:hover{border-color:var(--ink);background:var(--soft)}
+@media(max-width:900px){.sl{grid-template-columns:minmax(0,1fr);padding:22px;gap:22px}.sl h3{font-size:28px}.cnav{padding:0 22px 22px}}
+/* avantajlar */
+.feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.ft{background:#fff;border-radius:20px;padding:28px;box-shadow:0 0 0 1px var(--line);transition:transform .3s var(--ease),box-shadow .3s}.ft:hover{transform:translateY(-4px);box-shadow:0 0 0 1px var(--line),0 24px 50px -28px rgba(11,21,51,.4)}
+.ft .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--soft2);color:var(--pri)}.ft h3{font-size:20px;margin-top:20px;font-weight:800}.ft p{color:var(--ink2);margin:10px 0 18px;font-size:15px}
+@media(max-width:960px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.feats{grid-template-columns:minmax(0,1fr)}}
+/* ürün satırları */
+.pr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:64px;align-items:center;padding:40px 0}.pr.rev .tx{order:2}
+.pr h3{font-size:clamp(28px,3.2vw,38px);font-weight:500;margin-top:14px}.pr h3 b{font-weight:800}.pr p{color:var(--ink2);font-size:17px;margin:16px 0 0}
+.pr .checks{margin-top:20px}.pr .checks li{font-weight:500;color:var(--ink2)}.pr .lnk{margin-top:24px}
+.pr .vis{position:relative;border-radius:22px;padding:22px;background:linear-gradient(135deg,#eef2ff,#f6f0ff)}
+.pr .vis .frame{position:relative}
+.big{background:#0b1533;border-radius:18px;color:#fff;padding:32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.big div{background:rgba(255,255,255,.06);border-radius:14px;padding:18px}.big b{display:block;font-size:clamp(24px,2.6vw,34px);white-space:nowrap;font-weight:800;letter-spacing:-.03em}.big span{color:#b8c2e0;font-size:14px}
+.big .w{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;background:none;padding:6px 0 0}.big .w em{font-style:normal;font-size:13px;background:rgba(255,255,255,.1);border-radius:999px;padding:6px 12px;color:#dfe5ff}
+@media(max-width:900px){.pr{grid-template-columns:minmax(0,1fr);gap:28px}.pr.rev .tx{order:0}.big{padding:16px;gap:8px}.big div{padding:12px}.big b{font-size:20px}.big span{font-size:12.5px}}
+/* katalog */
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:34px}.tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:700;font-size:15px;color:var(--ink2);transition:all .2s}.tabs button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 0 0 1px var(--line);transition:transform .3s var(--ease),box-shadow .3s;animation:fin .5s var(--ease) both}
+.card:hover{transform:translateY(-4px);box-shadow:0 0 0 1px var(--line),0 26px 50px -28px rgba(11,21,51,.45)}
+@keyframes fin{from{opacity:0;transform:translateY(12px)}}
+.card .th{aspect-ratio:16/10;background:var(--soft);overflow:hidden;position:relative}.card .th img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease)}.card:hover .th img{transform:scale(1.04)}
+.card .th.ico{display:grid;place-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--c) 14%,#fff),color-mix(in srgb,var(--c) 4%,#fff))}.card .th.ico span{width:76px;height:76px;border-radius:22px;background:#fff;color:var(--c);display:grid;place-items:center;box-shadow:0 14px 30px -14px color-mix(in srgb,var(--c) 70%,transparent)}
+.card .bd{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}.card .ct{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.card .ct .chip{background:color-mix(in srgb,var(--c) 12%,#fff);color:color-mix(in srgb,var(--c) 80%,#000)}.card .ct small{color:var(--mut);font-weight:600;font-size:13px}
+.card h3{font-size:21px;font-weight:800}.card p{margin:0;color:var(--ink2);font-size:15px}.card .ac{display:flex;gap:18px;margin-top:auto;padding-top:10px}.card .ac button{background:none;border:0;padding:0}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+/* rakam bandı */
+.band{position:relative;background:var(--ink);color:#fff;border-radius:28px;padding:56px;overflow:hidden;isolation:isolate}
+.band::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:40px 40px;z-index:-1}
+.band::after{content:"";position:absolute;width:500px;height:500px;right:-150px;top:-200px;background:radial-gradient(circle,#3355ff,transparent 65%);opacity:.6;z-index:-1}
+.band h2{font-size:clamp(28px,3.4vw,40px);font-weight:500;max-width:620px}.band h2 b{font-weight:800}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}.nums div{border-top:1px solid rgba(255,255,255,.18);padding-top:18px}.nums b{display:block;font-size:clamp(40px,4.6vw,56px);font-weight:800;letter-spacing:-.04em;line-height:1}.nums span{color:#b8c2e0;font-size:15px}
+@media(max-width:760px){.band{padding:32px 24px}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* yolculuk */
+.tl{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.tl li{list-style:none;background:#fff;border-radius:18px;padding:22px;box-shadow:0 0 0 1px var(--line)}.tl time{font-size:13px;font-weight:700;color:var(--pri)}.tl h3{font-size:18px;margin-top:6px;font-weight:800}.tl p{margin:6px 0 0;color:var(--ink2);font-size:14.5px}
+.tl li.now{background:var(--ink);color:#fff}.tl li.now p{color:#b8c2e0}.tl li.now time{color:#9fb3ff}
+.tl{padding:0;margin:0}
+@media(max-width:960px){.tl{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.tl{grid-template-columns:minmax(0,1fr)}}
+/* SSS */
+.faq{max-width:860px;margin:0 auto}.faq details{background:#fff;border-radius:16px;box-shadow:0 0 0 1px var(--line);margin-bottom:12px;transition:box-shadow .2s}.faq details[open]{box-shadow:0 0 0 1.5px var(--pri)}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;font-weight:700;font-size:17px;cursor:pointer}.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-style:normal;font-size:20px;transition:transform .3s var(--ease),background .2s}.faq details[open] summary i{transform:rotate(45deg);background:var(--soft2);color:var(--pri)}
+.faq .a{padding:0 24px 22px;color:var(--ink2)}
+/* çağrı */
+.cta{position:relative;border-radius:28px;padding:60px 40px;text-align:center;color:#fff;background:linear-gradient(135deg,#3355ff,#6a4dff 60%,#8b5cff);overflow:hidden;isolation:isolate}
+.cta::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.18) 1px,transparent 1px);background-size:22px 22px;z-index:-1;mask-image:radial-gradient(ellipse at center,#000,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at center,#000,transparent 70%)}
+.cta h2{font-size:clamp(30px,4vw,46px);font-weight:500}.cta h2 b{font-weight:800}.cta p{color:#e6e9ff;font-size:18px;margin:14px auto 0;max-width:600px}.cta .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
+.cta .btn.p{background:#fff;color:var(--ink);box-shadow:none}.cta .btn.p:hover{background:#f1f3ff}.cta .btn.s{background:rgba(255,255,255,.12);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)}.cta .btn.s:hover{background:rgba(255,255,255,.2)}
+/* alt bilgi */
+footer{background:var(--soft);margin-top:110px;padding:64px 0 28px}
+.fg{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}.fg p{color:var(--ink2);font-size:15px;margin:14px 0 0;max-width:340px}
+.fg h4{margin:0 0 14px;font-size:14px;font-weight:800}.fg a,.fg button{display:block;color:var(--ink2);font-size:15px;padding:5px 0;background:none;border:0;text-align:left}.fg a:hover,.fg button:hover{color:var(--pri)}
+.fb{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+.fg a.logo{display:flex;padding:0;color:var(--ink);font-size:18px}
+@media(max-width:860px){.fg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* proje paneli */
+#sheet{position:fixed;inset:0;z-index:70;background:rgba(11,21,51,0);transition:background .35s var(--ease)}#sheet.open{background:rgba(11,21,51,.45)}
+#sheetIn{position:absolute;top:0;right:0;bottom:0;width:min(620px,100vw);background:#fff;overflow-y:auto;transform:translateX(100%);transition:transform .45s var(--ease)}#sheet.open #sheetIn{transform:none}
+.sx{position:absolute;top:14px;right:14px;z-index:3;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 4px 14px -6px rgba(11,21,51,.4);font-size:18px}
+.sh-img{background:var(--soft)}.sh-img img{display:block;width:100%;height:auto}.sh-ico{height:180px;display:grid;place-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--c) 16%,#fff),#fff)}
+.sh-b{padding:28px 34px 50px}.sh-b h2{font-size:36px;font-weight:800;margin-top:12px}.sh-b .tg{font-size:18px;color:var(--ink2);margin:8px 0 0}
+.sh-b .lead{font-size:17px;margin:22px 0 0}.sh-b dl{display:grid;gap:10px;margin:24px 0 0}.sh-b dl div{background:var(--soft);border-radius:12px;padding:12px 16px}.sh-b dt{font-size:13px;color:var(--mut);font-weight:700}.sh-b dd{margin:2px 0 0;font-weight:600}
+.sh-b h4{font-size:13px;color:var(--mut);margin:28px 0 6px;font-weight:800}.sh-b p{color:var(--ink2);margin:6px 0 0}.sh-b p.t{color:var(--ink);font-weight:800;font-size:19px}
+.sh-b ol{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:10px}.sh-b ol li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:start}.sh-b ol b{width:36px;height:36px;border-radius:10px;background:var(--soft2);color:var(--pri);display:grid;place-items:center}.sh-b ol strong{display:block}.sh-b ol span{color:var(--ink2);font-size:15px}
+.sh-b .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+@media(max-width:640px){#sheetIn{top:6vh;border-radius:22px 22px 0 0;transform:translateY(100%)}.sx{top:calc(6vh + 12px)}.sh-b{padding:22px}}
+/* KAPTORIX balonu */
+.kx{position:fixed;right:22px;bottom:22px;z-index:65}
+.kxb{display:flex;align-items:center;gap:10px;height:58px;padding:0 20px 0 8px;border-radius:999px;border:0;background:#0b0b0c;color:#fff;font-weight:700;box-shadow:0 18px 40px -14px rgba(11,21,51,.6);transition:transform .25s var(--ease)}.kxb:hover{transform:translateY(-2px)}
+.kxb canvas{width:44px;height:44px}
+.kxp{position:absolute;right:0;bottom:72px;width:min(400px,calc(100vw - 28px));height:min(600px,calc(100dvh - 160px));background:#0b0b0c;color:#e1e1e6;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 30px 80px -20px rgba(0,0,0,.6);transform-origin:bottom right;transform:scale(.92) translateY(10px);opacity:0;pointer-events:none;transition:transform .3s var(--ease),opacity .3s}
+.kx.open .kxp{transform:none;opacity:1;pointer-events:auto}
+.kxh{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid #2a2a2e}.kxh canvas{width:48px;height:48px}.kxh b{display:block;font-size:15px}.kxh small{color:#8e8e93;font-size:12.5px}.kxh .x{margin-left:auto;width:34px;height:34px;border-radius:50%;border:0;background:#1c1c1e;color:#e1e1e6}
+.kxl{flex:1;overflow-y:auto;padding:16px 14px;display:flex;flex-direction:column;gap:12px}
+.m{max-width:88%;font-size:15px;line-height:1.5;animation:fin .4s var(--ease) both}.m.u{align-self:flex-end;background:#1c1c1e;border-radius:16px 16px 4px 16px;padding:9px 13px}.m.a{align-self:flex-start;color:#e1e1e6}
+.m.a .typing:empty::before{content:"• • •";color:#ffd60a;letter-spacing:2px}
+.kc{display:grid;gap:6px;margin-top:10px}.kc button{display:block;text-align:left;width:100%;background:#161618;border:1px solid #2a2a2e;border-radius:12px;padding:10px 12px;color:#e1e1e6;border-left:3px solid var(--c)}.kc button b{display:block;font-size:14px}.kc button span{font-size:12.5px;color:#8e8e93}
+.kq{display:flex;flex-wrap:wrap;gap:6px}.kq button{background:#161618;border:1px solid #2a2a2e;color:#e1e1e6;border-radius:999px;padding:7px 12px;font-size:13px}.kq button:hover{border-color:#0a84ff}
+.kxf{display:flex;gap:8px;padding:12px;border-top:1px solid #2a2a2e}.kxf input{flex:1;height:44px;border-radius:12px;border:1px solid #2a2a2e;background:#161618;color:#e1e1e6;padding:0 12px;font:15px var(--f)}.kxf button{width:44px;height:44px;border-radius:12px;border:0;background:#0a84ff;color:#fff;display:grid;place-items:center}
+.kxm{font-size:11.5px;color:#636366;text-align:center;padding:0 12px 10px}
+@media(max-width:520px){.kxb span{display:none}.kxb{padding:0 7px}.kx{right:14px;bottom:14px}}
+/* detay sayfası */
+.dhero{position:relative;padding:28px 0 72px;overflow:hidden;isolation:isolate;background:linear-gradient(180deg,color-mix(in srgb,var(--c) 7%,#fff),#fff)}
+.dhero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 75% 40%,#000 5%,transparent 60%);-webkit-mask-image:radial-gradient(ellipse at 75% 40%,#000 5%,transparent 60%);opacity:.7;z-index:-1}
+.crumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;color:var(--mut);font-weight:600;margin-bottom:34px}.crumb a:hover{color:var(--pri)}.crumb b{color:var(--ink)}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
+.dchips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.pill{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--line)}.pill i{width:8px;height:8px;border-radius:50%;background:var(--up);box-shadow:0 0 0 3px #d6f3e2}
+.dtx h1{font-size:clamp(42px,5.4vw,66px);font-weight:800;letter-spacing:-.035em;margin-top:18px}.dtag{font-size:21px;font-weight:600;color:var(--ink);margin:14px 0 0;line-height:1.4}.ddesc{color:var(--ink2);font-size:17px;margin:14px 0 0}
+.dtx .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.dmeta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:28px 0 0}.dmeta div{background:#fff;border-radius:14px;padding:12px 16px;box-shadow:inset 0 0 0 1px var(--line)}.dmeta dt{font-size:12.5px;font-weight:700;color:var(--mut)}.dmeta dd{margin:2px 0 0;font-weight:600;font-size:14.5px}
+.dmedia .frame.dv{position:relative;width:100%}.dmedia video,.dmedia img{display:block;width:100%;height:auto;background:#0b0b0c}
+.dicon{aspect-ratio:4/3;border-radius:24px;display:grid;place-content:center;justify-items:center;gap:18px;background:linear-gradient(135deg,color-mix(in srgb,var(--c) 18%,#fff),color-mix(in srgb,var(--c) 5%,#fff));box-shadow:0 0 0 1px var(--line)}
+.dicon span{width:120px;height:120px;border-radius:32px;background:#fff;color:var(--c);display:grid;place-items:center;box-shadow:0 24px 50px -20px color-mix(in srgb,var(--c) 70%,transparent)}.dicon span svg{width:54px;height:54px}.dicon b{font-size:18px;color:color-mix(in srgb,var(--c) 70%,#000)}
+.dstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#fff;border-radius:22px;box-shadow:0 0 0 1px var(--line),0 24px 60px -36px rgba(11,21,51,.4);margin-top:-30px;position:relative}
+.dstats div{display:flex;align-items:center;gap:14px;padding:26px 28px}.dstats div+div{border-left:1px solid var(--line)}.dstats b{font-size:34px;font-weight:800;letter-spacing:-.03em;white-space:nowrap}.dstats span{color:var(--ink2);font-size:15px;line-height:1.3}.dstats i{width:30px;height:30px;border-radius:9px;background:#e7f7ee;color:var(--up);display:grid;place-items:center;flex:none}
+.ps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.pcard{border-radius:22px;padding:34px;background:var(--soft);box-shadow:inset 0 0 0 1px var(--line)}.pcard .lab,.nextc .lab{font-size:13px;font-weight:800;color:#d93d3d;letter-spacing:.02em}.pcard h3{font-size:24px;font-weight:800;margin-top:10px}.pcard p{color:var(--ink2);margin:12px 0 0;font-size:16.5px}
+.pcard.sol{background:var(--ink);color:#fff;box-shadow:none}.pcard.sol .lab{color:#8fd7ff}.pcard.sol p{color:#c4cce4}
+.dsteps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:s}
+.dsteps li{position:relative;background:#fff;border-radius:20px;padding:28px;box-shadow:0 0 0 1px var(--line)}.dsteps b{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:14px;background:color-mix(in srgb,var(--c) 14%,#fff);color:color-mix(in srgb,var(--c) 85%,#000);font-weight:800}
+.dsteps li:not(:last-child)::after{content:"";position:absolute;top:50px;right:-14px;width:10px;height:10px;border-top:2.5px solid #b8c1d6;border-right:2.5px solid #b8c1d6;transform:rotate(45deg);z-index:2}
+.dsteps h3{font-size:21px;font-weight:800;margin-top:16px}.dsteps p{color:var(--ink2);margin:8px 0 0}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.gal figure{margin:0;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}.gal img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#0b0b0c}.gal figcaption{padding:14px 18px;font-size:14.5px;color:var(--ink2);font-weight:600}
+.dtech{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start}.dtech h2{font-size:clamp(28px,3vw,36px);font-weight:800;margin-top:14px}.dtech p{color:var(--ink2);margin:16px 0 0}
+.tagz{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.tagz em{font-style:normal;font-weight:700;font-size:14.5px;padding:9px 16px;border-radius:12px;background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
+.nextc{border-radius:22px;padding:28px;background:linear-gradient(135deg,#3355ff,#7b5cff);color:#fff}.nextc .lab{color:#dfe4ff}.nextc p{color:#fff;font-size:18px;font-weight:600;margin:10px 0 0}
+.pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.pn a{display:block;border-radius:18px;padding:22px 26px;box-shadow:inset 0 0 0 1.5px var(--line);transition:box-shadow .2s,transform .25s var(--ease)}.pn a:hover{box-shadow:inset 0 0 0 1.5px var(--ink);transform:translateY(-2px)}.pn .r{text-align:right}.pn small{display:block;color:var(--mut);font-weight:700;font-size:13px}.pn b{font-size:21px}
+.card h3 a:hover{color:var(--pri)}.card .th{display:block}
+.sl .img video{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+@media(max-width:900px){.dgrid,.ps,.dtech{grid-template-columns:minmax(0,1fr)}.dgrid{gap:32px}.dsteps{grid-template-columns:minmax(0,1fr)}.dsteps li::after{display:none}.gal{grid-template-columns:minmax(0,1fr)}
+ .dstats{grid-template-columns:minmax(0,1fr);margin-top:0}.dstats div+div{border-left:0;border-top:1px solid var(--line)}.dstats div{padding:16px 20px}.dstats b{font-size:26px}.pcard{padding:24px}}
+@media(max-width:520px){.dmeta{grid-template-columns:minmax(0,1fr)}.pn{grid-template-columns:minmax(0,1fr)}.pn .r{text-align:left}}
+/* görünme */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0ms)}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="ann"><b>Yeni:</b> Mahkeme Simülatörü yayında. Davanı yaz, yapay zekâ ajanları karar versin.<a id="annGo" href="#" target="_blank" rel="noopener">Hemen dene →</a></div>
+<header class="hd" id="hd"><div class="wrap">
+  <a class="logo" href="#"><i>BK</i>Baran Kaplan</a>
+  <nav class="nav" aria-label="Ana menü"><a href="#oneCikanlar">Öne çıkanlar</a><a href="#projeler">Projeler</a><a href="#yolculuk">Yolculuk</a><a href="#sss">SSS</a></nav>
+  <div class="hr"><a class="gh" href="https://github.com/BaranKaplan35" target="_blank" rel="noopener">GitHub</a><a class="btn p" href="#projeler">Projeleri keşfet</a><button class="burger" id="burger" aria-label="Menü"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+</div></header>
+<nav class="mnav" id="mnav" aria-label="Mobil menü"><button class="burger" id="mclose" aria-label="Kapat" style="display:grid;margin-left:auto">✕</button><a href="#oneCikanlar">Öne çıkanlar <span>›</span></a><a href="#projeler">Projeler <span>›</span></a><a href="#yolculuk">Yolculuk <span>›</span></a><a href="#sss">SSS <span>›</span></a><a href="https://github.com/BaranKaplan35" target="_blank" rel="noopener">GitHub <span>↗</span></a><a class="btn p" href="#projeler">Projeleri keşfet</a></nav>
+
+<main id="home">
+<section class="hero"><span class="blob b1"></span><span class="blob b2"></span><div class="wrap">
+  <div>
+    <span class="badge rv"><em>Stajyer</em>Bilişim öğrencisi · Aliağa Robotik</span>
+    <h1 class="rv" style="--d:80ms">Donanımı <b>konuşturan</b>, dünyaları <b>yaşatan</b> yazılımlar.</h1>
+    <p class="sub rv" style="--d:160ms">Ben Baran Kaplan. Arduino ve ESP32 ile gerçek sorunları çözen cihazlar, yapay zekâ ajanlarının kendi başına yaşadığı dünyalar geliştiriyorum.</p>
+    <ul class="checks rv" style="--d:240ms">
+      <li><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#e7f7ee"/><path d="M7 12.5l3.2 3L17 9" fill="none" stroke="#12a150" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Kurumdaki bütün bilgisayarlarda kullanılan uygulamalar</li>
+      <li><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#e7f7ee"/><path d="M7 12.5l3.2 3L17 9" fill="none" stroke="#12a150" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Donanım, yazılım ve yapay zekâ bir arada</li>
+      <li><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#e7f7ee"/><path d="M7 12.5l3.2 3L17 9" fill="none" stroke="#12a150" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Canlı denenebilen ve açık kaynak projeler</li>
+    </ul>
+    <div class="btns rv" style="--d:320ms"><a class="btn p" href="#projeler">Projeleri keşfet <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn s" id="heroArena" href="#" target="_blank" rel="noopener">Canlı demoyu aç ↗</a></div>
+  </div>
+  <div class="shots rv" style="--d:200ms">
+    <div class="frame f1"><div class="bar"><i></i><i></i><i></i><span>Mahalle Arena · canlı simülasyon</span></div><img src="img/arena.jpg" alt="Mahalle Arena: yapay zekâ komşuların yaşadığı 3D mahallenin ekran görüntüsü" width="1400" height="1038"></div>
+    <div class="frame f2"><div class="bar"><i></i><i></i><i></i><span>Mahkeme Simülatörü</span></div><img src="img/mahkeme.jpg" alt="Mahkeme Simülatörü duruşma ekranı" width="1400" height="875"></div>
+    <div class="stat s1"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></span><div><b>8 ajan</b>kendi kararını veriyor</div></div>
+    <div class="stat s2"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V6a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2zM8 8h6"/></svg></span><div><b>77 ders</b>internetsiz çalışıyor</div></div>
+  </div>
+</div></section>
+
+<div class="tech" aria-label="Kullandığım teknolojiler"><p>Bu teknolojilerle üretiyorum</p><div class="mq" id="mq"></div></div>
+
+<section class="sec" id="oneCikanlar"><div class="wrap">
+  <div class="sh rv"><span class="chip">Öne çıkanlar</span><h2>En çok konuşulan <b>dört proje</b></h2><p>Her biri kendi ekranından, gerçek görüntülerle.</p></div>
+  <div class="car rv" id="car"><div class="slides" id="slides"></div><div class="cnav"><div class="dots" id="cdots"></div><div class="arrows"><button id="cprev" aria-label="Önceki"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button><button id="cnext" aria-label="Sonraki"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button></div></div></div>
+</div></section>
+
+<section class="sec soft"><div class="wrap">
+  <div class="sh rv"><span class="chip">Neden farklı</span><h2>Projelerimi <b>ayıran dört şey</b></h2></div>
+  <div class="feats" id="feats"></div>
+</div></section>
+
+<section class="sec"><div class="wrap" id="prows"></div></section>
+
+<section class="sec soft" id="projeler"><div class="wrap">
+  <div class="sh rv"><span class="chip">Tüm projeler</span><h2>Masamdan çıkan <b>her şey</b></h2><p>Kategoriye göre süz, ayrıntılar için karta dokun.</p></div>
+  <div class="tabs rv" id="tabs" role="tablist"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="sec"><div class="wrap"><div class="band rv"><h2><b>Rakamlarla</b> şimdiye kadar yaptıklarım</h2><div class="nums">
+  <div><b data-count="14">0</b><span>proje</span></div><div><b data-count="32">0</b><span>KAPTORIX aracı</span></div><div><b data-count="77">0</b><span>ders, internetsiz</span></div><div><b data-count="8">0</b><span>yaşayan yapay zekâ ajanı</span></div>
+</div></div></div></section>
+
+<section class="sec soft" id="yolculuk"><div class="wrap">
+  <div class="sh rv"><span class="chip">Yolculuk</span><h2>Buraya <b>nasıl geldim</b></h2></div>
+  <ol class="tl" id="tl"></ol>
+</div></section>
+
+<section class="sec" id="sss"><div class="wrap">
+  <div class="sh rv"><span class="chip">SSS</span><h2>Sık sorulan <b>sorular</b></h2></div>
+  <div class="faq" id="faq"></div>
+</div></section>
+
+<section class="wrap"><div class="cta rv"><h2>Projelerimi <b>canlı dene</b></h2><p>Sekiz yapay zekâ komşunun yaşadığı mahalleye gir, kendi davanı aç ya da sorunu doğrudan asistanım KAPTORIX'e sor.</p>
+  <div class="btns"><a class="btn p" id="ctaArena" href="#" target="_blank" rel="noopener">Mahalle Arena ↗</a><a class="btn s" id="ctaMahkeme" href="#" target="_blank" rel="noopener">Mahkeme Simülatörü ↗</a><button class="btn s" id="ctaKx">KAPTORIX'e sor</button></div></div></section>
+
+</main>
+<main id="detail" hidden></main>
+
+<footer><div class="wrap">
+  <div class="fg">
+    <div><a class="logo" href="#"><i>BK</i>Baran Kaplan</a><p>Bilişim öğrencisi, Aliağa Robotik stajyeri. Donanımı yazılımla buluşturan projeler geliştiriyorum.</p></div>
+    <div><h4>Yapay zekâ</h4><button data-p="arena">Mahalle Arena</button><button data-p="mahkeme">Mahkeme Simülatörü</button><button data-p="kaptorix">KAPTORIX</button><button data-p="agentoffice">AgentOffice</button></div>
+    <div><h4>Donanım</h4><button data-p="devre">Devre Doktoru</button><button data-p="nabiz">Nabız</button><button data-p="ag">Ağ Atıcı</button><button data-p="kelebek">Biyonik Kelebek</button></div>
+    <div><h4>Bağlantılar</h4><a href="https://github.com/BaranKaplan35" target="_blank" rel="noopener">GitHub</a><a href="https://github.com/BaranKaplan35/agent-office" target="_blank" rel="noopener">AgentOffice kaynak kodu</a><a href="#sss">Sık sorulan sorular</a></div>
+  </div>
+  <div class="fb"><span>© 2026 Baran Kaplan. Tüm projeler kendi elimle geliştirildi.</span><span>Türkiye</span></div>
+</div></footer>
+
+
+
+<div class="kx" id="kx">
+  <div class="kxp" role="dialog" aria-label="KAPTORIX">
+    <div class="kxh"><canvas id="kxOrb"></canvas><div><b>KAPTORIX</b><small id="kxSt">Baran'ın sesli asistanı · çevrimiçi</small></div><button class="x" id="kxX" aria-label="Kapat">✕</button></div>
+    <div class="kxl" id="kxl" aria-live="polite"></div>
+    <form class="kxf" id="kxf" autocomplete="off"><input id="kxq" maxlength="300" placeholder="Baran hakkında bir şey sor..." aria-label="Soru"><button aria-label="Gönder"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button></form>
+    <div class="kxm" id="kxm">KAPTORIX, Baran'ın kendi geliştirdiği asistan.</div>
+  </div>
+  <button class="kxb" id="kxb" aria-label="KAPTORIX'e sor"><canvas id="kxBtnOrb"></canvas><span>KAPTORIX'e sor</span></button>
+</div>
+
+<script src="data.js"></script>
+<script src="orb.js"></script>
+<script src="app.js"></script>
+<script src="detail.js"></script>
+</body>
+</html>
