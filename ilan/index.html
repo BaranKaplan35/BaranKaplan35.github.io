@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="../fontlar/plex.css">
 <style>
 :root{
+  --ust:0px; --alt:0px;
   --zemin:#f4f5f7; --yuzey:#fff; --metin:#18202c; --ikincil:#5d6878; --ucuncul:#8a94a3; --cizgi:#e3e7ed;
   --marka:#1b3a6b; --marka-k:#132b52; --marka-a:#e8eef8;
   --ok:#1e7a46; --ok-a:#e6f4ec; --uyari:#8a5300; --uyari-a:#fdf3e1; --hata:#b42318; --hata-a:#fdecea;
@@ -21,10 +22,10 @@ html,body{margin:0;background:var(--zemin);color:var(--metin);font:15px/1.5 "IBM
 button,input,select{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--marka);outline-offset:2px}
 svg.i{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px}
-.wrap{max-width:600px;margin:0 auto;padding:0 16px calc(88px + env(safe-area-inset-bottom))}
+.wrap{max-width:600px;margin:0 auto;padding:0 16px calc(88px + env(safe-area-inset-bottom) + var(--alt))}
 
 /* Üst bar */
-.bar{position:sticky;top:0;z-index:5;background:var(--yuzey);border-bottom:1px solid var(--cizgi);margin:0 -16px 0;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;align-items:center;gap:12px}
+.bar{position:sticky;top:0;z-index:5;background:var(--yuzey);border-bottom:1px solid var(--cizgi);margin:0 -16px 0;padding:calc(10px + env(safe-area-inset-top) + var(--ust)) 16px 10px;display:flex;align-items:center;gap:12px}
 .bar .logo{width:28px;height:28px;flex:none}
 .bar h1{font-size:17px;font-weight:600;margin:0;letter-spacing:-.01em}
 .bar .alt{font-size:12.5px;color:var(--ucuncul);margin-top:1px}
@@ -75,7 +76,8 @@ svg.i{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .chip.on{border-color:var(--marka);background:var(--marka-a);color:var(--marka-k);font-weight:500}
 .chip svg.i{width:14px;height:14px}
 .bolum{display:flex;background:#e9ecf0;border-radius:9px;padding:3px;margin-top:10px}
-.bolum button{flex:1;border:0;background:none;border-radius:7px;height:32px;font-size:13.5px;color:var(--ikincil);cursor:pointer}
+.bolum button{flex:1;border:0;background:none;border-radius:7px;height:32px;font-size:13.5px;color:var(--ikincil);cursor:pointer;white-space:nowrap;padding:0 4px}
+.bolum button em{font-style:normal;color:var(--ucuncul);margin-left:4px;font-variant-numeric:tabular-nums}
 .bolum button.on{background:var(--yuzey);color:var(--metin);font-weight:500;box-shadow:0 1px 2px rgba(24,32,44,.12)}
 
 /* İlan kartı */
@@ -104,7 +106,8 @@ svg.i{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .bos b{display:block;color:var(--metin);font-size:16px;margin-bottom:6px;font-weight:600}
 
 /* Alt menü */
-nav{position:fixed;left:0;right:0;bottom:0;background:var(--yuzey);border-top:1px solid var(--cizgi);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom);z-index:6}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--yuzey);border-top:1px solid var(--cizgi);display:flex;justify-content:center;padding-bottom:calc(env(safe-area-inset-bottom) + var(--alt));z-index:6}
+html.eski-apk{--ust:38px;--alt:14px}
 nav[hidden]{display:none}
 nav button{flex:1;max-width:150px;border:0;background:none;padding:9px 0 8px;font-size:11.5px;color:var(--ucuncul);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px}
 nav button svg.i{width:22px;height:22px}
@@ -198,10 +201,11 @@ input:focus,select:focus{outline:none;border-color:var(--marka);box-shadow:0 0 0
   <button data-t="basvuru"><svg class="i"><use href="#i-ayrac"/></svg>Takip</button>
   <button data-t="profil"><svg class="i"><use href="#i-profil"/></svg>Profil</button>
 </nav>
+<script>try{if(window.RadarApp&&RadarApp.surum()<6)document.documentElement.classList.add("eski-apk")}catch(e){}</script>
 <script src="eslestir.js?v=11"></script>
 <script src="arama.js?v=8"></script>
 <script src="ortak.js?v=12"></script>
 <script src="kart.js?v=1"></script>
-<script src="uygulama.js?v=16"></script>
+<script src="uygulama.js?v=17"></script>
 </body>
 </html>

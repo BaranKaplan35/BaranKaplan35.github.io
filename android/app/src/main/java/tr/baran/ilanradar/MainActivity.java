@@ -45,15 +45,19 @@ public class MainActivity extends ComponentActivity {
                 return true;
             }
         });
-        // Android 15 kenardan kenara çizer: içerik durum çubuğunun altına girmesin
+        // Android 15+ uygulamayı kenardan kenara çizer. WebView kendi iç boşluğunu (padding) dikkate almadığı için
+        // onu bir çerçevenin içine koyup boşluğu çerçeveye veriyoruz: içerik saat/pil çubuğunun altına girmesin.
+        android.widget.FrameLayout cerceve = new android.widget.FrameLayout(this);
+        cerceve.setBackgroundColor(0xFFFFFFFF);
+        cerceve.addView(web, new android.widget.FrameLayout.LayoutParams(-1, -1));
         if (Build.VERSION.SDK_INT >= 30) {
-            web.setOnApplyWindowInsetsListener((View v, WindowInsets ins) -> {
-                Insets i = ins.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.ime());
+            cerceve.setOnApplyWindowInsetsListener((View v, WindowInsets ins) -> {
+                Insets i = ins.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.ime() | WindowInsets.Type.displayCutout());
                 v.setPadding(i.left, i.top, i.right, i.bottom);
                 return WindowInsets.CONSUMED;
             });
         }
-        setContentView(web);
+        setContentView(cerceve);
         if (b != null) web.restoreState(b); else web.loadUrl(baslangic(getIntent()));
 
         if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED)

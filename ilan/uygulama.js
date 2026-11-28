@@ -263,7 +263,7 @@
   function bolumler(liste, aktif) {
     const say = { kamu: 0, ozel: 0 }; liste.forEach(x => say[sektor(x)]++);
     if (!say.kamu || !say.ozel) return '';
-    return `<div class="bolum" role="tablist">${[['hepsi', 'Tümü', liste.length], ['kamu', 'Kamu', say.kamu], ['ozel', 'Özel sektör', say.ozel]].map(([k, a, n]) => `<button role="tab" aria-selected="${aktif === k}" class="${aktif === k ? 'on' : ''}" data-u="${k}">${a} (${n})</button>`).join('')}</div>`;
+    return `<div class="bolum" role="tablist">${[['hepsi', 'Tümü', liste.length], ['kamu', 'Kamu', say.kamu], ['ozel', 'Özel', say.ozel]].map(([k, a, n]) => `<button role="tab" aria-selected="${aktif === k}" class="${aktif === k ? 'on' : ''}" data-u="${k}">${a}<em>${n}</em></button>`).join('')}</div>`;
   }
   const bosDurum = (b, m) => `<div class="bos"><b>${b}</b>${m}</div>`;
   function ciz() {
