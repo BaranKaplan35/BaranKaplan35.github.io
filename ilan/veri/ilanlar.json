@@ -1,8 +1,251 @@
 {
- "guncelleme": "2026-11-28T10:39:57.834Z",
+ "guncelleme": "2026-11-28T11:22:56.602Z",
  "kaynaklar": [
   "ilan.gov.tr",
-  "İŞKUR"
+  "İŞKUR",
+  "ÖSYM"
+ ],
+ "duyurular": [
+  {
+   "id": "osym-nbilgisidhbtkilavuzlarvebasvurubilgileri",
+   "url": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-kilavuzlar-ve-basvuru-bilgileri",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "22 Eylül 2026 2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT): Kılavuzlar ve Başvuru Bilgileri",
+   "kurum": "ÖSYM",
+   "il": null,
+   "yayim": null,
+   "ozet": "ÖSYM merkezi yerleştirme duyurusu. Tercih kılavuzunda P94 (lise), P93 (ön lisans) ve P3 (lisans) kadroları yer alır; tercih tarihlerini kaçırma.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
+  {
+   "id": "osym-kpssortaogretimkilavuzvebasvurubilgileri",
+   "url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-kilavuz-ve-basvuru-bilgileri",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "27 Ağustos 2026 2026-KPSS Ortaöğretim: Kılavuz ve Başvuru Bilgileri",
+   "kurum": "ÖSYM",
+   "il": null,
+   "yayim": null,
+   "ozet": "ÖSYM merkezi yerleştirme duyurusu. Tercih kılavuzunda P94 (lise), P93 (ön lisans) ve P3 (lisans) kadroları yer alır; tercih tarihlerini kaçırma.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
+  {
+   "id": "osym-026kpssonlisanskilavuzvebasvurubilgileri",
+   "url": "https://www.osym.gov.tr/2026-kpss-on-lisans-kilavuz-ve-basvuru-bilgileri",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "29 Temmuz 2026 2026-KPSS Ön Lisans: Kılavuz ve Başvuru Bilgileri",
+   "kurum": "ÖSYM",
+   "il": null,
+   "yayim": null,
+   "ozet": "ÖSYM merkezi yerleştirme duyurusu. Tercih kılavuzunda P94 (lise), P93 (ön lisans) ve P3 (lisans) kadroları yer alır; tercih tarihlerini kaçırma.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
+  {
+   "id": "osym-isyonlarinayerlestirmesonuclariaciklandi",
+   "url": "https://www.osym.gov.tr/kpss-20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-sonuclari-aciklandi",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "24 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Sonuçları Açıklandı",
+   "kurum": "ÖSYM",
+   "il": null,
+   "yayim": null,
+   "ozet": "ÖSYM merkezi yerleştirme duyurusu. Tercih kılavuzunda P94 (lise), P93 (ön lisans) ve P3 (lisans) kadroları yer alır; tercih tarihlerini kaçırma.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
+  {
+   "id": "osym-estirmesonuclarinailiskinsayisalbilgiler",
+   "url": "https://www.osym.gov.tr/kpss-20261-bazi-kamu-kurum-ve-kuruluslarin-kadro-ve-pozisyonlarina-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "24 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşların Kadro ve Pozisyonlarına Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
+   "kurum": "ÖSYM",
+   "il": null,
+   "yayim": null,
+   "ozet": "ÖSYM merkezi yerleştirme duyurusu. Tercih kılavuzunda P94 (lise), P93 (ön lisans) ve P3 (lisans) kadroları yer alır; tercih tarihlerini kaçırma.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
+  {
+   "id": "osym-stirmeyapmakicintercihkilavuzuvetablolar",
+   "url": "https://www.osym.gov.tr/kpss20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "3 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+   "kurum": "ÖSYM",
+   "il": null,
+   "yayim": null,
+   "ozet": "ÖSYM merkezi yerleştirme duyurusu. Tercih kılavuzunda P94 (lise), P93 (ön lisans) ve P3 (lisans) kadroları yer alır; tercih tarihlerini kaçırma.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
+  {
+   "id": "osym-stirmeyapmakicinadaylardantercihalinmasi",
+   "url": "https://www.osym.gov.tr/kpss20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "2 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+   "kurum": "ÖSYM",
+   "il": null,
+   "yayim": null,
+   "ozet": "ÖSYM merkezi yerleştirme duyurusu. Tercih kılavuzunda P94 (lise), P93 (ön lisans) ve P3 (lisans) kadroları yer alır; tercih tarihlerini kaçırma.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
+  {
+   "id": "osym-r2026kpsslisanskilavuzvebasvurubilgileri",
+   "url": "https://www.osym.gov.tr/2026kpss-lisans-kilavuz-ve-basvuru-bilgileri",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "30 Haziran 2026 2026-KPSS Lisans: Kılavuz ve Başvuru Bilgileri",
+   "kurum": "ÖSYM",
+   "il": null,
+   "yayim": null,
+   "ozet": "ÖSYM merkezi yerleştirme duyurusu. Tercih kılavuzunda P94 (lise), P93 (ön lisans) ve P3 (lisans) kadroları yer alır; tercih tarihlerini kaçırma.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
+  {
+   "id": "osym-psskurabasvurukilavuzuvebasvurubilgileri",
+   "url": "https://www.osym.gov.tr/2026engelli-kamu-personeli-secme-sinavi-ekpss-kura-basvuru-kilavuzu-ve-basvuru-bilgileri",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "28 Nisan 2026 2026-Engelli Kamu Personeli Seçme Sınavı (EKPSS) Kura Başvuru Kılavuzu ve Başvuru Bilgileri",
+   "kurum": "ÖSYM",
+   "il": null,
+   "yayim": null,
+   "ozet": "ÖSYM merkezi yerleştirme duyurusu. Tercih kılavuzunda P94 (lise), P93 (ön lisans) ve P3 (lisans) kadroları yer alır; tercih tarihlerini kaçırma.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
+  {
+   "id": "osym-aricinhazirlanmis2026ekpssvekurakilavuzu",
+   "url": "https://www.osym.gov.tr/isitme-engelli-adaylar-icin-hazirlanmis-2026-ekpss-ve-kura-kilavuzu",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "14 Nisan 2026 İşitme Engelli Adaylar İçin Hazırlanmış 2026 EKPSS ve Kura Kılavuzu",
+   "kurum": "ÖSYM",
+   "il": null,
+   "yayim": null,
+   "ozet": "ÖSYM merkezi yerleştirme duyurusu. Tercih kılavuzunda P94 (lise), P93 (ön lisans) ve P3 (lisans) kadroları yer alır; tercih tarihlerini kaçırma.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
+  {
+   "id": "osym-aricinhazirlanmis2026ekpssvekurakilavuzu",
+   "url": "https://www.osym.gov.tr/gorme-engelli-adaylar-icin-hazirlanmis-2026-ekpss-ve-kura-kilavuzu",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "14 Nisan 2026 Görme Engelli Adaylar İçin Hazırlanmış 2026 EKPSS ve Kura Kılavuzu",
+   "kurum": "ÖSYM",
+   "il": null,
+   "yayim": null,
+   "ozet": "ÖSYM merkezi yerleştirme duyurusu. Tercih kılavuzunda P94 (lise), P93 (ön lisans) ve P3 (lisans) kadroları yer alır; tercih tarihlerini kaçırma.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
+  {
+   "id": "osym-26ekpsskilavuztablolarvebasvurubilgileri",
+   "url": "https://www.osym.gov.tr/2026ekpss-kilavuz-tablolar-ve-basvuru-bilgileri",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "3 Şubat 2026 2026-EKPSS: Kılavuz, Tablolar ve Başvuru Bilgileri",
+   "kurum": "ÖSYM",
+   "il": null,
+   "yayim": null,
+   "ozet": "ÖSYM merkezi yerleştirme duyurusu. Tercih kılavuzunda P94 (lise), P93 (ön lisans) ve P3 (lisans) kadroları yer alır; tercih tarihlerini kaçırma.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  }
  ],
  "ozelIller": [
   {
