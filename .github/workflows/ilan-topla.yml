@@ -1,0 +1,42 @@
+name: İlan topla
+
+on:
+  schedule:
+    - cron: '15 5,9,13,17 * * *'   # Türkiye saatiyle 08:15, 12:15, 16:15, 20:15
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'ilan/toplayici/**'
+      - '.github/workflows/ilan-topla.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ilan-topla
+  cancel-in-progress: false
+
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Bağımlılıklar
+        working-directory: ilan/toplayici
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: İlanları topla
+        working-directory: ilan/toplayici
+        run: node topla.mjs
+      - name: Kaydet
+        run: |
+          git config user.name "ilan-botu"
+          git config user.email "BaranKaplan35@users.noreply.github.com"
+          git add ilan/veri
+          git diff --cached --quiet || (git commit -m "İlanlar güncellendi" && git pull --rebase && git push)

@@ -1,0 +1,146 @@
+// İlan toplayıcı: ilan.gov.tr'deki kamu personel alımı ilanlarını, sayfayı normal bir
+// ziyaretçi gibi açarak okur; her yeni ilanın metnini yapay zekâyla özetleyip
+// ilan/veri/ilanlar.json dosyasına yazar. Akademik kadro ilanları atlanır.
+import { chromium } from 'playwright';
+import fs from 'node:fs/promises';
+
+const BASE = 'https://www.ilan.gov.tr';
+const LIST = p => `${BASE}/ilan/tum-ilanlar/personel-alimi?ats=5&currentPage=${p}`;
+const AI = 'https://baran-ai.barankaplan1233.workers.dev';
+const ORIGIN = 'https://barankaplan35.github.io';
+const OUT = new URL('../veri/ilanlar.json', import.meta.url);
+const LOG = new URL('../veri/son-calisma.json', import.meta.url);
+const MAX_PAGES = 15;       // 12 ilan/sayfa
+const MAX_NEW = 60;         // bir çalışmada en fazla bu kadar yeni ilan okunur
+const PAUSE = 1500;         // sayfa açmalar arası bekleme (siteyi yormamak için)
+
+const wait = ms => new Promise(r => setTimeout(r, ms));
+const today = () => new Date(Date.now() + 3 * 3600e3).toISOString().slice(0, 10); // TR tarihi
+const log = { basla: new Date().toISOString(), listelenen: 0, yeni: 0, okunan: 0, hatalar: [] };
+
+async function load() {
+  try { return JSON.parse(await fs.readFile(OUT, 'utf8')); } catch { return { guncelleme: null, ilanlar: [] }; }
+}
+
+function meta(text, label) {
+  const m = text.match(new RegExp(label + '\\s*\\n\\s*([^\\n]+)'));
+  return m ? m[1].trim() : null;
+}
+
+function trDate(s) { // 26.11.2026 -> 2026-11-26
+  const m = s && s.match(/(\d{2})\.(\d{2})\.(\d{4})/);
+  return m ? `${m[3]}-${m[2]}-${m[1]}` : null;
+}
+
+const PROMPT = (meta, text) => `Aşağıda bir Türkiye kamu personel alımı ilanının resmi metni var. Metni dikkatle oku ve SADECE aşağıdaki JSON yapısında cevap ver. Metinde olmayan bilgiyi uydurma, bilinmiyorsa null yaz.
+
+{
+  "baslik": "kısa ilan başlığı",
+  "il": "ilanın geçerli olduğu il (büyük harfle değil, normal yazımla)",
+  "ilce": "ilçe varsa, yoksa null",
+  "tur": "isci | memur | sozlesmeli | gecici | diger",
+  "kadroSayisi": toplam alınacak kişi sayısı (sayı) ya da null,
+  "kadrolar": [ { "unvan": "...", "sayi": sayı|null, "ogrenimMin": "ilkokul|ortaokul|lise|onlisans|lisans|yukseklisans|null", "ogrenimMax": "aynı değerler ya da null", "bolum": "aranan bölüm/alan ya da null" } ],
+  "kpss": { "gerekli": true|false, "puanTurleri": ["P94", ...], "tabanPuan": sayı|null },
+  "yasUst": üst yaş sınırı (sayı) ya da null,
+  "ikamet": "ilce | il | yok | belirsiz"  (başvuru için o ilçede/ilde ikamet etme şartı var mı; İŞKUR işçi alımlarında Adres Kayıt Sistemi'ndeki yerleşim yeri esas alınıyorsa ilanın düzeyine göre ilce ya da il yaz),
+  "basvuruYolu": "İŞKUR | Kariyer Kapısı | e-Devlet | Kurum sitesi | Şahsen/Posta | Diğer",
+  "basvuruBaslangic": "YYYY-MM-DD" ya da null,
+  "sonBasvuru": "YYYY-MM-DD" ya da null (metinde "yayımlandığı tarihten itibaren N gün" gibi bir ifade varsa yayım tarihinden hesapla),
+  "ozet": "ilanı 1-2 sade Türkçe cümleyle özetle: kim, kaç kişi, hangi eğitimle, nasıl başvurulur"
+}
+
+İlan bilgileri: kurum: ${meta.kurum || '-'} | şehir: ${meta.sehir || '-'} | yayım tarihi: ${meta.yayim || '-'}
+
+İLAN METNİ:
+${text.slice(0, 11000)}`;
+
+async function extract(m, text) {
+  for (let deneme = 0; deneme < 3; deneme++) {
+    try {
+      const r = await fetch(AI, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Origin: ORIGIN },
+        body: JSON.stringify({ input: PROMPT(m, text), json: true }),
+      });
+      if (r.status === 429) { await wait(20000); continue; }
+      if (!r.ok) throw new Error('AI ' + r.status);
+      let t = (await r.json()).text || '';
+      t = t.replace(/^```(?:json)?\s*|\s*```$/g, '');
+      return JSON.parse(t.match(/\{[\s\S]*\}/)[0]);
+    } catch (e) {
+      if (deneme === 2) throw e;
+      await wait(4000);
+    }
+  }
+}
+
+async function main() {
+  const data = await load();
+  const known = new Map(data.ilanlar.map(i => [i.id, i]));
+  const browser = await chromium.launch();
+  const page = await browser.newPage({ locale: 'tr-TR', userAgent: 'Mozilla/5.0 (ilan-takip; ogrenci projesi; github.com/BaranKaplan35)' });
+
+  // 1) Listeyi sayfa sayfa gez
+  const listed = new Map();
+  for (let p = 1; p <= MAX_PAGES; p++) {
+    await page.goto(LIST(p), { waitUntil: 'domcontentloaded', timeout: 60000 });
+    try { await page.waitForSelector('a[href^="/ilan/"]', { timeout: 20000 }); } catch { break; }
+    await wait(1500);
+    const links = await page.$$eval('a[href^="/ilan/"]', as => as
+      .map(a => ({ href: a.getAttribute('href'), text: a.innerText.trim() }))
+      .filter(x => /^\/ilan\/\d+\//.test(x.href)));
+    let added = 0;
+    for (const l of links) {
+      const id = l.href.split('/')[2];
+      if (!listed.has(id)) { listed.set(id, l); added++; }
+    }
+    if (!added) break;
+    await wait(PAUSE);
+  }
+  log.listelenen = listed.size;
+
+  // 2) Yeni ilanların detayını oku
+  const fresh = [...listed.entries()]
+    .filter(([id, l]) => !known.has(id) && !/akademik-personel-alimlari/.test(l.href));
+  log.yeni = fresh.length;
+  for (const [id, l] of fresh.slice(0, MAX_NEW)) {
+    try {
+      const url = BASE + encodeURI(decodeURI(l.href));
+      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+      await page.waitForFunction(() => /İlan Bilgileri/.test(document.body.innerText), null, { timeout: 25000 });
+      const [text, body] = await page.evaluate(() => [(document.querySelector('main') || document.body).innerText, document.body.innerText]);
+      const m = {
+        kurum: meta(body, 'İlan Sahibi'),
+        no: meta(body, 'İlan Numarası'),
+        sehir: meta(body, 'Şehir'),
+        yayim: trDate(meta(body, 'Resmî Gazete Yayım Tarihi') || meta(body, 'Yayım Tarihi') || meta(body, 'İlan Tarihi')),
+      };
+      const x = await extract(m, text);
+      known.set(id, { id, url, kurum: m.kurum, ilanNo: m.no, sehir: m.sehir, yayim: m.yayim, ...x, eklendi: today() });
+      log.okunan++;
+    } catch (e) {
+      log.hatalar.push({ id, hata: String(e).slice(0, 200) });
+    }
+    await wait(PAUSE);
+  }
+  await browser.close();
+
+  // 3) Süresi geçenleri at, tarihe göre sırala, kaydet
+  const t = today();
+  const ilanlar = [...known.values()]
+    .filter(i => !i.sonBasvuru || i.sonBasvuru >= t)
+    .sort((a, b) => (a.sonBasvuru || '9999').localeCompare(b.sonBasvuru || '9999'));
+  await fs.writeFile(OUT, JSON.stringify({ guncelleme: new Date().toISOString(), kaynak: 'ilan.gov.tr', ilanlar }, null, 1));
+  log.bitir = new Date().toISOString();
+  log.toplam = ilanlar.length;
+  await fs.writeFile(LOG, JSON.stringify(log, null, 1));
+  console.log(JSON.stringify(log));
+}
+
+main().catch(async e => {
+  log.hatalar.push({ genel: String(e).slice(0, 500) });
+  await fs.writeFile(LOG, JSON.stringify(log, null, 1)).catch(() => {});
+  console.error(e);
+  process.exit(1);
+});
