@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-28T11:45:19.322Z",
+ "guncelleme": "2026-11-28T11:56:20.837Z",
  "kaynak": "İŞKUR",
  "il": "İzmir",
  "ilanlar": [
@@ -453,7 +453,7 @@
     {
      "unvan": "Oto Bakım-Onarımcısı (Otomotiv Mekanikcisi)",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -464,12 +464,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-28",
-   "ozet": "Oto Bakım-Onarımcısı (Otomotiv Mekanikcisi), Çiğli. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Tescil içindir.Başvuru yapmayınız.(G.B)",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -489,7 +492,7 @@
     {
      "unvan": "Turizm ve Otelcilik Elemanı",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -500,12 +503,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-28",
-   "ozet": "Turizm ve Otelcilik Elemanı, Bayraklı. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Yeni Açılan MOXY İZMİR OTEL için Turizm ve otelcilik sektör deneyimine sahip, daha önce otellerde görev yapmış adaylar tercih sebebidir. Pozisyona göre vardiyalı çalışmalar olabilir. Görüşmeler yüzyüze yapılacaktır. \"Görüşmelerimiz sadece randevu ile yapılmaktadır. Lütfen hafta içi 09:00-17:00 saatleri arasında randevu",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -1091,8 +1097,8 @@
     {
      "unvan": "Ön Muhasebeci",
      "sayi": 1,
-     "ogrenimMin": null,
-     "ogrenimMax": null,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "yukseklisans",
      "bolum": null,
      "cinsiyet": "farketmez"
     }
@@ -1102,12 +1108,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-29",
-   "ozet": "Ön Muhasebeci, Gaziemir. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "LAHNTEC TURKEY ENDÜSTRİYEL SOĞUTMA SİSTEMLERİ firmasında çalışmak üzere Ön Muhasebeci alınacaktır. -Deneyimli olması -Ön muhasebe işlemlerini yapabilmesi -Personel puantaj- özlük işlemlerini yapabilmesi, ",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "Deneyim sahibi personellerle görüşme sağlanacaktır.\n\nYemek sağlanmaktadır.\n\nYol kendi imkanları ile olacaktır.",
    "eklendi": "2026-11-28"
   },
   {
@@ -1127,8 +1136,8 @@
     {
      "unvan": "Makine Montajcısı",
      "sayi": 1,
-     "ogrenimMin": null,
-     "ogrenimMax": null,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lise",
      "bolum": null,
      "cinsiyet": "farketmez"
     }
@@ -1138,12 +1147,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-29",
-   "ozet": "Makine Montajcısı, Gaziemir. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Makinelerin montajı için  LAHNTEC TURKEY ENDÜSTRİYEL SOĞUTMA SİSTEMLERİ firmasında çalışmak üzere montaj elemanı alınacaktır. El aletleri kullanabilen İzmir'de ikamet eden, Takım çalışmasına uyumlu,İletişim becerileri yüksek, koordinasyon yeteneği güçlü, yenilikçi, öğrenmeye açık  personeller alınacak",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "Personellere yemek sağlanacaktır.\n\nYol personellerin kendi imkanları ile olacaktır.",
    "eklendi": "2026-11-28"
   },
   {
@@ -1163,7 +1175,7 @@
     {
      "unvan": "Beden İşçisi (Genel)",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -1174,12 +1186,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-29",
-   "ozet": "Beden İşçisi (Genel), Karşıyaka. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "tescil (b.s)",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -1199,7 +1214,7 @@
     {
      "unvan": "Beden İşçisi (Genel)",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -1210,12 +1225,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-29",
-   "ozet": "Beden İşçisi (Genel), Menemen. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "tescil (b.s)",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -5205,7 +5223,7 @@
     {
      "unvan": "Satış Elemanı / Danışmanı",
      "sayi": 5,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -5216,12 +5234,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-30",
-   "ozet": "Satış Elemanı / Danışmanı, Çiğli. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Can Kardeşler KuruyemişKarşıyaka, Çiğli ve Menemen Mağazalarına satış personeli alınacaktır.(m.e.) Maaş+prim +yemek kartı verilecektir.",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "20-45 yaş aralığında\n\nİletişim becerileri gelişmiş,\n\nekip Çalışmasına yatkın,\n\nSatış Odaklı\n\nGüleryüzlü, dinamik ve sorumluluk sahibi,\n\nTercihen perakende satış deneyimine sahip satış danışmanları arı",
    "eklendi": "2026-11-28"
   },
   {
@@ -5241,7 +5262,7 @@
     {
      "unvan": "Temizlik Görevlisi",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -5252,12 +5273,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-30",
-   "ozet": "Temizlik Görevlisi, Menemen. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "TV kanalı ve gazateceilik üzerine faaliyet gösteren işyerimize, ofis temizliği ve çay, kahve servisi yapacak part time çalışacak personel alınacaktır. Başvuracak adayların arayıp randevu alması gerekmektedir. (A.Y.)",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -5277,7 +5301,7 @@
     {
      "unvan": "Paketleme İşçisi",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -5288,12 +5312,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-30",
-   "ozet": "Paketleme İşçisi, Çiğli. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "İzmir Çiğli Atatürk Organize Sanayi bölgesinde faaliyet gösteren, Hazır Giyim sektöründe ulusal ve uluslar arası markalara üretim yapan firmamızda görevlendirilmek üzere paketleme elemanı arıyoruz.(B.Y.Y.)",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -5313,7 +5340,7 @@
     {
      "unvan": "Kalite Kontrolcü",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -5324,12 +5351,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-30",
-   "ozet": "Kalite Kontrolcü, Çiğli. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "İzmir Çiğli Atatürk Organize Sanayi bölgesinde faaliyet gösteren, Hazır Giyim sektöründe ulusal ve uluslar arası markalara üretim yapan firmamızda görevlendirilmek üzere Kalite kontrol elemanı arıyoruz.(B.Y.Y.)",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -5349,7 +5379,7 @@
     {
      "unvan": "Kümes Bakım İşçisi",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -5360,12 +5390,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-30",
-   "ozet": "Kümes Bakım İşçisi, Menemen. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Ege Tav firmasına; Foça işletmesine kümes zemini altlık kısmını alt üst edip karıştırma,damızlık kümeste hayvanların yumurtasnı toplama,yemlemesini sağlama,kümes ve kümes salonu temizliği vb.işleri yapabilecek Kümes Hayvanları Yetiştirme işçisi istihdam edilecektir. Tercihen Menemen,Türkelli Helvacı civarında ikamet ed",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "Sorumluluk sahibi,\nTitiz disiplinli,dikkatli olan,işini takip eden,\nTakım çalışmasına uygun davranan",
    "eklendi": "2026-11-28"
   },
   {
@@ -5385,10 +5418,10 @@
     {
      "unvan": "Temizlik Görevlisi",
      "sayi": 10,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
-     "cinsiyet": "farketmez"
+     "cinsiyet": "erkek"
     }
    ],
    "kpss": {
@@ -5396,12 +5429,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-30",
-   "ozet": "Temizlik Görevlisi, Çiğli. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Metropol Sağlık Grubu bünyesinde, Çiğli Metropol Hastanemizde görevlendirilmek üzere \"Temizlik Görevlisi\" arayışımız bulunmaktadır. Genel Nitelikler Tercihen hastane, sağlık kuruluşu veya otel temizliği alanında tecrübeli,  Hijyen kurallarına, temizlik kimyasallarının kullanımına ve enfeksiyon kontrol standartlarına ha",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -5421,7 +5457,7 @@
     {
      "unvan": "Ebe",
      "sayi": 10,
-     "ogrenimMin": null,
+     "ogrenimMin": "lisans",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -5432,12 +5468,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-30",
-   "ozet": "Ebe, Çiğli. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "GENEL NİTELİKLER VE İŞ TANIMI; Çiğli Özel Metropol Hastanemizde Görevlendirilmek Üzere ; Ebelik bölümünden mezun, Tercihen 1-2 yıl deneyimli,",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -5457,7 +5496,7 @@
     {
      "unvan": "Hemşire",
      "sayi": 10,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -5468,12 +5507,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-30",
-   "ozet": "Hemşire, Çiğli. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "GENEL NİTELİKLER VE İŞ TANIMI; Çiğli Özel Metropol Hastanemizde Görevlendirilmek Üzere ; Sağlık Meslek Liseleri veya Üniversitelerin \"Hemşirelik\" bölümlerinden mezun, Tercihen 1-2 yıl deneyimli,",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "....",
    "eklendi": "2026-11-28"
   },
   {
@@ -5493,7 +5535,7 @@
     {
      "unvan": "Hasta Danışmanı",
      "sayi": 10,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -5504,12 +5546,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-30",
-   "ozet": "Hasta Danışmanı, Çiğli. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Hasta ve hasta yakınlarını karşılama ve yönlendirme konusunda destek olabilecek, Hasta ve hasta yakınlarına gerekli bilgilendirmeleri yapabilmek, Hasta ve hekim arasındaki koordinasyonu sağlayabilecek, Hasta ve hasta yakınları ile empati kurabilecek,",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "Temsil yeteneği ve iletişimi kuvvetli,\nProblem çözme ve alternatif çözüm yolları üretme becerisine sahip,\nİş birliği ve ekip çalışmasına yatkın, iç motivasyonu yüksek,\nYoğun çalışma disiplinine sahip ",
    "eklendi": "2026-11-28"
   },
   {
@@ -5529,7 +5574,7 @@
     {
      "unvan": "Hasta Kabul-Kayıt Görevlisi",
      "sayi": 10,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -5540,12 +5585,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-30",
-   "ozet": "Hasta Kabul-Kayıt Görevlisi, Çiğli. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Temsil yeteneği ve iletişimi kuvvetli, Problem çözme ve alternatif çözüm yolları üretme becerisine sahip, İş birliği ve ekip çalışmasına yatkın, iç motivasyonu yüksek, Yoğun çalışma disiplinine sahip olan,",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "....",
    "eklendi": "2026-11-28"
   },
   {
@@ -5565,10 +5613,10 @@
     {
      "unvan": "Temizlik Görevlisi(Temizlik Şefi)",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
-     "cinsiyet": "farketmez"
+     "cinsiyet": "erkek"
     }
    ],
    "kpss": {
@@ -5576,12 +5624,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-11-30",
-   "ozet": "Temizlik Görevlisi(Temizlik Şefi), Çiğli. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Tercihen hastane, sağlık kuruluşu veya otel temizliği alanında tecrübeli,  Hijyen kurallarına, temizlik kimyasallarının kullanımına ve enfeksiyon kontrol standartlarına hakim,  Kişisel temizliğine ve dış görünümüne özen gösteren,  Vardiyalı çalışma saatlerine ve yoğun iş temposuna uyum sağlayabilecek,  Ekip çalışmasına",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -7101,7 +7152,7 @@
     {
      "unvan": "Paketleme İşçisi (Gıda)",
      "sayi": 2,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -7112,12 +7163,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-01",
-   "ozet": "Paketleme İşçisi (Gıda), Kemalpaşa. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "ARMUTLU KEMALPAŞA İKAMETGAH ŞARTI VARDIR Ayran üretimi yapan firmada ayran kolilerinin palet üzerine dizilmesi işçiliği yapacak personeller alınacaktır. Başvuru için arayınız.",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "ARMUTLU KEMALPAŞA İKAMETGAH ŞARTI VARDIR\n\n \n\n \n\nGıda fabrikasıda çalışması tercih sebebidir.",
    "eklendi": "2026-11-28"
   },
   {
@@ -8623,7 +8677,7 @@
     {
      "unvan": "Akaryakıt Satış Elemanı (Pompacı)",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -8634,12 +8688,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": 18,
+   "yasUst": 45,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-02",
-   "ozet": "Akaryakıt Satış Elemanı (Pompacı), Buca. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Bucada bulunan akaryakıt istasyonumuzda görevlendirilmek üzere 18-45 yaş arası vardiyalı düzende çalışablecek eleman talebimiz bulunmaktadır. Vardiyalar(07:00-15:00 / 15:00-23:00  / 23:00-07:00) şeklinde 3 vardiya uygulanmaktadır. İlgilenen adayların sadece  haftaiçi 10:00-17:00 saatleri arasında iletişime geçmeleri ri",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -9601,7 +9658,7 @@
     {
      "unvan": "Forklift Operatörü",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -9612,12 +9669,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-03",
-   "ozet": "Forklift Operatörü, Çiğli. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Forklift sertifika'sına sahip ,Forklift iş makinası kullanımını ve periyodik bakımını iyi derecede bilen,Vardiyalı sistemde çalışabilecek,İzmir ilinde ikamet etmek Askerliğini tamamlamış yada muaf olmak.   Hafta içi görüşmeler yüz yüze fabrikada yapılmaya devam etmektedir Aşağıda belirttiğimiz firma adresimize 08:00-17",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -9637,7 +9697,7 @@
     {
      "unvan": "Paketleme İşçisi",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -9648,12 +9708,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-03",
-   "ozet": "Paketleme İşçisi, Buca. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "BUCA BEGOSTA BULUNAN TIBBİ ÜRÜNLERİN ÜRETİLDİĞİ FİRMAMIZA;  PAKETLEME, ÜRETİM VE PLASTİK ENJEKSİYON ÜRETİM ELEMANI  DEPO SORUMLUSU ALIMI İÇİN PERSONEL ALIMI YAPILACAKTIR.",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "iziki Ve Bedensel Yeterlilik, İş Tecrübesi, Yeterli Mesleki/Teknik Bilgi ve Tecrübe\n\nBuca veya Karabağlarda ikamet eden PAKETLEME, ÜRETİM VE PLASTİK ENJEKSİYON ÜRETİM ELEMANI  aranmaktadır.\n\nDetaylar ",
    "eklendi": "2026-11-28"
   },
   {
@@ -9673,7 +9736,7 @@
     {
      "unvan": "Satış Elemanı / Danışmanı",
      "sayi": 10,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -9684,12 +9747,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-03",
-   "ozet": "Satış Elemanı / Danışmanı, Karşıyaka. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "İş Tanımı Turkcell Superonline Abone Merkezinde, belirlenen bölge içerisinde ki toplu yaşam alanlarında kurulan stand veya kapıdan kapıya tekniğiyle Turkcell Superonline ürünlerinin tanıtım ve satışını gerçekleştirecek, SAHA SATIŞ UZMANI aramaktayız.  (t.ö.)",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "Tercihen satış konusunda deneyimli ya da saha satış alanında kariyer hedefi bulunan\nİkna ve iletişim kabiliyeti yüksek\nSahada çalışmayı seven\nİnsan ilişkilerinde başarılı\nDinamik, motivasyonu yüksek, ",
    "eklendi": "2026-11-28"
   },
   {
@@ -9709,8 +9775,8 @@
     {
      "unvan": "Makine Montaj İşçisi",
      "sayi": 12,
-     "ogrenimMin": null,
-     "ogrenimMax": null,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "onlisans",
      "bolum": null,
      "cinsiyet": "farketmez"
     }
@@ -9720,12 +9786,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-03",
-   "ozet": "Makine Montaj İşçisi, Menderes. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Üretim planı ve teknik talimatlar doğrultusunda kaynak makineleri ve ilgili ekipmanların üretim, montaj ve hazırlık süreçlerinde görev alcak eleman alımı yapılacaktır. Tekeli İZBAN durağından FABRİKA ya servisimiz vardır. Yemek vardır. 08:00 - 18:00 çalışma saatlerimizdir. Cumartesi - Pazar tatildir.  Menderes, Ayrancı",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "Elektrik Elektronik veya makine alanlarında \nMesleki Yeterlilik serftifikaları",
    "eklendi": "2026-11-28"
   },
   {
@@ -11569,7 +11638,7 @@
     {
      "unvan": "Reyon Görevlisi",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -11580,12 +11649,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-04",
-   "ozet": "Reyon Görevlisi, Menderes. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Ege Salı Pazarı Marketlerinin Gediz Şubesinde şarküteri reyonunda görevlendirilmek üzere, tecrübeli eleman talebimiz bulunmaktadır. Çalışma Saatleri: 1. vardiya:08:00-17:00 2. vardiya :13:00-22:00",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -11605,7 +11677,7 @@
     {
      "unvan": "Konfeksiyon İşçisi",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -11616,12 +11688,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-04",
-   "ozet": "Konfeksiyon İşçisi, Gaziemir. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "....",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "...",
    "eklendi": "2026-11-28"
   },
   {
@@ -11641,7 +11716,7 @@
     {
      "unvan": "Beden İşçisi (Genel)",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -11652,12 +11727,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-04",
-   "ozet": "Beden İşçisi (Genel), Gaziemir. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "...",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "....",
    "eklendi": "2026-11-28"
   },
   {
@@ -13327,10 +13405,10 @@
     {
      "unvan": "Mutfak Görevlisi",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
-     "cinsiyet": "farketmez"
+     "cinsiyet": "kadin"
     }
    ],
    "kpss": {
@@ -13338,12 +13416,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-06",
-   "ozet": "Mutfak Görevlisi, Buca. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Pizzabulls Şirinyer şubesinde pizza yapımında çalışmak üzere deneyimli veya deneyimsiz tercihen kadın eleman aranmaktadır.",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "25-40 yaş arası\nPizza yapmayı bilen yada  öğrenebilecek\nTercihen Kadın",
    "eklendi": "2026-11-28"
   },
   {
@@ -13363,8 +13444,8 @@
     {
      "unvan": "Sebze Yetiştirme İşçisi (Topraksız Tarım)",
      "sayi": 1,
-     "ogrenimMin": null,
-     "ogrenimMax": null,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "yukseklisans",
      "bolum": null,
      "cinsiyet": "farketmez"
     }
@@ -13374,12 +13455,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-06",
-   "ozet": "Sebze Yetiştirme İşçisi (Topraksız Tarım), Bergama. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "tescil",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "H.E.",
    "eklendi": "2026-11-28"
   },
   {
@@ -13719,7 +13803,7 @@
     {
      "unvan": "Elektrikçi (Genel)",
      "sayi": 5,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -13730,12 +13814,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-07",
-   "ozet": "Elektrikçi (Genel), Bornova. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "ELEKTRİK USTALIK BELGESİ-EML ELEKTRİK BÖLÜMÜ MEZUNU VEYA İLGİLİ ÜNİVERSİTE MEZUNU ELEKTRİK SAYACI SÖKME TAKMA ELEMANI ARANMAKTADIR. ÇALIŞMA ADRESİ:  İZMİR MERKEZ VE TÜM İLÇELER",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -15791,7 +15878,7 @@
     {
      "unvan": "Temizlik Görevlisi",
      "sayi": 3,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -15802,12 +15889,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-08",
-   "ozet": "Temizlik Görevlisi, Torbalı. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Atalian Global Services olarak, İZMİR in TORBALI ilçesi-YAZIBAŞI köyünde hizmet verdiğimiz uluslararası projemiz için, Erkek-Kadın Temizlik Personeli alımı yapılacaktır. Haftanın 6 günü 3 Vardiyalı çalışma şekli. (07:00 - 15:00 / 15:00 - 23:00/23:00 - 07:00)1 gün izin, Temizlik personelleri için,32.500 Kazanç, Servis v",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -20906,8 +20996,8 @@
     {
      "unvan": "Elektrikçi (Genel)(Elektrik Pano Montaj İşçisi)",
      "sayi": 1,
-     "ogrenimMin": null,
-     "ogrenimMax": null,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lisans",
      "bolum": null,
      "cinsiyet": "farketmez"
     }
@@ -20917,12 +21007,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-10",
-   "ozet": "Elektrikçi (Genel)(Elektrik Pano Montaj İşçisi), Menderes. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Elektrik pano montajı konusunda deneyimli, EPLAN proje okuma ve oluşturma konusunda deneyimli Elektrik panosu içerisinde komponent montajı ve kablo bağlantılarını yapabilen, Kontaktör, röle, sigorta, şalter, klemens, güç kaynağı, fan, trafo vb. pano ekipmanlarına hâkim,",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -25330,7 +25423,7 @@
     {
      "unvan": "Makineci (Dikiş)",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -25341,12 +25434,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-11",
-   "ozet": "Makineci (Dikiş), Buca. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Buca Begos'taki tekstil firmamızda çalıştırılmak üzere; düz dikiş, overlok ve reçme makinelerini kullabilen Numune Makinecisi alınacaktır. Çalışma saatleri: Haftaiçi: 08:00 - 18:15 Haftasonu tatil. Buca, Karşıyaka ve Bornova bölgelerine servisimiz olduğu için bu bölgelerden başvurular değerlendirilecektir.",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -25366,7 +25462,7 @@
     {
      "unvan": "Aşçı",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -25377,12 +25473,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-11",
-   "ozet": "Aşçı, Bornova. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Bornovada faaliyet gösteren lokantamızda çalıştırılmak üzere ızgara ve soğuk meze yapabilecek deneyimli-deneyimsiz aşçı alınacaktır. Hijyen belgesi olması tercih sebebidir, yoksa firma tarafından aldırılacaktır. Çalışma 2 vardiya şeklindedir. 11:00--18:00  ,  18:00- 24:00 Yemek+ yol ücreti karşılanacak",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -27828,7 +27927,7 @@
     {
      "unvan": "Beden İşçisi (Genel)",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -27839,12 +27938,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-12",
-   "ozet": "Beden İşçisi (Genel), Menemen. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "TESCİL",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "T.Ö.",
    "eklendi": "2026-11-28"
   },
   {
@@ -27864,10 +27966,10 @@
     {
      "unvan": "Beden İşçisi (Genel)",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
-     "cinsiyet": "farketmez"
+     "cinsiyet": "erkek"
     }
    ],
    "kpss": {
@@ -27875,12 +27977,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": 20,
+   "yasUst": 45,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-12",
-   "ozet": "Beden İşçisi (Genel), Bergama. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "20-45 yaş aralığında erkek kaynak bilgisi olan üretim personeli alınacaktır.  Çalışma saatlerimiz : 08:00 – 18:00 hafta sonu tatil  işler yoğunlaştığında  mesai yapılabiliyor. (G.E)",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -28259,7 +28364,7 @@
     {
      "unvan": "Otomotiv Montaj Teknisyeni",
      "sayi": 2,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -28270,12 +28375,17 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-13",
-   "ozet": "Otomotiv Montaj Teknisyeni, Çiğli. Ayrıntılar İŞKUR ilanında.",
-   "ekSartlar": [],
-   "eksik": true,
+   "ozet": "Meslek Lisesi Teknik Lise veya MYO mezunu (Makine + Otomotiv + Kaporta) Takım çalışmasına yatkın. İş planına ve üretim terminlerine uyabilen. İş disiplini ve çalışma düzenine uyum sağlayıp geliştirebilecek.",
+   "ekSartlar": [
+    "Otomotiv Montaj Teknisyeni alanında 2 Yıl deneyim"
+   ],
+   "nitelik": "Meslek Lisesi Teknik Lise veya MYO mezunu (Makine + Otomotiv + Kaporta)\nTakım çalışmasına yatkın.\nİş planına ve üretim terminlerine uyabilen.\nİş disiplini ve çalışma düzenine uyum sağlayıp geliştirebi",
    "eklendi": "2026-11-28"
   },
   {
@@ -28295,7 +28405,7 @@
     {
      "unvan": "Et ve Et Ürünleri İşlemecisi",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -28306,12 +28416,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-13",
-   "ozet": "Et ve Et Ürünleri İşlemecisi, Menderes. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Üretim / İmalat sektöründe faaliyet gösteren firmamızda,  Et ürünlerinin işlenmesi ve hazırlanması süreçlerinde görev alacak  Kasaplık mesleğini öğrenmek isteyen,  Dinamik ve yoğun iş temposunda vardiyalı çalışabilecek,",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -28331,7 +28444,7 @@
     {
      "unvan": "Beden İşçisi (Genel)",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -28342,12 +28455,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-13",
-   "ozet": "Beden İşçisi (Genel), Menderes. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Üretim / İmalat sektöründe faaliyet gösteren firmamızda,  Et ürünlerinin işlenmesi ve hazırlanması süreçlerinde görev alacak  Kasaplık mesleğini öğrenmek isteyen,  Dinamik ve yoğun iş temposunda vardiyalı çalışabilecek,",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -28367,7 +28483,7 @@
     {
      "unvan": "Mutfak Görevlisi",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -28378,12 +28494,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-13",
-   "ozet": "Mutfak Görevlisi, Buca. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Marketimizin Buca şubesinde yemek yapacak, temizlik ve çay işlerine bakacak personel istihdam edilecektir.",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -28403,7 +28522,7 @@
     {
      "unvan": "Kasiyer",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -28414,12 +28533,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-13",
-   "ozet": "Kasiyer, Buca. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Marketimizin Buca şubesinde çalışacak deneyimli kasiyer istihdam edilecektir.",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -28439,7 +28561,7 @@
     {
      "unvan": "Servis Elemanı (Garson)",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -28450,12 +28572,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-13",
-   "ozet": "Servis Elemanı (Garson), Karşıyaka. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Hilltown Avm'de bulunan Burger King şubesinde; mutfakta çalışacak,kasaya bakacak ve servis yapacak kişiler alınacaktır.16 yaşını doldurmuş kişiler başvuru yapabilir.Başvuracak adayların 0542 795 56 03 numaralı telefondan randevu almaları gerekmektedir.(G.B)",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -28475,7 +28600,7 @@
     {
      "unvan": "Kasiyer",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -28486,12 +28611,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-13",
-   "ozet": "Kasiyer, Karşıyaka. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Hilltown Avm'de bulunan Burger King şubesinde; mutfakta çalışacak,kasaya bakacak ve servis yapacak kişiler alınacaktır.16 yaşını doldurmuş kişiler başvuru yapabilir.Başvuracak adayların 0542 795 56 03 numaralı telefondan randevu almaları gerekmektedir.(G.B)",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -28511,7 +28639,7 @@
     {
      "unvan": "Mutfak Görevlisi",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -28522,12 +28650,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-13",
-   "ozet": "Mutfak Görevlisi, Karşıyaka. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Hilltown Avm'de bulunan Burger King şubesinde; mutfakta çalışacak,kasaya bakacak ve servis yapacak kişiler alınacaktır.16 yaşını doldurmuş kişiler başvuru yapabilir.Başvuracak adayların 0542 795 56 03 numaralı telefondan randevu almaları gerekmektedir.(G.B)",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -28547,10 +28678,10 @@
     {
      "unvan": "Beden İşçisi (Genel)",
      "sayi": 1,
-     "ogrenimMin": null,
-     "ogrenimMax": null,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "onlisans",
      "bolum": null,
-     "cinsiyet": "farketmez"
+     "cinsiyet": "erkek"
     }
    ],
    "kpss": {
@@ -28558,12 +28689,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-13",
-   "ozet": "Beden İşçisi (Genel), Gaziemir. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Gaziemir Ege Serbest Bölgedeki firmamızda  çalışmak üzere erkek personel arayışımız bulunmaktadır. Dış alan temizliği yapacak gerektiği zamanlarda üretime destek olacak ,B sınıf ehliyeti ve forklift ehliyeti olan kişiler tercih edilecektir. Görüşmeler yüzyüze yapılacaktır. Çalışma Saatleri: Hafta içi 07.30-17.30  İlgil",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "lgilenenlerin ilana BAŞVUR yaptıktan sonra MÜGE BÜYÜKDERE ile görüşmeleri gerekmektedir.\n\nFiziki Ve Bedensel Yeterlilik\n\nİletişim Ve İfade Yeteneği",
    "eklendi": "2026-11-28"
   },
   {
@@ -28583,7 +28717,7 @@
     {
      "unvan": "Servis Elemanı (Garson)",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -28594,12 +28728,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-13",
-   "ozet": "Servis Elemanı (Garson), Bornova. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Bornovada faaliyet gösteren lokantamızda çalıştırılmak üzere  deneyimli-deneyimsiz garson alınacaktır. Çalışma 2 vardiya şeklindedir. 11:00--18:00  ,  18:00- 24:00 Yemek+ yol ücreti karşılanacak Başvuru için arayınız.",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -28976,7 +29113,7 @@
     {
      "unvan": "Otomotiv Montajcısı",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -28987,12 +29124,17 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-14",
-   "ozet": "Otomotiv Montajcısı, Çiğli. Ayrıntılar İŞKUR ilanında.",
-   "ekSartlar": [],
-   "eksik": true,
+   "ozet": "Meslek Lisesi Teknik Lise veya MYO mezunu (Makine + Otomotiv + Kaporta) Takım çalışmasına yatkın. İş planına ve üretim terminlerine uyabilen. İş disiplini ve çalışma düzenine uyum sağlayıp geliştirebilecek.",
+   "ekSartlar": [
+    "Otomotiv Montajcısı alanında 2 Yıl deneyim"
+   ],
+   "nitelik": "Meslek Lisesi Teknik Lise veya MYO mezunu (Makine + Otomotiv + Kaporta)\nTakım çalışmasına yatkın.\nİş planına ve üretim terminlerine uyabilen.\nİş disiplini ve çalışma düzenine uyum sağlayıp geliştirebi",
    "eklendi": "2026-11-28"
   },
   {
@@ -29012,7 +29154,7 @@
     {
      "unvan": "CNC Apkant Pres Tezgahı Operatörü",
      "sayi": 2,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -29023,12 +29165,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-14",
-   "ozet": "CNC Apkant Pres Tezgahı Operatörü, Bornova. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "CNC Apkant Pres Tezgahı Operatörü işletmenin genel çalışma prensipleri doğrultusunda, araç, gereç ve ekipmanları etkin bir şekilde kullanarak, işçi sağlığı, iş güvenliği ve çevre koruma düzenlemelerine ve mesleğin verimlilik ve kalite gereklerine uygun olarak: a)    Bükülecek iş için CNC apkantta program yapmak, b)    ",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "Gerekli mesleki bilgi ve deneyim.",
    "eklendi": "2026-11-28"
   },
   {
@@ -29048,7 +29193,7 @@
     {
      "unvan": "Kahve ve Kakao Hazırlayıcısı (Barista)",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -29059,12 +29204,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-14",
-   "ozet": "Kahve ve Kakao Hazırlayıcısı (Barista), Buca. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Buca da bulunan Cesyco Kahve Firması içinKahve çeşitleri, hazırlama teknikleri ve reçeteleri konusunda deneyimli veya istekli,  barista aranmaktadır. İlgilenen adayların görüşmeye gitmeden önce randevu almaları gerkmektedir.",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "*Kahve makinesi ve ekipmanlarının temizlik ve düzenini sağlayabilecek,\n\n         *Müşteri memnuniyeti odaklı, güler yüzlü ve iletişim becerileri yüksek,\n\n         *Ekip çalışmasına yatkın ve kişisel b",
    "eklendi": "2026-11-28"
   },
   {
@@ -29084,7 +29232,7 @@
     {
      "unvan": "Satış Görevlisi",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -29095,12 +29243,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-14",
-   "ozet": "Satış Görevlisi, Buca. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Beyaz eşya sektöründe faliyet gösteren firmamıza dinamik, özgüvenli, takım çalışmasına yatkın  satış danışmanları aranmaktadır. İlgilenenlerin liana BAŞVUR yaptıktan sonra solidesbeko@hotmail.com adresine yada  5321301717 watsapp tan özgeçmiş göndermeleri yada 5321301717 numaradan görüşüp randevu talep etmeleri gerekme",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "İlgilenenlerin liana BAŞVUR yaptıktan sonra solidesbeko@hotmail.com adresine yada  5321301717 watsapp tan özgeçmiş göndermeleri yada 5321301717 numaradan görüşüp randevu talep etmeleri gerekmektedir.",
    "eklendi": "2026-11-28"
   },
   {
@@ -29120,7 +29271,7 @@
     {
      "unvan": "Satış Elemanı / Danışmanı",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "lise",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -29131,12 +29282,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-14",
-   "ozet": "Satış Elemanı / Danışmanı, Buca. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Beyaz eşya sektöründe faliyet gösteren firmamıza dinamik, özgüvenli, takım çalışmasına yatkın  satış danışmanları aranmaktadır. İlgilenenlerin liana BAŞVUR yaptıktan sonra solidesbeko@hotmail.com adresine yada  5321301717 watsapp tan özgeçmiş göndermeleri yada 5321301717 numaradan görüşüp randevu talep etmeleri gerekme",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": "İlgilenenlerin liana BAŞVUR yaptıktan sonra solidesbeko@hotmail.com adresine yada  5321301717 watsapp tan özgeçmiş göndermeleri yada 5321301717 numaradan görüşüp randevu talep etmeleri gerekmektedir.",
    "eklendi": "2026-11-28"
   },
   {
@@ -31688,7 +31842,7 @@
     {
      "unvan": "Elektrikçi (Genel)",
      "sayi": 2,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -31699,12 +31853,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-15",
-   "ozet": "Elektrikçi (Genel), Karabağlar. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Elektrik tesisat döşeme işi yapan firmamıza deneyimli Elektrikçi alınacaktır İrtibat İlker bey: 0530 209 1983",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -35252,8 +35409,8 @@
     {
      "unvan": "Metal İşleme Tezgâhları Ayarcı-Operatörleri(Metal İşleri Seri Üretim Tezgâh İşçisi )",
      "sayi": 1,
-     "ogrenimMin": null,
-     "ogrenimMax": null,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lise",
      "bolum": null,
      "cinsiyet": "farketmez"
     }
@@ -35263,12 +35420,17 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-17",
-   "ozet": "Metal İşleme Tezgâhları Ayarcı-Operatörleri(Metal İşleri Seri Üretim Tezgâh İşçisi ), Kemalpaşa. Ayrıntılar İŞKUR ilanında.",
-   "ekSartlar": [],
-   "eksik": true,
+   "ozet": "Metal bölümünde çalışacak, Gazaltı Kaynak ve Argon Kaynak Yapma işi",
+   "ekSartlar": [
+    "Metal İşleme Tezgâhları Ayarcı-Operatörleri(Metal İşleri Seri Üretim Tezgâh İşçisi ) alanında 1 Yıl   10 deneyim"
+   ],
+   "nitelik": "Gazaltı Kaynak ve Argon Kaynak yapmayı bilen \nTercihen metal rulo sac ve lama ile çalışmış,\nTercihen vinç kullanım belgesine sahip,\nTeknik resim okuyabilen,\nKumpas kullanabilen,\nVardiyalı ve esnek çal",
    "eklendi": "2026-11-28"
   },
   {
@@ -35288,8 +35450,8 @@
     {
      "unvan": "Plastik Enjeksiyon Üretim Elemanı",
      "sayi": 1,
-     "ogrenimMin": null,
-     "ogrenimMax": null,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lise",
      "bolum": null,
      "cinsiyet": "farketmez"
     }
@@ -35299,12 +35461,17 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-17",
-   "ozet": "Plastik Enjeksiyon Üretim Elemanı, Kemalpaşa. Ayrıntılar İŞKUR ilanında.",
-   "ekSartlar": [],
-   "eksik": true,
+   "ozet": "enjeksiyon kalıbı bağlanması , makina parametre ayarlarının yapılması, görsel ve ölçüsel kontrol yapılmsı, üretilen ürünlerdeki eksiklikleri tespit edip ayıklama yapılması",
+   "ekSartlar": [
+    "Plastik Enjeksiyon Üretim Elemanı alanında 1 Yıl   10 deneyim"
+   ],
+   "nitelik": "enjeksiyon kalıbı bağlayabilen\nmakinayı tanıyan ve parametre ayarı yapabilen\ngörsel ve ölçüsel kontrol yapabilen\nüretilen ürünlerin eksikliklerinin tespit edilip ayıklama yapabilen\nhammadde ve kalıp b",
    "eklendi": "2026-11-28"
   },
   {
@@ -37333,10 +37500,10 @@
     {
      "unvan": "Beden İşçisi (Genel)",
      "sayi": 10,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
-     "cinsiyet": "farketmez"
+     "cinsiyet": "kadin"
     }
    ],
    "kpss": {
@@ -37344,12 +37511,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": 23,
+   "yasUst": 55,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-18",
-   "ozet": "Beden İşçisi (Genel), Bornova. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "ÇİĞLİ OS'DE BULUNAN KURU İNCİR-KURU KAYISI FABRİKASINDA ÜRÜRTÜM BÖLÜMÜ İÇİN 23-55 YAŞ ARASI KADIN ÇALIŞMA ARKADAŞI ARIYORUZ. *ÇALIŞMA SAATLERİ: 08.00-17.30 *CUMARTESİ TAM GÜN SERVİS: BAYRAKLI,ÇİĞLİ",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
@@ -37369,10 +37539,10 @@
     {
      "unvan": "Beden İşçisi (Genel)",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "ilkokul",
      "ogrenimMax": null,
      "bolum": null,
-     "cinsiyet": "farketmez"
+     "cinsiyet": "erkek"
     }
    ],
    "kpss": {
@@ -37380,12 +37550,15 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
+   "yasAlt": null,
+   "yasUst": null,
    "ikamet": "belirsiz",
+   "ozelGrup": null,
    "basvuruYolu": "İŞKUR",
    "sonBasvuru": "2026-12-18",
-   "ozet": "Beden İşçisi (Genel), Çiğli. Ayrıntılar İŞKUR ilanında.",
+   "ozet": "Çiğli bayraklı Bornova bölgesinde oturan Erkek adaylar için  askerlik görevini tamamlamış. Vardiya dönebilecek Vasıflı/vasıfsız adaylar(E.E.)",
    "ekSartlar": [],
-   "eksik": true,
+   "nitelik": null,
    "eklendi": "2026-11-28"
   },
   {
