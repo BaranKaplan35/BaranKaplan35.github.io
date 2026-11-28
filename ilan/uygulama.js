@@ -26,7 +26,7 @@
   const ILLER = ['Adana','Adıyaman','Afyonkarahisar','Ağrı','Aksaray','Amasya','Ankara','Antalya','Ardahan','Artvin','Aydın','Balıkesir','Bartın','Batman','Bayburt','Bilecik','Bingöl','Bitlis','Bolu','Burdur','Bursa','Çanakkale','Çankırı','Çorum','Denizli','Diyarbakır','Düzce','Edirne','Elazığ','Erzincan','Erzurum','Eskişehir','Gaziantep','Giresun','Gümüşhane','Hakkari','Hatay','Iğdır','Isparta','İstanbul','İzmir','Kahramanmaraş','Karabük','Karaman','Kars','Kastamonu','Kayseri','Kırıkkale','Kırklareli','Kırşehir','Kilis','Kocaeli','Konya','Kütahya','Malatya','Manisa','Mardin','Mersin','Muğla','Muş','Nevşehir','Niğde','Ordu','Osmaniye','Rize','Sakarya','Samsun','Siirt','Sinop','Sivas','Şanlıurfa','Şırnak','Tekirdağ','Tokat','Trabzon','Tunceli','Uşak','Van','Yalova','Yozgat','Zonguldak'];
   let taslak, adim;
   function kurulum(yeni) {
-    taslak = yeni ? { egitim: 2, puanTuru: 'P94', puan: '', il: 'İzmir', ilce: '', cinsiyet: '', yas: '', turler: [] } : { ...profil };
+    taslak = yeni ? { egitim: 2, puanTuru: 'P94', puan: '', il: 'İzmir', ilce: '', cinsiyet: '', yas: '', ehliyet: '', turler: [] } : { ...profil };
     adim = 0; kurulumCiz();
     $('#nav').hidden = true;
   }
@@ -37,6 +37,7 @@
       () => `<h2>Merhaba 👋</h2><p class="sub">Birkaç soru soracağım; ilanları senin durumuna göre süzeceğim. Bilgilerin sadece bu telefonda kalır.</p>
         <div class="field"><label>En son bitirdiğin okul</label><div class="opts" data-k="egitim">${E.SEV_AD.map((a, i) => opt(a, i, s.egitim == i)).join('')}</div></div>
         <div class="field"><label>Cinsiyet</label><div class="opts" data-k="cinsiyet">${opt('Kadın', 'kadin', s.cinsiyet === 'kadin')}${opt('Erkek', 'erkek', s.cinsiyet === 'erkek')}</div><small>Bazı kadrolar (uzman erbaş, bekçi vb.) tek cinsiyete açılıyor.</small></div>
+        <div class="field"><label>Sürücü belgen (ehliyet) var mı?</label><div class="opts" data-k="ehliyet">${opt('Var', 'var', s.ehliyet === 'var')}${opt('Yok', 'yok', s.ehliyet === 'yok')}</div><small>Şoför ve bazı işçi kadrolarında isteniyor.</small></div>
         <div class="field"><label>Yaşın</label><input type="number" inputmode="numeric" data-k="yas" value="${esc(s.yas)}" placeholder="ör. 19"></div>`,
       () => `<h2>KPSS</h2><p class="sub">Girmediysen boş bırak.</p>
         <div class="field"><label>Puan türü</label><div class="opts" data-k="puanTuru">${['P94', 'P93', 'P3', 'P10'].map(p => opt(p, p, s.puanTuru === p)).join('')}</div><small>Lise mezunları için P94, ön lisans P93, lisans P3.</small></div>
@@ -56,7 +57,7 @@
       const b = e.target.closest('.opt'); if (!b) return;
       const k = o.dataset.k, v = b.dataset.v;
       if ('coklu' in o.dataset) { const a = s[k]; a.includes(v) ? a.splice(a.indexOf(v), 1) : a.push(v); }
-      else s[k] = k === 'egitim' ? +v : (s[k] === v && k === 'cinsiyet' ? '' : v);
+      else s[k] = k === 'egitim' ? +v : (s[k] === v && (k === 'cinsiyet' || k === 'ehliyet') ? '' : v);
       kurulumCiz();
     }));
     document.querySelectorAll('input[data-k],select[data-k]').forEach(i => i.addEventListener('input', () => { s[i.dataset.k] = i.value; }));
@@ -117,7 +118,7 @@
         <div class="kadro"><b>Öğrenim</b><div class="m">${E.SEV_AD[p.egitim]}</div></div>
         <div class="kadro"><b>KPSS</b><div class="m">${p.puan ? p.puanTuru + ' · ' + p.puan : 'Girilmedi'}</div></div>
         <div class="kadro"><b>Yer</b><div class="m">${esc(p.ilce ? p.ilce + ', ' : '')}${esc(p.il)}</div></div>
-        <div class="kadro"><b>Cinsiyet / yaş</b><div class="m">${p.cinsiyet === 'kadin' ? 'Kadın' : p.cinsiyet === 'erkek' ? 'Erkek' : '—'} · ${p.yas || '—'}</div></div>
+        <div class="kadro"><b>Cinsiyet / yaş</b><div class="m">${p.cinsiyet === 'kadin' ? 'Kadın' : p.cinsiyet === 'erkek' ? 'Erkek' : '—'} · ${p.yas || '—'} yaş · ehliyet ${p.ehliyet || '—'}</div></div>
         <div class="kadro"><b>İlan türleri</b><div class="m">${p.turler.length ? p.turler.map(t => TUR[t]).join(', ') : 'Hepsi'}</div></div></div>
         <button class="btn" id="duzenle">Bilgilerimi değiştir</button>
         <p class="note">İlanlar ilan.gov.tr'deki kamu personel alımı duyurularından günde 4 kez otomatik okunur ve yapay zekâyla özetlenir. Özet hatalı olabilir; başvurmadan önce resmi ilan metnini mutlaka oku. Başvuru resmi sitede yapılır, bu uygulama başvuru almaz.</p>`;

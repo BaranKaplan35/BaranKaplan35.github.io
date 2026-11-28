@@ -74,8 +74,13 @@
     const g = gun(i.sonBasvuru);
     if (g != null) n.push({ t: g <= 0 ? 'Son başvuru bugün!' : `Son başvuru ${tarih(i.sonBasvuru)} (${g} gün)`, k: g <= 3 ? 'q' : 'ok' });
 
-    // Ek şartlar uyarı olarak
-    (i.ekSartlar || []).slice(0, 3).forEach(s => n.push({ t: s, k: 'q' }));
+    // Ek şartlar: ehliyet isteniyorsa ve kullanıcıda yoksa uygun değil
+    (i.ekSartlar || []).slice(0, 4).forEach(s => {
+      const ehl = /sürücü belge|ehliyet/i.test(s);
+      if (ehl && p.ehliyet === 'yok') { n.unshift({ t: 'Ehliyet isteniyor: ' + s, k: 'x' }); kotu = true; }
+      else if (ehl && p.ehliyet === 'var') n.push({ t: s + ' (süresine dikkat)', k: 'q' });
+      else n.push({ t: s, k: 'q' });
+    });
 
     const durum = kotu ? 'degil' : supheli ? 'belki' : 'uygun';
     return { durum, nedenler: n, kadrolar: ks, yakin: ilAyni };
