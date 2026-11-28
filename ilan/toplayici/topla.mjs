@@ -18,13 +18,21 @@ const LIST = p => `${BASE}/ilan/tum-ilanlar/personel-alimi?ats=5&currentPage=${p
 const AI = 'https://baran-ai.barankaplan1233.workers.dev';
 const ORIGIN = 'https://barankaplan35.github.io';
 const OUT = new URL('../veri/ilanlar.json', import.meta.url);
-const LOG = new URL('../veri/son-calisma.json', import.meta.url);
+// MOD=kamu: ilan.gov.tr + İŞKUR kamu + TYP + ÖSYM.  MOD=ozel IL=<il>: tek ilin özel sektör ilanları.
+const MOD = process.env.MOD || 'kamu', IL = process.env.IL || '';
+const LOG = new URL(`../veri/son-calisma${MOD === 'ozel' ? '-' + (process.env.IL || '').toLocaleLowerCase('tr-TR').replace(/[çğıöşü]/g, c => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' }[c])).replace(/[^a-z0-9]+/g, '-') : ''}.json`, import.meta.url);
 const MAX_PAGES = 15;       // 12 ilan/sayfa
 const MAX_NEW = 80;         // bir çalışmada en fazla bu kadar yeni ilan okunur
 const PAUSE = 1500;
 const SURUM = 2;
-const OZEL_ILLER = ['İzmir'];   // özel sektör ilanları toplanan iller
-const MAX_OZEL_DETAY = 700;     // bir çalışmada en fazla bu kadar yeni özel sektör ilanı açılır
+// Özel sektör ilanları toplanan iller. maxSayfa: İŞKUR listesinde gezilecek sayfa (15 ilan/sayfa),
+// maxDetay: bir çalışmada açılacak yeni ilan sayısı (büyük illerde birkaç çalışmada dolar).
+const OZEL_ILLER = [
+  { il: 'İzmir', maxSayfa: 150, maxDetay: 700 },
+  { il: 'Manisa', maxSayfa: 80, maxDetay: 600 },
+  { il: 'İstanbul', maxSayfa: 300, maxDetay: 700 },
+  { il: 'Ankara', maxSayfa: 200, maxDetay: 700 },
+];
 const slug = s => s.toLocaleLowerCase('tr-TR').replace(/[çğıöşü]/g, c => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' }[c])).replace(/[^a-z0-9]+/g, '-');       // çıkarım şeması değişince eski ilanlar yeniden okunur
 
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -110,7 +118,60 @@ async function extract(m, text) {
   }
 }
 
+// Uygulamanın yükleyeceği özel sektör dosyaları: yalnızca toplanmış olanlar
+async function mevcutIller() {
+  const l = [];
+  for (const { il } of OZEL_ILLER) {
+    const dosya = `ozel-${slug(il)}.json`;
+    try { await fs.access(new URL('../veri/' + dosya, import.meta.url)); l.push({ il, dosya }); } catch {}
+  }
+  return l;
+}
+
+// İŞKUR özel sektör ilanları: tek il, ayrı dosya
+async function ozelTopla(page, { il, maxSayfa, maxDetay }) {
+  log.iskurOzel = log.iskurOzel || {};
+  const dosya = new URL(`../veri/ozel-${slug(il)}.json`, import.meta.url);
+  let eski = { ilanlar: [] };
+  try { eski = JSON.parse(await fs.readFile(dosya, 'utf8')); } catch {}
+  const onceki = new Map(eski.ilanlar.map(i => [i.id, deneyimDuzelt(i)]));
+  const st = log.iskurOzel[il] = { listelenen: 0, okunan: 0 };
+  try {
+    const satir = await iskur.listele(page, { kamu: false, il, maxSayfa });
+    st.listelenen = satir.length;
+    const sonuc = [];
+    let acilan = 0;
+    for (const r of satir) {
+      const id = 'iskur-' + r.no;
+      if (onceki.has(id) && !onceki.get(id).eksik) { sonuc.push(onceki.get(id)); continue; }
+      if (acilan >= maxDetay) { sonuc.push(onceki.get(id) || { ...iskur.satirdan(r, false), eklendi: today() }); continue; }
+      try { sonuc.push({ ...(await iskur.detay(page, r, false)), eklendi: today() }); acilan++; st.okunan++; }
+      catch (e) { log.hatalar.push({ id, hata: String(e).slice(0, 160) }); }
+      await wait(600);
+    }
+    if (satir.length) {
+      const t = today();
+      const ilanlar = sonuc.filter(i => !i.sonBasvuru || i.sonBasvuru >= t).sort((a, b) => (b.eklendi || '').localeCompare(a.eklendi || '') || (a.sonBasvuru || '9').localeCompare(b.sonBasvuru || '9'));
+      await fs.writeFile(dosya, JSON.stringify({ guncelleme: new Date().toISOString(), kaynak: 'İŞKUR', il, ilanlar }));
+      st.toplam = ilanlar.length;
+      st.eksik = ilanlar.filter(i => i.eksik).length;
+    }
+  } catch (e) { log.hatalar.push({ kaynak: 'iskur-ozel-' + il, hata: String(e).slice(0, 300) }); }
+}
+
 async function main() {
+  if (MOD === 'ozel') {
+    const cfg = OZEL_ILLER.find(x => x.il === IL);
+    if (!cfg) throw new Error('Bilinmeyen il: ' + IL);
+    const browser = await chromium.launch();
+    const page = await browser.newPage({ locale: 'tr-TR', userAgent: 'Mozilla/5.0 (ilan-takip; ogrenci projesi; github.com/BaranKaplan35)' });
+    await ozelTopla(page, cfg);
+    await browser.close();
+    log.bitir = new Date().toISOString();
+    await fs.writeFile(LOG, JSON.stringify(log, null, 1));
+    console.log(JSON.stringify(log));
+    return;
+  }
   const data = await load();
   const known = new Map(data.ilanlar.map(i => [i.id, deneyimDuzelt(i)]));
   const browser = await chromium.launch();
@@ -195,35 +256,6 @@ async function main() {
     if (d.atlandi) log.osym = d.atlandi; else { duyurular = d.duyurular; log.osym = d.duyurular.length; }
   } catch (e) { log.hatalar.push({ kaynak: 'osym', hata: String(e).slice(0, 300) }); }
 
-  // 4) İŞKUR özel sektör ilanları (seçili iller, ayrı dosya)
-  log.iskurOzel = {};
-  for (const il of OZEL_ILLER) {
-    const dosya = new URL(`../veri/ozel-${slug(il)}.json`, import.meta.url);
-    let eski = { ilanlar: [] };
-    try { eski = JSON.parse(await fs.readFile(dosya, 'utf8')); } catch {}
-    const onceki = new Map(eski.ilanlar.map(i => [i.id, deneyimDuzelt(i)]));
-    const st = log.iskurOzel[il] = { listelenen: 0, okunan: 0 };
-    try {
-      const satir = await iskur.listele(page, { kamu: false, il });
-      st.listelenen = satir.length;
-      const sonuc = [];
-      let acilan = 0;
-      for (const r of satir) {
-        const id = 'iskur-' + r.no;
-        if (onceki.has(id) && !onceki.get(id).eksik) { sonuc.push(onceki.get(id)); continue; }
-        if (acilan >= MAX_OZEL_DETAY) { sonuc.push(onceki.get(id) || { ...iskur.satirdan(r, false), eklendi: today() }); continue; }
-        try { sonuc.push({ ...(await iskur.detay(page, r, false)), eklendi: today() }); acilan++; st.okunan++; }
-        catch (e) { log.hatalar.push({ id, hata: String(e).slice(0, 160) }); }
-        await wait(600);
-      }
-      if (satir.length) {
-        const t = today();
-        const ilanlar = sonuc.filter(i => !i.sonBasvuru || i.sonBasvuru >= t).sort((a, b) => (b.eklendi || '').localeCompare(a.eklendi || '') || (a.sonBasvuru || '9').localeCompare(b.sonBasvuru || '9'));
-        await fs.writeFile(dosya, JSON.stringify({ guncelleme: new Date().toISOString(), kaynak: 'İŞKUR', il, ilanlar }, null, 1));
-        st.toplam = ilanlar.length;
-      }
-    } catch (e) { log.hatalar.push({ kaynak: 'iskur-ozel-' + il, hata: String(e).slice(0, 300) }); }
-  }
   await browser.close();
 
   // 5) Süresi geçenleri at, tarihe göre sırala, kaydet
@@ -231,7 +263,7 @@ async function main() {
   const ilanlar = [...known.values()]
     .filter(i => !i.sonBasvuru || i.sonBasvuru >= t)
     .sort((a, b) => (a.sonBasvuru || '9999').localeCompare(b.sonBasvuru || '9999'));
-  await fs.writeFile(OUT, JSON.stringify({ guncelleme: new Date().toISOString(), kaynaklar: ['ilan.gov.tr', 'İŞKUR', 'ÖSYM'], duyurular, ozelIller: OZEL_ILLER.map(il => ({ il, dosya: `ozel-${slug(il)}.json` })), ilanlar }, null, 1));
+  await fs.writeFile(OUT, JSON.stringify({ guncelleme: new Date().toISOString(), kaynaklar: ['ilan.gov.tr', 'İŞKUR', 'ÖSYM'], duyurular, ozelIller: await mevcutIller(), ilanlar }, null, 1));
   log.bitir = new Date().toISOString();
   log.toplam = ilanlar.length;
   await fs.writeFile(LOG, JSON.stringify(log, null, 1));

@@ -18,7 +18,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  topla:
+  kamu:
+    name: Kamu ilanları
+    needs: ozel
+    if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -33,10 +36,45 @@ jobs:
           npx playwright install --with-deps chromium
       - name: İlanları topla
         working-directory: ilan/toplayici
+        env:
+          MOD: ${{ matrix.il && 'ozel' || 'kamu' }}
+          IL: ${{ matrix.il }}
         run: node topla.mjs
       - name: Kaydet
         run: |
           git config user.name "ilan-botu"
           git config user.email "BaranKaplan35@users.noreply.github.com"
           git add ilan/veri
-          git diff --cached --quiet && exit 0; git commit -m "İlanlar güncellendi"; for i in 1 2 3 4; do git fetch -q origin main && git rebase -q -X theirs origin/main && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep 7; done; exit 1
+          git diff --cached --quiet && exit 0; git commit -m "İlanlar güncellendi ${{ matrix.il || 'kamu' }}"; for i in 1 2 3 4 5 6; do git fetch -q origin main && git rebase -q -X theirs origin/main && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep $((RANDOM % 15 + 5)); done; exit 1
+
+  ozel:
+    name: Özel sektör ${{ matrix.il }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        il: [İzmir, Manisa, İstanbul, Ankara]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Bağımlılıklar
+        working-directory: ilan/toplayici
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: İlanları topla
+        working-directory: ilan/toplayici
+        env:
+          MOD: ${{ matrix.il && 'ozel' || 'kamu' }}
+          IL: ${{ matrix.il }}
+        run: node topla.mjs
+      - name: Kaydet
+        run: |
+          git config user.name "ilan-botu"
+          git config user.email "BaranKaplan35@users.noreply.github.com"
+          git add ilan/veri
+          git diff --cached --quiet && exit 0; git commit -m "İlanlar güncellendi ${{ matrix.il || 'kamu' }}"; for i in 1 2 3 4 5 6; do git fetch -q origin main && git rebase -q -X theirs origin/main && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep $((RANDOM % 15 + 5)); done; exit 1
