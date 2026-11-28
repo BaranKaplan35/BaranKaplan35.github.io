@@ -1,1 +1,2013 @@
-{"guncelleme":null,"ilanlar":[]}
+{
+ "guncelleme": "2026-11-28T08:57:24.382Z",
+ "kaynak": "ilan.gov.tr",
+ "ilanlar": [
+  {
+   "id": "2276025",
+   "url": "https://www.ilan.gov.tr/ilan/2276025/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu",
+   "kurum": "KOCAELİ BÜYÜKŞEHİR BELEDİYESİ İSU GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "ILN02585195",
+   "sehir": "KOCAELİ",
+   "yayim": null,
+   "baslik": "Kocaeli İSU Genel Müdürlüğü Müfettiş Yardımcılığı Alımı",
+   "il": "Kocaeli",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 6,
+   "kadrolar": [
+    {
+     "unvan": "Müfettiş Yardımcısı",
+     "sayi": 6,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Hukuk, İktisat, Siyasal Bilgiler, İşletme, İktisadi ve İdari Bilimler fakülteleri"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP8",
+     "KPSSP9",
+     "KPSSP14",
+     "KPSSP15",
+     "KPSSP16",
+     "KPSSP17",
+     "KPSSP18",
+     "KPSSP22",
+     "KPSSP23",
+     "KPSSP28",
+     "KPSSP33",
+     "KPSSP36",
+     "KPSSP38",
+     "KPSSP46",
+     "KPSSP48"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-11-09",
+   "sonBasvuru": "2026-11-29",
+   "ozet": "Kocaeli İSU Genel Müdürlüğü, lisans mezunu adaylar arasından KPSS puanı ile 6 müfettiş yardımcısı alacaktır. Başvurular kurumun internet sitesi üzerinden e-Devlet aracılığıyla yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2292309",
+   "url": "https://www.ilan.gov.tr/ilan/2292309/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-anadolu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "kurum": "ANADOLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845590",
+   "sehir": "ESKİŞEHİR",
+   "yayim": "2026-11-16",
+   "baslik": "Anadolu Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "il": "Eskişehir",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Çevre Mühendisi (Erkek)",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Çevre Mühendisliği"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP3"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-16",
+   "sonBasvuru": "2026-11-30",
+   "ozet": "Anadolu Üniversitesi Rektörlüğü, 1 adet lisans mezunu Çevre Mühendisi (Erkek) sözleşmeli personel alacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2292280",
+   "url": "https://www.ilan.gov.tr/ilan/2292280/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afet-ve-acil-durum-yonetimi-baskanligi-denetci-yardimcisi-giris-sinavi-ilani",
+   "kurum": "T.C. İÇİŞLERİ BAKANLIĞI AFET VE ACİL DURUM YÖNETİMİ BAŞKANLIĞI",
+   "ilanNo": "DPB845589",
+   "sehir": "ANKARA",
+   "yayim": "2026-11-16",
+   "baslik": "Afet ve Acil Durum Yönetimi Denetçi Yardımcısı Giriş Sınavı İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 7,
+   "kadrolar": [
+    {
+     "unvan": "Denetçi Yardımcısı",
+     "sayi": 4,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İktisat, İşletme, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Uluslararası İlişkiler, Maliye, Çalışma Ekonomisi ve Endüstri İlişkileri"
+    },
+    {
+     "unvan": "Denetçi Yardımcısı",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Endüstri Mühendisliği, Matematik Mühendisliği"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP13",
+     "KPSSP33",
+     "KPSSP48",
+     "KPSSP3"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-23",
+   "sonBasvuru": "2026-11-30",
+   "ozet": "İçişleri Bakanlığı AFAD Başkanlığı, merkez teşkilatında istihdam edilmek üzere lisans mezunu 7 denetçi yardımcısı alacaktır. Başvurular 23-30 Kasım 2026 tarihleri arasında Kariyer Kapısı üzerinden elektronik ortamda yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2292235",
+   "url": "https://www.ilan.gov.tr/ilan/2292235/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afet-ve-acil-durum-yonetimi-baskanligi-uzman-yardimcisi-giris-sinavi-ilani",
+   "kurum": "T.C. İÇİŞLERİ BAKANLIĞI AFET VE ACİL DURUM YÖNETİMİ BAŞKANLIĞI",
+   "ilanNo": "DPB845588",
+   "sehir": "ANKARA",
+   "yayim": "2026-11-16",
+   "baslik": "Afet ve Acil Durum Yönetimi Uzman Yardımcısı Giriş Sınavı İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 13,
+   "kadrolar": [
+    {
+     "unvan": "Afet ve Acil Durum Yönetimi Uzman Yardımcısı",
+     "sayi": 10,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İktisat, İşletme, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Uluslararası İlişkiler, Maliye, Çalışma Ekonomisi ve Endüstri İlişkileri"
+    },
+    {
+     "unvan": "Afet ve Acil Durum Yönetimi Uzman Yardımcısı",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Hukuk"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP4",
+     "KPSSP8",
+     "KPSSP9",
+     "KPSSP16",
+     "KPSSP21",
+     "KPSSP32",
+     "KPSSP43"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-23",
+   "sonBasvuru": "2026-11-30",
+   "ozet": "İçişleri Bakanlığı AFAD merkez teşkilatına 13 uzman yardımcısı alınacaktır. Lisans mezuniyet şartı ve KPSS'den en az 70 puan ile yabancı dil şartı aranan alım için başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2304217",
+   "url": "https://www.ilan.gov.tr/ilan/2304217/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ozburun-belediye-baskanligi-surekli-isci-alim-ilani",
+   "kurum": "ÖZBURUN BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845605",
+   "sehir": "AFYONKARAHİSAR",
+   "yayim": "2026-11-26",
+   "baslik": "Özburun Belediye Başkanlığı Sürekli İşçi Alım İlanı",
+   "il": "Afyonkarahisar",
+   "ilce": "Bolvadin",
+   "tur": "isci",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Beko Loder (Kazıcı - Yükleyici) Operatörü",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null
+    },
+    {
+     "unvan": "Kara Tankeri Operatörü (Tehlikeli Madde Taşımacılığı)",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": 35,
+   "ikamet": "ilce",
+   "basvuruYolu": "İŞKUR",
+   "basvuruBaslangic": "2026-11-26",
+   "sonBasvuru": "2026-12-01",
+   "ozet": "Özburun Belediye Başkanlığı, lise mezunu 2 sürekli işçi (operatör) alımı yapacaktır. Başvurular İŞKUR üzerinden gerçekleştirilecektir.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2274524",
+   "url": "https://www.ilan.gov.tr/ilan/2274524/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yildiz-teknik-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
+   "kurum": "YILDIZ TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845557",
+   "sehir": "İSTANBUL",
+   "yayim": "2026-11-02",
+   "baslik": "Yıldız Teknik Üniversitesi Sözleşmeli Bilişim Personeli Alımı",
+   "il": "İstanbul",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Bilgi Güvenliği Uzmanı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği, endüstri mühendisliği veya ilgili mühendislik, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin bilgisayar ve teknoloji, istatistik, matematik, fizik bölümleri"
+    },
+    {
+     "unvan": "Network Uzmanı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği, endüstri mühendisliği veya ilgili mühendislik, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin bilgisayar ve teknoloji, istatistik, matematik, fizik bölümleri"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-02",
+   "sonBasvuru": "2026-12-02",
+   "ozet": "Yıldız Teknik Üniversitesi Rektörlüğü bünyesinde istihdam edilmek üzere lisans mezunu 2 sözleşmeli bilişim personeli (Bilgi Güvenliği Uzmanı ve Network Uzmanı) alınacaktır. Başvurular Kariyer Kapısı üzerinden yapılmaktadır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2294004",
+   "url": "https://www.ilan.gov.tr/ilan/2294004/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-danismanlik-hizmeti-alinacak",
+   "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ BARAJLAR VE HES DAİRESİ BAŞKANLIĞI",
+   "ilanNo": "ILN02598383",
+   "sehir": "ANKARA",
+   "yayim": null,
+   "baslik": "TIMP2 Kapsamındaki Barajların Güvenliği Denetleme ve Değerlendirme Raporlarının Hazırlanması için Bağımsız Uzman Alımı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Bağımsız Uzman / Danışman",
+     "sayi": 1,
+     "ogrenimMin": null,
+     "ogrenimMax": null,
+     "bolum": null
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Şahsen/Posta",
+   "basvuruBaslangic": "2026-11-19",
+   "sonBasvuru": "2026-12-03",
+   "ozet": "Devlet Su İşleri Genel Müdürlüğü, Dünya Bankası Projesi kapsamında baraj güvenliği denetleme ve değerlendirme raporları hazırlamak üzere 1 bağımsız uzman danışman alacaktır; başvurular şahsen, posta, e-posta veya kurye ile kurum adresine yapılabilmektedir.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2272749",
+   "url": "https://www.ilan.gov.tr/ilan/2272749/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-asarcik-belediye-baskanligi-memur-alim-ilani",
+   "kurum": "ASARCIK BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845546",
+   "sehir": "SAMSUN",
+   "yayim": "2026-10-30",
+   "baslik": "Asarcık Belediye Başkanlığı Memur Alım İlanı",
+   "il": "Samsun",
+   "ilce": "Asarcık",
+   "tur": "memur",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Mimar",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "mimarlık programı"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-12-01",
+   "sonBasvuru": "2026-12-03",
+   "ozet": "Asarcık Belediye Başkanlığı, 1 lisans mezunu Mimar kadrosu için memur alacaktır. Başvurular kurumun e-posta adresine veya şahsen/posta yoluyla yapılabilmektedir.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2261343",
+   "url": "https://www.ilan.gov.tr/ilan/2261343/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-orta-anadolu-kalkinma-ajansindan-personel-alim-ilani",
+   "kurum": "ORTA ANADOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ",
+   "ilanNo": "DPB845521",
+   "sehir": "KAYSERİ",
+   "yayim": "2026-10-19",
+   "baslik": "Orta Anadolu Kalkınma Ajansı Personel Alım İlanı",
+   "il": "Kayseri",
+   "ilce": "Kocasinan",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 7,
+   "kadrolar": [
+    {
+     "unvan": "Uzman Personel - 1",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Şehir ve Bölge Planlama, Mimarlık, Endüstriyel Tasarım Mühendisliği, Çevre Mühendisliği Lisans Programları"
+    },
+    {
+     "unvan": "Uzman Personel - 2",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Mühendislik Lisans Programları (Uzman Personel – 1 İçin Tanımlanmış Mühendislik Bölümleri Hariç)"
+    },
+    {
+     "unvan": "Uzman Personel - 3",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İktisat, İşletme, Maliye, Uluslararası İlişkiler, İstatistik, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Ekonomi, Ekonometri Lisans Programları"
+    },
+    {
+     "unvan": "Destek Personeli (Büro Görevlisi)",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İktisat, İşletme, Maliye, Uluslararası İlişkiler, İstatistik, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Ekonomi, İletişim, Grafik Tasarım, Halkla İlişkiler, Halkla İlişkiler ve Tanıtım, Radyo Sinema ve Televizyon, Radyo ve Televizyon, Gazetecilik Lisans Programları"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P1",
+     "P2",
+     "P3",
+     "P11",
+     "P12",
+     "P13",
+     "P14",
+     "P15",
+     "P16",
+     "P17",
+     "P19",
+     "P20",
+     "P21",
+     "P22",
+     "P23",
+     "P24",
+     "P25",
+     "P26",
+     "P29",
+     "P30",
+     "P34",
+     "P35",
+     "P36",
+     "P37",
+     "P38",
+     "P39",
+     "P40",
+     "P41",
+     "P42",
+     "P43",
+     "P44",
+     "P45",
+     "P46",
+     "P47",
+     "P48"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-09",
+   "sonBasvuru": "2026-12-03",
+   "ozet": "Orta Anadolu Kalkınma Ajansı, Kayseri, Sivas ve Yozgat illerinde görevlendirilmek üzere farklı lisans bölümlerinden toplam 6 uzman ve 1 destek personeli alacaktır. Başvurular Kariyer Kapısı üzerinden yapılmaktadır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2289997",
+   "url": "https://www.ilan.gov.tr/ilan/2289997/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-stajyer-hazine-kontrolorlugu-giris-sinavi-ilani",
+   "kurum": "HAZİNE KONTROLÖRLERİ KURULU BAŞKANLIĞI",
+   "ilanNo": "DPB845586",
+   "sehir": "ANKARA",
+   "yayim": "2026-11-13",
+   "baslik": "Stajyer Hazine Kontrolörlüğü Giriş Sınavı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "memur",
+   "kadroSayisi": 10,
+   "kadrolar": [
+    {
+     "unvan": "Stajyer Hazine Kontrolörü",
+     "sayi": 10,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Hukuk, İktisat, Siyasal Bilgiler, İşletme, İktisadi ve İdari Bilimler Fakülteleri"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP17",
+     "KPSSP18",
+     "KPSSP22",
+     "KPSSP23",
+     "KPSSP28",
+     "KPSSP47",
+     "KPSSP48"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": 35,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-23",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Hazine Kontrolörleri Kurulu Başkanlığı, lisans mezunu adaylar arasından en fazla 10 Stajyer Hazine Kontrolörü alacaktır. Başvurular e-Devlet veya Kariyer Kapısı üzerinden elektronik ortamda yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2275940",
+   "url": "https://www.ilan.gov.tr/ilan/2275940/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0turkiye%C2%A0turizm%C2%A0tanitim%C2%A0ve%C2%A0gelistirme%C2%A0ajansindan-personel-alim-ilani",
+   "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI TÜRKİYE TURİZM TANITIM VE GELİŞTİRME AJANSI",
+   "ilanNo": "DPB845562",
+   "sehir": "ANKARA",
+   "yayim": "2026-11-03",
+   "baslik": "Kültür ve Turizm Bakanlığı TGA Personel Alımı İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 13,
+   "kadrolar": [
+    {
+     "unvan": "Çeşitli Pozisyonlar (Direktör, hizmet ve destek hizmetleri personeli)",
+     "sayi": 13,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Ek-1 tablosunda belirtilen yükseköğrenim bölümleri"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-11-03",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Kültür ve Turizm Bakanlığı Türkiye Turizm Tanıtım ve Geliştirme Ajansı (TGA), farklı unvanlarda toplam 13 sözleşmeli personel alacaktır. Başvurular TGA web sitesi üzerinden yapılmaktadır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2263556",
+   "url": "https://www.ilan.gov.tr/ilan/2263556/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-doganyol-belediye-baskanligi-sozlesmeli-personel-alim-ilani",
+   "kurum": "DOĞANYOL BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845528",
+   "sehir": "MALATYA",
+   "yayim": "2026-10-21",
+   "baslik": "Doğanyol Belediye Başkanlığı Sözleşmeli Personel Alım İlanı",
+   "il": "Malatya",
+   "ilce": "Doğanyol",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Çözümleyici",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "kamu yönetimi, halkla ilişkiler ve tanıtım ve yerel yönetimler"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 55
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-12-02",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Doğanyol Belediye Başkanlığı, lisans mezunu 2 çözümleyici pozisyonu için sözleşmeli personel alacaktır. Başvurular e-posta veya şahsen/posta yoluyla kurumun ilgili birimine yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2257554",
+   "url": "https://www.ilan.gov.tr/ilan/2257554/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-buyuksehir-belediye-baskanligi-mufettis-yardimcisi-alim-ilani",
+   "kurum": "ANKARA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845515",
+   "sehir": "ANKARA",
+   "yayim": "2026-10-15",
+   "baslik": "Ankara Büyükşehir Belediye Başkanlığı Müfettiş Yardımcısı Alım İlanı",
+   "il": "Ankara",
+   "ilce": "Yenimahalle",
+   "tur": "memur",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Müfettiş Yardımcısı",
+     "sayi": 5,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "hukuk, siyasal bilgiler, iktisat, işletme, iktisadî ve idarî bilimler fakülteleri"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P48"
+    ],
+    "tabanPuan": 75
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Şahsen/Posta",
+   "basvuruBaslangic": "2026-11-23",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Ankara Büyükşehir Belediye Başkanlığı bünyesinde 657 sayılı Kanuna tabi istihdam edilmek üzere lisans mezunu 5 Müfettiş Yardımcısı alınacaktır. Başvurular şahsen veya iadeli taahhütlü posta yoluyla yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2298125",
+   "url": "https://www.ilan.gov.tr/ilan/2298125/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bartin-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "kurum": "BARTIN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845596",
+   "sehir": "BARTIN",
+   "yayim": "2026-11-20",
+   "baslik": "Bartın Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "il": "Bartın",
+   "ilce": "Merkez",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Büro Personeli",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Yükseköğretim kurumlarının herhangi bir ön lisans programı"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P93"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": 35,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-20",
+   "sonBasvuru": "2026-12-05",
+   "ozet": "Bartın Üniversitesi Rektörlüğü, 657 sayılı Kanun'un 4/B maddesi kapsamında ön lisans mezunu 1 Büro Personeli alacaktır. Başvurular Kariyer Kapısı üzerinden elektronik olarak yapılmakla birlikte, belgenin elden teslimi zorunludur.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2274511",
+   "url": "https://www.ilan.gov.tr/ilan/2274511/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-dogu%C2%A0karadeniz%C2%A0kalkinma%C2%A0ajansindan%C2%A0-doka-personel-alim-ilani",
+   "kurum": "DOĞU KARADENİZ KALKINMA AJANSI GENEL SEKRETERLİĞİ (DOKA)",
+   "ilanNo": "DPB845554",
+   "sehir": "TRABZON",
+   "yayim": "2026-11-02",
+   "baslik": "Doğu Karadeniz Kalkınma Ajansı Uzman Personel Alım İlanı",
+   "il": "Trabzon",
+   "ilce": "Ortahisar",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Uzman Personel",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "İktisat, Ekonomi, İşletme, Kamu Yönetimi, Uluslararası İlişkiler, İstatistik, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P12",
+     "P14",
+     "P24",
+     "P29",
+     "P34"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-23",
+   "sonBasvuru": "2026-12-06",
+   "ozet": "Doğu Karadeniz Kalkınma Ajansı (DOKA), Trabzon ve bölge illerde görevlendirilmek üzere 1 lisans mezunu uzman personel alacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2299686",
+   "url": "https://www.ilan.gov.tr/ilan/2299686/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-yildirim-beyazit-universitesi-sozlesmeli-bilisim-personeli-alim-ilani",
+   "kurum": "ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "YOK853691",
+   "sehir": "ANKARA",
+   "yayim": "2026-11-23",
+   "baslik": "Ankara Yıldırım Beyazıt Üniversitesi Sözleşmeli Bilişim Personeli Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Sistem Uzmanı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik-elektronik mühendisliği ve endüstri mühendisliği"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-23",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "Ankara Yıldırım Beyazıt Üniversitesi Rektörlüğü, Bilgi İşlem Daire Başkanlığı bünyesinde istihdam edilmek üzere 1 sözleşmeli sistem uzmanı alacaktır. Lisans mezunu adaylar Kariyer Kapısı üzerinden başvurabilir.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2299654",
+   "url": "https://www.ilan.gov.tr/ilan/2299654/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk%C2%A0akreditasyon%C2%A0kurumundan-sozlesmeli-koruma-ve-guvenlik-gorevlisi-alim-ilani",
+   "kurum": "(TÜRKAK) TÜRK AKREDİTASYON KURUMU BAŞKANLIĞI",
+   "ilanNo": "DPB845600",
+   "sehir": "ANKARA",
+   "yayim": "2026-11-23",
+   "baslik": "Türk Akreditasyon Kurumu Sözleşmeli Koruma ve Güvenlik Görevlisi Alım İlanı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Koruma ve Güvenlik Görevlisi",
+     "sayi": 3,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Güvenlik; Güvenlik Bilimleri, Güvenlik Hizmetleri; Güvenlik ve Koruma, Kamu Güvenlik ve Asayişin Sağlanması; Özel Güvenlik ve Koruma, Savunma ve Güvenlik"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP93"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-23",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "Türk Akreditasyon Kurumu (TÜRKAK) bünyesinde istihdam edilmek üzere ön lisans mezunu 3 koruma ve güvenlik görevlisi alımı yapılacaktır. Başvurular Kariyer Kapısı üzerinden çevrimiçi olarak gerçekleştirilecektir.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2299648",
+   "url": "https://www.ilan.gov.tr/ilan/2299648/kamu-akademik-personel-askeri-personel-alimlari-icisleri%C2%A0bakanligi%C2%A0jandarma%C2%A0ve%C2%A0sahil%C2%A0guvenlik%C2%A0akademisi%C2%A0baskanligindan-uzman-erbas-temin-ilani",
+   "kurum": "JANDARMA VE SAHİL GÜVENLİK AKADEMİSİ BAŞKANLIĞI",
+   "ilanNo": "DPB845599",
+   "sehir": "ANKARA",
+   "yayim": "2026-11-23",
+   "baslik": "Jandarma Genel Komutanlığı Uzman Erbaş Temini",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 9000,
+   "kadrolar": [
+    {
+     "unvan": "Uzman Erbaş (Jandarma)",
+     "sayi": 8174,
+     "ogrenimMin": null,
+     "ogrenimMax": null,
+     "bolum": null
+    },
+    {
+     "unvan": "Uzman Erbaş (At Bakıcısı)",
+     "sayi": 3,
+     "ogrenimMin": null,
+     "ogrenimMax": null,
+     "bolum": null
+    },
+    {
+     "unvan": "Uzman Erbaş (Bot Serdümeni)",
+     "sayi": 3,
+     "ogrenimMin": null,
+     "ogrenimMax": null,
+     "bolum": null
+    },
+    {
+     "unvan": "Uzman Erbaş (Kurbağa Adam)",
+     "sayi": 5,
+     "ogrenimMin": null,
+     "ogrenimMax": null,
+     "bolum": null
+    },
+    {
+     "unvan": "Uzman Erbaş (Sıhhiyeci)",
+     "sayi": 200,
+     "ogrenimMin": null,
+     "ogrenimMax": null,
+     "bolum": null
+    },
+    {
+     "unvan": "Uzman Erbaş (Muhabere)",
+     "sayi": 100,
+     "ogrenimMin": null,
+     "ogrenimMax": null,
+     "bolum": null
+    },
+    {
+     "unvan": "Uzman Erbaş (Havacılık - Uçak/Helikopter Teknisyen Yrdc.)",
+     "sayi": 5,
+     "ogrenimMin": null,
+     "ogrenimMax": null,
+     "bolum": null
+    },
+    {
+     "unvan": "Uzman Erbaş (Havacılık İtfaiyecisi)",
+     "sayi": 5,
+     "ogrenimMin": null,
+     "ogrenimMax": null,
+     "bolum": null
+    },
+    {
+     "unvan": "Uzman Erbaş (Lojistik)",
+     "sayi": 500,
+     "ogrenimMin": null,
+     "ogrenimMax": null,
+     "bolum": null
+    },
+    {
+     "unvan": "Uzman Erbaş (Bando)",
+     "sayi": 5,
+     "ogrenimMin": null,
+     "ogrenimMax": null,
+     "bolum": null
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P93",
+     "P94"
+    ],
+    "tabanPuan": 50
+   },
+   "yasUst": 27,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-23",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "Jandarma ve Sahil Güvenlik Akademisi Başkanlığı tarafından 9.000 erkek uzman erbaş alımı yapılacaktır. Başvurular e-Devlet kapısı üzerinden Jandarma ve Sahil Güvenlik Akademisi Personel Temin Sistemi aracılığıyla yapılmaktadır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2293975",
+   "url": "https://www.ilan.gov.tr/ilan/2293975/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-kaymakam-adayligi-sinav-ilani",
+   "kurum": "İÇİŞLERİ BAKANLIĞI",
+   "ilanNo": "ILN02598517",
+   "sehir": "ANKARA",
+   "yayim": null,
+   "baslik": "İçişleri Bakanlığı Kaymakam Adaylığı Sınav İlanı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "memur",
+   "kadroSayisi": 60,
+   "kadrolar": [
+    {
+     "unvan": "Kaymakam Adayı",
+     "sayi": 60,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "uluslararası ilişkiler, siyaset bilimi, kamu yönetimi, iktisat, işletme, maliye, finans, ekonometri, çalışma ekonomisi ve endüstri ilişkileri veya hukuk"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP32"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-01",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "İçişleri Bakanlığı tarafından 60 Kaymakam Adayı alınacaktır. Lisans mezunu ve KPSS P32 puan şartını taşıyan adaylar ÖSYM üzerinden başvurabilir.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2271463",
+   "url": "https://www.ilan.gov.tr/ilan/2271463/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-elazig-il-ozel-idaresi-sozlesmeli-personel-alim-ilani",
+   "kurum": "ELAZIĞ İL ÖZEL İDARESİ",
+   "ilanNo": "DPB845543",
+   "sehir": "ELAZIĞ",
+   "yayim": "2026-10-28",
+   "baslik": "Elazığ İl Özel İdaresi Sözleşmeli Personel Alım İlanı",
+   "il": "Elazığ",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Psikolog",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Psikoloji"
+    },
+    {
+     "unvan": "Sosyal Çalışmacı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Sosyal Hizmetler"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-11-30",
+   "sonBasvuru": "2026-12-09",
+   "ozet": "Elazığ İl Özel İdaresi, lisans mezunu 2 Psikolog ve 1 Sosyal Çalışmacı alacaktır. Başvurular e-posta yoluyla veya şahsen/posta yoluyla kurumun ilgili adresine yapılabilmektedir.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2304216",
+   "url": "https://www.ilan.gov.tr/ilan/2304216/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
+   "kurum": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845604",
+   "sehir": "MERSİN",
+   "yayim": "2026-11-26",
+   "baslik": "Mersin Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
+   "il": "Mersin",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Sistem Yöneticisi",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Yönetmelik'in 6 ncı maddesinin (b) fıkrasında sayılan bölümler"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 45,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-26",
+   "sonBasvuru": "2026-12-10",
+   "ozet": "Mersin Üniversitesi Rektörlüğü bünyesinde istihdam edilmek üzere 1 adet sözleşmeli Sistem Yöneticisi alacaktır. Lisans mezunları ve KPSS P3 puanı gerektiren bu pozisyon için başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2274512",
+   "url": "https://www.ilan.gov.tr/ilan/2274512/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eyyubiye-belediye-baskanligi-zabita-memuru-alim-ilani",
+   "kurum": "EYYÜBİYE BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845555",
+   "sehir": "ŞANLIURFA",
+   "yayim": "2026-11-01",
+   "baslik": "Eyyübiye Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+   "il": "Şanlıurfa",
+   "ilce": "Eyyübiye",
+   "tur": "memur",
+   "kadroSayisi": 9,
+   "kadrolar": [
+    {
+     "unvan": "Zabıta Memuru",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Herhangi bir lisans programı"
+    },
+    {
+     "unvan": "Zabıta Memuru",
+     "sayi": 6,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Herhangi bir lisans programı"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": 30,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Şahsen/Posta",
+   "basvuruBaslangic": "2026-12-07",
+   "sonBasvuru": "2026-12-10",
+   "ozet": "Eyyübiye Belediye Başkanlığı, lisans mezunu 9 zabıta memuru alacak. Başvurular şahsen Eyyübiye Belediyesi Millet Bahçesi Konferans salonuna yapılacak.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2279181",
+   "url": "https://www.ilan.gov.tr/ilan/2279181/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eleskirt-belediye-baskanligi-itfaiye-eri-alim-ilani",
+   "kurum": "ELEŞKİRT BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845564",
+   "sehir": "AĞRI",
+   "yayim": "2026-11-05",
+   "baslik": "Eleşkirt Belediye Başkanlığı İtfaiye Eri Alım İlanı",
+   "il": "Ağrı",
+   "ilce": "Eleşkirt",
+   "tur": "memur",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "İtfaiye Eri",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Herhangi bir lisans programı"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 30,
+   "ikamet": "yok",
+   "basvuruYolu": "Şahsen/Posta",
+   "basvuruBaslangic": "2026-12-09",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Eleşkirt Belediye Başkanlığı, 657 sayılı Kanuna tabi istihdam edilmek üzere lisans mezunu 1 erkek itfaiye eri alacaktır. Başvurular şahsen Eleşkirt Belediyesi Yazı İşleri Müdürlüğüne yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2274518",
+   "url": "https://www.ilan.gov.tr/ilan/2274518/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gaziosmanpasa-belediye-baskanligi-zabita-memuru-alim-ilani",
+   "kurum": "GAZİOSMANPAŞA BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845556",
+   "sehir": "İSTANBUL",
+   "yayim": "2026-11-01",
+   "baslik": "Gaziosmanpaşa Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+   "il": "İstanbul",
+   "ilce": "Gaziosmanpaşa",
+   "tur": "memur",
+   "kadroSayisi": 36,
+   "kadrolar": [
+    {
+     "unvan": "Zabıta Memuru",
+     "sayi": 18,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "kamu yönetimi, yerel yönetimler, işletme, siyaset bilimi ve kamu yönetimi, siyaset bilimi, çalışma ekonomisi ve endüstri ilişkileri"
+    },
+    {
+     "unvan": "Zabıta Memuru",
+     "sayi": 5,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "inşaat mühendisliği, çevre mühendisliği, veteriner, gıda mühendisliği"
+    },
+    {
+     "unvan": "Zabıta Memuru",
+     "sayi": 13,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "mahalli idareler, mahalli idareler (zabıta), yerel yönetimler, halkla ilişkiler, adalet, acil durum ve afet yönetimi, ilk ve acil yardım"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P93"
+    ],
+    "tabanPuan": 65
+   },
+   "yasUst": 30,
+   "ikamet": "yok",
+   "basvuruYolu": "Şahsen/Posta",
+   "basvuruBaslangic": "2026-12-07",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Gaziosmanpaşa Belediye Başkanlığı, lisans ve önlisans mezunu 36 zabıta memuru alacak. Başvurular şahsen belediyeye yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2266555",
+   "url": "https://www.ilan.gov.tr/ilan/2266555/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-manisa%C2%A0ili%C2%A0akhisar%C2%A0belediye%C2%A0baskanligindan-memur-alim-ilani",
+   "kurum": "AKHİSAR BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845537",
+   "sehir": "MANİSA",
+   "yayim": "2026-10-23",
+   "baslik": "Akhisar Belediye Başkanlığından Memur Alım İlanı",
+   "il": "Manisa",
+   "ilce": "Akhisar",
+   "tur": "memur",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Mühendis",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "makine mühendisliği"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-11-30",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Akhisar Belediye Başkanlığı, lisans mezunu makine mühendisi unvanıyla 1 memur alacaktır. Başvurular e-posta veya şahsen/posta yoluyla kuruma yapılabilmektedir.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2305859",
+   "url": "https://www.ilan.gov.tr/ilan/2305859/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-selcuk-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
+   "kurum": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845609",
+   "sehir": "KONYA",
+   "yayim": "2026-11-27",
+   "baslik": "Selçuk Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alımı",
+   "il": "Konya",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Bilişim Personeli (Frontend/Mobil)",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Yazılım Mühendisliği / İlgili bölümler"
+    },
+    {
+     "unvan": "Sözleşmeli Bilişim Personeli (Yapay Zeka)",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Yapay Zeka / Yazılım Mühendisliği / İlgili bölümler"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-27",
+   "sonBasvuru": "2026-12-14",
+   "ozet": "Selçuk Üniversitesi Rektörlüğü, lisans mezunu 2 sözleşmeli bilişim personeli alacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla yapılmaktadır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2305857",
+   "url": "https://www.ilan.gov.tr/ilan/2305857/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-disisleri-bakanligi-avrupa-birligi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
+   "kurum": "T.C DIŞİŞLERİ BAKANLIĞI AVRUPA BİRLİĞİ BAŞKANLIĞI",
+   "ilanNo": "DPB845607",
+   "sehir": "ANKARA",
+   "yayim": "2026-11-27",
+   "baslik": "Dışişleri Bakanlığı Avrupa Birliği Başkanlığı Sözleşmeli Destek Personeli (Şoför) Alım İlanı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Destek Personeli (Şoför)",
+     "sayi": 5,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "onlisans",
+     "bolum": null
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P94",
+     "P93"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-27",
+   "sonBasvuru": "2026-12-14",
+   "ozet": "Dışişleri Bakanlığı Avrupa Birliği Başkanlığı bünyesinde istihdam edilmek üzere 5 şoför (destek personeli) alımı yapılacaktır. Başvurular ortaöğretim veya ön lisans mezunları için Kariyer Kapısı üzerinden alınacak olup, KPSS (P94 ve P93) puan şartı aranmaktadır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2290015",
+   "url": "https://www.ilan.gov.tr/ilan/2290015/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yuksekogretim-kalite-kurulu-baskanligi-uzman-yardimcisi-alim-ilani",
+   "kurum": "YÜKSEKÖĞRETİM KALİTE KURULU BAŞKANLIĞI",
+   "ilanNo": "DPB845587",
+   "sehir": "ANKARA",
+   "yayim": "2026-11-13",
+   "baslik": "Yükseköğretim Kalite Kurulu Başkanlığı Uzman Yardımcısı Alım İlanı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "memur",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Yükseköğretim Kalite Kurulu Uzman Yardımcısı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İktisat"
+    },
+    {
+     "unvan": "Yükseköğretim Kalite Kurulu Uzman Yardımcısı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Kamu Yönetimi veya Siyaset Bilimi ve Kamu Yönetimi"
+    },
+    {
+     "unvan": "Yükseköğretim Kalite Kurulu Uzman Yardımcısı",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Uluslararası İlişkiler veya Siyaset Bilimi ve Uluslararası İlişkiler"
+    },
+    {
+     "unvan": "Yükseköğretim Kalite Kurulu Uzman Yardımcısı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İletişim Fakültesi"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P14",
+     "P15",
+     "P16",
+     "P17",
+     "P18",
+     "P29",
+     "P30",
+     "P31",
+     "P32",
+     "P33",
+     "P34",
+     "P35",
+     "P36",
+     "P37",
+     "P38"
+    ],
+    "tabanPuan": 75
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-01",
+   "sonBasvuru": "2026-12-14",
+   "ozet": "Yükseköğretim Kalite Kurulu Başkanlığı, 5 lisans mezunu uzman yardımcısı alacak. Başvurular Kariyer Kapısı üzerinden 01.12.2026 - 14.12.2026 tarihleri arasında yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2277600",
+   "url": "https://www.ilan.gov.tr/ilan/2277600/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-zafer-kalkinma-ajansi-personel-alim-ilani",
+   "kurum": "ZAFER KALKINMA AJANSI GENEL SEKRETERLİK",
+   "ilanNo": "DPB845563",
+   "sehir": "KÜTAHYA",
+   "yayim": "2026-11-04",
+   "baslik": "Zafer Kalkınma Ajansı Uzman Personel Alım İlanı",
+   "il": "Kütahya",
+   "ilce": "Merkez",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Uzman Personel",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Mühendislik Bölümleri, Şehir ve Bölge Planlama"
+    },
+    {
+     "unvan": "Uzman Personel",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İstatistik, Ekonometri, İktisat, Maliye, İşletme, Kamu Yönetimi, Uluslararası İlişkiler, Çalışma Ekonomisi ve Endüstri İlişkileri"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P1",
+     "P2",
+     "P3",
+     "P12",
+     "P13",
+     "P14",
+     "P15",
+     "P19",
+     "P20",
+     "P24",
+     "P25",
+     "P29",
+     "P30",
+     "P34",
+     "P35",
+     "P39",
+     "P40"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-25",
+   "sonBasvuru": "2026-12-14",
+   "ozet": "Zafer Kalkınma Ajansı Kütahya merkezli olmak üzere TR33 bölgesinde görevlendirilmek üzere 2 uzman personel alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2296809",
+   "url": "https://www.ilan.gov.tr/ilan/2296809/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sosyal-guvenlik-kurumu-baskanligi-mufettis-yardimciligi-giris-sinavi-ilani",
+   "kurum": "SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI",
+   "ilanNo": "DPB845595",
+   "sehir": "ANKARA",
+   "yayim": "2026-11-19",
+   "baslik": "Sosyal Güvenlik Kurumu Başkanlığı Müfettiş Yardımcılığı Giriş Sınavı İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 50,
+   "kadrolar": [
+    {
+     "unvan": "Müfettiş Yardımcısı",
+     "sayi": 50,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "hukuk, siyasal bilgiler, iktisat, işletme, iktisadî ve idarî bilimler fakülteleri veya sosyal hizmetler, sağlık idaresi veya sağlık yönetimi, aktüerya, bankacılık, sigortacılık bölümleri"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP43",
+     "KPSSP48"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-07",
+   "sonBasvuru": "2026-12-18",
+   "ozet": "Sosyal Güvenlik Kurumu Başkanlığı, 50 Müfettiş Yardımcısı alımı için lisans mezunları arıyor. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2292490",
+   "url": "https://www.ilan.gov.tr/ilan/2292490/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-dicle-kalkinma-ajansi-personel-alim-ilani",
+   "kurum": "DİCLE KALKINMA AJANSI GENEL SEKRETERLİĞİ",
+   "ilanNo": "DPB845591",
+   "sehir": "MARDİN",
+   "yayim": "2026-11-14",
+   "baslik": "Dicle Kalkınma Ajansı Uzman Personel Alım İlanı",
+   "il": "Mardin",
+   "ilce": "Artuklu",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Uzman Personel",
+     "sayi": 4,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "İktisat, İşletme, Maliye, Siyaset Bilimi ve Kamu Yönetimi, Kamu Yönetimi, Çalışma Ekonomisi ve Endüstri İlişkileri, Uluslararası İlişkiler, Hukuk, İstatistik, Matematik, Şehir ve Bölge Planlama, Bilgisayar Mühendisliği, Çevre Mühendisliği, Endüstri Mühendisliği, Elektrik Mühendisliği, Elektrik Elektronik Mühendisliği, İnşaat Mühendisliği, İşletme Mühendisliği, Makine Mühendisliği, Matematik Mühendisliği, Yazılım Mühendisliği"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P14",
+     "P15",
+     "P16",
+     "P19",
+     "P20",
+     "P21",
+     "P24",
+     "P25",
+     "P26",
+     "P29",
+     "P30",
+     "P31",
+     "P34",
+     "P35",
+     "P36",
+     "P39",
+     "P40",
+     "P41"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-04",
+   "sonBasvuru": "2026-12-18",
+   "ozet": "Dicle Kalkınma Ajansı Mardin, Batman, Siirt ve Şırnak illerinde istihdam edilmek üzere 4 uzman personel alacaktır. Lisans mezuniyet, KPSS ve YDS şartı aranan ilan için başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2283099",
+   "url": "https://www.ilan.gov.tr/ilan/2283099/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tanoba-belediye-baskanligi-personel-alim-ilani",
+   "kurum": "TANOBA BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845572",
+   "sehir": "TOKAT",
+   "yayim": "2026-11-08",
+   "baslik": "Tanoba Belediye Başkanlığı Memur Alım İlanı",
+   "il": "Tokat",
+   "ilce": "Erbaa",
+   "tur": "memur",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Memur",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Herhangi bir önlisans programı"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P93"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-12-16",
+   "sonBasvuru": "2026-12-18",
+   "ozet": "Tanoba Belediye Başkanlığı bünyesinde istihdam edilmek üzere en az (B) sınıfı sürücü belgesine sahip 1 önlisans mezunu memur alınacaktır. Başvurular 16-18 Aralık 2026 tarihleri arasında elektronik ortamda kurum mail adresine veya şahsen/posta yoluyla yapılabilmektedir.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2302683",
+   "url": "https://www.ilan.gov.tr/ilan/2302683/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-rekabet-kurumu-baskanligindan-uzman-yardimcisi-alim-ilani",
+   "kurum": "REKABET KURUMU BAŞKANLIĞI",
+   "ilanNo": "DPB845603",
+   "sehir": "ANKARA",
+   "yayim": "2026-11-25",
+   "baslik": "Rekabet Kurumu Başkanlığı Rekabet Uzman Yardımcılığı Alım İlanı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "memur",
+   "kadroSayisi": 55,
+   "kadrolar": [
+    {
+     "unvan": "Rekabet Uzman Yardımcısı (Genel)",
+     "sayi": 15,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "iktisat, siyasal bilgiler, işletme, iktisadi ve idari bilimler fakülteleri, işletme mühendisliği, endüstri mühendisliği"
+    },
+    {
+     "unvan": "Rekabet Uzman Yardımcısı (İktisat)",
+     "sayi": 15,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "iktisat, işletme, ekonometri, istatistik, istatistik ve bilgisayar, matematik ve bilgisayar, matematik mühendisliği"
+    },
+    {
+     "unvan": "Rekabet Uzman Yardımcısı (Hukuk)",
+     "sayi": 15,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "hukuk"
+    },
+    {
+     "unvan": "Rekabet Uzman Yardımcısı (Bilişim)",
+     "sayi": 10,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "bilgisayar mühendisliği, adli bilişim mühendisliği, yazılım mühendisliği, yapay zekâ mühendisliği"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P1",
+     "P2",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "P12",
+     "P13",
+     "P14",
+     "P15",
+     "P16",
+     "P19",
+     "P24",
+     "P26",
+     "P27",
+     "P28",
+     "P33",
+     "P38",
+     "P41"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-07",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Rekabet Kurumu Başkanlığı, farklı fakülte mezunlarından toplam 55 Rekabet Uzman Yardımcısı alacak. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2288341",
+   "url": "https://www.ilan.gov.tr/ilan/2288341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-savunma-sanayii-baskanligindan-sozlesmeli-personel-alim-ilani",
+   "kurum": "T.C.CUMHURBAŞKANLIĞI SAVUNMA SANAYİİ BAŞKANLIĞI",
+   "ilanNo": "DPB845583",
+   "sehir": "ANKARA",
+   "yayim": "2026-11-12",
+   "baslik": "Cumhurbaşkanlığı Savunma Sanayii Başkanlığı Proje Bazlı Sözleşmeli Personel Alımı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 26,
+   "kadrolar": [
+    {
+     "unvan": "Proje Bazlı Sözleşmeli Personel",
+     "sayi": 26,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Mühendislik fakülteleri"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": 65,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-20",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Savunma Sanayii Başkanlığı bünyesinde istihdam edilmek üzere lisans mezunu 26 proje bazlı sözleşmeli mühendis alınacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılmaktadır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2301151",
+   "url": "https://www.ilan.gov.tr/ilan/2301151/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-kultur-ve-turizm-uzman-yardimciligi-yarisma-sinav-ilani",
+   "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
+   "ilanNo": "DPB845602",
+   "sehir": "ANKARA",
+   "yayim": "2026-11-24",
+   "baslik": "Kültür ve Turizm Bakanlığı Kültür ve Turizm Uzman Yardımcılığı Yarışma Sınav İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 20,
+   "kadrolar": [
+    {
+     "unvan": "Kültür ve Turizm Uzman Yardımcısı",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Mimarlık"
+    },
+    {
+     "unvan": "Kültür ve Turizm Uzman Yardımcısı",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Şehir ve Bölge Planlama"
+    },
+    {
+     "unvan": "Kültür ve Turizm Uzman Yardımcısı",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Makine Mühendisliği"
+    },
+    {
+     "unvan": "Kültür ve Turizm Uzman Yardımcısı",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Çevre Mühendisliği"
+    },
+    {
+     "unvan": "Kültür ve Turizm Uzman Yardımcısı",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İktisat, İşletme"
+    },
+    {
+     "unvan": "Kültür ve Turizm Uzman Yardımcısı",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi"
+    },
+    {
+     "unvan": "Kültür ve Turizm Uzman Yardımcısı",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Uluslararası İlişkiler"
+    },
+    {
+     "unvan": "Kültür ve Turizm Uzman Yardımcısı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Sanat Tarihi"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P28",
+     "P29",
+     "P34"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-09",
+   "sonBasvuru": "2026-12-23",
+   "ozet": "Kültür ve Turizm Bakanlığı merkez teşkilatına farklı lisans bölümlerinden toplam 20 Uzman Yardımcısı alınacaktır. Başvurular e-Devlet veya Kariyer Kapısı üzerinden yapılabilir.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2283208",
+   "url": "https://www.ilan.gov.tr/ilan/2283208/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ula-belediye-baskanligi-zabita-memuru-alim-ilani",
+   "kurum": "ULA BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845580",
+   "sehir": "MUĞLA",
+   "yayim": "2026-11-07",
+   "baslik": "Ula Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+   "il": "Muğla",
+   "ilce": "Ula",
+   "tur": "memur",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Zabıta Memuru",
+     "sayi": 4,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Herhangi bir önlisans programından mezun olmak"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P93"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 30,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Şahsen/Posta",
+   "basvuruBaslangic": "2026-12-21",
+   "sonBasvuru": "2026-12-23",
+   "ozet": "Ula Belediye Başkanlığı, önlisans mezunu en az 70 KPSS puanlı 4 zabıta memuru alacak. Başvurular şahsen belediyeye yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2283096",
+   "url": "https://www.ilan.gov.tr/ilan/2283096/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bozkoy-belediye-baskanligi-personel-alim-ilani",
+   "kurum": "BOZKÖY BELEDİYE BŞK.",
+   "ilanNo": "DPB845571",
+   "sehir": "NİĞDE",
+   "yayim": "2026-11-08",
+   "baslik": "Bozköy Belediye Başkanlığı İtfaiye Eri Alım İlanı",
+   "il": "Niğde",
+   "ilce": "Çiftlik",
+   "tur": "memur",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "İtfaiye Eri",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Egzersiz ve Spor Bilimleri, Spor Yöneticiliği, Antrenörlük Eğitimi"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 65
+   },
+   "yasUst": 30,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Şahsen/Posta",
+   "basvuruBaslangic": "2026-12-21",
+   "sonBasvuru": "2026-12-23",
+   "ozet": "Niğde Bozköy Belediye Başkanlığı, lisans mezunu spor bilimleri alanlarından 1 adet itfaiye eri alacak. Başvurular şahsen belediyeye yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2296742",
+   "url": "https://www.ilan.gov.tr/ilan/2296742/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bolu-ili-mudurnu-belediye-baskanligi-sozlesmeli-personel-alim-ilani",
+   "kurum": "MUDURNU BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845593",
+   "sehir": "BOLU",
+   "yayim": "2026-11-19",
+   "baslik": "Mudurnu Belediye Başkanlığı Sözleşmeli Personel Alımı",
+   "il": "Bolu",
+   "ilce": "Mudurnu",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Mühendis",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik mühendisliği"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 75
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-12-14",
+   "sonBasvuru": "2026-12-25",
+   "ozet": "Mudurnu Belediye Başkanlığı en az 75 KPSS puanı ile 1 harita/geomatik mühendisi sözleşmeli personel alacaktır. Başvurular kurumun e-posta adresine veya şahsen/posta yoluyla yapılabilmektedir.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2283081",
+   "url": "https://www.ilan.gov.tr/ilan/2283081/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-akseki-belediye-baskanligi-memur-alim-ilani",
+   "kurum": "AKSEKİ BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845569",
+   "sehir": "ANTALYA",
+   "yayim": "2026-11-08",
+   "baslik": "Akseki Belediye Başkanlığı Memur Alım İlanı",
+   "il": "Antalya",
+   "ilce": "Akseki",
+   "tur": "memur",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Mühendis",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik mühendisliği"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 75
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-12-21",
+   "sonBasvuru": "2026-12-25",
+   "ozet": "Akseki Belediye Başkanlığı, lisans mezunu 1 mühendis memur alacaktır. Başvurular 21-25 Aralık 2026 tarihleri arasında kurum e-posta adresine veya şahsen/posta yoluyla yapılabilir.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2304234",
+   "url": "https://www.ilan.gov.tr/ilan/2304234/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim-ve-orman-bakanligi-turkiye-su-enstitusu-baskanligi-sozlesmeli-personel-alim-ilani",
+   "kurum": "TÜRKİYE SU ENSTİTÜSÜ",
+   "ilanNo": "DPB845606",
+   "sehir": "İSTANBUL",
+   "yayim": "2026-11-26",
+   "baslik": "Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alım İlanı",
+   "il": "İstanbul",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Mühendis (Bilgisayar Mühendisi)",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Bilgisayar Mühendisliği"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-26",
+   "sonBasvuru": "2026-12-26",
+   "ozet": "Tarım ve Orman Bakanlığı Türkiye Su Enstitüsü Başkanlığı, Bilgisayar Mühendisliği lisans mezunu 1 sözleşmeli Mühendis alacak olup başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılacaktır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2283105",
+   "url": "https://www.ilan.gov.tr/ilan/2283105/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gundogmus-belediye-baskanligi-memur-alim-ilani",
+   "kurum": "GÜNDOĞMUŞ BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845574",
+   "sehir": "ANTALYA",
+   "yayim": "2026-11-07",
+   "baslik": "Gündoğmuş Belediye Başkanlığı Memur Alım İlanı",
+   "il": "Antalya",
+   "ilce": "Gündoğmuş",
+   "tur": "memur",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Mühendis",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "inşaat mühendisliği"
+    },
+    {
+     "unvan": "Mimar",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "mimarlık"
+    },
+    {
+     "unvan": "Muhasebeci",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "maliye, işletme, muhasebe ve finansal yönetim, ekonomi ve finans, muhasebe ve finans yönetimi"
+    },
+    {
+     "unvan": "Memur",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "kamu yönetimi, siyaset bilimi ve kamu yönetimi, yerel yönetimler, uluslararası ilişkiler, çalışma ekonomisi ve endüstri ilişkileri"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-12-21",
+   "sonBasvuru": "2027-01-05",
+   "ozet": "Gündoğmuş Belediye Başkanlığı, lisans mezunu 4 memur (mühendis, mimar, muhasebeci, memur) alacaktır. Başvurular kurum e-posta adresine veya şahsen/posta yoluyla yapılabilmektedir.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2305858",
+   "url": "https://www.ilan.gov.tr/ilan/2305858/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iptal-ilani-bozkoy-belediye-baskanligi-",
+   "kurum": "BOZKÖY BELEDİYE BŞK.",
+   "ilanNo": "DPB845608",
+   "sehir": "NİĞDE",
+   "yayim": "2026-11-27",
+   "baslik": "Bozköy Belediye Başkanlığı İtfaiye Eri Alımı İptal İlanı",
+   "il": "Niğde",
+   "ilce": "Bozköy",
+   "tur": "memur",
+   "kadroSayisi": null,
+   "kadrolar": [
+    {
+     "unvan": "İtfaiye Eri",
+     "sayi": null,
+     "ogrenimMin": null,
+     "ogrenimMax": null,
+     "bolum": null
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Diğer",
+   "basvuruBaslangic": null,
+   "sonBasvuru": null,
+   "ozet": "Niğde Bozköy Belediye Başkanlığı'nın 08.11.2026 tarihli Resmî Gazete'de yayımlanan ilk defa atanmak üzere itfaiye eri alımı ilanı iptal edilmiştir.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2294232",
+   "url": "https://www.ilan.gov.tr/ilan/2294232/kamu-akademik-personel-yuksek-ogretim-ve-egitim-ilanlari-hazine-ve-maliye-bakanligi-hazine%C2%A0kontrolorleri%C2%A0kurulu%C2%A0baskanligi-duzeltme-ilani-",
+   "kurum": "HAZİNE KONTROLÖRLERİ KURULU BAŞKANLIĞI",
+   "ilanNo": "DPB845592",
+   "sehir": "ANKARA",
+   "yayim": "2026-11-17",
+   "baslik": "Hazine ve Maliye Bakanlığı Stajyer Hazine Kontrolörlüğü Düzeltme İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": null,
+   "kadrolar": [
+    {
+     "unvan": "Stajyer Hazine Kontrolörü",
+     "sayi": null,
+     "ogrenimMin": null,
+     "ogrenimMax": null,
+     "bolum": null
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": null,
+   "sonBasvuru": null,
+   "ozet": "Hazine ve Maliye Bakanlığı Hazine Kontrolörleri Kurulu Başkanlığı stajyer hazine kontrolörlüğü giriş sınavı ilanı için bir düzeltme yayımlanmıştır.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2269836",
+   "url": "https://www.ilan.gov.tr/ilan/2269836/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iptal-ilani-doganyol-belediye-baskanligi-",
+   "kurum": "DOĞANYOL BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845541",
+   "sehir": "MALATYA",
+   "yayim": "2026-10-27",
+   "baslik": "Doğanyol Belediye Başkanlığı Memur Alımı İptal İlanı",
+   "il": "Malatya",
+   "ilce": "Doğanyol",
+   "tur": "memur",
+   "kadroSayisi": null,
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Diğer",
+   "basvuruBaslangic": null,
+   "sonBasvuru": null,
+   "ozet": "Malatya Doğanyol Belediye Başkanlığı tarafından 21.10.2026 tarihinde yayımlanan memur alım ilanı iptal edilmiştir.",
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "1973572",
+   "url": "https://www.ilan.gov.tr/ilan/1973572/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-2026-yili-aktuerlik-sinavlari-ilani",
+   "kurum": "SEGEM SİGORTACILIK EĞİTİM MERKEZİ",
+   "ilanNo": "ILN02369824",
+   "sehir": "İSTANBUL",
+   "yayim": null,
+   "baslik": "2026 Yılı Aktüerlik Sınavları İlanı",
+   "il": "İstanbul",
+   "ilce": "Beşiktaş",
+   "tur": "diger",
+   "kadroSayisi": null,
+   "kadrolar": [
+    {
+     "unvan": "Aktüerlik Adayı",
+     "sayi": null,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": null
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": null,
+   "sonBasvuru": null,
+   "ozet": "SEGEM tarafından yayımlanan 2026 Yılı Aktüerlik Sınavları ilanı ile ilgili seviyelerde sınavlar düzenlenecektir; başvuru detayları kurumun internet sayfasındaki kılavuzdan edinilebilir.",
+   "eklendi": "2026-11-28"
+  }
+ ]
+}
