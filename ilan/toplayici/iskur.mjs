@@ -16,6 +16,14 @@ const ogr = s => { if (!s || !s.trim()) return null; for (const [re, v] of OGR) 
 const trDate = s => { const m = s && s.match(/(\d{1,2})\.(\d{1,2})\.(\d{4})/); return m ? `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}` : null; };
 const bas = s => s ? s.toLocaleLowerCase('tr-TR').replace(/(^|\s)\S/g, c => c.toLocaleUpperCase('tr-TR')) : s;
 
+/** İŞKUR deneyimi "1 Yıl  3" (+ alt satırda "Ay") ya da "Yıl  5" gibi gelir: yıl ve ay olarak yaz. */
+export function deneyimMetni(d) {
+  const m = (d || '').match(/(\d+)?\s*Yıl[\s\u00a0]*(\d+)?/i);
+  if (!m) return /\d/.test(d || '') ? d.trim() : '';
+  const y = +m[1] || 0, a = +m[2] || 0;
+  return [y ? y + ' yıl' : '', a ? a + ' ay' : ''].filter(Boolean).join(' ');
+}
+
 /** Arama sayfasında işyeri türü ve il seçip tüm sayfaları gezer. */
 export async function listele(page, { kamu, il = null, maxSayfa = 120 }) {
   await page.goto(ARA, { waitUntil: 'domcontentloaded', timeout: 60000 });
@@ -97,7 +105,8 @@ export async function detay(page, r, kamu) {
   const kapsam = /İlçe Geneli/i.test(r.yer) ? 'ilce' : /İl Geneli/i.test(r.yer) ? 'il' : /Bölge/i.test(r.yer) ? 'il' : 'yok';
   const sayi = parseInt(r.sayi) || null;
   const ek = [];
-  if (deneyim && /\d/.test(deneyim)) ek.push(`${r.unvan} alanında ${deneyim} deneyim`);
+  const dn = deneyimMetni(deneyim);
+  if (dn) ek.push(`${r.unvan} alanında ${dn} deneyim`);
   if (grup) ek.push(`Sadece "${grup}" belgesi olanlar başvurabilir`);
   const mulakat = serbest.match(/[^\n]*(MÜLAKAT|SINAV|KURA)[^\n]*/i);
   if (mulakat && kamu) ek.push(bas(mulakat[0]).slice(0, 140));

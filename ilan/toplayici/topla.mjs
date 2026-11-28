@@ -4,6 +4,13 @@
 import { chromium } from 'playwright';
 import fs from 'node:fs/promises';
 import * as iskur from './iskur.mjs';
+
+// Eski kayıtlardaki yarım deneyim satırlarını düzelt ("1 Yıl  3 deneyim" -> "1 yıl 3 ay deneyim")
+const deneyimDuzelt = i => {
+  if (!i || !Array.isArray(i.ekSartlar)) return i;
+  i.ekSartlar = i.ekSartlar.map(s => { const m = s.match(/^(.*) alanında (.*) deneyim$/); if (!m) return s; const d = iskur.deneyimMetni(m[2]); return d ? `${m[1]} alanında ${d} deneyim` : null; }).filter(Boolean);
+  return i;
+};
 import { kpssDuyurular } from './osym.mjs';
 
 const BASE = 'https://www.ilan.gov.tr';
@@ -105,7 +112,7 @@ async function extract(m, text) {
 
 async function main() {
   const data = await load();
-  const known = new Map(data.ilanlar.map(i => [i.id, i]));
+  const known = new Map(data.ilanlar.map(i => [i.id, deneyimDuzelt(i)]));
   const browser = await chromium.launch();
   const page = await browser.newPage({ locale: 'tr-TR', userAgent: 'Mozilla/5.0 (ilan-takip; ogrenci projesi; github.com/BaranKaplan35)' });
 
@@ -194,7 +201,7 @@ async function main() {
     const dosya = new URL(`../veri/ozel-${slug(il)}.json`, import.meta.url);
     let eski = { ilanlar: [] };
     try { eski = JSON.parse(await fs.readFile(dosya, 'utf8')); } catch {}
-    const onceki = new Map(eski.ilanlar.map(i => [i.id, i]));
+    const onceki = new Map(eski.ilanlar.map(i => [i.id, deneyimDuzelt(i)]));
     const st = log.iskurOzel[il] = { listelenen: 0, okunan: 0 };
     try {
       const satir = await iskur.listele(page, { kamu: false, il });
