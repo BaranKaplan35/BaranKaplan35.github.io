@@ -58,13 +58,15 @@ const PROMPT = (meta, text) => `Aşağıda bir Türkiye kamu personel alımı il
 İLAN METNİ:
 ${text.slice(0, 11000)}`;
 
+const KISA = '\n\nÖNEMLİ: Cevabın kısa olsun yoksa yarıda kesiliyor. kadrolar en fazla 6 satır (benzerleri birleştir), bolum alanı en fazla 8 kelime, ekSartlar en fazla 3 kısa madde, ozet tek cümle.';
+
 async function extract(m, text) {
   for (let deneme = 0; deneme < 3; deneme++) {
     try {
       const r = await fetch(AI, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Origin: ORIGIN },
-        body: JSON.stringify({ input: PROMPT(m, text), json: true }),
+        body: JSON.stringify({ input: PROMPT(m, text) + (deneme ? KISA : ''), json: true }),
       });
       if (r.status === 429) { await wait(20000); continue; }
       if (!r.ok) throw new Error('AI ' + r.status);

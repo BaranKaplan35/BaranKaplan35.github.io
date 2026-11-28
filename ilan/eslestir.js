@@ -1,0 +1,85 @@
+// İlan ile kullanıcı profilini karşılaştırır. Yapay zekâ çağırmaz; telefonda anında çalışır.
+// Sonuç: { durum: 'uygun' | 'belki' | 'degil', nedenler: [{t, k:'ok'|'q'|'x'}], kadrolar: [...] }
+(function (g) {
+  const SEV = { ilkokul: 0, ortaokul: 1, lise: 2, onlisans: 3, lisans: 4, yukseklisans: 5 };
+  const SEV_AD = ['İlkokul', 'Ortaokul', 'Lise', 'Ön lisans', 'Lisans', 'Yüksek lisans'];
+  const low = s => (s || '').toLocaleLowerCase('tr-TR').trim();
+  const puanAd = p => String(p || '').toUpperCase().replace(/^KPSS\s*/, '').replace(/\s/g, '');
+  const gun = iso => iso ? Math.ceil((new Date(iso + 'T23:59:59+03:00') - Date.now()) / 864e5) : null;
+  const tarih = iso => iso ? new Date(iso + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' }) : '';
+
+  function kadroUygun(k, p) {
+    // ret: 'ok' | 'q' | 'x' ve sebep
+    const min = SEV[k.ogrenimMin];
+    if (min == null) return ['q', 'öğrenim şartı metinden okunamadı'];
+    if (min > p.egitim) return ['x', SEV_AD[min] + ' mezunu isteniyor'];
+    const max = SEV[k.ogrenimMax];
+    if (max != null && max < p.egitim && max < 2) return ['x', 'en fazla ' + SEV_AD[max] + ' mezunu isteniyor'];
+    if (p.cinsiyet && k.cinsiyet && k.cinsiyet !== 'farketmez' && k.cinsiyet !== p.cinsiyet)
+      return ['x', (k.cinsiyet === 'erkek' ? 'erkek' : 'kadın') + ' adaylar için'];
+    return ['ok', ''];
+  }
+
+  function eslestir(i, p) {
+    const n = [];
+    let kotu = false, supheli = false;
+    if (i.iptal) return { durum: 'degil', nedenler: [{ t: 'Bu bir iptal / düzeltme duyurusu', k: 'x' }], kadrolar: [] };
+
+    // Kadrolar
+    const ks = (i.kadrolar || []).map(k => ({ ...k, sonuc: kadroUygun(k, p) }));
+    const iyi = ks.filter(k => k.sonuc[0] === 'ok'), belki = ks.filter(k => k.sonuc[0] === 'q');
+    if (iyi.length) {
+      const sayi = iyi.reduce((a, k) => a + (k.sayi || 0), 0);
+      n.push({ t: `${iyi.length === ks.length ? 'Tüm kadrolar' : iyi.length + ' kadro'} ${SEV_AD[p.egitim].toLocaleLowerCase('tr-TR')} mezununa açık${sayi ? ` (${sayi} kişi)` : ''}`, k: 'ok' });
+    } else if (belki.length) {
+      n.push({ t: 'Öğrenim şartı net değil, ilan metnine bak', k: 'q' }); supheli = true;
+    } else {
+      n.push({ t: ks.length ? cap(ks[0].sonuc[1]) : 'Kadro bilgisi okunamadı', k: ks.length ? 'x' : 'q' });
+      ks.length ? (kotu = true) : (supheli = true);
+    }
+
+    // KPSS
+    const kp = i.kpss || {};
+    if (kp.gerekli) {
+      const turler = (kp.puanTurleri || []).map(puanAd);
+      const benim = puanAd(p.puanTuru);
+      if (!p.puan) { n.push({ t: `KPSS ${turler.join('/') || ''} isteniyor`, k: 'q' }); supheli = true; }
+      else if (!turler.length) { n.push({ t: 'KPSS isteniyor, puan türünü ilanda kontrol et', k: 'q' }); supheli = true; }
+      else if (!turler.includes(benim)) { n.push({ t: `KPSS ${turler.join(', ')} isteniyor, seninki ${benim}`, k: 'x' }); kotu = true; }
+      else if (kp.tabanPuan && p.puan < kp.tabanPuan) { n.push({ t: `Taban puan ${kp.tabanPuan}, senin puanın ${p.puan}`, k: 'x' }); kotu = true; }
+      else n.push({ t: `KPSS ${benim}${kp.tabanPuan ? ' taban ' + kp.tabanPuan : ''}, senin puanın ${p.puan}`, k: 'ok' });
+    } else if (kp.gerekli === false) n.push({ t: 'KPSS şartı yok', k: 'ok' });
+
+    // Yaş
+    if (i.yasUst && p.yas) {
+      if (p.yas > i.yasUst) { n.push({ t: `Üst yaş sınırı ${i.yasUst}`, k: 'x' }); kotu = true; }
+    }
+
+    // Yer
+    const ilAyni = low(i.il) === low(p.il);
+    const ilceAyni = i.ilce && low(i.ilce) === low(p.ilce);
+    if (i.ikamet === 'ilce') {
+      if (ilceAyni) n.push({ t: `${i.ilce} ikametlilere, sen de oradasın`, k: 'ok' });
+      else { n.push({ t: `Sadece ${i.ilce || i.il} ikametlileri başvurabiliyor`, k: 'x' }); kotu = true; }
+    } else if (i.ikamet === 'il') {
+      if (ilAyni) n.push({ t: `${i.il} ikametlilere, sen de ${p.il}'desin`, k: 'ok' });
+      else { n.push({ t: `Sadece ${i.il} ikametlileri başvurabiliyor`, k: 'x' }); kotu = true; }
+    } else if (i.ikamet === 'yok') n.push({ t: ilAyni ? `İş ${i.il}'de, ikamet şartı yok` : `İkamet şartı yok, iş yeri ${i.il || 'belirtilmemiş'}`, k: 'ok' });
+    else { n.push({ t: `İkamet şartı belirsiz, iş yeri ${i.il || '?'}`, k: 'q' }); }
+
+    // Tür tercihi
+    if (p.turler && p.turler.length && i.tur && !p.turler.includes(i.tur)) kotu = true;
+
+    // Süre
+    const g = gun(i.sonBasvuru);
+    if (g != null) n.push({ t: g <= 0 ? 'Son başvuru bugün!' : `Son başvuru ${tarih(i.sonBasvuru)} (${g} gün)`, k: g <= 3 ? 'q' : 'ok' });
+
+    // Ek şartlar uyarı olarak
+    (i.ekSartlar || []).slice(0, 3).forEach(s => n.push({ t: s, k: 'q' }));
+
+    const durum = kotu ? 'degil' : supheli ? 'belki' : 'uygun';
+    return { durum, nedenler: n, kadrolar: ks, yakin: ilAyni };
+  }
+  const cap = s => s ? s[0].toLocaleUpperCase('tr-TR') + s.slice(1) : s;
+  g.Eslestir = { eslestir, gun, tarih, SEV_AD };
+})(window);
