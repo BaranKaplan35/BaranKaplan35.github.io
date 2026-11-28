@@ -28,6 +28,8 @@
   let sekme = 'uygun', filtre = 'hepsi', ufiltre = 'hepsi';
   let taslak = null, adim = 0;
   let arama = '', hepsiniGoster = false;
+  const F0 = { sirala: 'onerilen', turler: [], ilceler: [], calisma: '', sure: '', sadeceUygun: false };
+  let F = { ...F0, ...store.get('filtreler', {}) };
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const toast = t => { const el = $('#toast'); el.textContent = t; el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 1800); };
   const low = s => (s || '').toLocaleLowerCase('tr-TR');
@@ -130,7 +132,8 @@
   }
   function aramaKutusu() {
     const kayitli = profil.isler || [];
-    return `<div class="ara">${ic('ara')}<input type="search" id="ara" placeholder="İş ara, örneğin kasiyer" value="${esc(arama)}" autocomplete="off" enterkeyhint="search" aria-label="İş ara"><div class="oneri" id="oneri"></div></div>
+    const n = aktifFiltre();
+    return `<div class="ara-satir"><div class="ara">${ic('ara')}<input type="search" id="ara" placeholder="İş ara, örneğin kasiyer" value="${esc(arama)}" autocomplete="off" enterkeyhint="search" aria-label="İş ara"><div class="oneri" id="oneri"></div></div><button class="fbtn${n ? ' on' : ''}" id="filtreAc" aria-label="Filtrele">${ic('filtre')}<span>Filtrele</span>${n ? `<b>${n}</b>` : ''}</button></div>${filtreCipleri()}
       ${arama ? `<div class="filtre"><button class="chip on" id="araSil">${esc(arama)} ${ic('carpi')}</button>${kayitli.includes(arama) ? '' : `<button class="chip" id="araKaydet">${ic('yildiz')}Aradığım işlere ekle</button>`}</div>`
       : kayitli.length && sekme === 'uygun' ? `<div class="filtre"><span class="etk">Aradığın işler</span>${kayitli.map(x => `<button class="chip${hepsiniGoster ? '' : ' on'}" data-sil="${esc(x)}" aria-label="${esc(x)} kaldır">${esc(x)} ${ic('carpi')}</button>`).join('')}<button class="chip${hepsiniGoster ? ' on' : ''}" id="hepsini">${hepsiniGoster ? 'Yalnızca bunlar' : 'Tüm işleri göster'}</button></div>` : ''}`;
   }
@@ -160,6 +163,89 @@
     let k = 0; try { k = window.RadarApp.surum(); } catch {}
     return k < yeniSurum.kod ? `<a class="kart duyuru" href="${esc(yeniSurum.apk)}" style="margin-top:12px"><div class="ust"><div style="flex:1"><h3>Yeni sürüm hazır (${esc(yeniSurum.surum)})</h3><div class="kurum">${esc(yeniSurum.notlar || '')}</div></div><span class="rozet">Güncelle</span></div></a>` : '';
   }
+  // ---------- Filtreler ----------
+  const SIRALA = [['onerilen', 'Önerilen'], ['yeni', 'En yeni'], ['son', 'Son başvurusu yakın'], ['kisi', 'En çok kişi alan']];
+  const SURE = [['3', '3 gün içinde bitenler'], ['7', 'Bu hafta bitenler'], ['14', '2 hafta içinde bitenler']];
+  const aktifFiltre = () => F.turler.length + F.ilceler.length + (F.calisma ? 1 : 0) + (F.sure ? 1 : 0) + (F.sadeceUygun ? 1 : 0) + (F.sirala !== 'onerilen' ? 1 : 0);
+  function filtreUygula(l, f = F) {
+    return l.filter(({ i, s }) => {
+      if (f.turler.length && !f.turler.includes(E.kategori(i))) return false;
+      if (f.ilceler.length && !f.ilceler.some(c => low(c) === low(i.ilce))) return false;
+      if (f.calisma === 'tam' && /kısmi/i.test(i.calisma || '')) return false;
+      if (f.calisma === 'kismi' && !/kısmi/i.test(i.calisma || '')) return false;
+      if (f.sure) { const g = E.gun(i.sonBasvuru); if (g == null || g > +f.sure) return false; }
+      if (f.sadeceUygun && s.durum !== 'uygun') return false;
+      return true;
+    });
+  }
+  function sirala(l, f = F) {
+    const sb = x => x.i.sonBasvuru || '9999';
+    if (f.sirala === 'yeni') return l.sort((a, b) => (b.i.eklendi || b.i.yayim || '').localeCompare(a.i.eklendi || a.i.yayim || '') || sb(a).localeCompare(sb(b)));
+    if (f.sirala === 'son') return l.sort((a, b) => sb(a).localeCompare(sb(b)));
+    if (f.sirala === 'kisi') return l.sort((a, b) => (b.i.kadroSayisi || 0) - (a.i.kadroSayisi || 0));
+    return l;
+  }
+  function filtreCipleri() {
+    const c = [];
+    if (F.sirala !== 'onerilen') c.push(['sirala', SIRALA.find(x => x[0] === F.sirala)[1]]);
+    F.turler.forEach(t => c.push(['tur:' + t, TUR[t] || t]));
+    F.ilceler.forEach(t => c.push(['ilce:' + t, t]));
+    if (F.calisma) c.push(['calisma', F.calisma === 'tam' ? 'Tam zamanlı' : 'Kısmi zamanlı']);
+    if (F.sure) c.push(['sure', SURE.find(x => x[0] === F.sure)[1]]);
+    if (F.sadeceUygun) c.push(['uygun', 'Yalnızca uygunlar']);
+    if (!c.length) return '';
+    return `<div class="filtre">${c.map(([k, a]) => `<button class="chip on" data-fkaldir="${esc(k)}">${esc(a)} ${ic('carpi')}</button>`).join('')}<button class="chip" id="filtreTemizle">Temizle</button></div>`;
+  }
+  function filtreKaldir(k) {
+    if (k === 'sirala') F.sirala = 'onerilen';
+    else if (k.startsWith('tur:')) F.turler = F.turler.filter(x => x !== k.slice(4));
+    else if (k.startsWith('ilce:')) F.ilceler = F.ilceler.filter(x => x !== k.slice(5));
+    else if (k === 'calisma') F.calisma = '';
+    else if (k === 'sure') F.sure = '';
+    else if (k === 'uygun') F.sadeceUygun = false;
+    store.set('filtreler', F); ciz();
+  }
+  // Filtre paneli: seçimler anında sayılır, "N ilanı göster" ile uygulanır
+  let havuz = [];
+  function filtrePaneli() {
+    let T = JSON.parse(JSON.stringify(F));
+    const kok = document.createElement('div'); kok.className = 'panel-zemin';
+    const kats = [...new Set(havuz.map(x => E.kategori(x.i)))];
+    const ilceSay = {}; havuz.forEach(({ i }) => { if (i.ilce) ilceSay[i.ilce] = (ilceSay[i.ilce] || 0) + 1; });
+    const ilceler = Object.entries(ilceSay).sort((a, b) => b[1] - a[1]);
+    let tumIlce = false;
+    const secim = (ad, deger, secili, veri) => `<button class="opt${secili ? ' on' : ''}" ${veri}="${esc(deger)}">${esc(ad)}</button>`;
+    const kisa = () => {
+      const say = filtreUygula(havuz, T).length;
+      kok.innerHTML = `<div class="panel" role="dialog" aria-label="Filtrele">
+        <div class="panel-bas"><b>Filtrele ve sırala</b><button class="geri" id="pKapat" aria-label="Kapat">${ic('carpi')}</button></div>
+        <div class="panel-govde">
+          <div class="alan"><span class="etiket">Sıralama</span><div class="secenek">${SIRALA.map(([k, a]) => secim(a, k, T.sirala === k, 'data-ps')).join('')}</div></div>
+          <div class="alan"><span class="etiket">İlan türü</span><div class="secenek">${kats.map(k => secim(TUR[k] || k, k, T.turler.includes(k), 'data-pt')).join('')}</div></div>
+          ${ilceler.length > 1 ? `<div class="alan"><span class="etiket">İlçe</span><div class="secenek">${(tumIlce ? ilceler : ilceler.slice(0, 12)).map(([k, n]) => secim(`${k} (${n})`, k, T.ilceler.includes(k), 'data-pi')).join('')}${ilceler.length > 12 && !tumIlce ? '<button class="opt" id="pTumIlce">Tümünü göster</button>' : ''}</div></div>` : ''}
+          <div class="alan"><span class="etiket">Son başvuru</span><div class="secenek">${SURE.map(([k, a]) => secim(a, k, T.sure === k, 'data-pu')).join('')}</div></div>
+          <div class="alan"><span class="etiket">Çalışma şekli</span><div class="secenek">${secim('Tam zamanlı', 'tam', T.calisma === 'tam', 'data-pc')}${secim('Kısmi zamanlı', 'kismi', T.calisma === 'kismi', 'data-pc')}</div><small>Kamu ilanları tam zamanlı sayılır.</small></div>
+          ${sekme === 'uygun' ? `<div class="alan"><span class="etiket">Uygunluk</span><div class="secenek">${secim('Yalnızca tam uygun olanlar', '1', T.sadeceUygun, 'data-pg')}</div><small>“Kontrol et” denen ilanları gizler.</small></div>` : ''}
+        </div>
+        <div class="panel-alt"><button class="btn ikinci" id="pSifirla">Temizle</button><button class="btn" id="pUygula">${say} ilanı göster</button></div></div>`;
+      const tik = (sel, f) => kok.querySelectorAll(sel).forEach(b => b.onclick = () => { f(b); kisa(); });
+      const ac_kapa = (a, v) => a.includes(v) ? a.splice(a.indexOf(v), 1) : a.push(v);
+      tik('[data-ps]', b => T.sirala = b.dataset.ps);
+      tik('[data-pt]', b => ac_kapa(T.turler, b.dataset.pt));
+      tik('[data-pi]', b => ac_kapa(T.ilceler, b.dataset.pi));
+      tik('[data-pu]', b => T.sure = T.sure === b.dataset.pu ? '' : b.dataset.pu);
+      tik('[data-pc]', b => T.calisma = T.calisma === b.dataset.pc ? '' : b.dataset.pc);
+      tik('[data-pg]', () => T.sadeceUygun = !T.sadeceUygun);
+      if (kok.querySelector('#pTumIlce')) kok.querySelector('#pTumIlce').onclick = () => { tumIlce = true; kisa(); };
+      kok.querySelector('#pSifirla').onclick = () => { T = JSON.parse(JSON.stringify(F0)); kisa(); };
+      kok.querySelector('#pKapat').onclick = kapat;
+      kok.querySelector('#pUygula').onclick = () => { F = T; store.set('filtreler', F); kapat(); ciz(); window.scrollTo(0, 0); };
+    };
+    const kapat = () => kok.remove();
+    kok.addEventListener('click', e => { if (e.target === kok) kapat(); });
+    document.body.appendChild(kok); kisa();
+  }
+
   // Özel sektör mesafesini liste üstünden tek dokunuşla değiştir
   function mesafeCipleri() {
     if (!profil.kategoriler.includes('ozel') || !profil.ilce) return '';
@@ -188,8 +274,9 @@
     let h = '';
     if (sekme === 'uygun') {
       const isler = !arama && !hepsiniGoster ? profil.isler || [] : [];
-      const tumu = hepsi.filter(x => x.s.durum !== 'degil' && A.herhangi(x.i, isler))
-        .sort((a, b) => (a.s.durum === 'uygun' ? 0 : 1) - (b.s.durum === 'uygun' ? 0 : 1) || onPuan(b) - onPuan(a) || (a.i.sonBasvuru || '9').localeCompare(b.i.sonBasvuru || '9'));
+      havuz = hepsi.filter(x => x.s.durum !== 'degil' && A.herhangi(x.i, isler));
+      const tumu = sirala(filtreUygula(havuz)
+        .sort((a, b) => (a.s.durum === 'uygun' ? 0 : 1) - (b.s.durum === 'uygun' ? 0 : 1) || onPuan(b) - onPuan(a) || (a.i.sonBasvuru || '9').localeCompare(b.i.sonBasvuru || '9')));
       const liste = ufiltre === 'hepsi' ? tumu : tumu.filter(x => sektor(x) === ufiltre);
       const tam = liste.filter(x => x.s.durum === 'uygun').length;
       h = ust('Sana uygun') + uygulamaKarti()
@@ -197,12 +284,13 @@
         + aramaKutusu() + mesafeCipleri() + bolumler(tumu, ufiltre)
         + `<div class="liste">${arama ? '' : duyuruKartlari()}${liste.length ? liste.map(x => kart(x, true)).join('') : arama
           ? bosDurum(`“${esc(arama)}” için uygun ilan bulunamadı`, 'Tüm ilanlar sekmesinde şartlarını tutmayan ilanlar da listelenir.')
+          : aktifFiltre() ? bosDurum('Bu filtrelerle ilan yok', 'Filtreleri gevşetmeyi ya da temizlemeyi dene.')
           : bosDurum('Şu an şartlarına uyan açık ilan yok', 'İlanlar günde dört kez güncellenir. Profil\'den kategori ekleyebilir ya da özel sektör mesafesini genişletebilirsin.')}</div>`;
     } else if (sekme === 'tum') {
-      const kats = [...new Set(hepsi.map(x => E.kategori(x.i)))];
-      const f = filtre === 'hepsi' ? hepsi : filtre === 'il' ? hepsi.filter(x => x.s.yakin) : hepsi.filter(x => E.kategori(x.i) === filtre);
-      h = ust('Tüm ilanlar', hepsi.length + ' açık ilan') + aramaKutusu() + `<div class="filtre">${[['hepsi', 'Tümü'], ['il', profil.il], ...kats.map(k => [k, TUR[k] || k])].map(([k, a]) => `<button class="chip${filtre === k ? ' on' : ''}" data-f="${k}">${esc(a)}</button>`).join('')}</div>`
-        + `<div class="liste">${f.length ? f.map(x => kart(x, false)).join('') : bosDurum('Bu filtrede ilan yok', 'Başka bir filtre seç.')}</div>`;
+      havuz = hepsi;
+      const f = sirala(filtreUygula(hepsi));
+      h = ust('Tüm ilanlar', `${f.length} / ${hepsi.length} açık ilan`) + aramaKutusu()
+        + `<div class="liste">${f.length ? f.map(x => kart(x, false)).join('') : bosDurum('Bu filtrelerle ilan yok', 'Filtreleri gevşetmeyi ya da temizlemeyi dene.')}</div>`;
     } else if (sekme === 'basvuru') {
       const ids = Object.keys(basvuru).sort((a, b) => basvuru[b].z - basvuru[a].z);
       const bul = id => [...(veri.ilanlar || []), ...(ozel.ilanlar || [])].find(i => i.id === id) || basvuru[id].ilan;
@@ -234,6 +322,9 @@
     document.querySelectorAll('.chip[data-f]').forEach(c => c.onclick = () => { filtre = c.dataset.f; ciz(); });
     document.querySelectorAll('[data-u]').forEach(c => c.onclick = () => { ufiltre = c.dataset.u; ciz(); });
     if ($('#duzenle')) $('#duzenle').onclick = () => kurulum(false);
+    if ($('#filtreAc')) $('#filtreAc').onclick = filtrePaneli;
+    if ($('#filtreTemizle')) $('#filtreTemizle').onclick = () => { F = { ...F0, turler: [], ilceler: [] }; store.set('filtreler', F); ciz(); };
+    document.querySelectorAll('[data-fkaldir]').forEach(b => b.onclick = () => filtreKaldir(b.dataset.fkaldir));
     document.querySelectorAll('[data-kapsam]').forEach(b => b.onclick = () => { profil.ozelKapsam = b.dataset.kapsam; store.set('profil', profil); ciz(); });
     aramaBagla(hepsi.map(x => x.i));
   }
