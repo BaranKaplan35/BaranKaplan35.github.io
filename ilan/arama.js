@@ -42,9 +42,11 @@
     if (!q) return true;
     const m = ' ' + (i._ara || (i._ara = metin(i))) + ' ';
     const grup = GRUPLAR.find(gr => sade(gr.ad) === q);
-    if (grup) return grup.k.some(e => m.includes(' ' + e));
+    // kısa eş anlamlılar tam kelime olmalı ("kasa" kasap'ı bulmasın), uzunlar önek olarak yeter
+    const tutar = e => e.length >= 5 ? m.includes(' ' + e) : m.includes(' ' + e + ' ');
+    if (grup) return grup.k.some(tutar);
     const kel = q.split(' ');
-    return kel.every(k => genislet(k).some(e => m.includes(' ' + e) || (e.length >= 4 && m.includes(e))));
+    return kel.every(k => { const [ilk, ...es] = genislet(k); return m.includes(' ' + ilk) || es.some(tutar); });
   }
   // Kayıtlı işlerden herhangi biri tutuyorsa
   const herhangi = (i, liste) => !liste || !liste.length || liste.some(s => eslesir(i, s));
