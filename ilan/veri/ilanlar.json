@@ -1,6 +1,15 @@
 {
- "guncelleme": "2026-11-28T09:06:20.529Z",
- "kaynak": "ilan.gov.tr",
+ "guncelleme": "2026-11-28T10:05:52.622Z",
+ "kaynaklar": [
+  "ilan.gov.tr",
+  "İŞKUR"
+ ],
+ "ozelIller": [
+  {
+   "il": "İzmir",
+   "dosya": "ozel-izmir.json"
+  }
+ ],
  "ilanlar": [
   {
    "id": "2276025",
