@@ -167,7 +167,7 @@ public class Servis extends Worker {
         }
         NotificationCompat.Builder n = new NotificationCompat.Builder(c, KANAL)
                 .setSmallIcon(R.drawable.ic_bildirim)
-                .setColor(0xFF0B6E5F)
+                .setColor(0xFF1B3A6B)
                 .setContentTitle(baslik)
                 .setContentText(metin)
                 .setStyle(kutu)

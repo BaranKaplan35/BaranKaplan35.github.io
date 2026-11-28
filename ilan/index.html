@@ -14,8 +14,8 @@
 <style>
 :root{
   --zemin:#f4f5f7; --yuzey:#fff; --metin:#18202c; --ikincil:#5d6878; --ucuncul:#8a94a3; --cizgi:#e3e7ed;
-  --marka:#0b6e5f; --marka-k:#08574b; --marka-a:#e7f2ef;
-  --uyari:#8a5300; --uyari-a:#fdf3e1; --hata:#b42318; --hata-a:#fdecea;
+  --marka:#1b3a6b; --marka-k:#132b52; --marka-a:#e8eef8;
+  --ok:#1e7a46; --ok-a:#e6f4ec; --uyari:#8a5300; --uyari-a:#fdf3e1; --hata:#b42318; --hata-a:#fdecea;
   --r:12px;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -68,7 +68,7 @@ svg.i{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .kart .ust{display:flex;align-items:flex-start;gap:10px}
 .kart h3{margin:0;font-size:15.5px;font-weight:600;line-height:1.35;flex:1}
 .kart .kurum{font-size:13px;color:var(--ikincil);margin-top:2px}
-.rozet{flex:none;font-size:12px;font-weight:500;padding:3px 8px;border-radius:6px;background:var(--marka-a);color:var(--marka-k)}
+.rozet{flex:none;font-size:12px;font-weight:500;padding:3px 8px;border-radius:6px;background:var(--ok-a);color:var(--ok)}
 .rozet.uyari{background:var(--uyari-a);color:var(--uyari)}
 .rozet.notr{background:#eef0f3;color:var(--ikincil)}
 .meta{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font-size:13px;color:var(--ikincil)}
@@ -78,7 +78,7 @@ svg.i{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .neden{list-style:none;margin:10px 0 0;padding:10px 0 0;border-top:1px solid var(--cizgi);display:grid;gap:4px;font-size:13.5px}
 .neden li{display:flex;gap:8px;align-items:flex-start}
 .neden li svg.i{margin-top:2px;width:15px;height:15px}
-.neden .ok svg{color:var(--marka)}
+.neden .ok svg{color:var(--ok)}
 .neden .q svg{color:var(--uyari)}
 .neden .x svg{color:var(--hata)}
 .duyuru{border-left:3px solid var(--marka)}
@@ -110,7 +110,7 @@ dl{margin:0}
 .blok .neden{border-top:0;margin:0;padding:8px 14px 14px}
 .kadro{padding:11px 14px;border-top:1px solid var(--cizgi);font-size:14px}
 .kadro .m{color:var(--ikincil);font-size:13px;margin-top:2px}
-.kadro .m .ok{color:var(--marka-k)} .kadro .m .x{color:var(--hata)}
+.kadro .m .ok{color:var(--ok)} .kadro .m .x{color:var(--hata)}
 .takip{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px 14px}
 .dipnot{font-size:12.5px;color:var(--ucuncul);margin:14px 2px 0;line-height:1.55}
 
@@ -183,6 +183,6 @@ input:focus,select:focus{outline:none;border-color:var(--marka);box-shadow:0 0 0
 <script src="eslestir.js?v=11"></script>
 <script src="arama.js?v=8"></script>
 <script src="ortak.js?v=11"></script>
-<script src="uygulama.js?v=12"></script>
+<script src="uygulama.js?v=13"></script>
 </body>
 </html>

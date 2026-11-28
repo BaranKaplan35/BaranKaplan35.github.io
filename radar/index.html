@@ -17,7 +17,7 @@
 <style>
 :root{
   --zemin:#ffffff; --zemin2:#f4f5f7; --metin:#18202c; --ikincil:#5d6878; --ucuncul:#8a94a3; --cizgi:#e3e7ed;
-  --marka:#0b6e5f; --marka-k:#08574b; --marka-a:#e7f2ef; --uyari:#8a5300; --hata:#b42318; --koyu:#0f1f22;
+  --marka:#1b3a6b; --ok:#1e7a46; --marka-k:#132b52; --marka-a:#e8eef8; --uyari:#8a5300; --hata:#b42318; --koyu:#0f1d33;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -81,7 +81,7 @@ p{margin:0}
 .ilanlar .yer{font-size:13.5px;color:var(--ikincil)}
 .neden{list-style:none;padding:0;margin:6px 0 0;font-size:13.5px;display:grid;gap:2px}
 .neden li{display:flex;gap:7px;align-items:flex-start}
-.neden svg.i{width:15px;height:15px;margin-top:3px;color:var(--marka)}
+.neden svg.i{width:15px;height:15px;margin-top:3px;color:var(--ok)}
 .form-alt{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 20px 16px;background:#fafbfc}
 .form-alt span{font-size:13px;color:var(--ucuncul)}
 .form-alt a{font-weight:600;font-size:15px;color:var(--marka-k);text-decoration:none}
@@ -114,7 +114,7 @@ section.gri{background:var(--zemin2)}
 .tablo td:last-child{font-weight:500}
 .tablo tr:last-child>*{border-bottom:0}
 .tablo .y{display:flex;gap:8px;align-items:flex-start}
-.tablo .y svg.i{color:var(--marka);margin-top:3px;width:16px;height:16px}
+.tablo .y svg.i{color:var(--ok);margin-top:3px;width:16px;height:16px}
 @media (max-width:640px){.tablo th,.tablo td{padding:11px 12px;font-size:14.5px}}
 
 .kaynaklar{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
@@ -126,17 +126,17 @@ section.gri{background:var(--zemin2)}
 
 .indir{background:var(--koyu);color:#fff;border-top:0}
 .indir h2{color:#fff}
-.indir .giris{color:#a9b6b8}
+.indir .giris{color:#a9b4c6}
 .indir-kutu{display:flex;gap:28px;align-items:center;margin-top:32px}
 .qr{background:#fff;padding:12px;border-radius:12px;line-height:0;flex:none}
 .qr img{width:124px;height:124px}
-.surum{font-size:14.5px;color:#a9b6b8;margin-top:12px}
+.surum{font-size:14.5px;color:#a9b4c6;margin-top:12px}
 .adimlar{list-style:none;counter-reset:a;padding:0;margin:36px 0 0;display:grid;gap:16px;max-width:540px}
-.adimlar li{counter-increment:a;padding-left:44px;position:relative;color:#c9d3d4}
+.adimlar li{counter-increment:a;padding-left:44px;position:relative;color:#c8d0dd}
 .adimlar li:before{content:counter(a);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;font-weight:600;font-size:14px;color:#fff}
 .adimlar b{color:#fff;font-weight:600}
 .indir .dugme.ana{background:#fff;color:var(--koyu)}
-.indir .dugme.ana:hover{background:#e7f2ef}
+.indir .dugme.ana:hover{background:#e8eef8}
 .indir .telefon{background:#000}
 @media (hover:none),(max-width:860px){.qr{display:none}}
 

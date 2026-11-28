@@ -4,6 +4,6 @@
     <item name="android:navigationBarColor">#ffffff</item>
     <item name="android:windowLightStatusBar">true</item>
     <item name="android:windowBackground">@color/zemin</item>
-    <item name="android:colorAccent">#0b6e5f</item>
+    <item name="android:colorAccent">#1b3a6b</item>
   </style>
 </resources>

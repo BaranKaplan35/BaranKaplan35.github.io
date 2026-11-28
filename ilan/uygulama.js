@@ -54,7 +54,7 @@
     $('#nav').hidden = true;
   }
   const ic = (ad, sinif = '') => `<svg class="i ${sinif}"><use href="#i-${ad}"/></svg>`;
-  const LOGO = `<svg class="logo" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#0b6e5f"/><circle cx="14" cy="14" r="8.5" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.8"/><circle cx="14" cy="14" r="4.2" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M14 14l6-6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>`;
+  const LOGO = `<svg class="logo" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#1b3a6b"/><circle cx="14" cy="14" r="8.5" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.8"/><circle cx="14" cy="14" r="4.2" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M14 14l6-6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>`;
   function opt(ad, deger, secili) { return `<button class="opt${secili ? ' on' : ''}" data-v="${esc(deger)}">${esc(ad)}</button>`; }
   function kurulumCiz() {
     const s = taslak;
