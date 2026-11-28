@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" class="tb">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -195,6 +195,27 @@ footer{background:var(--soft);margin-top:110px;padding:64px 0 28px}
 @media(max-width:900px){.dgrid,.ps,.dtech{grid-template-columns:minmax(0,1fr)}.dgrid{gap:32px}.dsteps{grid-template-columns:minmax(0,1fr)}.dsteps li::after{display:none}.gal{grid-template-columns:minmax(0,1fr)}
  .dstats{grid-template-columns:minmax(0,1fr);margin-top:0}.dstats div+div{border-left:0;border-top:1px solid var(--line)}.dstats div{padding:16px 20px}.dstats b{font-size:26px}.pcard{padding:24px}}
 @media(max-width:520px){.dmeta{grid-template-columns:minmax(0,1fr)}.pn{grid-template-columns:minmax(0,1fr)}.pn .r{text-align:left}}
+/* imza rengi (tema B) */
+.tb{--acc:#FF8A00;--acc2:#FFB020;--accs:#FFF3E3;--accd:#C2410C}
+.tb .logo i{background:linear-gradient(135deg,#FF8A00,#FFB020)}
+.tb .ann a{color:var(--acc2)}
+.tb .badge em{background:var(--acc)}
+.tb .hero h1 b{background:linear-gradient(transparent 64%,rgba(255,154,0,.38) 64%);padding:0 .05em;border-radius:2px}
+.tb .b1{background:#FFE2BD}.tb .b2{background:#d6ddff}
+.tb .stat .ic,.tb .s2 .ic,.tb .rows i,.tb .ft .ic,.tb .dstats i{background:var(--accs);color:var(--accd)}
+.tb .chip{background:var(--accs);color:var(--accd)}
+.tb .dots button.on{background:var(--acc)}
+.tb .card{--c:#E07400!important}
+.tb .card .th.ico{background:linear-gradient(135deg,#FFF3E3,#FFFBF5)}
+.tb .band::after{background:radial-gradient(circle,#FF8A00,transparent 65%);opacity:.45}
+.tb .nums b{color:var(--acc2)}
+.tb .tl li.now time{color:var(--acc2)}
+.tb .faq details[open]{box-shadow:0 0 0 1.5px var(--acc)}.tb .faq details[open] summary i{background:var(--accs);color:var(--accd)}
+.tb .cta{background:#0b1533}
+.tb .cta::after{content:"";position:absolute;width:560px;height:560px;right:-160px;bottom:-300px;border-radius:50%;background:radial-gradient(circle,rgba(255,138,0,.6),transparent 65%);z-index:-1}
+.tb .cta .btn.p{background:var(--acc);color:#1b0e00}.tb .cta .btn.p:hover{background:var(--acc2)}
+.tb .nextc{background:linear-gradient(135deg,#0b1533,#1d2b5c)}.tb .nextc .lab{color:var(--acc2)}
+.tb .pill i{background:var(--acc);box-shadow:0 0 0 3px #FFE2BD}
 /* görünme */
 .rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0ms)}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
