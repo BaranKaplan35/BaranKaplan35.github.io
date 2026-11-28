@@ -161,6 +161,9 @@
   function duyuruKartlari() {
     return window.Radar.duyurular(veri, profil).slice(0, 3).map(d => `<a class="card duyuru" href="${esc(d.url)}" target="_blank" rel="noopener"><div class="kurum">ÖSYM · ${d.tip === 'tercih' ? 'tercih dönemi' : d.tip === 'sonuc' ? 'sonuçlar' : 'sınav başvurusu'}${d.yayim ? ' · ' + esc(E.tarih(d.yayim)) : ''}</div><h3>${esc(d.baslik)}</h3><div class="sub">${esc(d.ozet)}</div></a>`).join('');
   }
+  // Şartları açıkça tutan ilanlar önce: cinsiyet/yaş açıkça uyan, kendi ilçesinde, il içinde
+  const onPuan = ({ i, s }) => s.nedenler.filter(n => n.k === 'ok').length + (s.ilceAyni ? 2 : 0) + (s.yakin ? 1 : 0)
+    + ((i.kadrolar || []).some(k => profil.cinsiyet && k.cinsiyet === profil.cinsiyet) ? 2 : 0) + (i.yasUst ? 1 : 0);
   const sektor = x => x.i.sektor === 'ozel' ? 'ozel' : 'kamu';
   function cipler(liste, aktif) {
     const say = { kamu: 0, ozel: 0 }; liste.forEach(x => say[sektor(x)]++);
@@ -176,7 +179,7 @@
     if (sekme === 'uygun') {
       const isler = !arama && !hepsiniGoster ? profil.isler || [] : [];
       const tumu = hepsi.filter(x => x.s.durum !== 'degil' && A.herhangi(x.i, isler))
-        .sort((a, b) => (a.s.durum === 'uygun' ? 0 : 1) - (b.s.durum === 'uygun' ? 0 : 1) || (b.s.ilceAyni - a.s.ilceAyni) || (b.s.yakin - a.s.yakin) || (a.i.sonBasvuru || '9').localeCompare(b.i.sonBasvuru || '9'));
+        .sort((a, b) => (a.s.durum === 'uygun' ? 0 : 1) - (b.s.durum === 'uygun' ? 0 : 1) || onPuan(b) - onPuan(a) || (a.i.sonBasvuru || '9').localeCompare(b.i.sonBasvuru || '9'));
       const liste = ufiltre === 'hepsi' ? tumu : tumu.filter(x => sektor(x) === ufiltre);
       const tam = liste.filter(x => x.s.durum === 'uygun').length;
       h = ust('Sana uygun') + `<div class="stat"><div><b>${tam}</b><span>uygun</span></div><div><b>${liste.length - tam}</b><span>kontrol et</span></div><div><b>${hepsi.length}</b><span>açık ilan</span></div></div>`

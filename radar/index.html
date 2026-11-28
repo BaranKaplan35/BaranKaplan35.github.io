@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İlan Radar · Sana uymayan ilanı hiç görme</title>
+<meta name="description" content="Kamu ve özel sektör iş ilanlarını eğitimine, KPSS puanına, yaşına ve oturduğun ilçeye göre süzen ücretsiz Android uygulaması. Reklam yok, üyelik yok.">
+<meta property="og:title" content="İlan Radar · Sana uymayan ilanı hiç görme">
+<meta property="og:description" content="İş ilanlarını senin şartlarına göre süzer, her ilanın neden sana uyduğunu yazar. Ücretsiz, reklamsız.">
+<meta property="og:image" content="https://barankaplan35.github.io/radar/img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#eef1f4">
+<link rel="icon" href="../ilan/ikon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --kagit:#eef1f4; --kart:#fff; --murekkep:#172033; --soluk:#5b6577; --cizgi:#c9d1dc; --ince:#dde3ea;
+  --turuncu:#e8590c; --turuncu-k:#c2470a; --yesil:#1f7a4d; --kirmizi:#c2362b; --sari:#9a6700;
+  --bas:"Bricolage Grotesque",system-ui,sans-serif; --govde:"IBM Plex Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--kagit);color:var(--murekkep);font:17px/1.6 var(--govde);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--turuncu);outline-offset:3px;border-radius:4px}
+.sar{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--bas);letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(30px,4.2vw,46px);line-height:1.05;font-weight:800;max-width:18ch}
+p{margin:0}
+.giris{color:var(--soluk);max-width:56ch;margin-top:14px}
+
+/* Üst şerit */
+.ust{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.marka{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 20px/1 var(--bas);letter-spacing:-.02em}
+.marka img{width:34px;height:34px;border-radius:10px}
+.ust nav{display:flex;gap:22px;align-items:center;font-size:15px}
+.ust nav a{text-decoration:none;color:var(--soluk)}
+.ust nav a:hover{color:var(--murekkep)}
+.ust nav .indir-k{color:var(--murekkep);font-weight:600;border:1.5px solid var(--murekkep);border-radius:999px;padding:7px 16px}
+@media (max-width:720px){.ust nav a:not(.indir-k){display:none}}
+
+/* Düğmeler */
+.dugme{display:inline-flex;align-items:center;gap:10px;font:600 16px/1 var(--govde);text-decoration:none;border-radius:999px;padding:15px 24px;border:0;cursor:pointer}
+.dugme.ana{background:var(--turuncu);color:#fff}
+.dugme.ana:hover{background:var(--turuncu-k)}
+.dugme.ikinci{background:transparent;color:var(--murekkep);box-shadow:inset 0 0 0 1.5px var(--cizgi)}
+.dugme.ikinci:hover{box-shadow:inset 0 0 0 1.5px var(--murekkep)}
+.dugme svg{width:20px;height:20px}
+
+/* Açılış */
+.acilis{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:start;padding:40px 0 90px}
+.acilis h1{font-size:clamp(44px,6.4vw,82px);line-height:.95;font-weight:800;letter-spacing:-.035em}
+.acilis .giris{font-size:19px;margin-top:22px}
+.acilis .dugmeler{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.ufak{font-size:14px;color:var(--soluk);margin-top:14px}
+@media (max-width:940px){.acilis{grid-template-columns:1fr;gap:40px;padding-top:16px}}
+
+/* Başvuru formu görünümlü deneme */
+.form{background:var(--kart);border:1.5px solid var(--murekkep);border-radius:6px;box-shadow:8px 8px 0 var(--murekkep)}
+.form-bas{display:flex;justify-content:space-between;align-items:baseline;padding:14px 18px;border-bottom:1.5px solid var(--murekkep)}
+.form-bas b{font:700 18px/1.2 var(--bas)}
+.form-bas span{font-size:13px;color:var(--soluk)}
+.alanlar{display:grid;grid-template-columns:repeat(3,1fr)}
+.alan{border-right:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi);padding:8px 12px 10px;min-width:0}
+.alan:nth-child(3n){border-right:0}
+.alan label{display:block;font-size:12px;color:var(--soluk);margin-bottom:2px}
+.alan select,.alan input{width:100%;border:0;background:transparent;font:500 16px/1.3 var(--govde);color:var(--murekkep);padding:2px 0;appearance:none;-webkit-appearance:none}
+.alan select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23172033' stroke-width='1.6' fill='none'/%3E%3C/svg%3E") no-repeat right 2px center;padding-right:16px;cursor:pointer}
+.alan input::placeholder{color:#9aa4b2}
+.alan:focus-within{background:#fff6f0}
+.alan :focus-visible{outline:none}
+@media (max-width:520px){.alanlar{grid-template-columns:repeat(2,1fr)}.alan:nth-child(3n){border-right:1px solid var(--cizgi)}.alan:nth-child(2n){border-right:0}}
+.sonuc{padding:18px 18px 8px}
+.sayac{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.sayac b{font:800 64px/1 var(--bas);letter-spacing:-.04em;color:var(--turuncu);font-variant-numeric:tabular-nums}
+.sayac span{font-size:16px;color:var(--soluk)}
+.sayac span strong{color:var(--murekkep);font-weight:600}
+.ilanlar{list-style:none;margin:14px 0 0;padding:0}
+.ilanlar li{border-top:1px dashed var(--cizgi);padding:12px 0}
+.ilanlar h3{font:700 17px/1.25 var(--bas);letter-spacing:-.01em}
+.ilanlar .yer{font-size:14px;color:var(--soluk)}
+.neden{list-style:none;padding:0;margin:6px 0 0;font-size:14px}
+.neden li{border:0;padding:1px 0 1px 20px;position:relative}
+.neden li:before{content:"✓";position:absolute;left:2px;color:var(--yesil);font-weight:700}
+.neden li.q:before{content:"?";color:var(--sari)}
+.neden li.x:before{content:"✕";color:var(--kirmizi)}
+.form-alt{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-top:1.5px solid var(--murekkep);padding:12px 18px}
+.form-alt a{font-weight:600;color:var(--turuncu-k)}
+.yukleniyor{color:var(--soluk);font-size:15px;padding:8px 0 14px}
+
+/* Bölümler */
+section{padding:90px 0;border-top:1px solid var(--ince)}
+.iki{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media (max-width:860px){.iki{grid-template-columns:1fr;gap:36px}section{padding:64px 0}}
+
+.telefon{width:min(320px,80vw);aspect-ratio:780/1688;border-radius:44px;background:#0f1522;padding:11px;box-shadow:0 30px 60px -30px rgba(23,32,51,.45);margin:0 auto}
+.telefon img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:34px;display:block}
+
+.kontrol{list-style:none;padding:0;margin:28px 0 0;columns:2;column-gap:28px}
+.kontrol li{break-inside:avoid;padding:10px 0 10px 30px;position:relative;border-top:1px solid var(--ince)}
+.kontrol li:before{content:"✓";position:absolute;left:4px;top:9px;color:var(--yesil);font-weight:700;font-size:18px}
+.kontrol b{display:block;font-weight:600}
+.kontrol span{font-size:15px;color:var(--soluk)}
+@media (max-width:560px){.kontrol{columns:1}}
+
+/* Karşılaştırma */
+.tablo{margin-top:36px;border:1.5px solid var(--murekkep);border-radius:6px;background:var(--kart);overflow:hidden}
+.tablo table{width:100%;border-collapse:collapse;font-size:16px}
+.tablo th,.tablo td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--ince);vertical-align:top}
+.tablo thead th{font:700 17px/1.2 var(--bas);border-bottom:1.5px solid var(--murekkep)}
+.tablo thead th:last-child{color:var(--turuncu)}
+.tablo tbody th{font-weight:500;color:var(--soluk);width:34%}
+.tablo td:last-child{font-weight:600;background:#fffaf6}
+.tablo tr:last-child>*{border-bottom:0}
+.tablo .y{color:var(--yesil)} .tablo .h{color:var(--kirmizi)}
+@media (max-width:640px){.tablo th,.tablo td{padding:11px 12px;font-size:14.5px}.tablo tbody th{width:38%}}
+
+/* Kaynaklar */
+.kaynaklar{display:grid;grid-template-columns:repeat(4,1fr);margin-top:36px;border-top:1.5px solid var(--murekkep)}
+.kaynak{padding:18px 18px 18px 0;border-right:1px solid var(--ince)}
+.kaynak+.kaynak{padding-left:18px}
+.kaynak:last-child{border-right:0}
+.kaynak b{display:block;font:800 40px/1 var(--bas);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.kaynak strong{display:block;margin-top:8px;font-weight:600}
+.kaynak span{font-size:14.5px;color:var(--soluk)}
+@media (max-width:860px){.kaynaklar{grid-template-columns:1fr 1fr}.kaynak:nth-child(2){border-right:0}.kaynak:nth-child(3){padding-left:0}.kaynak:nth-child(n+3){border-top:1px solid var(--ince)}}
+
+/* İndir */
+.indir{background:var(--murekkep);color:#fff;border-top:0}
+.indir h2{color:#fff}
+.indir .giris{color:#b8c2d2}
+.indir-kutu{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;margin-top:30px}
+.qr{background:#fff;padding:14px;border-radius:12px;line-height:0}
+.qr img{width:132px;height:132px}
+.surum{font-size:14.5px;color:#b8c2d2;margin-top:12px}
+.adimlar{list-style:none;counter-reset:a;padding:0;margin:36px 0 0;display:grid;gap:14px;max-width:560px}
+.adimlar li{counter-increment:a;padding-left:46px;position:relative;color:#dfe5ee}
+.adimlar li:before{content:counter(a);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;border:1.5px solid #fff;display:grid;place-items:center;font:700 15px/1 var(--bas);color:#fff}
+.adimlar b{color:#fff}
+.indir .telefon{background:#000}
+@media (hover:none),(max-width:860px){.qr{display:none}.indir-kutu{grid-template-columns:1fr}}
+
+/* SSS */
+details{border-top:1px solid var(--cizgi);padding:4px 0}
+details:last-of-type{border-bottom:1px solid var(--cizgi)}
+summary{cursor:pointer;list-style:none;padding:16px 36px 16px 0;font:700 19px/1.3 var(--bas);position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:4px;top:12px;font:400 28px/1 var(--govde);color:var(--turuncu)}
+details[open] summary:after{content:"–"}
+details p{padding:0 0 18px;color:var(--soluk);max-width:64ch}
+.sss{max-width:760px;margin-top:28px}
+
+footer{padding:40px 0 60px;font-size:14.5px;color:var(--soluk)}
+footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<div class="sar">
+  <header class="ust">
+    <a class="marka" href="./"><img src="../ilan/ikon-192.png" alt="">İlan Radar</a>
+    <nav>
+      <a href="#nasil">Nasıl çalışır</a>
+      <a href="#fark">Farkı</a>
+      <a href="#sss">Sorular</a>
+      <a class="indir-k" href="#indir">İndir</a>
+    </nav>
+  </header>
+
+  <main>
+  <div class="acilis">
+    <div>
+      <h1>Sana uymayan ilanı hiç görme.</h1>
+      <p class="giris">İlan Radar kamu ve özel sektör iş ilanlarını okur, senin eğitimine, KPSS puanına, yaşına ve oturduğun ilçeye göre süzer. Her ilanın yanında neden sana uyduğu yazar.</p>
+      <div class="dugmeler">
+        <a class="dugme ana" href="#indir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Android'e indir</a>
+        <a class="dugme ikinci" href="../ilan/">Tarayıcıda aç</a>
+      </div>
+      <p class="ufak">Ücretsiz. Reklam yok, üyelik yok, bilgilerin sadece telefonunda.</p>
+    </div>
+
+    <form class="form" id="deneme" aria-label="Kendine uyan ilanları dene" onsubmit="return false">
+      <div class="form-bas"><b>Kendin dene</b><span>İzmir'deki gerçek ilanlarla</span></div>
+      <div class="alanlar">
+        <div class="alan"><label for="d-egitim">Okul</label>
+          <select id="d-egitim"><option value="0">İlkokul</option><option value="1">Ortaokul</option><option value="2" selected>Lise</option><option value="3">Ön lisans</option><option value="4">Lisans</option></select></div>
+        <div class="alan"><label for="d-ilce">Oturduğun ilçe</label><select id="d-ilce"></select></div>
+        <div class="alan"><label for="d-yas">Yaş</label><input id="d-yas" type="number" inputmode="numeric" min="15" max="70" value="19"></div>
+        <div class="alan"><label for="d-cins">Cinsiyet</label><select id="d-cins"><option value="kadin">Kadın</option><option value="erkek">Erkek</option></select></div>
+        <div class="alan"><label for="d-ehl">Ehliyet</label><select id="d-ehl"><option value="yok">Yok</option><option value="var">Var</option></select></div>
+        <div class="alan"><label for="d-puan">KPSS puanı</label><input id="d-puan" type="number" inputmode="decimal" placeholder="girmedim"></div>
+      </div>
+      <div class="sonuc" aria-live="polite">
+        <div class="sayac"><b id="d-sayi">…</b><span id="d-alt">ilan yükleniyor</span></div>
+        <ul class="ilanlar" id="d-liste"></ul>
+      </div>
+      <div class="form-alt"><span class="ufak" style="margin:0" id="d-guncel"></span><a href="../ilan/" id="d-ac">Bu bilgilerle uygulamada aç</a></div>
+    </form>
+  </div>
+  </main>
+</div>
+
+<section id="nasil">
+  <div class="sar iki">
+    <div>
+      <h2>Her ilanı senin yerine okur.</h2>
+      <p class="giris">İlan metinlerindeki şartları tek tek kontrol eder. Uymayan ilanı listeden çıkarır, uyanın yanına neden uyduğunu yazar. Emin olamadığı ilanı da “kontrol et” diye ayrı gösterir.</p>
+      <ul class="kontrol">
+        <li><b>Eğitim şartı</b><span>Lise mezununa açık mı, ön lisans mı istiyor</span></li>
+        <li><b>KPSS</b><span>Puan türün ve taban puan tutuyor mu</span></li>
+        <li><b>Yaş aralığı</b><span>“18-30 yaş arası” gibi şartlar</span></li>
+        <li><b>Oturduğun yer</b><span>İŞKUR'un ilçe ve il ikamet şartı</span></li>
+        <li><b>Cinsiyet</b><span>Tek cinsiyete açılan kadrolar</span></li>
+        <li><b>Ehliyet</b><span>Şoför, operatör gibi işler</span></li>
+        <li><b>Özel durum</b><span>Engelli ve eski hükümlü kontenjanları</span></li>
+        <li><b>Son başvuru</b><span>Süresi geçen ilan görünmez</span></li>
+      </ul>
+    </div>
+    <div class="telefon"><img src="img/detay.jpg" alt="Uygulamada bir ilanın ayrıntısı: lise mezununa açık, 18-30 yaş arası, Menemen'de, son başvuru 15 gün sonra" loading="lazy"></div>
+  </div>
+</section>
+
+<section>
+  <div class="sar iki">
+    <div class="telefon"><img src="img/arama.jpg" alt="Arama kutusuna kasa yazılınca Kasiyer önerisi çıkıyor" loading="lazy"></div>
+    <div>
+      <h2>Ne iş istediğini yaz, gerisini o bulsun.</h2>
+      <p class="giris">Arama kutusu eş anlamlıları bilir: “kasa” yazarsan kasiyer ilanlarını, “temizlik” yazarsan kat görevlisi ve destek personeli ilanlarını da getirir. Aradığın işleri kaydedersen ana sayfada sadece onlar çıkar.</p>
+      <p class="giris">Özel sektörde mesafeyi sen seçersin: sadece kendi ilçen, ilçen ve yakını ya da bütün il.</p>
+    </div>
+  </div>
+</section>
+
+<section id="fark">
+  <div class="sar">
+    <h2>Diğer ilan uygulamalarından farkı</h2>
+    <p class="giris">Çoğu ilan uygulaması ilanları listeler, hangisine başvurabileceğini senin bulmanı bekler. Üstüne aylık ücret ya da reklam ister.</p>
+    <div class="tablo">
+      <table>
+        <thead><tr><td></td><th scope="col">Çoğu ilan uygulaması</th><th scope="col">İlan Radar</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Ücret</th><td>Aylık abonelik ya da jeton</td><td class="y">Ücretsiz</td></tr>
+          <tr><th scope="row">Reklam</th><td>Var</td><td class="y">Yok</td></tr>
+          <tr><th scope="row">Üyelik</th><td>Genelde gerekli</td><td class="y">Gerekmez</td></tr>
+          <tr><th scope="row">Başvurabilir miyim?</th><td>İlan metnini sen okursun</td><td class="y">Şartları kontrol edip yazar</td></tr>
+          <tr><th scope="row">Oturduğun ilçe</th><td>Hesaba katılmaz</td><td class="y">İkamet şartı ve yakın ilçeler</td></tr>
+          <tr><th scope="row">Özel sektör</th><td>Genelde sadece kamu</td><td class="y">Kamu ve özel bir arada</td></tr>
+          <tr><th scope="row">KPSS tercih dönemi</th><td>Haberi kendin takip edersin</td><td class="y">Açılınca bildirim gelir</td></tr>
+          <tr><th scope="row">Başvuru takibi</th><td>Nadiren</td><td class="y">Kaydettim, başvurdum, sınav, sonuç</td></tr>
+          <tr><th scope="row">Bilgilerin</th><td>Sunucuda hesabında</td><td class="y">Sadece telefonunda</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="kaynak">
+  <div class="sar">
+    <h2>İlanlar resmi kaynaklardan gelir.</h2>
+    <p class="giris">Uygulama ilanları kendisi yazmaz. Herkese açık resmi sitelerdeki ilanları günde 4 kez okur. Başvurunu da yine ilanın resmi sayfasında yaparsın.</p>
+    <div class="kaynaklar">
+      <div class="kaynak"><b id="k-gov">–</b><strong>ilan.gov.tr</strong><span>Kamu memur, sözleşmeli ve işçi alımları</span></div>
+      <div class="kaynak"><b id="k-iskur">–</b><strong>İŞKUR</strong><span>İzmir özel sektör ve tüm Türkiye kamu işçi ilanları</span></div>
+      <div class="kaynak"><b id="k-osym">–</b><strong>ÖSYM</strong><span>KPSS tercih dönemleri ve sonuç duyuruları</span></div>
+      <div class="kaynak"><b>4</b><strong>tarama / gün</strong><span id="k-son">Son tarama bilgisi yükleniyor</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="indir" id="indir">
+  <div class="sar iki">
+    <div>
+      <h2>Android telefonuna kur.</h2>
+      <p class="giris">Yeni uygun ilan çıkınca bildirim gelir. Uygulama Play Store'da değil, bu sayfadan iner; o yüzden telefon kurarken bir kez sorar.</p>
+      <div class="indir-kutu">
+        <div class="qr"><img src="img/qr.svg" alt="İndirme bağlantısının karekodu"></div>
+        <div>
+          <a class="dugme ana" href="../ilan/indir/ilan-radar.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>İlan Radar'ı indir</a>
+          <p class="surum" id="surum">Sürüm 1.0, 290 KB, Android 8 ve üstü</p>
+          <p class="surum">Bilgisayardaysan karekodu telefonunun kamerasıyla okut.</p>
+        </div>
+      </div>
+      <ol class="adimlar">
+        <li><b>İndir'e dokun.</b> Dosya telefonuna iner.</li>
+        <li><b>İnen dosyayı aç.</b> Telefon “bu kaynaktan yüklemeye izin ver” diye sorarsa izin ver.</li>
+        <li><b>Birkaç soruyu cevapla.</b> Okulun, puanın ve ilçen; hepsi bir dakika sürer.</li>
+      </ol>
+      <p class="surum" style="margin-top:22px">iPhone'da uygulama yok ama <a href="../ilan/" style="color:#fff">tarayıcı sürümü</a> aynı işi yapar; Safari'de “Ana Ekrana Ekle” dersen uygulama gibi açılır.</p>
+    </div>
+    <div class="telefon"><img src="img/liste.jpg" alt="Uygulamanın ana ekranı: 84 uygun ilan, arama kutusu ve ilan kartları" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="sss">
+  <div class="sar">
+    <h2>Sorular</h2>
+    <div class="sss">
+      <details><summary>Gerçekten ücretsiz mi?</summary><p>Evet. Abonelik, jeton ya da reklam yok. Uygulama bir öğrenci projesi olarak yapıldı.</p></details>
+      <details><summary>Başvuruyu uygulama mı yapıyor?</summary><p>Hayır. Uygulama ilanları süzer ve sana uygun olanları gösterir. Başvuru için ilanın resmi sayfasına (İŞKUR, ilan.gov.tr ya da kurumun sitesi) gidersin; uygulama seni oraya götürür.</p></details>
+      <details><summary>Bilgilerimi kim görüyor?</summary><p>Kimse. Okulun, puanın, yaşın ve ilçen sadece telefonunda saklanır, hiçbir sunucuya gönderilmez. Uygulama ilan listesini indirir, eşleştirmeyi telefonunda yapar.</p></details>
+      <details><summary>İlan bilgileri hatalı olabilir mi?</summary><p>Olabilir. Kamu ilanlarının özetleri yapay zekâyla çıkarılır ve bazen yanılabilir. Başvurmadan önce resmi ilan metnini mutlaka oku; uygulama her ilanda bu bağlantıyı verir.</p></details>
+      <details><summary>Neden sadece İzmir'in özel sektör ilanları var?</summary><p>Özel sektör ilanları il il okunuyor ve ilk olarak İzmir eklendi. Kamu ilanları Türkiye'nin her yerinden geliyor. Başka iller de sırayla eklenecek.</p></details>
+      <details><summary>Telefon “zararlı olabilir” diye uyarıyor, güvenli mi?</summary><p>Android, Play Store dışından gelen her uygulama için bu uyarıyı gösterir. İlan Radar sadece internet ve bildirim izni ister; rehberine, konumuna ya da dosyalarına erişmez. Kaynak kodu da herkese açık.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="sar">
+    <span>İlan Radar'ı <a href="../">Baran Kaplan</a> yaptı. Resmî bir kurum uygulaması değildir.</span>
+    <span><a href="https://github.com/BaranKaplan35/barankaplan35.github.io/tree/main/android">Kaynak kodu</a></span>
+  </div>
+</footer>
+
+<script src="../ilan/eslestir.js?v=10"></script>
+<script src="../ilan/arama.js?v=7"></script>
+<script src="../ilan/ortak.js?v=10"></script>
+<script>
+(function () {
+  const $ = s => document.querySelector(s);
+  const ILCELER = ['Aliağa','Balçova','Bayındır','Bayraklı','Bergama','Beydağ','Bornova','Buca','Çeşme','Çiğli','Dikili','Foça','Gaziemir','Güzelbahçe','Karabağlar','Karaburun','Karşıyaka','Kemalpaşa','Kınık','Kiraz','Konak','Menderes','Menemen','Narlıdere','Ödemiş','Seferihisar','Selçuk','Tire','Torbalı','Urla'];
+  $('#d-ilce').innerHTML = ILCELER.map(i => `<option${i === 'Menemen' ? ' selected' : ''}>${i}</option>`).join('');
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const sayi = n => n.toLocaleString('tr-TR');
+  const azHareket = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let veri = null, ozel = null, gosterilen = 0;
+
+  function profil() {
+    const e = +$('#d-egitim').value;
+    return {
+      egitim: e, puanTuru: e <= 2 ? 'P94' : e === 3 ? 'P93' : 'P3', puan: +$('#d-puan').value || null,
+      il: 'İzmir', ilce: $('#d-ilce').value, cinsiyet: $('#d-cins').value, yas: +$('#d-yas').value || null,
+      ehliyet: $('#d-ehl').value, kategoriler: ['memur', 'sozlesmeli', 'isci', 'ozel', 'kpss', 'typ'],
+      ozelKapsam: 'yakin', ozelDurum: [], isler: [], surum: 2,
+    };
+  }
+
+  // Sayacı eski değerden yenisine kaydır (kullanıcı bir şey değiştirince ne değiştiğini gösterir)
+  function say(hedef) {
+    const el = $('#d-sayi'), bas = gosterilen, t0 = performance.now(), sure = azHareket ? 0 : 650;
+    gosterilen = hedef;
+    const adim = t => {
+      const k = sure ? Math.min(1, (t - t0) / sure) : 1;
+      el.textContent = sayi(Math.round(bas + (hedef - bas) * (1 - Math.pow(1 - k, 3))));
+      if (k < 1) requestAnimationFrame(adim);
+    };
+    requestAnimationFrame(adim);
+  }
+
+  function hesapla() {
+    if (!veri) return;
+    const p = profil();
+    const hepsi = (veri.ilanlar || []).length + ((ozel && ozel.ilanlar) || []).length;
+    const yakin = Radar.sonuclar(veri, ozel, p);
+    // Öne çıkanlar: şartları daha çok açıkça tutan ilanlar (cinsiyet ve yaş açıkça uyan, kendi ilçesindeki) önce
+    const puan = ({ i, s }) => s.nedenler.filter(n => n.k === 'ok').length + (s.ilceAyni ? 1 : 0)
+      + ((i.kadrolar || []).some(k => k.cinsiyet === p.cinsiyet) ? 2 : 0) + (i.yasUst ? 1 : 0);
+    const uygun = yakin.filter(x => x.s.durum === 'uygun')
+      .sort((a, b) => puan(b) - puan(a) || (a.i.sonBasvuru || '9').localeCompare(b.i.sonBasvuru || '9'));
+    say(uygun.length);
+    $('#d-alt').innerHTML = `ilan sana uyuyor. <strong>${sayi(hepsi)}</strong> ilan içinden ${esc(p.ilce)} ve yakınındakilere baktım.`;
+    $('#d-liste').innerHTML = uygun.slice(0, 3).map(({ i, s }) => `<li><h3>${esc(i.baslik)}</h3><div class="yer">${esc(i.ilce ? i.ilce + ', ' : '')}${esc(i.il || '')}${i.sektor === 'ozel' ? ', özel sektör' : ', kamu'}</div>
+      <ul class="neden">${s.nedenler.filter(n => n.k === 'ok').slice(0, 3).map(n => `<li>${esc(n.t)}</li>`).join('')}</ul></li>`).join('')
+      || '<li class="yukleniyor">Bu bilgilerle şu an tam uyan ilan yok. Okulu ya da ilçeyi değiştirip bak.</li>';
+  }
+
+  document.querySelectorAll('#deneme select, #deneme input').forEach(el => el.addEventListener(el.tagName === 'SELECT' ? 'change' : 'input', hesapla));
+  $('#d-ac').addEventListener('click', () => { try { localStorage.setItem('radar.profil', JSON.stringify(profil())); } catch {} });
+
+  const t = '?t=' + Math.floor(Date.now() / 6e5);
+  fetch('../ilan/veri/ilanlar.json' + t).then(r => r.json()).then(async v => {
+    veri = v;
+    const d = (v.ozelIller || []).find(x => x.il === 'İzmir');
+    if (d) ozel = await fetch('../ilan/veri/' + d.dosya + t).then(r => r.json()).catch(() => null);
+    const iskur = ((ozel && ozel.ilanlar) || []).length + v.ilanlar.filter(i => i.kaynak === 'İŞKUR').length;
+    $('#k-gov').textContent = sayi(v.ilanlar.filter(i => !i.kaynak || i.kaynak === 'ilan.gov.tr').length);
+    $('#k-iskur').textContent = sayi(iskur);
+    $('#k-osym').textContent = sayi((v.duyurular || []).length);
+    const g = new Date(v.guncelleme);
+    const saat = g.toLocaleString('tr-TR', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
+    $('#k-son').textContent = 'Son tarama ' + saat;
+    $('#d-guncel').textContent = 'İlanlar ' + saat + ' itibarıyla';
+    hesapla();
+  }).catch(() => { $('#d-alt').textContent = 'İlanlar şu an yüklenemedi. Sayfayı yenileyip tekrar dene.'; $('#d-sayi').textContent = '–'; });
+
+  fetch('../ilan/indir/surum.json' + t).then(r => r.json()).then(s => { $('#surum').textContent = `Sürüm ${s.surum}, 290 KB, Android 8 ve üstü`; }).catch(() => {});
+})();
+</script>
+</body>
+</html>
