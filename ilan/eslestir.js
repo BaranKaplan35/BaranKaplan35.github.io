@@ -31,7 +31,7 @@
     const iyi = ks.filter(k => k.sonuc[0] === 'ok'), belki = ks.filter(k => k.sonuc[0] === 'q');
     if (iyi.length) {
       const sayi = iyi.reduce((a, k) => a + (k.sayi || 0), 0);
-      n.push({ t: `${iyi.length === ks.length ? 'Tüm kadrolar' : iyi.length + ' kadro'} ${SEV_AD[p.egitim].toLocaleLowerCase('tr-TR')} mezununa açık${sayi ? ` (${sayi} kişi)` : ''}`, k: 'ok' });
+      n.push({ t: `${ks.length === 1 ? '' : iyi.length === ks.length ? 'Tüm kadrolar ' : iyi.length + ' kadro '}${ks.length === 1 ? SEV_AD[p.egitim] : SEV_AD[p.egitim].toLocaleLowerCase('tr-TR')} mezununa açık${sayi ? ` (${sayi} kişi)` : ''}`, k: 'ok' });
     } else if (belki.length) {
       n.push({ t: i.eksik ? 'Ayrıntılar birkaç saat içinde eklenecek, şimdilik ilana bak' : 'Öğrenim şartı net değil, ilan metnine bak', k: 'q' }); supheli = true;
     } else {
