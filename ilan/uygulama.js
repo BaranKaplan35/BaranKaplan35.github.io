@@ -18,7 +18,7 @@
     get(k, d) { try { return JSON.parse(localStorage.getItem('radar.' + k)) ?? d; } catch { return d; } },
     set(k, v) { try { localStorage.setItem('radar.' + k, JSON.stringify(v)); } catch {} },
   };
-  const VARSAYILAN = { egitim: 2, puanTuru: 'P94', puan: '', il: 'İzmir', ilce: '', cinsiyet: '', yas: '', ehliyet: '', kategoriler: KATEGORI.map(x => x.k), ozelKapsam: 'yakin', ozelDurum: [], isler: [], bolum: '', surum: 2 };
+  const VARSAYILAN = { egitim: 2, puanTuru: 'P94', puan: '', il: 'İzmir', ilce: '', cinsiyet: '', yas: '', ehliyet: '', kategoriler: KATEGORI.map(x => x.k), ozelKapsam: 'yakin', ozelDurum: [], isler: [], bolum: '', kamuKapsam: 'il', surum: 2 };
   let profil = store.get('profil', null);
   if (profil) { if (!profil.surum && profil.ozelKapsam === 'ilce') profil.ozelKapsam = 'yakin'; profil = { ...VARSAYILAN, ...profil, surum: 2 }; }
   let veri = store.get('veri', { ilanlar: [] });
@@ -76,7 +76,8 @@
         <div class="alan"><label for="k-puan">Puan</label><input id="k-puan" type="number" inputmode="decimal" step="0.01" data-k="puan" value="${esc(s.puan)}" placeholder="Örneğin 70"></div>`],
       ['Nerede oturuyorsun?', 'Kamu işçi ilanlarında e-Devlet\'teki adresin esas alınır. Özel sektörde evine yakın işleri öne çıkarırım.', () => `
         <div class="alan"><label for="k-il">İl</label><select id="k-il" data-k="il">${ILLER.map(i => `<option${i === s.il ? ' selected' : ''}>${i}</option>`).join('')}</select></div>
-        <div class="alan"><label for="k-ilce">İlçe</label><input id="k-ilce" type="text" data-k="ilce" value="${esc(s.ilce)}" placeholder="Örneğin Menemen"></div>`],
+        <div class="alan"><label for="k-ilce">İlçe</label><input id="k-ilce" type="text" data-k="ilce" value="${esc(s.ilce)}" placeholder="Örneğin Menemen"></div>
+        <div class="alan"><span class="etiket">Kamu ilanlarını nereden göstereyim?</span><div class="secenek" data-k="kamuKapsam">${opt('Sadece ' + s.il, 'il', (s.kamuKapsam || 'il') === 'il')}${opt('Tüm Türkiye', 'turkiye', s.kamuKapsam === 'turkiye')}</div><small>Memur ve sözleşmeli ilanların çoğunda ikamet şartı yok; başka şehre taşınabilirsen Tüm Türkiye'yi seç.</small></div>`],
       ['Hangi ilanları görmek istersin?', 'Seçimlerini daha sonra Profil\'den değiştirebilirsin.', () => `
         <div class="alan"><div class="kat" data-k="kategoriler">${KATEGORI.map(x => `<button class="${s.kategoriler.includes(x.k) ? 'on' : ''}" data-v="${x.k}"><span class="kutu">${ic('tik')}</span><span><b>${esc(x.ad)}</b><span>${esc(x.acik)}${x.k === 'ozel' && !ozelVar ? `. ${esc(s.il)} için henüz eklenmedi.` : ''}</span></span></button>`).join('')}</div></div>
         ${s.kategoriler.includes('ozel') ? `<div class="alan"><span class="etiket">Özel sektörde ne kadar uzağa bakılsın?</span><div class="secenek" data-k="ozelKapsam">${opt('Sadece ilçem', 'ilce', s.ozelKapsam === 'ilce')}${opt('İlçem ve yakını', 'yakin', s.ozelKapsam === 'yakin')}${opt('Tüm ' + s.il, 'il', s.ozelKapsam === 'il')}</div>${yakin.length ? `<small>Yakın ilçeler: ${esc(yakin.join(', '))}</small>` : ''}</div>` : ''}
@@ -248,6 +249,15 @@
     document.body.appendChild(kok); kisa();
   }
 
+  // Kamu ilanlarının yeri: sadece ilim / tüm Türkiye (sayılarıyla)
+  function kamuCipleri() {
+    const kat = profil.kategoriler.filter(k => ['memur', 'sozlesmeli', 'isci', 'typ'].includes(k));
+    if (!kat.length) return '';
+    const acik = (veri.ilanlar || []).filter(i => i.sektor !== 'ozel' && kat.includes(E.kategori(i)) && (i.sonBasvuru == null || E.gun(i.sonBasvuru) >= 0) && E.eslestir(i, profil).durum !== 'degil');
+    const ilde = acik.filter(i => window.Radar.kamuYerTutar(i, { ...profil, kamuKapsam: 'il' })).length;
+    const k = profil.kamuKapsam || 'il';
+    return `<div class="filtre"><span class="etk">Kamu ilanları</span>${[['il', `${profil.il} ${ilde}`], ['turkiye', `Tüm Türkiye ${acik.length}`]].map(([v, a]) => `<button class="chip${k === v ? ' on' : ''}" data-kamu="${v}">${esc(a)}</button>`).join('')}</div>`;
+  }
   // Özel sektör mesafesini liste üstünden tek dokunuşla değiştir
   function mesafeCipleri() {
     if (!profil.kategoriler.includes('ozel') || !profil.ilce) return '';
@@ -264,7 +274,7 @@
   const sektor = x => x.i.sektor === 'ozel' ? 'ozel' : 'kamu';
   function bolumler(liste, aktif) {
     const say = { kamu: 0, ozel: 0 }; liste.forEach(x => say[sektor(x)]++);
-    if (!say.kamu || !say.ozel) return '';
+    if ((!say.kamu || !say.ozel) && aktif === 'hepsi') return '';
     return `<div class="bolum" role="tablist">${[['hepsi', 'Tümü', liste.length], ['kamu', 'Kamu', say.kamu], ['ozel', 'Özel', say.ozel]].map(([k, a, n]) => `<button role="tab" aria-selected="${aktif === k}" class="${aktif === k ? 'on' : ''}" data-u="${k}">${a}<em>${n}</em></button>`).join('')}</div>`;
   }
   const bosDurum = (b, m) => `<div class="bos"><b>${b}</b>${m}</div>`;
@@ -283,15 +293,16 @@
       const tam = liste.filter(x => x.s.durum === 'uygun').length;
       h = ust('Sana uygun') + uygulamaKarti()
         + `<div class="ozet"><div class="ilk"><b>${tam}</b>uygun ilan</div><div><b>${liste.length - tam}</b>kontrol edilecek</div><div><b>${hepsi.length}</b>açık ilan</div></div>`
-        + aramaKutusu() + mesafeCipleri() + bolumler(tumu, ufiltre)
+        + aramaKutusu() + kamuCipleri() + mesafeCipleri() + bolumler(tumu, ufiltre)
         + `<div class="liste">${arama ? '' : duyuruKartlari()}${liste.length ? liste.map(x => kart(x, true)).join('') : arama
           ? bosDurum(`“${esc(arama)}” için uygun ilan bulunamadı`, 'Tüm ilanlar sekmesinde şartlarını tutmayan ilanlar da listelenir.')
+          : ufiltre === 'kamu' && (profil.kamuKapsam || 'il') === 'il' ? bosDurum(`${esc(profil.il)}'de şu an sana uygun kamu ilanı yok`, 'Yukarıdan “Tüm Türkiye”yi seçersen ikamet şartı olmayan diğer şehirlerdeki ilanları da görürsün.')
           : aktifFiltre() ? bosDurum('Bu filtrelerle ilan yok', 'Filtreleri gevşetmeyi ya da temizlemeyi dene.')
           : bosDurum('Şu an şartlarına uyan açık ilan yok', 'İlanlar günde dört kez güncellenir. Profil\'den kategori ekleyebilir ya da özel sektör mesafesini genişletebilirsin.')}</div>`;
     } else if (sekme === 'tum') {
       havuz = hepsi;
       const f = sirala(filtreUygula(hepsi));
-      h = ust('Tüm ilanlar', `${f.length} / ${hepsi.length} açık ilan`) + aramaKutusu()
+      h = ust('Tüm ilanlar', `${f.length} / ${hepsi.length} açık ilan`) + aramaKutusu() + kamuCipleri() + mesafeCipleri()
         + `<div class="liste">${f.length ? f.map(x => kart(x, false)).join('') : bosDurum('Bu filtrelerle ilan yok', 'Filtreleri gevşetmeyi ya da temizlemeyi dene.')}</div>`;
     } else if (sekme === 'basvuru') {
       const ids = Object.keys(basvuru).sort((a, b) => basvuru[b].z - basvuru[a].z);
@@ -307,6 +318,7 @@
           ${satir('Cinsiyet', p.cinsiyet === 'kadin' ? 'Kadın' : p.cinsiyet === 'erkek' ? 'Erkek' : 'Belirtilmedi')}${satir('Yaş', p.yas || 'Belirtilmedi')}${satir('Sürücü belgesi', p.ehliyet === 'var' ? 'Var' : p.ehliyet === 'yok' ? 'Yok' : 'Belirtilmedi')}
           ${p.ozelDurum.length ? satir('Özel durum', esc(p.ozelDurum.join(', '))) : ''}</dl></div>
         <div class="blok"><dl>${satir('Gösterilenler', KATEGORI.filter(x => p.kategoriler.includes(x.k)).map(x => esc(x.ad)).join(', ') || 'Hiçbiri')}
+          ${satir('Kamu ilanları', (p.kamuKapsam || 'il') === 'il' ? 'Sadece ' + esc(p.il) : 'Tüm Türkiye')}
           ${p.kategoriler.includes('ozel') ? satir('Özel sektör', p.ozelKapsam === 'ilce' ? 'Yalnızca ilçem' : p.ozelKapsam === 'yakin' ? 'İlçem ve yakını' : 'Tüm il') : ''}
           ${satir('Aradığın işler', (p.isler || []).length ? esc(p.isler.join(', ')) : 'Tümü')}</dl></div>
         <button class="btn ikinci" id="duzenle">Bilgilerimi düzenle</button>
@@ -327,6 +339,7 @@
     if ($('#filtreAc')) $('#filtreAc').onclick = filtrePaneli;
     if ($('#filtreTemizle')) $('#filtreTemizle').onclick = () => { F = { ...F0, turler: [], ilceler: [] }; store.set('filtreler', F); ciz(); };
     document.querySelectorAll('[data-fkaldir]').forEach(b => b.onclick = () => filtreKaldir(b.dataset.fkaldir));
+    document.querySelectorAll('[data-kamu]').forEach(b => b.onclick = () => { profil.kamuKapsam = b.dataset.kamu; store.set('profil', profil); ciz(); });
     document.querySelectorAll('[data-kapsam]').forEach(b => b.onclick = () => { profil.ozelKapsam = b.dataset.kapsam; store.set('profil', profil); ciz(); });
     aramaBagla(hepsi.map(x => x.i));
   }

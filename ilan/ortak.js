@@ -26,9 +26,17 @@
     const t = Object.entries(KOMSU).find(([k]) => low(k) === low(il)); if (!t) return [];
     const e = Object.entries(t[1]).find(([k]) => low(k) === low(ilce)); return e ? e[1] : [];
   }
+  // Kamu ilanı: varsayılan olarak yalnızca kullanıcının ilindekiler; "turkiye" seçilirse hepsi.
+  // İli belirtilmemiş ya da Türkiye geneli ilanlar her zaman gösterilir.
+  function kamuYerTutar(i, profil) {
+    if ((profil.kamuKapsam || 'il') === 'turkiye') return true;
+    if (!i.il || /türkiye|tüm iller|genel/i.test(i.il)) return true;
+    return low(i.il) === low(profil.il);
+  }
   // Özel sektör ilanı seçilen mesafeye giriyor mu?  ilce | yakin | il
   function mesafeTutar(i, profil, s) {
-    if (i.sektor !== 'ozel' || !profil.ilce) return true;
+    if (i.sektor !== 'ozel') return kamuYerTutar(i, profil);
+    if (!profil.ilce) return true;
     const k = profil.ozelKapsam || 'yakin';
     if (k === 'il') return true;
     if (s.ilceAyni) return true;
@@ -67,5 +75,5 @@
       .map(x => ({ id: x.i.id, baslik: x.i.baslik, yer: x.i.ilce || x.i.il || '' }))
       .concat(duyurular(veri, profil).map(d => ({ id: d.id, baslik: 'ÖSYM: ' + d.baslik, yer: '' })));
   }
-  g.Radar = { sonuclar, bildirimListesi, yakinlar, duyurular };
+  g.Radar = { sonuclar, bildirimListesi, yakinlar, duyurular, kamuYerTutar };
 })(typeof window !== 'undefined' ? window : globalThis);
