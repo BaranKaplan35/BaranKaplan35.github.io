@@ -32,7 +32,10 @@ export async function listele(page, { kamu, il = null, maxSayfa = 60 }) {
   }
   await Promise.all([
     page.waitForNavigation({ timeout: 60000 }).catch(() => {}),
-    page.click('a:text-is("Ara")'),
+    page.click('a[href*="CommandItem_Search"]', { force: true, timeout: 20000 }).catch(async e => {
+      // görünmüyorsa sayfanın kendi arama fonksiyonunu çağır (Ara düğmesine basmakla aynı)
+      await page.evaluate(() => window.__doPostBack('ctl04$ctlAcikIsPageCommand$CommandItem_Search', ''));
+    }),
   ]);
   const hepsi = new Map();
   for (let s = 0; s < maxSayfa; s++) {
@@ -50,9 +53,10 @@ export async function listele(page, { kamu, il = null, maxSayfa = 60 }) {
     for (const r of satirlar) if (!hepsi.has(r.no)) { hepsi.set(r.no, r); yeni++; }
     const sonraki = await page.$('#ctl04_ctlDataPagerDetay_btnNext');
     if (!yeni || satirlar.length < 15 || !sonraki) break;
-    await Promise.all([page.waitForNavigation({ timeout: 60000 }).catch(() => {}), sonraki.click()]);
+    await Promise.all([page.waitForNavigation({ timeout: 60000 }).catch(() => {}), sonraki.click({ force: true })]);
     await wait(1200);
   }
+  if (!hepsi.size) throw new Error('İŞKUR listesi boş geldi: ' + (await page.evaluate(() => document.body.innerText.replace(/\s+/g, ' ').slice(0, 300))));
   return [...hepsi.values()];
 }
 

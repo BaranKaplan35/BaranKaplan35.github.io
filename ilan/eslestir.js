@@ -48,17 +48,24 @@
       else if (!turler.includes(benim)) { n.push({ t: `KPSS ${turler.join(', ')} isteniyor, seninki ${benim}`, k: 'x' }); kotu = true; }
       else if (kp.tabanPuan && p.puan < kp.tabanPuan) { n.push({ t: `Taban puan ${kp.tabanPuan}, senin puanın ${p.puan}`, k: 'x' }); kotu = true; }
       else n.push({ t: `KPSS ${benim}${kp.tabanPuan ? ' taban ' + kp.tabanPuan : ''}, senin puanın ${p.puan}`, k: 'ok' });
-    } else if (kp.gerekli === false) n.push({ t: 'KPSS şartı yok', k: 'ok' });
+    } else if (kp.gerekli === false && i.sektor !== 'ozel') n.push({ t: 'KPSS şartı yok', k: 'ok' });
 
     // Yaş
-    if (i.yasUst && p.yas) {
-      if (p.yas > i.yasUst) { n.push({ t: `Üst yaş sınırı ${i.yasUst}`, k: 'x' }); kotu = true; }
+    if (p.yas && i.yasUst && p.yas > i.yasUst) { n.push({ t: `Üst yaş sınırı ${i.yasUst}`, k: 'x' }); kotu = true; }
+    if (p.yas && i.yasAlt && p.yas < i.yasAlt) { n.push({ t: `En az ${i.yasAlt} yaş isteniyor`, k: 'x' }); kotu = true; }
+    if (i.yasAlt && i.yasUst && p.yas && p.yas >= i.yasAlt && p.yas <= i.yasUst) n.push({ t: `${i.yasAlt}-${i.yasUst} yaş arası, sen ${p.yas}`, k: 'ok' });
+
+    // Engelli / eski hükümlü / TMY gibi özel gruplara açılan ilanlar
+    if (i.ozelGrup && !(p.ozelDurum || []).some(d => i.ozelGrup.includes(d))) {
+      n.unshift({ t: `Sadece "${i.ozelGrup}" belgesi olanlar başvurabilir`, k: 'x' }); kotu = true;
     }
 
     // Yer
     const ilAyni = low(i.il) === low(p.il);
-    const ilceAyni = i.ilce && low(i.ilce) === low(p.ilce);
-    if (i.ikamet === 'ilce') {
+    const ilceAyni = !!(i.ilce && p.ilce && low(i.ilce) === low(p.ilce));
+    if (i.sektor === 'ozel') {
+      n.push(ilceAyni ? { t: `${i.ilce}'de, evine yakın`, k: 'ok' } : ilAyni ? { t: `${i.ilce || i.il}, ${i.il} içinde`, k: 'ok' } : { t: `İş yeri ${i.ilce ? i.ilce + ', ' : ''}${i.il}`, k: 'q' });
+    } else if (i.ikamet === 'ilce') {
       if (ilceAyni) n.push({ t: `${i.ilce} ikametlilere, sen de oradasın`, k: 'ok' });
       else { n.push({ t: `Sadece ${i.ilce || i.il} ikametlileri başvurabiliyor`, k: 'x' }); kotu = true; }
     } else if (i.ikamet === 'il') {
@@ -67,8 +74,6 @@
     } else if (i.ikamet === 'yok') n.push({ t: ilAyni ? `İş ${i.il}'de, ikamet şartı yok` : `İkamet şartı yok, iş yeri ${i.il || 'belirtilmemiş'}`, k: 'ok' });
     else { n.push({ t: `İkamet şartı belirsiz, iş yeri ${i.il || '?'}`, k: 'q' }); }
 
-    // Tür tercihi
-    if (p.turler && p.turler.length && i.tur && !p.turler.includes(i.tur)) kotu = true;
 
     // Süre
     const g = gun(i.sonBasvuru);
@@ -83,8 +88,10 @@
     });
 
     const durum = kotu ? 'degil' : supheli ? 'belki' : 'uygun';
-    return { durum, nedenler: n, kadrolar: ks, yakin: ilAyni };
+    return { durum, nedenler: n, kadrolar: ks, yakin: ilAyni, ilceAyni };
   }
   const cap = s => s ? s[0].toLocaleUpperCase('tr-TR') + s.slice(1) : s;
-  g.Eslestir = { eslestir, gun, tarih, SEV_AD };
+  // İlanın hangi kategoriye girdiği (profilde açılıp kapatılabilir)
+  const kategori = i => i.sektor === 'ozel' ? 'ozel' : i.tur === 'isci' ? 'isci' : i.tur === 'memur' ? 'memur' : i.tur === 'sozlesmeli' ? 'sozlesmeli' : 'diger';
+  g.Eslestir = { eslestir, gun, tarih, SEV_AD, kategori };
 })(window);
