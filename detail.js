@@ -3,8 +3,9 @@
 const S=window.SITE,P=S.projects,X=window.BK,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const {esc,byId,href,TAG,COL,CATN,ICO,ARROW,CHK,UP}=X;
 const VID={arena:{src:'vid/arena-web.mp4',poster:'img/arena-kahve.jpg'},mahkeme:{src:'vid/mahkeme-web.mp4',poster:'img/mahkeme-itiraz.jpg'}};
-const HERO={kaptorix:'img/kaptorix-chat.jpg',devre:'img/devre.jpg'};
+const HERO={radar:'radar/img/og.jpg',kaptorix:'img/kaptorix-chat.jpg',devre:'img/devre.jpg'};
 const GAL={
+ radar:[['radar/img/og.jpg','Tanıtım sitesi: bilgilerini seç, sana uyan ilan sayısı anında değişsin'],['radar/img/liste.jpg','Uygulama: sana uyan ilanlar ve nedenleri'],['radar/img/detay.jpg','İlan ayrıntısı: hangi şart neden tutuyor'],['radar/img/arama.jpg','Arama eş anlamlıları biliyor: kasa yazınca kasiyer']],
  arena:[['img/arena-kahve.jpg','Kahvehanede satranç ve tavla aynı anda oynanıyor'],['img/arena-chess.jpg','Satranç hamlelerini kendi yazdığım motor seçiyor'],['img/arena-gece.jpg','Akşam: sokak lambaları yanıyor, sohbet sürüyor'],['img/arena-full.jpg','Uygulamanın tamamı: mahalle, olay akışı, komşu kartları']],
  mahkeme:[['img/mahkeme-itiraz.jpg','Avukat itiraz ediyor, hâkim karar veriyor'],['img/mahkeme-karar.jpg','Gerekçeli ve damgalı karar'],['img/mahkeme.jpg','Duruşma salonu ve tutanak']],
  kaptorix:[['img/kaptorix.jpg','KAPTORIX\'in web sürümü: dönen 3B atom'],['img/kaptorix-chat.jpg','Soruya göre ilgili projeleri kart olarak gösteriyor']],
@@ -13,8 +14,9 @@ const STATS={
  arena:[['8','yapay zekâ komşu'],['2','gerçek kurallı oyun'],['7','kendiliğinden çıkan olay']],
  mahkeme:[['6','rol, her biri ayrı ajan'],['3','itiraz hakkı'],['1','gerekçeli karar']],
  kaptorix:[['32','araç'],['16','eylem modülü'],['3','erişim yolu']],
- ders:[['77','ders'],['~40 GB','içerik'],['0','internet bağlantısı']]};
-const ORDER=['arena','mahkeme','kaptorix','devre','nabiz','agentoffice','ders','emanet','lab','yarisma','ag','izinde','saksi','kelebek'];
+ ders:[['77','ders'],['~40 GB','içerik'],['0','internet bağlantısı']],
+ radar:[['4','resmi kaynak'],['4','tarama / gün'],['0 TL','ücret, reklam yok']]};
+const ORDER=['radar','arena','mahkeme','kaptorix','devre','nabiz','agentoffice','ders','emanet','lab','yarisma','ag','izinde','saksi','kelebek'];
 const media=id=>{const p=byId[id];
  if(VID[id])return '<div class="frame dv"><div class="bar"><i></i><i></i><i></i><span>'+esc(p.name)+' · gerçek kayıt</span></div><video src="'+VID[id].src+'" poster="'+VID[id].poster+'" muted loop playsinline preload="metadata" aria-label="'+esc(p.name)+' tanıtım videosu"></video><button class="vplay" aria-label="Sesi aç/kapat" hidden></button></div>';
  if(HERO[id])return '<div class="frame dv"><div class="bar"><i></i><i></i><i></i><span>'+esc(p.name)+'</span></div><img src="'+HERO[id]+'" alt="'+esc(p.name)+' ekranı"></div>';
@@ -25,7 +27,7 @@ function render(id){const p=byId[id];if(!p){location.hash='';return}const c=COL[
  $('#detail').innerHTML=
  '<section class="dhero" style="--c:'+c+'"><div class="wrap"><nav class="crumb" aria-label="Konum"><a href="#">Ana sayfa</a><span>›</span><a href="#projeler">Projeler</a><span>›</span><b>'+esc(p.name)+'</b></nav><div class="dgrid">'+
   '<div class="dtx"><div class="dchips"><span class="chip" style="background:color-mix(in srgb,'+c+' 13%,#fff);color:color-mix(in srgb,'+c+' 82%,#000)">'+esc(p.kind)+'</span><span class="pill"><i></i>'+esc(p.status)+'</span></div><h1>'+esc(p.name)+'</h1><p class="dtag">'+esc(TAG[id])+'</p><p class="ddesc">'+esc(p.desc)+'</p>'+
-  '<div class="btns">'+(h?'<a class="btn p" href="'+esc(h)+'" target="_blank" rel="noopener">'+(gh?'GitHub\'da incele':'Canlı dene')+' <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>':'')+'<a class="btn s" href="#projeler">Tüm projeler</a></div>'+
+  '<div class="btns">'+(h?'<a class="btn p" href="'+esc(h)+'" target="_blank" rel="noopener">'+(gh?'GitHub\'da incele':(p.cta||'Canlı dene'))+' <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>':'')+'<a class="btn s" href="#projeler">Tüm projeler</a></div>'+
   '<dl class="dmeta"><div><dt>Rolüm</dt><dd>'+esc(p.role||'-')+'</dd></div><div><dt>Kategori</dt><dd>'+CATN[p.cat]+'</dd></div></dl></div>'+
   '<div class="dmedia">'+media(id)+'</div></div></div></section>'+
  (STATS[id]?'<section class="wrap"><div class="dstats rv">'+STATS[id].map(s=>'<div>'+UP+'<b>'+esc(s[0])+'</b><span>'+esc(s[1])+'</span></div>').join('')+'</div></section>':'')+

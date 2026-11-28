@@ -25,6 +25,13 @@ projects:[
   solutionTitle:'Her rolü başka bir ajan oynuyor.',solution:'Dava yazılınca savcı suçlar, avukat savunur, tanıklar sorgulanır, hâkim gerekçeli bir karar verir. Her ajan yalnızca kendi rolünü bilir ve diğerlerinin söylediklerine cevap verir.',
   steps:[['Davayı yaz','Kimin neyle suçlandığını birkaç cümleyle anlat.'],['Duruşmayı izle','Ajanlar sırayla söz alır, itiraz eder, sorgular.'],['Kararı oku','Hâkim gerekçesiyle hükmü açıklar.']],
   next:'Jüri modu ve ziyaretçinin avukatlardan birini kendisinin oynaması.'},
+ {id:'radar',name:'İlan Radar',kind:'Mobil uygulama',cat:'sw',status:'Yayında',link:'radar/',cta:'Uygulamayı gör',
+  desc:'Kamu ve özel sektör iş ilanlarını okuyup kişinin eğitimine, KPSS puanına, yaşına ve oturduğu ilçeye göre süzen ücretsiz Android uygulaması. Her ilanın yanında neden uygun olduğunu yazıyor.',
+  tags:['Android','Playwright','GitHub Actions','Gemini'],role:'Tek başıma, Claude ile birlikte',stack:'JavaScript, Java (Android, WorkManager, JavaScriptSandbox), Node.js + Playwright, GitHub Actions, Cloudflare Workers, Gemini',
+  problemTitle:'İlan çok, hangisine başvurulabileceği belli değil.',problem:'Kız arkadaşım KPSS\'ye girip iş aramaya başladı. Piyasadaki uygulamalar ücretliydi ya da reklam doluydu; üstelik ilanları sadece listeliyor, hangisine başvurabileceğini kişinin kendisinin bulmasını bekliyordu.',
+  solutionTitle:'İlanları okuyup şartları senin yerine kontrol eden bir radar.',solution:'Günde dört kez ilan.gov.tr, İŞKUR ve ÖSYM\'deki herkese açık ilanları okuyan bir toplayıcı yazdım. Kamu ilanlarının şartlarını yapay zekâ çıkarıyor; telefondaki uygulama eğitim, yaş, cinsiyet, ehliyet, ikamet ve KPSS şartlarını tek tek kontrol edip uymayanları eliyor. Kişisel bilgiler sunucuya gitmiyor, eşleştirme telefonda yapılıyor; yeni uygun ilan çıkınca bildirim geliyor.',
+  steps:[['Okur','Toplayıcı günde dört kez resmi sitelerdeki ilanları açar ve şartlarını çıkarır.'],['Süzer','Telefon, ilanları eğitimine, puanına ve ilçene göre kontrol eder.'],['Haber verir','Yeni uygun ilan çıkınca bildirim gönderir, başvuruyu takip ettirir.']],
+  next:'Özel sektör ilanlarını başka illere açmak ve Play Store\'a çıkarmak.'},
  {id:'agentoffice',name:'AgentOffice',kind:'Çoklu ajan uygulaması',cat:'ai',status:'Açık kaynak',link:'https://github.com/BaranKaplan35/agent-office',
   desc:'Yapay zekâ ajanlarının low-poly 3D bir ofiste birlikte çalıştığı uygulama. Ajanlar farklı yapay zekâ modelleriyle çalışabiliyor.',
   tags:['Three.js','Çoklu ajan','Çoklu model'],role:'Tek başıma, Claude Code ile',stack:'JavaScript, Three.js, birden fazla yapay zekâ sağlayıcısı',
@@ -97,5 +104,6 @@ timeline:[
  ['10 Kasım 2026','İZİNDE ve Gizli Rota','Anma günü için iki oyun yapıp sundum.'],
  ['Kasım 2026','Ders Kütüphanesi kurumda','77 ders internetsiz olarak kurumdaki bütün bilgisayarlara kuruldu.'],
  ['Kasım 2026','AgentOffice açık kaynak','3D ofisli çoklu ajan uygulamamı GitHub\'da herkese açtım.'],
+ ['28 Kasım 2026','İlan Radar','Kamu ve özel sektör iş ilanlarını kişiye göre süzen Android uygulamasını ve tanıtım sitesini yayına aldım.'],
  ['Şimdi','Mahalle Arena ve Mahkeme','Kendi kendine yaşayan bir mahalle ve ajanların dava tartıştığı bir mahkeme.']
 ]};
