@@ -1,0 +1,1 @@
+-keepclassmembers class tr.baran.ilanradar.Kopru { @android.webkit.JavascriptInterface <methods>; }

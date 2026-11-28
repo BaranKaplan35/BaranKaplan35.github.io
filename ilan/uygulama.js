@@ -102,16 +102,7 @@
   }
 
   // ---------- Listeler ----------
-  function sonuclar() {
-    const kat = new Set(profil.kategoriler);
-    const ozelListe = kat.has('ozel') && low(ozel.il) === low(profil.il) ? ozel.ilanlar || [] : [];
-    return [...(veri.ilanlar || []), ...ozelListe]
-      .filter(i => kat.has(E.kategori(i)) || (E.kategori(i) === 'diger' && kat.has('memur')))
-      .filter(i => arama ? A.eslesir(i, arama) : true)
-      .map(i => ({ i, s: E.eslestir(i, profil) }))
-      .filter(x => x.i.sektor !== 'ozel' || profil.ozelKapsam === 'il' || !profil.ilce || x.s.ilceAyni)
-      .filter(x => x.i.sonBasvuru == null || E.gun(x.i.sonBasvuru) >= 0);
-  }
+  const sonuclar = () => window.Radar.sonuclar(veri, ozel, profil, arama);
   function kart({ i, s }, nedenGoster) {
     const g = E.gun(i.sonBasvuru);
     const b = basvuru[i.id];
@@ -152,6 +143,15 @@
     document.querySelectorAll('[data-sil]').forEach(b => b.onclick = () => { profil.isler = profil.isler.filter(x => x !== b.dataset.sil); store.set('profil', profil); ciz(); });
     if ($('#hepsini')) $('#hepsini').onclick = () => { hepsiniGoster = !hepsiniGoster; ciz(); };
   }
+  let yeniSurum = null;
+  fetch('indir/surum.json?t=' + Math.floor(Date.now() / 36e5)).then(r => r.json()).then(s => { yeniSurum = s; if (!taslak && !$('#sheet').classList.contains('on')) ciz(); }).catch(() => {});
+  const uygulamaIcinde = () => !!window.RadarApp;
+  // Uygulama içindeyse ve sitede daha yeni APK varsa güncelleme kartı
+  function uygulamaKarti() {
+    if (!yeniSurum || !uygulamaIcinde()) return '';
+    let k = 0; try { k = window.RadarApp.surum(); } catch {}
+    return k < yeniSurum.kod ? `<a class="card duyuru" href="${esc(yeniSurum.apk)}"><div class="kurum">Güncelleme</div><h3>Yeni sürüm var (${esc(yeniSurum.surum)}): dokun, indir ve kur</h3><div class="sub">${esc(yeniSurum.notlar || '')}</div></a>` : '';
+  }
   function duyuruKartlari() {
     if (!profil.kategoriler.includes('kpss') || !(veri.duyurular || []).length) return '';
     return (veri.duyurular || []).slice(0, 3).map(d => `<a class="card duyuru" href="${esc(d.url)}" target="_blank" rel="noopener"><div class="kurum">ÖSYM duyurusu${d.yayim ? ' · ' + esc(E.tarih(d.yayim)) : ''}</div><h3>${esc(d.baslik)}</h3><div class="sub">${esc(d.ozet)}</div></a>`).join('');
@@ -175,7 +175,7 @@
       const liste = ufiltre === 'hepsi' ? tumu : tumu.filter(x => sektor(x) === ufiltre);
       const tam = liste.filter(x => x.s.durum === 'uygun').length;
       h = ust('Sana uygun') + `<div class="stat"><div><b>${tam}</b><span>uygun</span></div><div><b>${liste.length - tam}</b><span>kontrol et</span></div><div><b>${hepsi.length}</b><span>açık ilan</span></div></div>`
-        + aramaKutusu() + cipler(tumu, ufiltre) + (arama ? '' : duyuruKartlari())
+        + uygulamaKarti() + aramaKutusu() + cipler(tumu, ufiltre) + (arama ? '' : duyuruKartlari())
         + (liste.length ? liste.map(x => kart(x, true)).join('') : `<div class="empty">${arama ? `“${esc(arama)}” için sana uygun açık ilan yok.<br>Tüm ilanlar sekmesinde şartları tutmayanlar da görünür.` : `Şu an senin şartlarına uyan açık ilan yok.<br>Yeni ilanlar günde 4 kez taranıyor.<br><br>Profil'den daha fazla kategori ya da iş ekleyebilirsin.`}</div>`);
     } else if (sekme === 'tum') {
       const kats = [...new Set(hepsi.map(x => E.kategori(x.i)))];
@@ -198,6 +198,10 @@
         <div class="kadro"><b>Gösterilenler</b><div class="m">${KATEGORI.filter(x => p.kategoriler.includes(x.k)).map(x => esc(x.ad) + (x.hazir ? '' : ' (yakında)')).join(', ') || 'Hiçbiri'}${p.kategoriler.includes('ozel') ? ` · özel sektör: ${p.ozelKapsam === 'ilce' ? 'sadece ilçem' : 'tüm il'}` : ''}</div></div></div>
         <div class="card" style="cursor:default"><div class="kadro"><b>Aradığın işler</b><div class="m">${(p.isler || []).length ? p.isler.map(esc).join(', ') : 'Hepsi (seçmedin)'}</div></div></div>
         <button class="btn" id="duzenle">Bilgilerimi ve tercihlerimi değiştir</button>
+        <div class="sec">Android uygulaması</div>
+        <div class="card" style="cursor:default">${uygulamaIcinde()
+          ? `<div class="kadro"><b>Bildirimler açık</b><div class="m">Birkaç saatte bir yeni ilanlara bakar; sana uygun yeni ilan çıkınca telefonuna bildirim gelir.</div></div>`
+          : `<div class="kadro"><b>Yeni ilan çıkınca bildirim al</b><div class="m">Android telefona kur: indir, aç, “bu kaynaktan yüklemeye izin ver” de. Play Store'da olmadığı için telefon bir kez uyarır.</div></div><a class="btn" href="indir/ilan-radar.apk" download>Android uygulamasını indir (APK)</a>`}</div>
         <div class="sec">Kaynaklar</div>
         <div class="card" style="cursor:default">
           <div class="kadro"><b>ilan.gov.tr</b><div class="m">Kamu personel alımı duyuruları (memur, sözleşmeli, işçi)</div></div>
@@ -251,13 +255,18 @@
     });
     $('#paylas').onclick = async () => {
       const metin = `${i.baslik}\n${i.ozet || ''}\nSon başvuru: ${i.sonBasvuru ? E.tarih(i.sonBasvuru) : '-'}\n${i.url}`;
-      try { if (navigator.share) await navigator.share({ title: i.baslik, text: metin }); else { await navigator.clipboard.writeText(metin); toast('Kopyalandı'); } } catch {}
+      try { if (window.RadarApp && window.RadarApp.paylas) window.RadarApp.paylas(metin); else if (navigator.share) await navigator.share({ title: i.baslik, text: metin }); else { await navigator.clipboard.writeText(metin); toast('Kopyalandı'); } } catch {}
     };
   }
   // Detay geçmişe eklenir ki telefonun geri tuşu detayı kapatsın
   function ac(id) { history.pushState({ d: id }, ''); detay(id); $('#sheet').scrollTop = 0; }
   function kapat() { $('#sheet').classList.remove('on'); ciz(); }
   window.addEventListener('popstate', () => { if ($('#sheet').classList.contains('on')) kapat(); });
+
+  // Android uygulaması içinde çalışıyorsa profili bildirim servisine ver
+  const android = () => { try { if (window.RadarApp && profil) window.RadarApp.profilKaydet(JSON.stringify(profil)); } catch {} };
+  const eskiSet = store.set; store.set = (k, v) => { eskiSet(k, v); if (k === 'profil') android(); };
+  android();
 
   document.querySelectorAll('nav button').forEach(b => b.onclick = () => { sekme = b.dataset.t; ciz(); window.scrollTo(0, 0); });
   ciz(); yukle();
