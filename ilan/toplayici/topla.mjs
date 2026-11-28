@@ -11,8 +11,9 @@ const ORIGIN = 'https://barankaplan35.github.io';
 const OUT = new URL('../veri/ilanlar.json', import.meta.url);
 const LOG = new URL('../veri/son-calisma.json', import.meta.url);
 const MAX_PAGES = 15;       // 12 ilan/sayfa
-const MAX_NEW = 60;         // bir çalışmada en fazla bu kadar yeni ilan okunur
-const PAUSE = 1500;         // sayfa açmalar arası bekleme (siteyi yormamak için)
+const MAX_NEW = 80;         // bir çalışmada en fazla bu kadar yeni ilan okunur
+const PAUSE = 1500;
+const SURUM = 2;       // çıkarım şeması değişince eski ilanlar yeniden okunur
 
 const wait = ms => new Promise(r => setTimeout(r, ms));
 const today = () => new Date(Date.now() + 3 * 3600e3).toISOString().slice(0, 10); // TR tarihi
@@ -40,13 +41,15 @@ const PROMPT = (meta, text) => `Aşağıda bir Türkiye kamu personel alımı il
   "ilce": "ilçe varsa, yoksa null",
   "tur": "isci | memur | sozlesmeli | gecici | diger",
   "kadroSayisi": toplam alınacak kişi sayısı (sayı) ya da null,
-  "kadrolar": [ { "unvan": "...", "sayi": sayı|null, "ogrenimMin": "ilkokul|ortaokul|lise|onlisans|lisans|yukseklisans|null", "ogrenimMax": "aynı değerler ya da null", "bolum": "aranan bölüm/alan ya da null" } ],
+  "kadrolar": [ { "unvan": "...", "sayi": sayı|null, "ogrenimMin": "ilkokul|ortaokul|lise|onlisans|lisans|yukseklisans|null", "ogrenimMax": "aynı değerler ya da null", "bolum": "aranan bölüm/alan ya da null", "cinsiyet": "kadin | erkek | farketmez" } ]  (en fazla 15 kadro yaz; daha fazlaysa benzerlerini tek satırda birleştir),
   "kpss": { "gerekli": true|false, "puanTurleri": ["P94", ...], "tabanPuan": sayı|null },
   "yasUst": üst yaş sınırı (sayı) ya da null,
   "ikamet": "ilce | il | yok | belirsiz"  (başvuru için o ilçede/ilde ikamet etme şartı var mı; İŞKUR işçi alımlarında Adres Kayıt Sistemi'ndeki yerleşim yeri esas alınıyorsa ilanın düzeyine göre ilce ya da il yaz),
   "basvuruYolu": "İŞKUR | Kariyer Kapısı | e-Devlet | Kurum sitesi | Şahsen/Posta | Diğer",
   "basvuruBaslangic": "YYYY-MM-DD" ya da null,
   "sonBasvuru": "YYYY-MM-DD" ya da null (metinde "yayımlandığı tarihten itibaren N gün" gibi bir ifade varsa yayım tarihinden hesapla),
+  "iptal": true|false (bu bir iptal/erteleme/düzeltme duyurusu mu),
+  "ekSartlar": ["ehliyet, sertifika, boy-kilo, askerlik gibi önemli ek şartlar; en fazla 5 kısa madde"],
   "ozet": "ilanı 1-2 sade Türkçe cümleyle özetle: kim, kaç kişi, hangi eğitimle, nasıl başvurulur"
 }
 
@@ -102,7 +105,7 @@ async function main() {
 
   // 2) Yeni ilanların detayını oku
   const fresh = [...listed.entries()]
-    .filter(([id, l]) => !known.has(id) && !/akademik-personel-alimlari/.test(l.href));
+    .filter(([id, l]) => (!known.has(id) || known.get(id).v !== SURUM) && !/akademik-personel-alimlari/.test(l.href));
   log.yeni = fresh.length;
   for (const [id, l] of fresh.slice(0, MAX_NEW)) {
     try {
@@ -117,7 +120,7 @@ async function main() {
         yayim: trDate(meta(body, 'Resmî Gazete Yayım Tarihi') || meta(body, 'Yayım Tarihi') || meta(body, 'İlan Tarihi')),
       };
       const x = await extract(m, text);
-      known.set(id, { id, url, kurum: m.kurum, ilanNo: m.no, sehir: m.sehir, yayim: m.yayim, ...x, eklendi: today() });
+      known.set(id, { id, url, kurum: m.kurum, ilanNo: m.no, sehir: m.sehir, yayim: m.yayim, ...x, v: SURUM, eklendi: known.get(id)?.eklendi || today() });
       log.okunan++;
     } catch (e) {
       log.hatalar.push({ id, hata: String(e).slice(0, 200) });
