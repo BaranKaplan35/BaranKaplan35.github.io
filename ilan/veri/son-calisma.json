@@ -1,18 +1,9 @@
 {
- "basla": "2026-11-28T08:58:53.584Z",
+ "basla": "2026-11-28T09:05:03.495Z",
  "listelenen": 119,
- "yeni": 49,
- "okunan": 47,
- "hatalar": [
-  {
-   "id": "2301151",
-   "hata": "SyntaxError: Expected ',' or '}' after property value in JSON at position 2148"
-  },
-  {
-   "id": "2298310",
-   "hata": "SyntaxError: Expected ',' or ']' after array element in JSON at position 2531"
-  }
- ],
- "bitir": "2026-11-28T09:03:47.331Z",
- "toplam": 46
+ "yeni": 4,
+ "okunan": 4,
+ "hatalar": [],
+ "bitir": "2026-11-28T09:06:20.530Z",
+ "toplam": 47
 }

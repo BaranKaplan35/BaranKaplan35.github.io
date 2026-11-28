@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-28T09:03:47.328Z",
+ "guncelleme": "2026-11-28T09:06:20.529Z",
  "kaynak": "ilan.gov.tr",
  "ilanlar": [
   {
@@ -761,6 +761,91 @@
     "Seyahat engeli bulunmamak"
    ],
    "ozet": "Doğu Karadeniz Kalkınma Ajansı (DOKA), Trabzon Rize Yatırım Destek Ofisi'nde istihdam edilmek üzere 1 lisans mezunu uzman personel alacaktır. Başvurular 23.11.2026 - 06.12.2026 tarihleri arasında Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2298310",
+   "url": "https://www.ilan.gov.tr/ilan/2298310/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-adli-tip-kurumu-baskanligi-sozlesmeli-personel-alim-ilani",
+   "kurum": "ADALET BAKANLIĞI ADLİ TIP KURUMU",
+   "ilanNo": "DPB845597",
+   "sehir": "İSTANBUL",
+   "yayim": "2026-11-20",
+   "baslik": "Adli Tıp Kurumu 2026-2 Sözleşmeli Personel Alımı",
+   "il": "İstanbul",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 181,
+   "kadrolar": [
+    {
+     "unvan": "Mühendis",
+     "sayi": 18,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Makine, Kimya veya Bilgisayar Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Kimyager",
+     "sayi": 18,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Kimya veya Biyokimya",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Biyolog",
+     "sayi": 5,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Biyoloji ve Moleküler Biyoloji",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Laborant",
+     "sayi": 25,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Tıbbi Laboratuvar Teknikleri",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Tekniker",
+     "sayi": 15,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Elektrik, Sıhhi Tesisat, Silah, Bilgisayar",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Büro Personeli ve Sağlık Teknikeri",
+     "sayi": 100,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İktisat, İşletme, Arşivcilik, Tıbbi Sekreterlik, Otopsi",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P93",
+     "P94"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-11-30",
+   "sonBasvuru": "2026-12-06",
+   "iptal": false,
+   "ekSartlar": [
+    "657 sayılı Kanun'un 48. maddesindeki genel şartları taşımak",
+    "Son başvuru tarihi itibarıyla gerekli öğrenim niteliğini taşıyor olmak"
+   ],
+   "ozet": "Adalet Bakanlığı Adli Tıp Kurumu, farklı unvanlarda 181 sözleşmeli personel alımı için Kariyer Kapısı üzerinden KPSS puanı ile başvuru alacaktır.",
    "v": 2,
    "eklendi": "2026-11-28"
   },
@@ -1854,7 +1939,7 @@
    "ilanNo": "DPB845602",
    "sehir": "ANKARA",
    "yayim": "2026-11-24",
-   "baslik": "Kültür ve Turizm Bakanlığı Kültür ve Turizm Uzman Yardımcılığı Yarışma Sınav İlanı",
+   "baslik": "Kültür ve Turizm Uzman Yardımcısı Alımı",
    "il": "Ankara",
    "ilce": null,
    "tur": "memur",
@@ -1862,59 +1947,11 @@
    "kadrolar": [
     {
      "unvan": "Kültür ve Turizm Uzman Yardımcısı",
-     "sayi": 3,
+     "sayi": 20,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "Mimarlık"
-    },
-    {
-     "unvan": "Kültür ve Turizm Uzman Yardımcısı",
-     "sayi": 3,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Şehir ve Bölge Planlama"
-    },
-    {
-     "unvan": "Kültür ve Turizm Uzman Yardımcısı",
-     "sayi": 3,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Makine Mühendisliği"
-    },
-    {
-     "unvan": "Kültür ve Turizm Uzman Yardımcısı",
-     "sayi": 2,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Çevre Mühendisliği"
-    },
-    {
-     "unvan": "Kültür ve Turizm Uzman Yardımcısı",
-     "sayi": 3,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "İktisat, İşletme"
-    },
-    {
-     "unvan": "Kültür ve Turizm Uzman Yardımcısı",
-     "sayi": 2,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi"
-    },
-    {
-     "unvan": "Kültür ve Turizm Uzman Yardımcısı",
-     "sayi": 3,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Uluslararası İlişkiler"
-    },
-    {
-     "unvan": "Kültür ve Turizm Uzman Yardımcısı",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Sanat Tarihi"
+     "bolum": "Mimarlık, Şehir Planlama, Mühendislik, İktisat, İşletme ve ilgili bölümler",
+     "cinsiyet": "farketmez"
     }
    ],
    "kpss": {
@@ -1928,11 +1965,17 @@
     "tabanPuan": 80
    },
    "yasUst": 35,
-   "ikamet": "yok",
+   "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-09",
    "sonBasvuru": "2026-12-23",
-   "ozet": "Kültür ve Turizm Bakanlığı merkez teşkilatına farklı lisans bölümlerinden toplam 20 Uzman Yardımcısı alınacaktır. Başvurular e-Devlet veya Kariyer Kapısı üzerinden yapılabilir.",
+   "iptal": false,
+   "ekSartlar": [
+    "35 yaşını doldurmamış olmak",
+    "2025 veya 2026 KPSS'den en az 80 puan almış olmak"
+   ],
+   "ozet": "Kültür ve Turizm Bakanlığı merkez teşkilatına 20 uzman yardımcısı alınacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 2,
    "eklendi": "2026-11-28"
   },
   {
