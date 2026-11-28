@@ -26,6 +26,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # diğer işlerin az önce kaydettiği verileri de görsün
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -58,6 +60,8 @@ jobs:
         il: [İzmir, Manisa, İstanbul, Ankara]
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # diğer işlerin az önce kaydettiği verileri de görsün
       - uses: actions/setup-node@v4
         with:
           node-version: 20
