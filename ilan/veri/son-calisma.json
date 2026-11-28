@@ -1,20 +1,20 @@
 {
- "basla": "2026-11-28T10:07:12.185Z",
+ "basla": "2026-11-28T10:19:43.825Z",
  "listelenen": 119,
  "yeni": 2,
  "okunan": 2,
  "hatalar": [],
  "iskurKamu": {
   "listelenen": 4,
-  "okunan": 2
+  "okunan": 0
  },
  "iskurOzel": {
   "İzmir": {
-   "listelenen": 900,
-   "okunan": 220,
-   "toplam": 220
+   "listelenen": 1325,
+   "okunan": 350,
+   "toplam": 1325
   }
  },
- "bitir": "2026-11-28T10:18:05.305Z",
+ "bitir": "2026-11-28T10:39:57.835Z",
  "toplam": 49
 }
