@@ -1,9 +1,9 @@
 <resources>
   <style name="Tema" parent="android:Theme.Material.Light.NoActionBar">
-    <item name="android:statusBarColor">#f2f0ec</item>
+    <item name="android:statusBarColor">#ffffff</item>
     <item name="android:navigationBarColor">#ffffff</item>
     <item name="android:windowLightStatusBar">true</item>
     <item name="android:windowBackground">@color/zemin</item>
-    <item name="android:colorAccent">#e8590c</item>
+    <item name="android:colorAccent">#0b6e5f</item>
   </style>
 </resources>

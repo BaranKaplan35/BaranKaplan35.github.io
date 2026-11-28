@@ -1,6 +1,6 @@
 // Basit çevrimdışı önbellek: uygulama dosyaları önbellekten, ilan verisi önce internetten.
-const C = 'radar-v9';
-const DOSYALAR = ['./', 'index.html', 'eslestir.js', 'arama.js', 'ortak.js', 'uygulama.js', 'manifest.json', 'ikon-192.png'];
+const C = 'radar-v10';
+const DOSYALAR = ['./', 'index.html', 'eslestir.js', 'arama.js', 'ortak.js', 'uygulama.js', 'ikon.svg', 'manifest.json', 'ikon-192.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(DOSYALAR))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x))))); self.clients.claim(); });
 self.addEventListener('fetch', e => {
