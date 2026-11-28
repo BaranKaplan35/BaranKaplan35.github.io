@@ -11,9 +11,7 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="../ilan/ikon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fontlar/plex.css">
 <style>
 :root{
   --zemin:#ffffff; --zemin2:#f4f5f7; --metin:#18202c; --ikincil:#5d6878; --ucuncul:#8a94a3; --cizgi:#e3e7ed;
@@ -284,7 +282,7 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <div class="qr"><img src="img/qr.svg" alt="İndirme bağlantısının karekodu"></div>
         <div>
           <a class="dugme ana" href="../ilan/indir/ilan-radar.apk" download><svg class="i" aria-hidden="true"><use href="#i-indir"/></svg>İlan Radar'ı indir</a>
-          <p class="surum" id="surum">Sürüm 1.0, 300 KB, Android 8 ve üstü</p>
+          <p class="surum" id="surum">Sürüm 1.3, 310 KB, Android 8 ve üstü</p>
           <p class="surum">Bilgisayardaysan karekodu telefonunun kamerasıyla okut.</p>
         </div>
       </div>
@@ -305,7 +303,7 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <div class="sss">
       <details><summary>Gerçekten ücretsiz mi?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Evet. Abonelik, jeton ya da reklam yok. Uygulama bir öğrenci projesi olarak yapıldı.</p></details>
       <details><summary>Başvuruyu uygulama mı yapıyor?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Hayır. Uygulama ilanları süzer ve sana uygun olanları gösterir. Başvuru için ilanın resmi sayfasına (İŞKUR, ilan.gov.tr ya da kurumun sitesi) gidersin; uygulama seni oraya götürür.</p></details>
-      <details><summary>Bilgilerimi kim görüyor?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Kimse. Okulun, puanın, yaşın ve ilçen sadece telefonunda saklanır, hiçbir sunucuya gönderilmez. Uygulama ilan listesini indirir, eşleştirmeyi telefonunda yapar.</p></details>
+      <details><summary>Bilgilerimi kim görüyor?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Kimse. Okulun, puanın, yaşın ve ilçen sadece telefonunda saklanır, hiçbir sunucuya gönderilmez. Uygulama ilan listesini indirir, eşleştirmeyi telefonunda yapar. Ayrıntılar <a href="gizlilik.html">gizlilik politikasında</a>.</p></details>
       <details><summary>İlan bilgileri hatalı olabilir mi?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Olabilir. Kamu ilanlarının özetleri yapay zekâyla çıkarılır ve bazen yanılabilir. Başvurmadan önce resmi ilan metnini mutlaka oku; uygulama her ilanda bu bağlantıyı verir.</p></details>
       <details><summary>Neden sadece İzmir'in özel sektör ilanları var?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Özel sektör ilanları il il okunuyor ve ilk olarak İzmir eklendi. Kamu ilanları Türkiye'nin her yerinden geliyor. Başka iller de sırayla eklenecek.</p></details>
       <details><summary>Telefon “zararlı olabilir” diye uyarıyor, güvenli mi?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Android, Play Store dışından gelen her uygulama için bu uyarıyı gösterir. İlan Radar sadece internet ve bildirim izni ister; rehberine, konumuna ya da dosyalarına erişmez. Kaynak kodu da herkese açık.</p></details>
@@ -316,7 +314,7 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <footer>
   <div class="sar">
     <span>İlan Radar'ı <a href="../">Baran Kaplan</a> yaptı. Resmî bir kurum uygulaması değildir.</span>
-    <span><a href="https://github.com/BaranKaplan35/barankaplan35.github.io/tree/main/android">Kaynak kodu</a></span>
+    <span><a href="gizlilik.html">Gizlilik politikası</a> &nbsp; <a href="https://github.com/BaranKaplan35/barankaplan35.github.io/tree/main/android">Kaynak kodu</a></span>
   </div>
 </footer>
 
@@ -391,7 +389,7 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     hesapla();
   }).catch(() => { $('#d-alt').textContent = 'İlanlar şu an yüklenemedi. Sayfayı yenileyip tekrar dene.'; $('#d-sayi').textContent = '–'; });
 
-  fetch('../ilan/indir/surum.json' + t).then(r => r.json()).then(s => { $('#surum').textContent = `Sürüm ${s.surum}, 300 KB, Android 8 ve üstü`; }).catch(() => {});
+  fetch('../ilan/indir/surum.json' + t).then(r => r.json()).then(s => { $('#surum').textContent = `Sürüm ${s.surum}, 310 KB, Android 8 ve üstü`; }).catch(() => {});
 })();
 </script>
 </body>

@@ -2,7 +2,6 @@ package tr.baran.ilanradar;
 
 import android.Manifest;
 import android.annotation.SuppressLint;
-import android.app.Activity;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.graphics.Insets;
@@ -16,8 +15,11 @@ import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 
+import androidx.activity.ComponentActivity;
+import androidx.activity.OnBackPressedCallback;
+
 /** Uygulamanın ekranı: İlan Radar web uygulamasını tam ekran açar, dış bağlantıları tarayıcıya yollar. */
-public class MainActivity extends Activity {
+public class MainActivity extends ComponentActivity {
     static final String SITE = "https://barankaplan35.github.io/ilan/";
     private WebView web;
 
@@ -57,12 +59,20 @@ public class MainActivity extends Activity {
         if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED)
             requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 1);
         Servis.planla(this);
+
+        // Geri tuşu: önce web içinde geri git (ilan ayrıntısı kapanır), en baştaysa uygulamadan çık.
+        // Android 16'da onBackPressed artık çağrılmıyor; bu yöntem eski ve yeni sürümlerde çalışır.
+        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+            @Override public void handleOnBackPressed() {
+                if (web.canGoBack()) { web.goBack(); return; }
+                setEnabled(false);
+                getOnBackPressedDispatcher().onBackPressed();
+                setEnabled(true);
+            }
+        });
     }
 
     @Override protected void onSaveInstanceState(Bundle o) { super.onSaveInstanceState(o); web.saveState(o); }
 
-    @Override
-    public void onBackPressed() {
-        if (web.canGoBack()) web.goBack(); else super.onBackPressed();
-    }
+
 }

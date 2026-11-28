@@ -225,7 +225,7 @@
         ${uygulamaIcinde() ? '' : `<a class="btn" href="indir/ilan-radar.apk" download>${ic('indir')}Android uygulamasını indir</a>`}
         <div class="bolum-baslik">Kaynaklar</div>
         <div class="blok"><dl>${satir('ilan.gov.tr', 'Kamu personel alımları')}${satir('İŞKUR', `Kamu işçi ilanları ve ${esc((veri.ozelIller || []).map(x => x.il).join(', ') || 'seçili iller')} özel sektör ilanları`)}${satir('İŞKUR TYP', 'Toplum Yararına Program başvuruları')}${satir('ÖSYM', 'KPSS tercih ve sonuç duyuruları')}</dl></div>
-        <p class="dipnot">İlanlar günde dört kez resmi kaynaklardan okunur. Kamu ilanlarının özetleri yapay zekâ ile çıkarılır ve hatalı olabilir; başvurmadan önce resmi ilan metnini oku. Başvurular ilgili kurumun sitesinden yapılır.</p>`;
+        <p class="dipnot">İlanlar günde dört kez resmi kaynaklardan okunur. Kamu ilanlarının özetleri yapay zekâ ile çıkarılır ve hatalı olabilir; başvurmadan önce resmi ilan metnini oku. Başvurular ilgili kurumun sitesinden yapılır. <a href="../radar/gizlilik.html" target="_blank" rel="noopener" style="color:inherit">Gizlilik politikası</a></p>`;
     }
     $('#app').innerHTML = `<div class="wrap">${h}</div>`;
     document.querySelectorAll('.kart[data-id]').forEach(c => { c.onclick = () => ac(c.dataset.id); c.onkeydown = e => { if (e.key === 'Enter') ac(c.dataset.id); }; });
