@@ -16,7 +16,7 @@ const MAX_NEW = 80;         // bir çalışmada en fazla bu kadar yeni ilan okun
 const PAUSE = 1500;
 const SURUM = 2;
 const OZEL_ILLER = ['İzmir'];   // özel sektör ilanları toplanan iller
-const MAX_OZEL_DETAY = 220;     // bir çalışmada en fazla bu kadar yeni özel sektör ilanı açılır
+const MAX_OZEL_DETAY = 350;     // bir çalışmada en fazla bu kadar yeni özel sektör ilanı açılır
 const slug = s => s.toLocaleLowerCase('tr-TR').replace(/[çğıöşü]/g, c => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' }[c])).replace(/[^a-z0-9]+/g, '-');       // çıkarım şeması değişince eski ilanlar yeniden okunur
 
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -170,8 +170,8 @@ async function main() {
       let acilan = 0;
       for (const r of satir) {
         const id = 'iskur-' + r.no;
-        if (onceki.has(id)) { sonuc.push(onceki.get(id)); continue; }
-        if (acilan >= MAX_OZEL_DETAY) continue;
+        if (onceki.has(id) && !onceki.get(id).eksik) { sonuc.push(onceki.get(id)); continue; }
+        if (acilan >= MAX_OZEL_DETAY) { sonuc.push(onceki.get(id) || { ...iskur.satirdan(r, false), eklendi: today() }); continue; }
         try { sonuc.push({ ...(await iskur.detay(page, r, false)), eklendi: today() }); acilan++; st.okunan++; }
         catch (e) { log.hatalar.push({ id, hata: String(e).slice(0, 160) }); }
         await wait(800);

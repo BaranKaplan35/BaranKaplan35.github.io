@@ -17,7 +17,7 @@ const trDate = s => { const m = s && s.match(/(\d{1,2})\.(\d{1,2})\.(\d{4})/); r
 const bas = s => s ? s.toLocaleLowerCase('tr-TR').replace(/(^|\s)\S/g, c => c.toLocaleUpperCase('tr-TR')) : s;
 
 /** Arama sayfasında işyeri türü ve il seçip tüm sayfaları gezer. */
-export async function listele(page, { kamu, il = null, maxSayfa = 60 }) {
+export async function listele(page, { kamu, il = null, maxSayfa = 120 }) {
   await page.goto(ARA, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await page.waitForSelector('#ctl04_ctlIl', { timeout: 30000 });
   const radio = kamu ? '#ctl04_kamuRadio' : '#ctl04_ozelSektorRadio';
@@ -61,6 +61,20 @@ export async function listele(page, { kamu, il = null, maxSayfa = 60 }) {
 }
 
 /** Liste satırını ve detay sayfasını uygulamanın ilan yapısına çevirir. */
+/** Detay sayfası henüz açılmadan, sadece liste satırından kısa kayıt (sonraki çalışmada tamamlanır). */
+export function satirdan(r, kamu) {
+  const ym = r.yer.match(/Çalışma Yeri:\s*([^/)]+)\/\s*([^)]+)\)/);
+  const sayi = parseInt(r.sayi) || null;
+  return {
+    id: 'iskur-' + r.no, url: DETAY(r.no, kamu ? 'Kamu' : 'Özel'), kaynak: 'İŞKUR', ilanNo: r.no, kurum: kamu ? r.isveren : null,
+    baslik: r.unvan, il: ym ? bas(ym[1].trim()) : null, ilce: ym ? bas(ym[2].trim()) : null,
+    tur: kamu ? 'isci' : 'ozel', sektor: kamu ? 'kamu' : 'ozel', calisma: [r.periyot, r.sekil].filter(Boolean).join(' / '),
+    kadroSayisi: sayi, kadrolar: [{ unvan: r.unvan, sayi, ogrenimMin: null, ogrenimMax: null, bolum: null, cinsiyet: 'farketmez' }],
+    kpss: { gerekli: false, puanTurleri: [], tabanPuan: null }, ikamet: 'belirsiz', basvuruYolu: 'İŞKUR', sonBasvuru: trDate(r.son),
+    ozet: `${r.unvan}, ${ym ? bas(ym[2].trim()) : ''}. Ayrıntılar İŞKUR ilanında.`, ekSartlar: [], eksik: true,
+  };
+}
+
 export async function detay(page, r, kamu) {
   const url = DETAY(r.no, kamu ? 'Kamu' : 'Özel');
   await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
