@@ -10,6 +10,10 @@
   const gun = iso => iso ? Math.ceil((new Date(iso + 'T23:59:59+03:00') - Date.now()) / 864e5) : null;
   const tarih = iso => iso ? new Date(iso + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' }) : '';
 
+  // Kullanıcının bölümü ilanın istediği bölümle örtüşüyor mu (kelime kökü düzeyinde, kaba bir kontrol)
+  const sade = s => (s || '').toLocaleLowerCase('tr-TR').replace(/[çğıöşü]/g, c => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' }[c]));
+  const bolumUyar = (ilan, benim) => { const m = sade(ilan); return sade(benim).split(/[^a-z]+/).filter(w => w.length >= 4).some(w => m.includes(w.slice(0, 5))); };
+
   function kadroUygun(k, p) {
     // ret: 'ok' | 'q' | 'x' ve sebep
     const min = SEV[k.ogrenimMin];
@@ -20,6 +24,12 @@
     if (p.cinsiyet && k.cinsiyet && k.cinsiyet !== 'farketmez' && k.cinsiyet !== p.cinsiyet)
       return ['x', (k.cinsiyet === 'erkek' ? 'erkek' : 'kadın') + ' adaylar için'];
     if (p.ehliyet === 'yok' && /şoför|sürücü|kurye|operatör|forklift/i.test(k.unvan || '')) return ['x', 'ehliyet / sürücü belgesi gerektiren iş'];
+    // Bölüm şartı: ön lisans/lisans kadrolarının çoğu belirli bölüm ister
+    const bolum = (k.bolum || '').trim();
+    if (bolum && !/^(tüm|her|herhangi|fark etmez|farketmez|belirtilmemiş)/i.test(bolum)) {
+      if (p.bolum && bolumUyar(bolum, p.bolum)) return ['ok', '', bolum];
+      return ['q', `Bölüm şartı: ${bolum}`];
+    }
     return ['ok', ''];
   }
 
@@ -34,8 +44,10 @@
     if (iyi.length) {
       const sayi = iyi.reduce((a, k) => a + (k.sayi || 0), 0);
       n.push({ t: `${ks.length === 1 ? '' : iyi.length === ks.length ? 'Tüm kadrolar ' : iyi.length + ' kadro '}${ks.length === 1 ? SEV_AD[p.egitim] : SEV_AD[p.egitim].toLocaleLowerCase('tr-TR')} mezununa açık${sayi ? ` (${sayi} kişi)` : ''}`, k: 'ok' });
+      const bu = iyi.find(k => k.sonuc[2]);
+      if (bu) n.push({ t: `Bölüm şartı bölümünle uyuşuyor: ${bu.sonuc[2]}`, k: 'ok' });
     } else if (belki.length) {
-      n.push({ t: i.eksik ? 'Ayrıntılar birkaç saat içinde eklenecek, şimdilik ilana bak' : 'Öğrenim şartı net değil, ilan metnine bak', k: 'q' }); supheli = true;
+      n.push({ t: i.eksik ? 'Ayrıntılar birkaç saat içinde eklenecek, şimdilik ilana bak' : belki[0].sonuc[1] && !/okunmadı/.test(belki[0].sonuc[1]) ? cap(belki[0].sonuc[1]) : 'Öğrenim şartı net değil, ilan metnine bak', k: 'q' }); supheli = true;
     } else {
       n.push({ t: ks.length ? cap(ks[0].sonuc[1]) : 'Kadro bilgisi okunamadı', k: ks.length ? 'x' : 'q' });
       ks.length ? (kotu = true) : (supheli = true);
@@ -82,12 +94,18 @@
     const g = gun(i.sonBasvuru);
     if (g != null) n.push({ t: g <= 0 ? 'Son başvuru bugün!' : `Son başvuru ${tarih(i.sonBasvuru)} (${g} gün)`, k: g <= 3 ? 'q' : 'ok' });
 
-    // Ek şartlar: ehliyet isteniyorsa ve kullanıcıda yoksa uygun değil
-    (i.ekSartlar || []).slice(0, 4).forEach(s => {
+    // Ek şartlar: tecrübe, yabancı dil, sertifika, askerlik gibi şartlar ilanı "kontrol et"e düşürür;
+    // adli sicil, sağlık raporu gibi herkesten istenen belgeler gösterilmez.
+    (i.ekSartlar || []).slice(0, 6).forEach(s => {
+      if (/adli sicil|sağlık rapor|fotoğraf|nüfus|ikametgah|657 sayılı|48\. madde|genel şart|ilgi beyan|başvuru(lar)? (elden|posta)|e-posta|kurye|dilekçe/i.test(s)) return;
       const ehl = /sürücü belge|ehliyet/i.test(s);
-      if (ehl && p.ehliyet === 'yok') { n.unshift({ t: 'Ehliyet isteniyor: ' + s, k: 'x' }); kotu = true; }
-      else if (ehl && p.ehliyet === 'var') n.push({ t: s + ' (süresine dikkat)', k: 'q' });
-      else n.push({ t: s, k: 'q' });
+      if (ehl && p.ehliyet === 'yok') { n.unshift({ t: 'Ehliyet isteniyor: ' + s, k: 'x' }); kotu = true; return; }
+      if (/tecrübe|deneyim/i.test(s)) { n.push({ t: s, k: 'q' }); supheli = true; return; }
+      if (/yds|yökdil|yabancı dil|ingilizce|almanca|fransızca/i.test(s)) { n.push({ t: s, k: 'q' }); supheli = true; return; }
+      if (/sertifika|belgesine sahip|belgesi olmak|lisansına sahip/i.test(s)) { n.push({ t: s, k: 'q' }); supheli = true; return; }
+      if (/askerlik/i.test(s)) { if (p.cinsiyet === 'erkek') { n.push({ t: s, k: 'q' }); supheli = true; } return; }
+      if (ehl && p.ehliyet === 'var') { n.push({ t: s + ' (süresine dikkat)', k: 'q' }); return; }
+      n.push({ t: s, k: 'q' });
     });
 
     const durum = kotu ? 'degil' : supheli ? 'belki' : 'uygun';

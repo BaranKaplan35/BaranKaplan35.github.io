@@ -18,7 +18,7 @@
     get(k, d) { try { return JSON.parse(localStorage.getItem('radar.' + k)) ?? d; } catch { return d; } },
     set(k, v) { try { localStorage.setItem('radar.' + k, JSON.stringify(v)); } catch {} },
   };
-  const VARSAYILAN = { egitim: 2, puanTuru: 'P94', puan: '', il: 'İzmir', ilce: '', cinsiyet: '', yas: '', ehliyet: '', kategoriler: KATEGORI.map(x => x.k), ozelKapsam: 'yakin', ozelDurum: [], isler: [], surum: 2 };
+  const VARSAYILAN = { egitim: 2, puanTuru: 'P94', puan: '', il: 'İzmir', ilce: '', cinsiyet: '', yas: '', ehliyet: '', kategoriler: KATEGORI.map(x => x.k), ozelKapsam: 'yakin', ozelDurum: [], isler: [], bolum: '', surum: 2 };
   let profil = store.get('profil', null);
   if (profil) { if (!profil.surum && profil.ozelKapsam === 'ilce') profil.ozelKapsam = 'yakin'; profil = { ...VARSAYILAN, ...profil, surum: 2 }; }
   let veri = store.get('veri', { ilanlar: [] });
@@ -67,6 +67,7 @@
     const sayfalar = [
       ['Seni tanıyalım', 'İlanların şartlarını bu bilgilerle kontrol edeceğim. Bilgilerin sadece bu telefonda saklanır.', () => `
         <div class="alan"><span class="etiket">Bitirdiğin en son okul</span><div class="secenek" data-k="egitim">${E.SEV_AD.map((a, i) => opt(a, i, s.egitim == i)).join('')}</div></div>
+        ${s.egitim >= 3 ? `<div class="alan"><label for="k-bolum">Bölümün</label><input id="k-bolum" type="text" data-k="bolum" value="${esc(s.bolum || '')}" placeholder="Örneğin bilgisayar programcılığı"><small>Ön lisans ve lisans ilanlarının çoğu belirli bölüm ister; bölümünü yazarsan buna göre kontrol ederim.</small></div>` : ''}
         <div class="alan"><span class="etiket">Cinsiyet</span><div class="secenek" data-k="cinsiyet">${opt('Kadın', 'kadin', s.cinsiyet === 'kadin')}${opt('Erkek', 'erkek', s.cinsiyet === 'erkek')}</div><small>Bazı kadrolar yalnızca tek cinsiyete açılır.</small></div>
         <div class="alan"><span class="etiket">Sürücü belgen var mı?</span><div class="secenek" data-k="ehliyet">${opt('Var', 'var', s.ehliyet === 'var')}${opt('Yok', 'yok', s.ehliyet === 'yok')}</div><small>Şoförlük ve operatörlük ilanlarında aranır.</small></div>
         <div class="alan"><label for="k-yas">Yaşın</label><input id="k-yas" type="number" inputmode="numeric" data-k="yas" value="${esc(s.yas)}" placeholder="Örneğin 19"></div>`],
@@ -117,7 +118,8 @@
     const b = basvuru[i.id];
     const rozet = b ? `<span class="rozet notr">${esc(b.d)}</span>` : s.durum === 'uygun' ? '<span class="rozet">Uygun</span>' : s.durum === 'belki' ? '<span class="rozet uyari">Kontrol et</span>' : '';
     const kurum = i.sektor === 'ozel' ? `Özel sektör, ${esc((i.calisma || '').toLocaleLowerCase('tr-TR') || 'İŞKUR ilanı')}` : esc(bas(i.kurum));
-    const nedenler = s.nedenler.filter(n => !/^Son başvuru/.test(n.t)).slice(0, 3);
+    const sira = { x: 0, q: 1, ok: 2 };
+    const nedenler = s.nedenler.filter(n => !/^Son başvuru/.test(n.t)).sort((a, b) => sira[a.k] - sira[b.k]).slice(0, 3);
     return `<div class="kart" data-id="${esc(i.id)}" role="button" tabindex="0">
       <div class="ust"><div style="flex:1"><h3>${esc(i.baslik)}</h3><div class="kurum">${kurum}</div></div>${rozet}</div>
       <div class="meta"><span class="${s.ilceAyni ? 'yakin' : ''}">${ic('pin')}${esc(yerAd(i))}</span>${i.kadroSayisi ? `<span>${ic('kisi')}${i.kadroSayisi} kişi</span>` : ''}${g != null ? `<span class="${g <= 3 ? 'acil' : ''}">${ic('saat')}${g <= 0 ? 'Bugün son gün' : g + ' gün kaldı'}</span>` : ''}</div>
@@ -301,7 +303,7 @@
       const p = profil;
       const satir = (a, b) => `<div class="satir"><dt>${a}</dt><dd>${b}</dd></div>`;
       h = ust('Profil', 'Bilgilerin yalnızca bu cihazda saklanır')
-        + `<div class="blok"><dl>${satir('Öğrenim', E.SEV_AD[p.egitim])}${satir('KPSS', p.puan ? `${p.puanTuru}, ${p.puan} puan` : 'Girilmedi')}${satir('Yaşadığın yer', esc(p.ilce ? p.ilce + ', ' + p.il : p.il))}
+        + `<div class="blok"><dl>${satir('Öğrenim', E.SEV_AD[p.egitim] + (p.egitim >= 3 && p.bolum ? ', ' + esc(p.bolum) : ''))}${satir('KPSS', p.puan ? `${p.puanTuru}, ${p.puan} puan` : 'Girilmedi')}${satir('Yaşadığın yer', esc(p.ilce ? p.ilce + ', ' + p.il : p.il))}
           ${satir('Cinsiyet', p.cinsiyet === 'kadin' ? 'Kadın' : p.cinsiyet === 'erkek' ? 'Erkek' : 'Belirtilmedi')}${satir('Yaş', p.yas || 'Belirtilmedi')}${satir('Sürücü belgesi', p.ehliyet === 'var' ? 'Var' : p.ehliyet === 'yok' ? 'Yok' : 'Belirtilmedi')}
           ${p.ozelDurum.length ? satir('Özel durum', esc(p.ozelDurum.join(', '))) : ''}</dl></div>
         <div class="blok"><dl>${satir('Gösterilenler', KATEGORI.filter(x => p.kategoriler.includes(x.k)).map(x => esc(x.ad)).join(', ') || 'Hiçbiri')}
