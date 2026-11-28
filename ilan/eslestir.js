@@ -5,6 +5,8 @@
   const SEV_AD = ['İlkokul', 'Ortaokul', 'Lise', 'Ön lisans', 'Lisans', 'Yüksek lisans'];
   const low = s => (s || '').toLocaleLowerCase('tr-TR').trim();
   const puanAd = p => String(p || '').toUpperCase().replace(/^KPSS\s*/, '').replace(/\s/g, '');
+  // Uzun puan türü listelerini kısalt: "P1, P2, P3, P4 ve 26 tür daha"
+  const turYaz = t => t.length > 5 ? `${t.slice(0, 4).join(', ')} ve ${t.length - 4} tür daha` : t.join(', ');
   const gun = iso => iso ? Math.ceil((new Date(iso + 'T23:59:59+03:00') - Date.now()) / 864e5) : null;
   const tarih = iso => iso ? new Date(iso + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' }) : '';
 
@@ -44,9 +46,9 @@
     if (kp.gerekli) {
       const turler = (kp.puanTurleri || []).map(puanAd);
       const benim = puanAd(p.puanTuru);
-      if (!p.puan) { n.push({ t: `KPSS ${turler.join('/') || ''} isteniyor`, k: 'q' }); supheli = true; }
+      if (!p.puan) { n.push({ t: `KPSS ${turYaz(turler) || ''} isteniyor`, k: 'q' }); supheli = true; }
       else if (!turler.length) { n.push({ t: 'KPSS isteniyor, puan türünü ilanda kontrol et', k: 'q' }); supheli = true; }
-      else if (!turler.includes(benim)) { n.push({ t: `KPSS ${turler.join(', ')} isteniyor, seninki ${benim}`, k: 'x' }); kotu = true; }
+      else if (!turler.includes(benim)) { n.push({ t: `KPSS ${turYaz(turler)} isteniyor, seninki ${benim}`, k: 'x' }); kotu = true; }
       else if (kp.tabanPuan && p.puan < kp.tabanPuan) { n.push({ t: `Taban puan ${kp.tabanPuan}, senin puanın ${p.puan}`, k: 'x' }); kotu = true; }
       else n.push({ t: `KPSS ${benim}${kp.tabanPuan ? ' taban ' + kp.tabanPuan : ''}, senin puanın ${p.puan}`, k: 'ok' });
     } else if (kp.gerekli === false && i.sektor !== 'ozel') n.push({ t: 'KPSS şartı yok', k: 'ok' });
