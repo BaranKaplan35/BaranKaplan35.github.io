@@ -18,9 +18,9 @@
     get(k, d) { try { return JSON.parse(localStorage.getItem('radar.' + k)) ?? d; } catch { return d; } },
     set(k, v) { try { localStorage.setItem('radar.' + k, JSON.stringify(v)); } catch {} },
   };
-  const VARSAYILAN = { egitim: 2, puanTuru: 'P94', puan: '', il: 'İzmir', ilce: '', cinsiyet: '', yas: '', ehliyet: '', kategoriler: KATEGORI.map(x => x.k), ozelKapsam: 'ilce', ozelDurum: [], isler: [] };
+  const VARSAYILAN = { egitim: 2, puanTuru: 'P94', puan: '', il: 'İzmir', ilce: '', cinsiyet: '', yas: '', ehliyet: '', kategoriler: KATEGORI.map(x => x.k), ozelKapsam: 'yakin', ozelDurum: [], isler: [], surum: 2 };
   let profil = store.get('profil', null);
-  if (profil) profil = { ...VARSAYILAN, ...profil };
+  if (profil) { if (!profil.surum && profil.ozelKapsam === 'ilce') profil.ozelKapsam = 'yakin'; profil = { ...VARSAYILAN, ...profil, surum: 2 }; }
   let veri = store.get('veri', { ilanlar: [] });
   let ozel = store.get('ozel', { ilanlar: [] });
   let basvuru = store.get('basvuru', {});
@@ -71,7 +71,7 @@
         <div class="field"><label>İlçe</label><input type="text" data-k="ilce" value="${esc(s.ilce)}" placeholder="ör. Menemen"></div>`,
       () => `<h2>Neleri görmek istersin?</h2><p class="sub">İstediğini aç, istediğini kapat. Sonra Profil'den değiştirebilirsin.</p>
         <div class="field"><div class="secim" data-k="kategoriler">${KATEGORI.map(x => `<button class="sec-k${s.kategoriler.includes(x.k) ? ' on' : ''}" data-v="${x.k}"><b>${esc(x.ad)}${x.hazir ? '' : ' <span class="tag">yakında</span>'}</b><span>${esc(x.acik)}${x.k === 'ozel' && !ozelVar ? ` · ${esc(s.il)} için henüz yok` : ''}</span></button>`).join('')}</div></div>
-        ${s.kategoriler.includes('ozel') ? `<div class="field"><label>Özel sektörde ne kadar uzak olsun?</label><div class="opts" data-k="ozelKapsam">${opt('Sadece ilçem', 'ilce', s.ozelKapsam === 'ilce')}${opt('Tüm ' + s.il, 'il', s.ozelKapsam === 'il')}</div></div>` : ''}
+        ${s.kategoriler.includes('ozel') ? `<div class="field"><label>Özel sektörde ne kadar uzak olsun?</label><div class="opts" data-k="ozelKapsam">${opt('Sadece ilçem', 'ilce', s.ozelKapsam === 'ilce')}${opt('İlçem ve yakını', 'yakin', s.ozelKapsam === 'yakin')}${opt('Tüm ' + s.il, 'il', s.ozelKapsam === 'il')}</div>${s.ilce && window.Radar.yakinlar(s.il, s.ilce).length ? `<small>Yakını: ${esc(window.Radar.yakinlar(s.il, s.ilce).join(', '))}</small>` : ''}</div>` : ''}
         <div class="field"><label>Ne iş istiyorsun? (isteğe bağlı)</label><div class="opts" data-k="isler" data-coklu>${A.GRUPLAR.map(gr => opt(gr.ad, gr.ad, s.isler.includes(gr.ad))).join('')}${s.isler.filter(x => !A.GRUPLAR.some(gr => gr.ad === x)).map(x => opt(x, x, true)).join('')}</div>
           <div style="display:flex;gap:6px;margin-top:8px"><input type="text" id="isEkle" placeholder="Başka bir iş yaz, ör. kreş" style="flex:1"><button class="opt" id="isEkleBtn">Ekle</button></div><small>Seçersen “Sana uygun” sadece bu işleri gösterir; boş bırakırsan hepsini.</small></div>
         <div class="field"><label>Özel durum (varsa)</label><div class="opts" data-k="ozelDurum" data-coklu>${OZEL_DURUM.map(([k, a]) => opt(a, k, s.ozelDurum.includes(k))).join('')}</div><small>Bazı kamu ilanları sadece bu gruplara açılıyor.</small></div>`,
@@ -152,6 +152,12 @@
     let k = 0; try { k = window.RadarApp.surum(); } catch {}
     return k < yeniSurum.kod ? `<a class="card duyuru" href="${esc(yeniSurum.apk)}"><div class="kurum">Güncelleme</div><h3>Yeni sürüm var (${esc(yeniSurum.surum)}): dokun, indir ve kur</h3><div class="sub">${esc(yeniSurum.notlar || '')}</div></a>` : '';
   }
+  // Özel sektör mesafesini liste üstünden tek dokunuşla değiştir
+  function mesafeCipleri() {
+    if (!profil.kategoriler.includes('ozel') || !profil.ilce) return '';
+    const k = profil.ozelKapsam || 'yakin';
+    return `<div class="chips"><span class="sub" style="align-self:center">Özel sektör:</span>${[['ilce', profil.ilce], ['yakin', profil.ilce + ' + yakını'], ['il', 'Tüm ' + profil.il]].map(([v, a]) => `<button class="chip${k === v ? ' on' : ''}" data-kapsam="${v}">${esc(a)}</button>`).join('')}</div>`;
+  }
   function duyuruKartlari() {
     if (!profil.kategoriler.includes('kpss') || !(veri.duyurular || []).length) return '';
     return (veri.duyurular || []).slice(0, 3).map(d => `<a class="card duyuru" href="${esc(d.url)}" target="_blank" rel="noopener"><div class="kurum">ÖSYM duyurusu${d.yayim ? ' · ' + esc(E.tarih(d.yayim)) : ''}</div><h3>${esc(d.baslik)}</h3><div class="sub">${esc(d.ozet)}</div></a>`).join('');
@@ -175,7 +181,7 @@
       const liste = ufiltre === 'hepsi' ? tumu : tumu.filter(x => sektor(x) === ufiltre);
       const tam = liste.filter(x => x.s.durum === 'uygun').length;
       h = ust('Sana uygun') + `<div class="stat"><div><b>${tam}</b><span>uygun</span></div><div><b>${liste.length - tam}</b><span>kontrol et</span></div><div><b>${hepsi.length}</b><span>açık ilan</span></div></div>`
-        + uygulamaKarti() + aramaKutusu() + cipler(tumu, ufiltre) + (arama ? '' : duyuruKartlari())
+        + uygulamaKarti() + aramaKutusu() + mesafeCipleri() + cipler(tumu, ufiltre) + (arama ? '' : duyuruKartlari())
         + (liste.length ? liste.map(x => kart(x, true)).join('') : `<div class="empty">${arama ? `“${esc(arama)}” için sana uygun açık ilan yok.<br>Tüm ilanlar sekmesinde şartları tutmayanlar da görünür.` : `Şu an senin şartlarına uyan açık ilan yok.<br>Yeni ilanlar günde 4 kez taranıyor.<br><br>Profil'den daha fazla kategori ya da iş ekleyebilirsin.`}</div>`);
     } else if (sekme === 'tum') {
       const kats = [...new Set(hepsi.map(x => E.kategori(x.i)))];
@@ -195,7 +201,7 @@
         <div class="kadro"><b>KPSS</b><div class="m">${p.puan ? p.puanTuru + ' · ' + p.puan : 'Girilmedi'}</div></div>
         <div class="kadro"><b>Yer</b><div class="m">${esc(p.ilce ? p.ilce + ', ' : '')}${esc(p.il)}</div></div>
         <div class="kadro"><b>Kişisel</b><div class="m">${p.cinsiyet === 'kadin' ? 'Kadın' : p.cinsiyet === 'erkek' ? 'Erkek' : '—'} · ${p.yas || '—'} yaş · ehliyet ${p.ehliyet || '—'}${p.ozelDurum.length ? ' · ' + esc(p.ozelDurum.join(', ')) : ''}</div></div>
-        <div class="kadro"><b>Gösterilenler</b><div class="m">${KATEGORI.filter(x => p.kategoriler.includes(x.k)).map(x => esc(x.ad) + (x.hazir ? '' : ' (yakında)')).join(', ') || 'Hiçbiri'}${p.kategoriler.includes('ozel') ? ` · özel sektör: ${p.ozelKapsam === 'ilce' ? 'sadece ilçem' : 'tüm il'}` : ''}</div></div></div>
+        <div class="kadro"><b>Gösterilenler</b><div class="m">${KATEGORI.filter(x => p.kategoriler.includes(x.k)).map(x => esc(x.ad) + (x.hazir ? '' : ' (yakında)')).join(', ') || 'Hiçbiri'}${p.kategoriler.includes('ozel') ? ` · özel sektör: ${p.ozelKapsam === 'ilce' ? 'sadece ilçem' : p.ozelKapsam === 'yakin' ? 'ilçem ve yakını' : 'tüm il'}` : ''}</div></div></div>
         <div class="card" style="cursor:default"><div class="kadro"><b>Aradığın işler</b><div class="m">${(p.isler || []).length ? p.isler.map(esc).join(', ') : 'Hepsi (seçmedin)'}</div></div></div>
         <button class="btn" id="duzenle">Bilgilerimi ve tercihlerimi değiştir</button>
         <div class="sec">Android uygulaması</div>
@@ -215,6 +221,7 @@
     document.querySelectorAll('.chip[data-f]').forEach(c => c.onclick = () => { filtre = c.dataset.f; ciz(); });
     document.querySelectorAll('.chip[data-u]').forEach(c => c.onclick = () => { ufiltre = c.dataset.u; ciz(); });
     if ($('#duzenle')) $('#duzenle').onclick = () => kurulum(false);
+    document.querySelectorAll('[data-kapsam]').forEach(b => b.onclick = () => { profil.ozelKapsam = b.dataset.kapsam; store.set('profil', profil); ciz(); });
     aramaBagla(hepsi.map(x => x.i));
   }
 

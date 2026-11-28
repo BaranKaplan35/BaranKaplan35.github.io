@@ -11,7 +11,7 @@
   function kadroUygun(k, p) {
     // ret: 'ok' | 'q' | 'x' ve sebep
     const min = SEV[k.ogrenimMin];
-    if (min == null) return ['q', 'öğrenim şartı metinden okunamadı'];
+    if (min == null) return ['q', 'öğrenim şartı henüz okunmadı'];
     if (min > p.egitim) return ['x', SEV_AD[min] + ' mezunu isteniyor'];
     const max = SEV[k.ogrenimMax];
     if (max != null && max < p.egitim && max < 2) return ['x', 'en fazla ' + SEV_AD[max] + ' mezunu isteniyor'];
@@ -33,7 +33,7 @@
       const sayi = iyi.reduce((a, k) => a + (k.sayi || 0), 0);
       n.push({ t: `${iyi.length === ks.length ? 'Tüm kadrolar' : iyi.length + ' kadro'} ${SEV_AD[p.egitim].toLocaleLowerCase('tr-TR')} mezununa açık${sayi ? ` (${sayi} kişi)` : ''}`, k: 'ok' });
     } else if (belki.length) {
-      n.push({ t: 'Öğrenim şartı net değil, ilan metnine bak', k: 'q' }); supheli = true;
+      n.push({ t: i.eksik ? 'Ayrıntılar birkaç saat içinde eklenecek, şimdilik ilana bak' : 'Öğrenim şartı net değil, ilan metnine bak', k: 'q' }); supheli = true;
     } else {
       n.push({ t: ks.length ? cap(ks[0].sonuc[1]) : 'Kadro bilgisi okunamadı', k: ks.length ? 'x' : 'q' });
       ks.length ? (kotu = true) : (supheli = true);

@@ -2,6 +2,32 @@
 (function (g) {
   const E = g.Eslestir, A = g.Arama;
   const low = s => (s || '').toLocaleLowerCase('tr-TR');
+  // Yakın ilçeler (komşu / kısa ulaşım). Şimdilik İzmir; başka iller eklenebilir.
+  const KOMSU = {
+    'İzmir': {
+      Menemen: ['Çiğli', 'Aliağa', 'Foça', 'Karşıyaka'], Çiğli: ['Menemen', 'Karşıyaka', 'Bayraklı'], Aliağa: ['Menemen', 'Foça', 'Bergama'],
+      Foça: ['Menemen', 'Aliağa'], Karşıyaka: ['Çiğli', 'Bayraklı', 'Bornova', 'Menemen'], Bayraklı: ['Karşıyaka', 'Bornova', 'Konak', 'Çiğli'],
+      Bornova: ['Bayraklı', 'Konak', 'Buca', 'Kemalpaşa', 'Karşıyaka'], Konak: ['Bayraklı', 'Bornova', 'Buca', 'Karabağlar', 'Balçova'],
+      Buca: ['Konak', 'Bornova', 'Karabağlar', 'Gaziemir', 'Kemalpaşa', 'Torbalı'], Karabağlar: ['Konak', 'Buca', 'Gaziemir', 'Balçova', 'Narlıdere'],
+      Gaziemir: ['Karabağlar', 'Buca', 'Menderes', 'Narlıdere'], Balçova: ['Konak', 'Narlıdere', 'Karabağlar'], Narlıdere: ['Balçova', 'Güzelbahçe', 'Gaziemir', 'Karabağlar'],
+      Güzelbahçe: ['Narlıdere', 'Urla', 'Seferihisar'], Urla: ['Güzelbahçe', 'Çeşme', 'Karaburun', 'Seferihisar'], Çeşme: ['Urla', 'Karaburun'], Karaburun: ['Urla', 'Çeşme'],
+      Seferihisar: ['Urla', 'Güzelbahçe', 'Menderes'], Menderes: ['Gaziemir', 'Seferihisar', 'Torbalı', 'Selçuk'], Torbalı: ['Menderes', 'Buca', 'Kemalpaşa', 'Bayındır', 'Selçuk'],
+      Kemalpaşa: ['Bornova', 'Buca', 'Torbalı'], Bayındır: ['Torbalı', 'Tire', 'Ödemiş'], Tire: ['Bayındır', 'Selçuk', 'Ödemiş', 'Torbalı'], Selçuk: ['Torbalı', 'Menderes', 'Tire'],
+      Ödemiş: ['Tire', 'Bayındır', 'Kiraz', 'Beydağ'], Kiraz: ['Ödemiş', 'Beydağ'], Beydağ: ['Ödemiş', 'Kiraz'], Bergama: ['Aliağa', 'Dikili', 'Kınık'], Dikili: ['Bergama'], Kınık: ['Bergama'],
+    },
+  };
+  function yakinlar(il, ilce) {
+    const t = Object.entries(KOMSU).find(([k]) => low(k) === low(il)); if (!t) return [];
+    const e = Object.entries(t[1]).find(([k]) => low(k) === low(ilce)); return e ? e[1] : [];
+  }
+  // Özel sektör ilanı seçilen mesafeye giriyor mu?  ilce | yakin | il
+  function mesafeTutar(i, profil, s) {
+    if (i.sektor !== 'ozel' || !profil.ilce) return true;
+    const k = profil.ozelKapsam || 'yakin';
+    if (k === 'il') return true;
+    if (s.ilceAyni) return true;
+    return k === 'yakin' && yakinlar(profil.il, profil.ilce).some(y => low(y) === low(i.ilce));
+  }
   // Profilin kategorileri, özel sektör mesafesi ve süresi geçmemiş ilanlar
   function sonuclar(veri, ozel, profil, arama) {
     const kat = new Set(profil.kategoriler || []);
@@ -10,7 +36,7 @@
       .filter(i => kat.has(E.kategori(i)) || (E.kategori(i) === 'diger' && kat.has('memur')))
       .filter(i => arama ? A.eslesir(i, arama) : true)
       .map(i => ({ i, s: E.eslestir(i, profil) }))
-      .filter(x => x.i.sektor !== 'ozel' || profil.ozelKapsam === 'il' || !profil.ilce || x.s.ilceAyni)
+      .filter(x => mesafeTutar(x.i, profil, x.s))
       .filter(x => x.i.sonBasvuru == null || E.gun(x.i.sonBasvuru) >= 0);
   }
   // Bildirim için: tam uygun ve kullanıcının aradığı işlere uyan ilanlar
@@ -18,5 +44,5 @@
     return sonuclar(veri, ozel, profil).filter(x => x.s.durum === 'uygun' && A.herhangi(x.i, profil.isler))
       .map(x => ({ id: x.i.id, baslik: x.i.baslik, yer: x.i.ilce || x.i.il || '' }));
   }
-  g.Radar = { sonuclar, bildirimListesi };
+  g.Radar = { sonuclar, bildirimListesi, yakinlar };
 })(typeof window !== 'undefined' ? window : globalThis);
