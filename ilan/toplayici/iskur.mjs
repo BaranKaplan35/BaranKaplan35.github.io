@@ -128,3 +128,37 @@ export function ayniMi(iskur, ilan) {
   const u = n(iskur.kadrolar[0].unvan);
   return (ilan.kadrolar || []).some(k => n(k.unvan).includes(u.split(' ')[0]) || u.includes(n(k.unvan).split(' ')[0]));
 }
+
+/** TYP (Toplum Yararına Program) başvuruları. Tablo başlıklarına göre okunur (sütun sırası değişse de bozulmaz). */
+export async function typ(page, il = null) {
+  await page.goto('https://esube.iskur.gov.tr/Typ/TypArama.aspx', { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await page.waitForSelector('#ctl05_ctlAraIl', { timeout: 30000 });
+  if (il) { await page.selectOption('#ctl05_ctlAraIl', { label: il.toLocaleUpperCase('tr-TR') }); await wait(1500); }
+  await Promise.all([
+    page.waitForNavigation({ timeout: 60000 }).catch(() => {}),
+    page.click('#ctl05_ctlCommandTypKayit_CommandItem_Search', { force: true }),
+  ]);
+  await wait(1500);
+  const satirlar = await page.$$eval('#ctl05_grvTypListe tr', trs => {
+    const bas = [...trs[0].querySelectorAll('th,td')].map(c => c.innerText.trim());
+    return trs.slice(1).map(tr => Object.fromEntries([...tr.querySelectorAll('td')].map((td, i) => [bas[i] || 'k' + i, td.innerText.trim()])));
+  }).catch(() => []);
+  const bul = (r, re) => { const k = Object.keys(r).find(k => re.test(k)); return k ? r[k] : ''; };
+  return satirlar.filter(r => Object.keys(r).length > 2).map(r => {
+    const no = bul(r, /numara|no/i) || Object.values(r).join('|').slice(0, 40);
+    const ilAd = bas(bul(r, /(^|\s)il$|başvuru yapılacak il\b|^il\b/i) || il || '');
+    const ilce = bas(bul(r, /ilçe/i)) || null;
+    const alan = bul(r, /uygulama alan|alan/i) || 'Toplum Yararına Program';
+    return {
+      id: 'typ-' + no.replace(/\W+/g, ''), url: 'https://esube.iskur.gov.tr/Typ/TypArama.aspx', kaynak: 'İŞKUR TYP', ilanNo: no,
+      kurum: bul(r, /işveren|kurum|yüklenici/i) || null,
+      baslik: `TYP · ${alan}`, il: ilAd || null, ilce, tur: 'typ', sektor: 'kamu',
+      kadroSayisi: parseInt(bul(r, /kişi|sayı|kontenjan|katılımcı/i)) || null,
+      kadrolar: [{ unvan: alan, sayi: parseInt(bul(r, /kişi|sayı|kontenjan|katılımcı/i)) || null, ogrenimMin: 'ilkokul', ogrenimMax: null, bolum: null, cinsiyet: 'farketmez' }],
+      kpss: { gerekli: false, puanTurleri: [], tabanPuan: null }, ikamet: ilce ? 'ilce' : 'il', basvuruYolu: 'İŞKUR',
+      basvuruBaslangic: trDate(bul(r, /başvuru başlangıç/i)), sonBasvuru: trDate(bul(r, /başvuru bitiş/i)),
+      ozet: `İŞKUR Toplum Yararına Program: ${alan}${ilce ? ', ' + ilce : ''}. Program süresi ${bul(r, /typ başlangıç/i) || '?'} – ${bul(r, /typ bitiş/i) || '?'}. Başvuru e-Şube'den, kura ile.`,
+      ekSartlar: [], ham: r,
+    };
+  });
+}

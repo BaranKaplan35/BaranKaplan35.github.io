@@ -65,6 +65,15 @@ input[type=number],input[type=text],select{width:100%;padding:11px 12px;border:1
 .sec-k.on:before{background:var(--acc);border-color:var(--acc);box-shadow:inset 0 0 0 3px var(--acc2)}
 .sec-k b{display:block;font-size:14.5px}.sec-k span{display:block;font-size:12.5px;color:var(--mut);margin-top:2px}
 .sec-k .tag{display:inline;font-size:11px;font-weight:500;margin-left:4px}
+.ara{position:relative;margin:10px 0 2px}
+.ara input{width:100%;padding:12px 14px 12px 38px;border:1px solid var(--line);border-radius:12px;background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%236f6a62' stroke-width='2'%3E%3Ccircle cx='8' cy='8' r='6'/%3E%3Cpath d='m13 13 4 4'/%3E%3C/svg%3E") no-repeat 12px center;font-size:15px}
+.ara input:focus{outline:none;border-color:var(--acc)}
+.oneri{position:absolute;left:0;right:0;top:calc(100% + 4px);background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.08);z-index:8;display:none;overflow:hidden}
+.oneri.on{display:block}
+.oneri button{display:flex;justify-content:space-between;width:100%;border:0;background:none;padding:11px 14px;text-align:left;border-top:1px solid var(--line);cursor:pointer}
+.oneri button:first-child{border-top:0}
+.oneri span{color:var(--mut);font-size:12.5px}
+.card.duyuru{display:block;text-decoration:none;color:inherit;border-color:var(--acc);background:var(--acc2)}
 .steps{display:flex;gap:6px;margin:6px 0 14px}.steps i{flex:1;height:4px;border-radius:4px;background:var(--line)}.steps i.on{background:var(--acc)}
 h2{font-size:22px;letter-spacing:-.02em;margin:8px 0 4px}
 .stat{display:flex;gap:8px;margin:4px 0 0}
@@ -87,7 +96,8 @@ h2{font-size:22px;letter-spacing:-.02em;margin:8px 0 4px}
  <button data-t="basvuru"><b>✓</b>Başvurularım</button>
  <button data-t="profil"><b>☺</b>Profil</button>
 </nav>
-<script src="eslestir.js?v=5"></script>
-<script src="uygulama.js?v=5"></script>
+<script src="eslestir.js?v=6"></script>
+<script src="arama.js?v=6"></script>
+<script src="uygulama.js?v=6"></script>
 </body>
 </html>

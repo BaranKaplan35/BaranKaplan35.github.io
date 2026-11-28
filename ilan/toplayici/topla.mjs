@@ -4,6 +4,7 @@
 import { chromium } from 'playwright';
 import fs from 'node:fs/promises';
 import * as iskur from './iskur.mjs';
+import { kpssDuyurular } from './osym.mjs';
 
 const BASE = 'https://www.ilan.gov.tr';
 const LIST = p => `${BASE}/ilan/tum-ilanlar/personel-alimi?ats=5&currentPage=${p}`;
@@ -64,6 +65,23 @@ ${text.slice(0, 11000)}`;
 
 const KISA = '\n\nÖNEMLİ: Cevabın kısa olsun yoksa yarıda kesiliyor. kadrolar en fazla 6 satır (benzerleri birleştir), bolum alanı en fazla 8 kelime, ekSartlar en fazla 3 kısa madde, ozet tek cümle.';
 
+// Yapay zekâ cevabı uzunluk sınırında yarıda kesilirse: son tam kadroya kadar kes, açık parantezleri kapat.
+function onar(t) {
+  t = t.slice(t.indexOf('{'));
+  for (let son = t.length; son > 50; son = t.lastIndexOf('}', son - 1)) {
+    let p = t.slice(0, son + 1), yigin = [], tirnak = false;
+    for (let i = 0; i < p.length; i++) {
+      const c = p[i];
+      if (c === '"' && p[i - 1] !== '\\') tirnak = !tirnak;
+      else if (!tirnak && (c === '{' || c === '[')) yigin.push(c === '{' ? '}' : ']');
+      else if (!tirnak && (c === '}' || c === ']')) yigin.pop();
+    }
+    if (tirnak) continue;
+    try { return JSON.parse(p.replace(/,\s*$/, '') + yigin.reverse().join('')); } catch {}
+  }
+  return null;
+}
+
 async function extract(m, text) {
   for (let deneme = 0; deneme < 3; deneme++) {
     try {
@@ -76,7 +94,8 @@ async function extract(m, text) {
       if (!r.ok) throw new Error('AI ' + r.status);
       let t = (await r.json()).text || '';
       t = t.replace(/^```(?:json)?\s*|\s*```$/g, '');
-      return JSON.parse(t.match(/\{[\s\S]*\}/)[0]);
+      try { return JSON.parse(t.match(/\{[\s\S]*\}/)[0]); }
+      catch (e) { const o = onar(t); if (o && deneme >= 1) { o.kesik = true; return o; } throw e; }
     } catch (e) {
       if (deneme === 2) throw e;
       await wait(4000);
@@ -123,7 +142,7 @@ async function main() {
         kurum: meta(body, 'İlan Sahibi'),
         no: meta(body, 'İlan Numarası'),
         sehir: meta(body, 'Şehir'),
-        yayim: trDate(meta(body, 'Resmî Gazete Yayım Tarihi') || meta(body, 'Yayım Tarihi') || meta(body, 'İlan Tarihi')),
+        yayim: trDate(meta(body, 'Resmî Gazete Yayım Tarihi') || meta(body, 'Yayım Tarihi') || meta(body, 'İlan Tarihi') || meta(body, 'Yayın Tarihi') || (body.slice(body.lastIndexOf('İlan Bilgileri')).match(/\d{2}\.\d{2}\.\d{4}/) || [])[0]),
       };
       const x = await extract(m, text);
       known.set(id, { id, url, kaynak: 'ilan.gov.tr', kurum: m.kurum, ilanNo: m.no, sehir: m.sehir, yayim: m.yayim, ...x, v: SURUM, eklendi: known.get(id)?.eklendi || today() });
@@ -154,6 +173,20 @@ async function main() {
       await wait(PAUSE);
     }
   } catch (e) { log.hatalar.push({ kaynak: 'iskur-kamu', hata: String(e).slice(0, 300) }); }
+
+  // 3b) TYP (Toplum Yararına Program) — tüm Türkiye
+  log.typ = 0;
+  try {
+    for (const [id, i] of known) if (i.tur === 'typ') known.delete(id);
+    for (const x of await iskur.typ(page)) { known.set(x.id, { ...x, v: SURUM, eklendi: today() }); log.typ++; }
+  } catch (e) { log.hatalar.push({ kaynak: 'typ', hata: String(e).slice(0, 300) }); }
+
+  // 3c) ÖSYM KPSS tercih / yerleştirme duyuruları
+  let duyurular = data.duyurular || [];
+  try {
+    const d = await kpssDuyurular(page);
+    if (d.atlandi) log.osym = d.atlandi; else { duyurular = d.duyurular; log.osym = d.duyurular.length; }
+  } catch (e) { log.hatalar.push({ kaynak: 'osym', hata: String(e).slice(0, 300) }); }
 
   // 4) İŞKUR özel sektör ilanları (seçili iller, ayrı dosya)
   log.iskurOzel = {};
@@ -191,7 +224,7 @@ async function main() {
   const ilanlar = [...known.values()]
     .filter(i => !i.sonBasvuru || i.sonBasvuru >= t)
     .sort((a, b) => (a.sonBasvuru || '9999').localeCompare(b.sonBasvuru || '9999'));
-  await fs.writeFile(OUT, JSON.stringify({ guncelleme: new Date().toISOString(), kaynaklar: ['ilan.gov.tr', 'İŞKUR'], ozelIller: OZEL_ILLER.map(il => ({ il, dosya: `ozel-${slug(il)}.json` })), ilanlar }, null, 1));
+  await fs.writeFile(OUT, JSON.stringify({ guncelleme: new Date().toISOString(), kaynaklar: ['ilan.gov.tr', 'İŞKUR', 'ÖSYM'], duyurular, ozelIller: OZEL_ILLER.map(il => ({ il, dosya: `ozel-${slug(il)}.json` })), ilanlar }, null, 1));
   log.bitir = new Date().toISOString();
   log.toplam = ilanlar.length;
   await fs.writeFile(LOG, JSON.stringify(log, null, 1));

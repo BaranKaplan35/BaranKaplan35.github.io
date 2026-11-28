@@ -93,6 +93,6 @@
   }
   const cap = s => s ? s[0].toLocaleUpperCase('tr-TR') + s.slice(1) : s;
   // İlanın hangi kategoriye girdiği (profilde açılıp kapatılabilir)
-  const kategori = i => i.sektor === 'ozel' ? 'ozel' : i.tur === 'isci' ? 'isci' : i.tur === 'memur' ? 'memur' : i.tur === 'sozlesmeli' ? 'sozlesmeli' : 'diger';
+  const kategori = i => i.sektor === 'ozel' ? 'ozel' : i.tur === 'typ' ? 'typ' : i.tur === 'kpss' ? 'kpss' : i.tur === 'isci' ? 'isci' : i.tur === 'memur' ? 'memur' : i.tur === 'sozlesmeli' ? 'sozlesmeli' : 'diger';
   g.Eslestir = { eslestir, gun, tarih, SEV_AD, kategori };
 })(window);
