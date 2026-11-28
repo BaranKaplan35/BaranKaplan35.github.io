@@ -266,7 +266,7 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <p class="giris">Uygulama ilanları kendisi yazmaz. Herkese açık resmi sitelerdeki ilanları günde 4 kez okur. Başvurunu da yine ilanın resmi sayfasında yaparsın.</p>
     <div class="kaynaklar">
       <div class="kaynak"><b id="k-gov">–</b><strong>ilan.gov.tr</strong><span>Kamu memur, sözleşmeli ve işçi alımları</span></div>
-      <div class="kaynak"><b id="k-iskur">–</b><strong>İŞKUR</strong><span>İzmir özel sektör ve tüm Türkiye kamu işçi ilanları</span></div>
+      <div class="kaynak"><b id="k-iskur">–</b><strong>İŞKUR</strong><span>İzmir, Manisa, İstanbul, Ankara özel sektör ve tüm Türkiye kamu işçi ilanları</span></div>
       <div class="kaynak"><b id="k-osym">–</b><strong>ÖSYM</strong><span>KPSS tercih dönemleri ve sonuç duyuruları</span></div>
       <div class="kaynak"><b>4</b><strong>tarama / gün</strong><span id="k-son">Son tarama bilgisi yükleniyor</span></div>
     </div>
@@ -305,7 +305,7 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <details><summary>Başvuruyu uygulama mı yapıyor?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Hayır. Uygulama ilanları süzer ve sana uygun olanları gösterir. Başvuru için ilanın resmi sayfasına (İŞKUR, ilan.gov.tr ya da kurumun sitesi) gidersin; uygulama seni oraya götürür.</p></details>
       <details><summary>Bilgilerimi kim görüyor?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Kimse. Okulun, puanın, yaşın ve ilçen sadece telefonunda saklanır, hiçbir sunucuya gönderilmez. Uygulama ilan listesini indirir, eşleştirmeyi telefonunda yapar. Ayrıntılar <a href="gizlilik.html">gizlilik politikasında</a>.</p></details>
       <details><summary>İlan bilgileri hatalı olabilir mi?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Olabilir. Kamu ilanlarının özetleri yapay zekâyla çıkarılır ve bazen yanılabilir. Başvurmadan önce resmi ilan metnini mutlaka oku; uygulama her ilanda bu bağlantıyı verir.</p></details>
-      <details><summary>Neden sadece İzmir'in özel sektör ilanları var?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Özel sektör ilanları il il okunuyor ve ilk olarak İzmir eklendi. Kamu ilanları Türkiye'nin her yerinden geliyor. Başka iller de sırayla eklenecek.</p></details>
+      <details><summary>Hangi illerin ilanları var?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Kamu ilanları Türkiye'nin her yerinden geliyor. Özel sektör ilanları il il okunuyor; şu an İzmir, Manisa, İstanbul ve Ankara var. Başka iller de sırayla eklenecek.</p></details>
       <details><summary>Telefon “zararlı olabilir” diye uyarıyor, güvenli mi?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Android, Play Store dışından gelen her uygulama için bu uyarıyı gösterir. İlan Radar sadece internet ve bildirim izni ister; rehberine, konumuna ya da dosyalarına erişmez. Kaynak kodu da herkese açık.</p></details>
     </div>
   </div>
@@ -320,7 +320,7 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <script src="../ilan/eslestir.js?v=11"></script>
 <script src="../ilan/arama.js?v=8"></script>
-<script src="../ilan/ortak.js?v=11"></script>
+<script src="../ilan/ortak.js?v=12"></script>
 <script>
 (function () {
   const $ = s => document.querySelector(s);
@@ -378,7 +378,8 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     veri = v;
     const d = (v.ozelIller || []).find(x => x.il === 'İzmir');
     if (d) ozel = await fetch('../ilan/veri/' + d.dosya + t).then(r => r.json()).catch(() => null);
-    const iskur = ((ozel && ozel.ilanlar) || []).length + v.ilanlar.filter(i => i.kaynak === 'İŞKUR').length;
+    const ozelToplam = (v.ozelIller || []).reduce((t, x) => t + (x.adet || (x.il === 'İzmir' && ozel ? ozel.ilanlar.length : 0)), 0);
+    const iskur = ozelToplam + v.ilanlar.filter(i => i.kaynak === 'İŞKUR').length;
     $('#k-gov').textContent = sayi(v.ilanlar.filter(i => !i.kaynak || i.kaynak === 'ilan.gov.tr').length);
     $('#k-iskur').textContent = sayi(iskur);
     $('#k-osym').textContent = sayi((v.duyurular || []).length);

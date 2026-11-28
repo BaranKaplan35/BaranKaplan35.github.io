@@ -123,7 +123,7 @@ async function mevcutIller() {
   const l = [];
   for (const { il } of OZEL_ILLER) {
     const dosya = `ozel-${slug(il)}.json`;
-    try { await fs.access(new URL('../veri/' + dosya, import.meta.url)); l.push({ il, dosya }); } catch {}
+    try { const d = JSON.parse(await fs.readFile(new URL('../veri/' + dosya, import.meta.url), 'utf8')); l.push({ il, dosya, adet: (d.ilanlar || []).length }); } catch {}
   }
   return l;
 }

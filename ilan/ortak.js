@@ -15,6 +15,12 @@
       Kemalpaşa: ['Bornova', 'Buca', 'Torbalı'], Bayındır: ['Torbalı', 'Tire', 'Ödemiş'], Tire: ['Bayındır', 'Selçuk', 'Ödemiş', 'Torbalı'], Selçuk: ['Torbalı', 'Menderes', 'Tire'],
       Ödemiş: ['Tire', 'Bayındır', 'Kiraz', 'Beydağ'], Kiraz: ['Ödemiş', 'Beydağ'], Beydağ: ['Ödemiş', 'Kiraz'], Bergama: ['Aliağa', 'Dikili', 'Kınık'], Dikili: ['Bergama'], Kınık: ['Bergama'],
     },
+    'Manisa': {
+      Yunusemre: ['Şehzadeler', 'Saruhanlı', 'Turgutlu'], Şehzadeler: ['Yunusemre', 'Saruhanlı', 'Turgutlu'], Akhisar: ['Gölmarmara', 'Kırkağaç', 'Saruhanlı', 'Gördes'],
+      Salihli: ['Alaşehir', 'Ahmetli', 'Köprübaşı', 'Gölmarmara', 'Kula'], Turgutlu: ['Ahmetli', 'Saruhanlı', 'Yunusemre', 'Şehzadeler'], Saruhanlı: ['Yunusemre', 'Şehzadeler', 'Akhisar', 'Gölmarmara', 'Turgutlu'],
+      Alaşehir: ['Salihli', 'Sarıgöl'], Soma: ['Kırkağaç'], Kırkağaç: ['Soma', 'Akhisar'], Gölmarmara: ['Akhisar', 'Saruhanlı', 'Salihli', 'Ahmetli'], Ahmetli: ['Salihli', 'Turgutlu', 'Gölmarmara'],
+      Demirci: ['Gördes', 'Köprübaşı', 'Selendi'], Gördes: ['Akhisar', 'Demirci', 'Köprübaşı'], Kula: ['Salihli', 'Selendi', 'Köprübaşı'], Sarıgöl: ['Alaşehir'], Selendi: ['Kula', 'Demirci'], Köprübaşı: ['Gördes', 'Demirci', 'Kula', 'Salihli'],
+    },
   };
   function yakinlar(il, ilce) {
     const t = Object.entries(KOMSU).find(([k]) => low(k) === low(il)); if (!t) return [];
@@ -26,7 +32,10 @@
     const k = profil.ozelKapsam || 'yakin';
     if (k === 'il') return true;
     if (s.ilceAyni) return true;
-    return k === 'yakin' && yakinlar(profil.il, profil.ilce).some(y => low(y) === low(i.ilce));
+    if (k !== 'yakin') return false;
+    // Komşuluk tablosu olmayan illerde (şimdilik İstanbul, Ankara) "yakını" tüm il demek
+    if (!Object.keys(KOMSU).some(x => low(x) === low(profil.il))) return true;
+    return yakinlar(profil.il, profil.ilce).some(y => low(y) === low(i.ilce));
   }
   // Profilin kategorileri, özel sektör mesafesi ve süresi geçmemiş ilanlar
   function sonuclar(veri, ozel, profil, arama) {
