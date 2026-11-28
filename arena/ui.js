@@ -60,7 +60,7 @@ document.querySelectorAll('[data-ev]').forEach(b=>b.addEventListener('click',()=
 document.querySelectorAll('[data-speed]').forEach(b=>b.addEventListener('click',()=>{W.speed=+b.dataset.speed;document.querySelectorAll('[data-speed]').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
 const aiB=$('#ai');aiB.addEventListener('click',async()=>{if(W.ai){W.ai=false;aiState();return}aiB.disabled=true;aiB.querySelector('small').textContent='bağlanıyor...';const ok=await MA.enableAI();aiB.disabled=false;
  if(!ok){aiB.querySelector('small').textContent='bu görünümde kullanılamıyor';return}aiState();MA.emit('feed',{text:'Gerçek yapay zekâ açıldı: komşular artık kendi kafalarına göre konuşuyor.',hot:true,tag:'YZ',time:MA.hhmm()})});
-function aiState(){aiB.setAttribute('aria-pressed',W.ai);aiB.querySelector('small').textContent=W.ai?'açık · sohbetleri Claude yazıyor':'kapalı · hazır diyaloglar';}
+function aiState(){aiB.setAttribute('aria-pressed',W.ai);aiB.querySelector('small').textContent=W.ai?'açık · sohbetleri yapay zekâ yazıyor':'kapalı · hazır diyaloglar';}
 MA.on('ai',aiState);
 
 /* sahne butonları */
