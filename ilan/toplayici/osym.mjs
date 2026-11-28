@@ -27,17 +27,22 @@ export async function kpssDuyurular(page) {
   const gorulen = new Set();
   return {
     duyurular: linkler
-      .filter(l => /KPSS/i.test(l.t) && /tercih|yerleştirme|kılavuz|kadro/i.test(l.t) && l.t.length < 200)
+      .filter(l => /KPSS/i.test(l.t) && /tercih|yerleştirme|kılavuz|kadro|başvuru/i.test(l.t) && l.t.length < 200)
       .filter(l => !gorulen.has(l.h) && gorulen.add(l.h))
       .filter(l => { const y = (l.t.match(/20(\d\d)/) || [])[0]; return !y || +y >= new Date().getFullYear() - (new Date().getMonth() < 2 ? 1 : 0); })
       .slice(0, 12)
       .map(l => {
-        const m = l.t.match(/(\d{1,2})\.(\d{1,2})\.(\d{4})/);
+        const AY = ['ocak', 'şubat', 'mart', 'nisan', 'mayıs', 'haziran', 'temmuz', 'ağustos', 'eylül', 'ekim', 'kasım', 'aralık'];
+        const ta = l.t.match(/(\d{1,2})\s+(Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık)\s+(\d{4})/i);
+        const m = l.t.match(/(\d{1,2})\.(\d{1,2})\.(\d{4})/) || (ta && [0, ta[1], String(AY.indexOf(ta[2].toLocaleLowerCase('tr-TR')) + 1), ta[3]]);
+        const tip = /tercih|yerleştirme yapmak/i.test(l.t) ? 'tercih' : /sonuç/i.test(l.t) ? 'sonuc' : /kılavuz|başvuru/i.test(l.t) ? 'sinav' : 'diger';
+        const seviye = /ortaöğretim/i.test(l.t) ? 'lise' : /ön lisans/i.test(l.t) ? 'onlisans' : /lisans/i.test(l.t) ? 'lisans' : /ekpss|engelli/i.test(l.t) ? 'engelli' : null;
         return {
           id: 'osym-' + l.h.replace(/\W+/g, '').slice(-40), url: l.h, kaynak: 'ÖSYM', tur: 'kpss', sektor: 'kamu', duyuru: true,
-          baslik: l.t.replace(/\d{1,2}\.\d{1,2}\.\d{4}/, '').trim(), kurum: 'ÖSYM', il: null,
+          baslik: l.t.replace(/\d{1,2}\.\d{1,2}\.\d{4}/, '').replace(/^\d{1,2}\s+\S+\s+\d{4}\s*/, '').trim(), kurum: 'ÖSYM', il: null, tip, seviye,
           yayim: m ? `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}` : null,
-          ozet: 'ÖSYM merkezi yerleştirme duyurusu. Tercih kılavuzunda P94 (lise), P93 (ön lisans) ve P3 (lisans) kadroları yer alır; tercih tarihlerini kaçırma.',
+          ozet: tip === 'tercih' ? 'Merkezi yerleştirme tercih dönemi: P94 (lise), P93 (ön lisans), P3 (lisans) kadroları. Tercih tarihlerini kaçırma.'
+            : tip === 'sonuc' ? 'Merkezi yerleştirme sonuçları açıklandı.' : 'Sınav başvuru kılavuzu ve tarihleri.',
           kadrolar: [], kpss: { gerekli: true, puanTurleri: [], tabanPuan: null }, ekSartlar: [],
         };
       }),

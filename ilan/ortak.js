@@ -39,10 +39,24 @@
       .filter(x => mesafeTutar(x.i, profil, x.s))
       .filter(x => x.i.sonBasvuru == null || E.gun(x.i.sonBasvuru) >= 0);
   }
+  // Kullanıcıyı ilgilendiren güncel ÖSYM duyuruları (tercih dönemi 60 gün, sınav başvurusu 45 gün, sonuç 20 gün)
+  function duyurular(veri, profil) {
+    if (!(profil.kategoriler || []).includes('kpss')) return [];
+    const sev = ['lise', 'lise', 'lise', 'onlisans', 'lisans', 'lisans'][profil.egitim] || 'lise';
+    const gun = d => d ? (Date.now() - new Date(d + 'T12:00:00')) / 864e5 : 999;
+    return ((veri && veri.duyurular) || []).filter(d => {
+      if (d.seviye === 'engelli' && !(profil.ozelDurum || []).includes('engelli')) return false;
+      if (d.tip === 'tercih') return gun(d.yayim) <= 60;
+      if (d.tip === 'sonuc') return gun(d.yayim) <= 20;
+      if (d.tip === 'sinav') return gun(d.yayim) <= 45 && (!d.seviye || d.seviye === sev || d.seviye === 'engelli');
+      return false;
+    });
+  }
   // Bildirim için: tam uygun ve kullanıcının aradığı işlere uyan ilanlar
   function bildirimListesi(veri, ozel, profil) {
     return sonuclar(veri, ozel, profil).filter(x => x.s.durum === 'uygun' && A.herhangi(x.i, profil.isler))
-      .map(x => ({ id: x.i.id, baslik: x.i.baslik, yer: x.i.ilce || x.i.il || '' }));
+      .map(x => ({ id: x.i.id, baslik: x.i.baslik, yer: x.i.ilce || x.i.il || '' }))
+      .concat(duyurular(veri, profil).map(d => ({ id: d.id, baslik: 'ÖSYM: ' + d.baslik, yer: '' })));
   }
-  g.Radar = { sonuclar, bildirimListesi, yakinlar };
+  g.Radar = { sonuclar, bildirimListesi, yakinlar, duyurular };
 })(typeof window !== 'undefined' ? window : globalThis);

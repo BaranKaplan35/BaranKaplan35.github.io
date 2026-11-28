@@ -159,8 +159,7 @@
     return `<div class="chips"><span class="sub" style="align-self:center">Özel sektör:</span>${[['ilce', profil.ilce], ['yakin', profil.ilce + ' + yakını'], ['il', 'Tüm ' + profil.il]].map(([v, a]) => `<button class="chip${k === v ? ' on' : ''}" data-kapsam="${v}">${esc(a)}</button>`).join('')}</div>`;
   }
   function duyuruKartlari() {
-    if (!profil.kategoriler.includes('kpss') || !(veri.duyurular || []).length) return '';
-    return (veri.duyurular || []).slice(0, 3).map(d => `<a class="card duyuru" href="${esc(d.url)}" target="_blank" rel="noopener"><div class="kurum">ÖSYM duyurusu${d.yayim ? ' · ' + esc(E.tarih(d.yayim)) : ''}</div><h3>${esc(d.baslik)}</h3><div class="sub">${esc(d.ozet)}</div></a>`).join('');
+    return window.Radar.duyurular(veri, profil).slice(0, 3).map(d => `<a class="card duyuru" href="${esc(d.url)}" target="_blank" rel="noopener"><div class="kurum">ÖSYM · ${d.tip === 'tercih' ? 'tercih dönemi' : d.tip === 'sonuc' ? 'sonuçlar' : 'sınav başvurusu'}${d.yayim ? ' · ' + esc(E.tarih(d.yayim)) : ''}</div><h3>${esc(d.baslik)}</h3><div class="sub">${esc(d.ozet)}</div></a>`).join('');
   }
   const sektor = x => x.i.sektor === 'ozel' ? 'ozel' : 'kamu';
   function cipler(liste, aktif) {
