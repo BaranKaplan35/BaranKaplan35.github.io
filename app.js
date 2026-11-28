@@ -74,7 +74,7 @@ const FAQ=[['Neler yapıyorsun?','Arduino ve ESP32 ile çalışan cihazlar, bunl
 $('#faq').innerHTML=FAQ.map((f,i)=>'<details class="rv"'+(i===0?' open':'')+'><summary>'+esc(f[0])+'<i>+</i></summary><div class="a">'+esc(f[1])+'</div></details>').join('');
 
 /* görünme ve sayaç */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);e.target.querySelectorAll('[data-count]').forEach(n=>{const to=+n.dataset.count;if(RM){n.textContent=to;return}const t0=performance.now(),f=t=>{const k=Math.min(1,(t-t0)/1600);n.textContent=Math.round(to*(1-Math.pow(1-k,4)));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}),{threshold:.15});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);e.target.querySelectorAll('[data-count]').forEach(n=>{const to=+n.dataset.count;if(RM||document.hidden){n.textContent=to;return}const t0=performance.now(),f=t=>{const k=Math.min(1,(t-t0)/1600);n.textContent=Math.round(to*(1-Math.pow(1-k,4)));if(k<1)requestAnimationFrame(f)};n.textContent='0';requestAnimationFrame(f);setTimeout(()=>{n.textContent=to},2200)})}),{threshold:.15});
 const reveal=el=>RM?el.classList.add('in'):io.observe(el);$$('.rv').forEach(reveal);
 
 /* detay sayfasına geçiş */
