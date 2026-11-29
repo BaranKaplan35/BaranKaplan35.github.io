@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T14:49:25.323Z",
+ "guncelleme": "2026-11-29T23:40:56.235Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR",
@@ -275,83 +275,25 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1310
+   "adet": 1292
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 574
+   "adet": 566
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 3510
+   "adet": 3494
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1488
+   "adet": 1475
   }
  ],
  "ilanlar": [
-  {
-   "id": "2276025",
-   "url": "https://www.ilan.gov.tr/ilan/2276025/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu",
-   "kurum": "KOCAELİ BÜYÜKŞEHİR BELEDİYESİ İSU GENEL MÜDÜRLÜĞÜ",
-   "ilanNo": "ILN02585195",
-   "sehir": "KOCAELİ",
-   "yayim": null,
-   "baslik": "Kocaeli İSU Genel Müdürlüğü Müfettiş Yardımcısı Alımı",
-   "il": "Kocaeli",
-   "ilce": "Merkez",
-   "tur": "memur",
-   "kadroSayisi": 6,
-   "kadrolar": [
-    {
-     "unvan": "Müfettiş Yardımcısı",
-     "sayi": 6,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Hukuk, İktisat, Siyasal Bilgiler, İşletme, İktisadi ve İdari Bilimler fakülteleri",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "KPSSP8",
-     "KPSSP9",
-     "KPSSP14",
-     "KPSSP15",
-     "KPSSP16",
-     "KPSSP17",
-     "KPSSP18",
-     "KPSSP22",
-     "KPSSP23",
-     "KPSSP28",
-     "KPSSP33",
-     "KPSSP36",
-     "KPSSP38",
-     "KPSSP46",
-     "KPSSP48"
-    ],
-    "tabanPuan": 70
-   },
-   "yasUst": 35,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kurum sitesi",
-   "basvuruBaslangic": "2026-11-09",
-   "sonBasvuru": "2026-11-29",
-   "iptal": false,
-   "ekSartlar": [
-    "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-    "35 yaşını doldurmamış olmak",
-    "Askerlikle ilişiği olmamak"
-   ],
-   "ozet": "Kocaeli İSU Genel Müdürlüğü, lisans mezunu adaylar arasından 6 Müfettiş Yardımcısı alacaktır. Başvurular kurumun internet sitesi üzerinden e-Devlet ile yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
   {
    "id": "2292309",
    "url": "https://www.ilan.gov.tr/ilan/2292309/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-anadolu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
@@ -1051,6 +993,606 @@
    "ozet": "Ankara Büyükşehir Belediyesi, 657 sayılı Kanuna tabi olarak istihdam edilmek üzere lisans mezunu 5 müfettiş yardımcısı alacaktır. Başvurular şahsen veya iadeli taahhütlü posta yoluyla yapılacaktır.",
    "v": 2,
    "eklendi": "2026-11-28"
+  },
+  {
+   "id": "iskur-00009911891",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009911891&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009911891",
+   "kurum": "TÜRKİYE RAYLI SİSTEM ARAÇLARI SANAYİİ ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi · Kaloriferci",
+   "il": "Sakarya",
+   "ilce": "Adapazarı",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Kaloriferci",
+     "sayi": 5,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi, Adapazarı için 5 Kaloriferci alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-30"
+  },
+  {
+   "id": "iskur-00009912259",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009912259&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009912259",
+   "kurum": "TÜRKİYE RAYLI SİSTEM ARAÇLARI SANAYİİ ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi · NC/CNC Tezgah Operatörü",
+   "il": "Sakarya",
+   "ilce": "Adapazarı",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 10,
+   "kadrolar": [
+    {
+     "unvan": "NC/CNC Tezgah Operatörü",
+     "sayi": 10,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi, Adapazarı için 10 NC/CNC Tezgah Operatörü alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-30"
+  },
+  {
+   "id": "iskur-00009912472",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009912472&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009912472",
+   "kurum": "TÜRKİYE RAYLI SİSTEM ARAÇLARI SANAYİİ ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi · Mekaniker-Vagon",
+   "il": "Sakarya",
+   "ilce": "Adapazarı",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 16,
+   "kadrolar": [
+    {
+     "unvan": "Mekaniker-Vagon",
+     "sayi": 16,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi, Adapazarı için 16 Mekaniker-Vagon alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-30"
+  },
+  {
+   "id": "iskur-00009912632",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009912632&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009912632",
+   "kurum": "TÜRKİYE RAYLI SİSTEM ARAÇLARI SANAYİİ ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi · Motor Teknisyeni",
+   "il": "Sakarya",
+   "ilce": "Adapazarı",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 21,
+   "kadrolar": [
+    {
+     "unvan": "Motor Teknisyeni",
+     "sayi": 21,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi, Adapazarı için 21 Motor Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-30"
+  },
+  {
+   "id": "iskur-00009912690",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009912690&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009912690",
+   "kurum": "TÜRKİYE RAYLI SİSTEM ARAÇLARI SANAYİİ ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi · Tren Teşkil İşçisi",
+   "il": "Sakarya",
+   "ilce": "Adapazarı",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi, Adapazarı için 4 Tren Teşkil İşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-30"
+  },
+  {
+   "id": "iskur-00009912989",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009912989&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009912989",
+   "kurum": "TÜRKİYE RAYLI SİSTEM ARAÇLARI SANAYİİ ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi · Tren Makinisti(Demiryolu)",
+   "il": "Sakarya",
+   "ilce": "Adapazarı",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi, Adapazarı için 2 Tren Makinisti(Demiryolu) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-30"
+  },
+  {
+   "id": "iskur-00009913171",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009913171&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009913171",
+   "kurum": "TÜRKİYE RAYLI SİSTEM ARAÇLARI SANAYİİ ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi · Elektrikçi (Genel)",
+   "il": "Sakarya",
+   "ilce": "Adapazarı",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 42,
+   "kadrolar": [
+    {
+     "unvan": "Elektrikçi (Genel)",
+     "sayi": 42,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi, Adapazarı için 42 Elektrikçi (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-30"
+  },
+  {
+   "id": "iskur-00009913499",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009913499&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009913499",
+   "kurum": "SDÜ DÖNER SERMAYE İŞLETMESİ SAĞLIK ARAŞTIRMA VE UYKEZİ",
+   "baslik": "Sdü Döner Sermaye İşletmesi Sağlık Araştırma Ve Uykezi · Aşçı Yardımcısı",
+   "il": "Isparta",
+   "ilce": "Isparta Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Aşçı Yardımcısı",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Sdü Döner Sermaye İşletmesi Sağlık Araştırma Ve Uykezi, Isparta Merkez için 4 Aşçı Yardımcısı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-30"
+  },
+  {
+   "id": "iskur-00009913509",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009913509&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009913509",
+   "kurum": "SDÜ DÖNER SERMAYE İŞLETMESİ SAĞLIK ARAŞTIRMA VE UYKEZİ",
+   "baslik": "Sdü Döner Sermaye İşletmesi Sağlık Araştırma Ve Uykezi · Bulaşıkçı (Stevard)",
+   "il": "Isparta",
+   "ilce": "Isparta Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 7,
+   "kadrolar": [
+    {
+     "unvan": "Bulaşıkçı (Stevard)",
+     "sayi": 7,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Sdü Döner Sermaye İşletmesi Sağlık Araştırma Ve Uykezi, Isparta Merkez için 7 Bulaşıkçı (Stevard) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-30"
+  },
+  {
+   "id": "iskur-00009913620",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009913620&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009913620",
+   "kurum": "SDÜ DÖNER SERMAYE İŞLETMESİ SAĞLIK ARAŞTIRMA VE UYKEZİ",
+   "baslik": "Sdü Döner Sermaye İşletmesi Sağlık Araştırma Ve Uykezi · Servis Elemanı (Garson)",
+   "il": "Isparta",
+   "ilce": "Isparta Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 10,
+   "kadrolar": [
+    {
+     "unvan": "Servis Elemanı (Garson)",
+     "sayi": 10,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Sdü Döner Sermaye İşletmesi Sağlık Araştırma Ve Uykezi, Isparta Merkez için 10 Servis Elemanı (Garson) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-30"
+  },
+  {
+   "id": "iskur-00009913627",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009913627&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009913627",
+   "kurum": "SDÜ DÖNER SERMAYE İŞLETMESİ SAĞLIK ARAŞTIRMA VE UYKEZİ",
+   "baslik": "Sdü Döner Sermaye İşletmesi Sağlık Araştırma Ve Uykezi · Diğer İnşaat Teknisyenleri",
+   "il": "Isparta",
+   "ilce": "Isparta Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Diğer İnşaat Teknisyenleri",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Sdü Döner Sermaye İşletmesi Sağlık Araştırma Ve Uykezi, Isparta Merkez için 1 Diğer İnşaat Teknisyenleri alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-30"
+  },
+  {
+   "id": "iskur-00009913637",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009913637&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009913637",
+   "kurum": "SDÜ DÖNER SERMAYE İŞLETMESİ SAĞLIK ARAŞTIRMA VE UYKEZİ",
+   "baslik": "Sdü Döner Sermaye İşletmesi Sağlık Araştırma Ve Uykezi · Sıhhi Tesisatçı/Isıtma ve Sıhhi Tesisatçı",
+   "il": "Isparta",
+   "ilce": "Isparta Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Sıhhi Tesisatçı/Isıtma ve Sıhhi Tesisatçı",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Sdü Döner Sermaye İşletmesi Sağlık Araştırma Ve Uykezi, Isparta Merkez için 1 Sıhhi Tesisatçı/Isıtma ve Sıhhi Tesisatçı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-30"
+  },
+  {
+   "id": "iskur-00009913646",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009913646&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009913646",
+   "kurum": "SDÜ DÖNER SERMAYE İŞLETMESİ SAĞLIK ARAŞTIRMA VE UYKEZİ",
+   "baslik": "Sdü Döner Sermaye İşletmesi Sağlık Araştırma Ve Uykezi · Mobilya Döşeme İşçisi",
+   "il": "Isparta",
+   "ilce": "Isparta Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Mobilya Döşeme İşçisi",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Sdü Döner Sermaye İşletmesi Sağlık Araştırma Ve Uykezi, Isparta Merkez için 1 Mobilya Döşeme İşçisi alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-30"
+  },
+  {
+   "id": "iskur-00009913653",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009913653&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009913653",
+   "kurum": "SDÜ DÖNER SERMAYE İŞLETMESİ SAĞLIK ARAŞTIRMA VE UYKEZİ",
+   "baslik": "Sdü Döner Sermaye İşletmesi Sağlık Araştırma Ve Uykezi · Temizlik Görevlisi (Hastane)",
+   "il": "Isparta",
+   "ilce": "Isparta Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 36,
+   "kadrolar": [
+    {
+     "unvan": "Temizlik Görevlisi (Hastane)",
+     "sayi": 36,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Sdü Döner Sermaye İşletmesi Sağlık Araştırma Ve Uykezi, Isparta Merkez için 36 Temizlik Görevlisi (Hastane) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-30"
+  },
+  {
+   "id": "iskur-00009918863",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009918863&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009918863",
+   "kurum": "ÇORUM İL SAĞLIK MÜDÜRLÜĞÜ",
+   "baslik": "Çorum İl Sağlık Müdürlüğü · Beden İşçisi (Temizlik)",
+   "il": "Çorum",
+   "ilce": "Çorum Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Temizlik)",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lisans",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-04",
+   "ozet": "Çorum İl Sağlık Müdürlüğü, Çorum Merkez için 2 Beden İşçisi (Temizlik) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-11-30"
   },
   {
    "id": "2298125",
