@@ -3,165 +3,234 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Raintiger Studio</title>
-<meta name="description" content="Raintiger Studio, Menemen'de küçük ve özenli mobil oyunlar yapan bağımsız bir stüdyo. İlk oyunumuz Çay Ocağı yakında Google Play'de.">
+<title>Çay Ocağı · Raintiger Studio</title>
+<meta name="description" content="Çay Ocağı: sanayideki çay ocağını işlet, herkesin çayını tam istediği gibi demle. Raintiger Studio'nun ilk mobil oyunu, yakında Google Play'de.">
 <meta name="theme-color" content="#141A27">
 <link rel="icon" href="img/kaplan.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Raintiger Studio">
-<meta property="og:description" content="İlk oyunumuz Çay Ocağı: sanayinin en iyi çayı senin ocağından çıksın. Yakında Google Play'de.">
+<meta property="og:title" content="Çay Ocağı · Raintiger Studio">
+<meta property="og:description" content="Sanayinin en iyi çayı senin ocağından çıksın. Yakında Google Play'de.">
 <meta property="og:image" content="https://barankaplan35.github.io/raintiger/img/og.jpg">
 <meta property="og:url" content="https://barankaplan35.github.io/raintiger/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="font/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/baloo2.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* Raintiger Studio
-   Gece laciverti zemin, kaplan turuncusu ve yağmur mavisi; oyun bölümü oyunun kendi tezgâh kahvesiyle.
-   Yazı: Nunito (stüdyo), Baloo 2 yalnızca "Çay Ocağı" adında, oyundaki gibi. */
+/* Raintiger Studio · Çay Ocağı tanıtım sayfası
+   Gece laciverti (stüdyo) → tezgâh kahvesi (oyun) → krem (müdavimler). Tek gösteriş: telefonda dönen gerçek oynanış.
+   Nunito gövde ve başlıklar, Baloo 2 yalnızca oyunun adında. */
 @font-face{font-family:"Nunito";src:url(font/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
 @font-face{font-family:"Baloo 2";src:url(font/baloo2.woff2) format("woff2");font-weight:400 800;font-display:swap}
 :root{
-  --gece:#141A27;--gece2:#1C2436;--krem:#FFF4E4;--kaplan:#F5871F;--yagmur:#6CC4F2;
-  --ocak:#5C341E;--ocak2:#6E4026;--tahta:#4A2E1E;--soluk:#B9C2D6;
-  --f:"Nunito",system-ui,sans-serif;--ease:cubic-bezier(.22,.8,.2,1)
+  --gece:#141A27;--gece2:#1C2436;--cizgi:#283149;--krem:#FFF4E4;--krem2:#F3E4CB;--kaplan:#F5871F;--yagmur:#6CC4F2;
+  --ocak:#5C341E;--tahta:#43291A;--altin:#FFD9A0;--kiremit:#D24A36;--soluk:#B9C2D6;--kahve:#3B2417;
+  --f:"Nunito",system-ui,sans-serif;--b:"Baloo 2","Nunito",system-ui,sans-serif;--ease:cubic-bezier(.22,.8,.2,1)
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--gece);color:var(--krem);font:17px/1.65 var(--f);-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--gece);color:var(--krem);font:17px/1.65 var(--f);-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit}
 img,video{display:block;max-width:100%}
-:focus-visible{outline:3px solid var(--yagmur);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}
+:focus-visible{outline:3px solid var(--yagmur);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance}
+p{margin:0}
 
-/* üst */
-.ust{padding:28px 0}
+.dugmeler{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.play{display:flex;align-items:center;gap:12px;background:#0B0F18;color:var(--krem);border-radius:14px;padding:11px 22px 11px 16px;font-weight:800;text-decoration:none;box-shadow:inset 0 0 0 1.5px #3A4561}
+.play svg{width:28px;height:28px;flex:none}
+.play small{display:block;font-weight:700;font-size:12px;color:var(--soluk);line-height:1.15}
+.play span{line-height:1.15;font-size:18px}
+.izle{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px;border-radius:14px;background:var(--kaplan);color:#2A1404;font-weight:900;text-decoration:none;box-shadow:0 5px 0 #B85F0E;transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.izle:hover{transform:translateY(2px);box-shadow:0 3px 0 #B85F0E}
+.izle svg{width:18px;height:18px}
+
+.ust{position:relative;z-index:2;padding:22px 0}
 .ust .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.ust img{height:52px;width:auto}
-.ust nav{display:flex;gap:22px;font-weight:700;font-size:16px}
-.ust nav a{text-decoration:none;color:var(--soluk)}
-.ust nav a:hover{color:var(--krem)}
+.ust .logo img{height:46px;width:auto}
+.ust nav{display:flex;gap:6px;font-weight:800;font-size:16px}
+.ust nav a{text-decoration:none;color:var(--soluk);padding:8px 14px;border-radius:10px;transition:color .2s,background .2s}
+.ust nav a:hover{color:var(--krem);background:var(--gece2)}
 
-/* kahraman: yağmur */
-.kahraman{position:relative;overflow:hidden;padding:72px 0 120px}
-.kahraman h1{font-size:clamp(40px,6.4vw,78px);font-weight:900;letter-spacing:-.025em;max-width:13ch}
-.kahraman h1 span{color:var(--kaplan)}
-.kahraman p{max-width:34rem;color:var(--soluk);font-size:clamp(18px,2vw,21px);margin:26px 0 0}
-.yagmur{position:absolute;inset:0;pointer-events:none;opacity:.5}
+.kahraman{position:relative;padding:40px 0 140px}
+.kahraman .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:56px;align-items:center;position:relative;z-index:1}
+.ust-yazi{color:var(--yagmur);font-weight:800;font-size:17px;margin-bottom:14px}
+.kahraman h1{font-family:var(--b);font-weight:800;font-size:clamp(64px,9vw,120px);line-height:.9;letter-spacing:-.01em;color:var(--krem)}
+.kahraman .giris{font-size:clamp(18px,1.9vw,21px);color:var(--soluk);margin:22px 0 32px;max-width:30rem}
+.kahraman .giris b{color:var(--krem)}
+.yagmur{position:absolute;inset:0;pointer-events:none;overflow:hidden;opacity:.45}
 .yagmur i{position:absolute;top:-80px;width:2px;height:56px;border-radius:2px;background:linear-gradient(transparent,var(--yagmur));animation:dus linear infinite}
-@keyframes dus{to{transform:translateY(900px)}}
-@media (prefers-reduced-motion:reduce){.yagmur{display:none}}
+@keyframes dus{to{transform:translateY(1100px)}}
 
-/* oyun: tezgâh */
-.oyun{background:var(--ocak);color:var(--krem);padding:96px 0 0;position:relative}
-.oyun::before{content:"";position:absolute;left:0;right:0;top:-1px;height:22px;background:repeating-linear-gradient(90deg,#E9DCC6 0 46px,#D24A36 46px 92px);clip-path:polygon(0 0,100% 0,100% 30%,0 100%)}
-.oyun-bas{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
-.oyun-bas img{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 0 var(--tahta)}
-.oyun h2{font-family:"Baloo 2",var(--f);font-weight:800;font-size:clamp(48px,7vw,88px);line-height:.95;color:#FFF4E4}
-.oyun .alt{font-size:clamp(18px,2.1vw,22px);color:#FFD9A0;margin:8px 0 0;font-weight:700}
-.oyun-govde{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;margin-top:56px;align-items:start}
-.oyun-govde p{margin:0 0 18px;max-width:34rem}
-.oyun-govde ul{margin:0 0 30px;padding:0;list-style:none}
-.oyun-govde li{padding:12px 0;border-top:1px solid rgba(255,244,228,.16)}
-.oyun-govde li b{color:#FFD9A0}
-.play{display:flex;width:fit-content;align-items:center;gap:12px;background:var(--gece);color:var(--krem);border-radius:14px;padding:12px 22px 12px 18px;font-weight:800;text-decoration:none;box-shadow:0 6px 0 #0A0E16}
-.play svg{width:26px;height:26px}
-.play small{display:block;font-weight:700;font-size:12px;color:var(--soluk);line-height:1.2}
-.play[aria-disabled=true]{cursor:default}
-.not{font-size:15px;color:#E7C9A8;margin:22px 0 0}
-.video{border-radius:18px;overflow:hidden;background:#000;box-shadow:0 12px 0 var(--tahta)}
-.video video{width:100%;aspect-ratio:20/9;object-fit:cover}
-.video figcaption{background:var(--tahta);padding:12px 18px;font-size:15px;color:#E7C9A8}
+.telefon{position:relative;border-radius:40px;background:#0A0D14;padding:16px 22px;box-shadow:0 0 0 2px #2B3348,0 40px 80px -30px rgba(0,0,0,.8),0 0 120px -30px rgba(245,135,31,.35);transform:rotate(-2deg)}
+.telefon::before{content:"";position:absolute;left:8px;top:50%;width:6px;height:46px;margin-top:-23px;border-radius:4px;background:#1A2030}
+.telefon video{width:100%;aspect-ratio:20/9;object-fit:cover;border-radius:18px;background:#2A1A10}
 
-/* raf */
-.raf{margin-top:80px;background:var(--tahta);padding:28px 0 36px}
-.raf-ic{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 24px 14px;max-width:1120px;margin:0 auto;scrollbar-color:var(--ocak2) transparent}
-.raf figure{margin:0;flex:0 0 min(78vw,520px);scroll-snap-align:start}
-.raf img{border-radius:12px;border:4px solid #2E1C12;width:100%;height:auto}
-.raf figcaption{font-size:15px;color:#E7C9A8;margin-top:8px}
+.serit{height:24px;background:repeating-linear-gradient(90deg,#EADDC6 0 48px,var(--kiremit) 48px 96px);position:relative;z-index:2}
+.serit::after{content:"";position:absolute;left:0;right:0;top:100%;height:10px;background:linear-gradient(rgba(0,0,0,.25),transparent)}
 
-/* stüdyo */
-.studyo{padding:110px 0}
-.studyo .wrap{display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:start}
-.studyo img{width:148px;height:auto}
-.studyo h2{font-size:clamp(30px,3.6vw,42px);font-weight:900;margin-bottom:20px}
-.studyo p{max-width:38rem;color:var(--soluk);margin:0 0 16px}
-.studyo p b{color:var(--krem)}
-.studyo p b.ad{color:var(--yagmur)}.studyo p b.ad2{color:var(--kaplan)}
+.nasil{background:var(--ocak);padding:100px 0 110px}
+.bolum-bas{max-width:40rem;margin-bottom:52px}
+.bolum-bas h2{font-size:clamp(34px,4.4vw,52px);font-weight:900;letter-spacing:-.02em}
+.bolum-bas p{color:var(--altin);font-size:19px;margin-top:14px}
+.adimlar{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:a;margin:0;padding:0;list-style:none}
+.adimlar li{background:var(--tahta);border-radius:20px;overflow:hidden;counter-increment:a;display:flex;flex-direction:column}
+.adimlar img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-bottom:4px solid var(--kahve)}
+.adimlar div{padding:20px 20px 24px}
+.adimlar h3{font-size:21px;font-weight:900;display:flex;gap:10px;align-items:center}
+.adimlar h3::before{content:counter(a);font-family:var(--b);color:var(--kahve);background:var(--altin);width:32px;height:32px;border-radius:50%;display:inline-grid;place-items:center;font-size:19px;flex:none}
+.adimlar p{color:#EBD7BF;font-size:16px;margin-top:10px}
 
-/* alt */
-.alt-bilgi{border-top:1px solid #263049;padding:36px 0 48px;color:var(--soluk);font-size:15px}
-.alt-bilgi .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
-.alt-bilgi nav{display:flex;flex-wrap:wrap;gap:12px 24px}
+.mudavim{background:var(--krem);color:var(--kahve);padding:110px 0 0;overflow:hidden}
+.mudavim .bolum-bas p{color:#8A5A3A}
+.kisiler{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;align-items:end}
+.kisi{display:flex;flex-direction:column}
+.balon{position:relative;background:#fff;border:3px solid var(--kahve);border-radius:20px;padding:14px 16px;font-weight:800;font-size:16px;line-height:1.35;margin-bottom:20px;min-height:96px;display:flex;align-items:center}
+.balon::after{content:"";position:absolute;left:50%;bottom:-13px;width:20px;height:20px;background:#fff;border-right:3px solid var(--kahve);border-bottom:3px solid var(--kahve);transform:translateX(-50%) rotate(45deg)}
+.kisi img{width:86%;margin:0 auto;height:auto}
+.kart{background:var(--krem2);border-top:4px solid var(--kahve);padding:16px 14px 26px;margin-top:-4px;position:relative}
+.kart h3{font-size:19px;font-weight:900}
+.kart .is{font-size:14px;color:#8A5A3A;font-weight:700}
+.kart .cay{margin-top:10px;font-size:14px;font-weight:800;display:flex;align-items:center;gap:8px}
+.kart .cay i{width:16px;height:16px;border-radius:50%;border:2px solid var(--kahve);flex:none}
+
+.raf{background:var(--tahta);padding:90px 0 70px}
+.raf .bolum-bas p{color:var(--altin)}
+.raf-ic{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(24px,calc((100vw - 1180px)/2 + 24px)) 18px;scrollbar-color:var(--ocak) transparent}
+.raf figure{margin:0;flex:0 0 min(80vw,560px);scroll-snap-align:center}
+.raf img{border-radius:14px;border:4px solid #26160D;width:100%;height:auto}
+.raf figcaption{margin-top:12px;font-weight:800;font-size:17px}
+.raf figcaption span{display:block;font-weight:600;font-size:15px;color:#E7C9A8}
+.ipucu{color:#C9A988;font-size:14px;margin:6px 24px 0;text-align:center}
+
+.video-bolum{background:var(--gece);padding:110px 0}
+.video-bolum .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:center}
+.video-bolum h2{font-size:clamp(32px,4vw,46px);font-weight:900}
+.video-bolum p{color:var(--soluk);margin-top:16px;font-size:18px}
+.video-kutu{border-radius:22px;overflow:hidden;box-shadow:0 0 0 2px var(--cizgi)}
+.video-kutu video{width:100%;aspect-ratio:20/9;object-fit:cover;background:#000}
+
+.studyo{border-top:1px solid var(--cizgi);padding:100px 0}
+.studyo .wrap{display:grid;grid-template-columns:auto 1fr;gap:52px;align-items:center}
+.studyo img{width:170px;height:auto}
+.studyo h2{font-size:clamp(28px,3.4vw,40px);font-weight:900;margin-bottom:16px}
+.studyo p{max-width:40rem;color:var(--soluk);margin-bottom:14px}
+.studyo b.y{color:var(--yagmur)}.studyo b.k{color:var(--kaplan)}
+
+.alt-bilgi{border-top:1px solid var(--cizgi);padding:32px 0 44px;color:var(--soluk);font-size:15px}
+.alt-bilgi .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+.alt-bilgi nav{display:flex;flex-wrap:wrap;gap:10px 22px}
 .alt-bilgi a{color:var(--krem)}
 
-@media (max-width:820px){
-  .oyun-govde,.studyo .wrap{grid-template-columns:1fr}
-  .oyun-bas{grid-template-columns:1fr}
-  .oyun-bas img{width:88px;height:88px}
-  .ust nav{display:none}
-  .ust img{height:42px}
+@media (max-width:980px){
+  .kahraman .wrap,.video-bolum .wrap{grid-template-columns:1fr}
+  .kahraman{padding-bottom:100px}
+  .adimlar{grid-template-columns:repeat(2,1fr)}
+  .kisiler{grid-template-columns:repeat(5,minmax(210px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
+  .kisi{scroll-snap-align:start}
 }
+@media (max-width:640px){
+  .ust nav{display:none}
+  .ust .logo img{height:38px}
+  .adimlar{grid-template-columns:1fr}
+  .studyo .wrap{grid-template-columns:1fr;gap:24px}
+  .studyo img{width:120px}
+  .telefon{padding:10px 14px;border-radius:28px}
+  .telefon video{border-radius:14px}
+}
+@media (prefers-reduced-motion:reduce){.yagmur{display:none}.telefon{transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+
 <header class="ust">
   <div class="wrap">
-    <a href="./" aria-label="Raintiger Studio ana sayfa"><img src="img/logo-koyu.png" alt="Raintiger Studio" width="1340" height="300"></a>
-    <nav><a href="#cay-ocagi">Çay Ocağı</a><a href="#studyo">Stüdyo</a><a href="cay-ocagi/gizlilik/">Gizlilik</a></nav>
+    <a class="logo" href="./" aria-label="Raintiger Studio"><img src="img/logo-koyu.png" alt="Raintiger Studio" width="1340" height="300"></a>
+    <nav aria-label="Sayfa"><a href="#nasil">Nasıl oynanır</a><a href="#mudavimler">Müdavimler</a><a href="#video">Video</a><a href="#studyo">Stüdyo</a></nav>
   </div>
 </header>
 
 <main>
-<section class="kahraman">
+<section class="kahraman" aria-labelledby="baslik">
   <div class="yagmur" aria-hidden="true"></div>
   <div class="wrap">
-    <h1>Küçük oyunlar, <span>büyük özen.</span></h1>
-    <p>Raintiger Studio, Menemen'de mobil oyun yapan bağımsız bir stüdyo. Tanıdık yerlerden, tanıdık insanlardan oyunlar yapıyoruz.</p>
-  </div>
-</section>
-
-<section class="oyun" id="cay-ocagi" aria-labelledby="oyun-adi">
-  <div class="wrap">
-    <div class="oyun-bas">
-      <img src="img/cay-ocagi-ikon.png" alt="" width="192" height="192">
-      <div>
-        <h2 id="oyun-adi">Çay Ocağı</h2>
-        <p class="alt">Sanayinin en iyi çayı senin ocağından çıksın.</p>
-      </div>
-    </div>
-
-    <div class="oyun-govde">
-      <div>
-        <p>Dedenin sanayideki çay ocağı artık senin. Necati Amca açık ve şekersiz içer, Taksici Remzi koyu demli ister, Kurye Can'ın hiç vakti yoktur, Kemal Abi her zamanki gibi "deftere yaz" der.</p>
-        <p>Siparişi dinle, demliği doğru çizgiye kadar dök, tepsiyi kap, salona servis et.</p>
-        <ul>
-          <li><b>Tost, simit, oralet:</b> tostu yakmadan çıkar, simidi bayatlatma.</li>
-          <li><b>Dükkânı çevir:</b> akşam toptancıya sipariş ver, çay biterse bakkalı ara.</li>
-          <li><b>Maç akşamı:</b> gol olunca bütün salon aynı anda çay ister.</li>
-          <li><b>Reklam yok, internet gerekmez.</b></li>
-        </ul>
-        <a class="play" role="link" aria-disabled="true">
+    <div>
+      <p class="ust-yazi">Raintiger Studio'nun ilk oyunu</p>
+      <h1 id="baslik">Çay Ocağı</h1>
+      <p class="giris">Dedenin sanayideki çay ocağı artık senin. Semaver kaynadı, esnaf kapıda. <b>Herkesin çayını tam istediği gibi demle.</b></p>
+      <div class="dugmeler">
+        <a class="play" role="link" aria-disabled="true" title="Yakında">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#6CC4F2" d="M4 2.6 13.6 12 4 21.4c-.4-.2-.6-.6-.6-1.1V3.7c0-.5.2-.9.6-1.1Z"/><path fill="#F5871F" d="m16.7 8.9-3.1 3.1L4 2.6c.2-.1.5-.1.8 0l11.9 6.3Z"/><path fill="#FFF4E4" d="M16.7 15.1 4.8 21.4c-.3.1-.6.1-.8 0l9.6-9.4 3.1 3.1Z"/><path fill="#F5871F" d="M20.4 12c0 .5-.3 1-.7 1.2l-3 1.9-3.1-3.1 3.1-3.1 3 1.9c.4.2.7.7.7 1.2Z"/></svg>
           <span><small>Yakında</small>Google Play</span>
         </a>
-        <p class="not">Son dokunuşları yapıyoruz. Yayın tarihi kesinleşince buraya yazacağız.</p>
+        <a class="izle" href="#video"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M5 3.5v13a1 1 0 0 0 1.5.9l10.4-6.5a1 1 0 0 0 0-1.8L6.5 2.6A1 1 0 0 0 5 3.5Z"/></svg>Oynanışı izle</a>
       </div>
-      <figure class="video">
-        <video src="img/tost-simit-oralet.mp4" poster="img/video-kapak.jpg" controls muted playsinline preload="none"></video>
-        <figcaption>Tost, simit ve oralet nasıl yapılır, 43 saniyede.</figcaption>
-      </figure>
+    </div>
+    <div class="telefon">
+      <video src="img/oynanis-kisa.mp4" poster="img/oynanis-kapak.jpg" autoplay muted loop playsinline aria-label="Çay Ocağı oynanış görüntüsü: müşteri sipariş veriyor, ocakta çay demleniyor"></video>
     </div>
   </div>
+</section>
 
-  <div class="raf" aria-label="Oyundan ekran görüntüleri">
-    <div class="raf-ic" tabindex="0">
-      <figure><img src="img/ekran-1.jpg" alt="Salonda masalara oturmuş müşteriler, başlarının üstünde siparişleri" loading="lazy" width="1280" height="576"><figcaption>Herkesin çayı başka.</figcaption></figure>
-      <figure><img src="img/ekran-2.jpg" alt="Ocak: semaverden demlik dökülüyor, tost makinesi ve oralet köşesi" loading="lazy" width="1280" height="576"><figcaption>Demle, doldur, şekerini at.</figcaption></figure>
-      <figure><img src="img/ekran-3.jpg" alt="Tepside çay ve tost, salonda servis" loading="lazy" width="1280" height="576"><figcaption>Tepsiyi kap, salona götür.</figcaption></figure>
-      <figure><img src="img/ekran-4.jpg" alt="Maç akşamı, ekranda büyük GOOOL yazısı" loading="lazy" width="1280" height="576"><figcaption>Gol olunca herkes çay ister.</figcaption></figure>
-      <figure><img src="img/ekran-5.jpg" alt="Duvardaki telefonda bakkal siparişi listesi" loading="lazy" width="1280" height="576"><figcaption>Çay bitti mi? Bakkalı ara.</figcaption></figure>
-      <figure><img src="img/ekran-6.jpg" alt="Akşam defteri, toptancı siparişleri" loading="lazy" width="1280" height="576"><figcaption>Akşam toptancıya sipariş ver.</figcaption></figure>
+<div class="serit" aria-hidden="true"></div>
+
+<section class="nasil" id="nasil" aria-labelledby="nasil-baslik">
+  <div class="wrap">
+    <div class="bolum-bas">
+      <h2 id="nasil-baslik">Bir çay, dört adım</h2>
+      <p>Tek parmakla, telefon yatayken oynanır. İlk gün ocak sana adım adım yol gösterir.</p>
+    </div>
+    <ol class="adimlar">
+      <li><img src="img/adim-1.jpg" alt="Salonda masalarda oturan müşteriler, başlarının üstünde siparişleri" loading="lazy" width="720" height="540"><div><h3>Dinle</h3><p>Müşteri tezgâha gelir, ne içtiğini kendi ağzıyla söyler. Kimi açık ister, kimi "gece vardiyası gibi".</p></div></li>
+      <li><img src="img/adim-2.jpg" alt="Semaverden bardağa çay dökülüyor, bardağın yanında dolu işareti" loading="lazy" width="720" height="540"><div><h3>Demle</h3><p>Demliği sarı çizgiye kadar dök, musluktan suyu tamamla. Rengi tutturursan bahşiş artar.</p></div></li>
+      <li><img src="img/adim-3.jpg" alt="Tepside çay bardağı, tost ve simit" loading="lazy" width="720" height="540"><div><h3>Tepsiye koy</h3><p>Şekerini at, karıştır, tepsiye koy. Yanına tost, simit ya da oralet de gidebilir.</p></div></li>
+      <li><img src="img/adim-4.jpg" alt="Salonda tepsiyle servis" loading="lazy" width="720" height="540"><div><h3>Servis et</h3><p>Salona geç, siparişi verene dokun. Bekletirsen söylenir, unutursan karşıdaki kafeye gider.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="mudavim" id="mudavimler" aria-labelledby="mudavim-baslik">
+  <div class="wrap">
+    <div class="bolum-bas">
+      <h2 id="mudavim-baslik">Ocağın müdavimleri</h2>
+      <p>Her birinin çayı da derdi de başka. Zamanla kimin ne içtiğini ezbere bilirsin.</p>
+    </div>
+    <div class="kisiler">
+      <div class="kisi"><p class="balon">"Açık olsun evladım, şeker de yasak."</p><img src="img/kisi-necati.png" alt="" width="300" height="390" loading="lazy"><div class="kart"><h3>Necati Amca</h3><p class="is">Emekli, tavla ustası</p><p class="cay"><i style="background:#E8A54B"></i>Açık, şekersiz</p></div></div>
+      <div class="kisi"><p class="balon">"Gece vardiyası gibi olsun, şekeri çift."</p><img src="img/kisi-remzi.png" alt="" width="300" height="399" loading="lazy"><div class="kart"><h3>Remzi Usta</h3><p class="is">Taksici, gece çalışır</p><p class="cay"><i style="background:#6B1E12"></i>Demli, iki şeker</p></div></div>
+      <div class="kisi"><p class="balon">"Öğle arasında on dakikam var, tavşan kanı lütfen."</p><img src="img/kisi-sevgi.png" alt="" width="300" height="425" loading="lazy"><div class="kart"><h3>Sevgi Hanım</h3><p class="is">Muhasebe bürosu</p><p class="cay"><i style="background:#B4321F"></i>Tavşan kanı, tek şeker</p></div></div>
+      <div class="kisi"><p class="balon">"Abi ne olursa, yeter ki hızlı!"</p><img src="img/kisi-can.png" alt="" width="300" height="405" loading="lazy"><div class="kart"><h3>Kurye Can</h3><p class="is">Motokurye, hep acelesi var</p><p class="cay"><i style="background:linear-gradient(90deg,#E8A54B 50%,#6B1E12 50%)"></i>Fark etmez, sıcak olsun</p></div></div>
+      <div class="kisi"><p class="balon">"Usta bunu da deftere yaz, ay sonu öderim."</p><img src="img/kisi-kemal.png" alt="" width="300" height="399" loading="lazy"><div class="kart"><h3>Kemal Abi</h3><p class="is">Veresiye defterinin yıldızı</p><p class="cay"><i style="background:#fff"></i>Her gün başka</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="raf" aria-labelledby="raf-baslik">
+  <div class="wrap">
+    <div class="bolum-bas">
+      <h2 id="raf-baslik">Ocağın içinden</h2>
+      <p>Oyundan gerçek ekran görüntüleri.</p>
+    </div>
+  </div>
+  <div class="raf-ic" tabindex="0" aria-label="Ekran görüntüleri, yana kaydır">
+    <figure><img src="img/ekran-2.jpg" alt="Ocak ekranı: demlik dökülüyor, tost makinesi, simit tablası, oralet köşesi" loading="lazy" width="1280" height="576"><figcaption>Ocak<span>Semaver, tost makinesi, simit tablası, oralet köşesi.</span></figcaption></figure>
+    <figure><img src="img/ekran-1.jpg" alt="Salonda tavla oynayan müşteriler" loading="lazy" width="1280" height="576"><figcaption>Salon<span>Tavla, radyo, televizyon. Müşteri ne kadar keyifliyse o kadar içer.</span></figcaption></figure>
+    <figure><img src="img/ekran-4.jpg" alt="Maç akşamı, ekranda büyük GOOOL yazısı" loading="lazy" width="1280" height="576"><figcaption>Maç akşamı<span>Gol olunca bütün salon aynı anda çay ister.</span></figcaption></figure>
+    <figure><img src="img/ekran-5.jpg" alt="Duvardaki telefonda bakkal siparişi listesi" loading="lazy" width="1280" height="576"><figcaption>Bakkal Hüseyin<span>Çay mı bitti? Telefonu kaldır, çırak hemen getirir.</span></figcaption></figure>
+    <figure><img src="img/ekran-6.jpg" alt="Akşam defteri, toptancı listesi" loading="lazy" width="1280" height="576"><figcaption>Akşam defteri<span>Toptancıya sipariş ver, dükkânı büyüt.</span></figcaption></figure>
+    <figure><img src="img/ekran-3.jpg" alt="Tepsiyle salonda servis" loading="lazy" width="1280" height="576"><figcaption>Servis<span>Tepsi dolunca salona, bahşiş kavanoza.</span></figcaption></figure>
+  </div>
+  <p class="ipucu">Yana kaydır</p>
+</section>
+
+<section class="video-bolum" id="video" aria-labelledby="video-baslik">
+  <div class="wrap">
+    <div>
+      <h2 id="video-baslik">Tost, simit, oralet</h2>
+      <p>Tostu ışık yeşil yanınca çıkar, simidi bayatlatma, oraletin suyunu çizgide kes. Hepsi 43 saniyede.</p>
+    </div>
+    <div class="video-kutu">
+      <video src="img/tost-simit-oralet.mp4" poster="img/video-kapak.jpg" controls muted playsinline preload="none"></video>
     </div>
   </div>
 </section>
@@ -170,9 +239,9 @@ h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}
   <div class="wrap">
     <img src="img/kaplan.png" alt="" width="180" height="168">
     <div>
-      <h2 id="studyo-baslik">Neden Raintiger?</h2>
-      <p>Stüdyonun adı kurucusunun adından geliyor: <b class="ad">Baran</b> yağmur, <b class="ad2">Kaplan</b> kaplan demek. İkisi birleşince Raintiger oldu.</p>
-      <p>Oyunlarımızı tek başına, bir çay bardağının başında, oyuncuyu yormadan, reklamla boğmadan yapıyoruz. Bir fikrin ya da bir hata bildirimin varsa yaz, okuyoruz.</p>
+      <h2 id="studyo-baslik">Raintiger Studio</h2>
+      <p>Menemen'de kurulmuş bağımsız bir oyun stüdyosu. Adı kurucusunun adından geliyor: <b class="y">Baran</b> yağmur, <b class="k">Kaplan</b> kaplan.</p>
+      <p>Tanıdık yerlerden, tanıdık insanlardan oyunlar yapıyoruz. Reklamla boğmadan, internet istemeden, bir çay içimi süresinde oynanacak kadar.</p>
     </div>
   </div>
 </section>
@@ -180,9 +249,9 @@ h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}
 
 <footer class="alt-bilgi">
   <div class="wrap">
-    <span>© 2026 Raintiger Studio · Menemen, İzmir</span>
-    <nav>
-      <a href="cay-ocagi/gizlilik/">Çay Ocağı gizlilik politikası</a>
+    <span>© 2026 Raintiger Studio, Menemen</span>
+    <nav aria-label="Alt bağlantılar">
+      <a href="cay-ocagi/gizlilik/">Gizlilik politikası</a>
       <a href="https://github.com/BaranKaplan35">GitHub</a>
       <a href="../">Baran Kaplan</a>
     </nav>
@@ -190,11 +259,13 @@ h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}
 </footer>
 
 <script>
-// yağmur çizgileri: hareket azaltma açıksa hiç oluşturulmaz
 (function(){
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var v = document.querySelector('.telefon video'); if (v) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; }
+    return;
+  }
   var y = document.querySelector('.yagmur'); if (!y) return;
-  for (var i = 0; i < 26; i++) {
+  for (var i = 0; i < 30; i++) {
     var d = document.createElement('i');
     d.style.left = (Math.random() * 100) + '%';
     d.style.animationDuration = (1.4 + Math.random() * 1.6) + 's';
