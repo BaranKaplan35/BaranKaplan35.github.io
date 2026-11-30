@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raintiger Studio</title>
+<meta name="description" content="Raintiger Studio, Menemen'de küçük ve özenli mobil oyunlar yapan bağımsız bir stüdyo. İlk oyunumuz Çay Ocağı yakında Google Play'de.">
+<meta name="theme-color" content="#141A27">
+<link rel="icon" href="img/kaplan.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Raintiger Studio">
+<meta property="og:description" content="İlk oyunumuz Çay Ocağı: sanayinin en iyi çayı senin ocağından çıksın. Yakında Google Play'de.">
+<meta property="og:image" content="https://barankaplan35.github.io/raintiger/img/og.jpg">
+<meta property="og:url" content="https://barankaplan35.github.io/raintiger/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="font/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Raintiger Studio
+   Gece laciverti zemin, kaplan turuncusu ve yağmur mavisi; oyun bölümü oyunun kendi tezgâh kahvesiyle.
+   Yazı: Nunito (stüdyo), Baloo 2 yalnızca "Çay Ocağı" adında, oyundaki gibi. */
+@font-face{font-family:"Nunito";src:url(font/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+@font-face{font-family:"Baloo 2";src:url(font/baloo2.woff2) format("woff2");font-weight:400 800;font-display:swap}
+:root{
+  --gece:#141A27;--gece2:#1C2436;--krem:#FFF4E4;--kaplan:#F5871F;--yagmur:#6CC4F2;
+  --ocak:#5C341E;--ocak2:#6E4026;--tahta:#4A2E1E;--soluk:#B9C2D6;
+  --f:"Nunito",system-ui,sans-serif;--ease:cubic-bezier(.22,.8,.2,1)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--gece);color:var(--krem);font:17px/1.65 var(--f);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--yagmur);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}
+
+/* üst */
+.ust{padding:28px 0}
+.ust .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.ust img{height:52px;width:auto}
+.ust nav{display:flex;gap:22px;font-weight:700;font-size:16px}
+.ust nav a{text-decoration:none;color:var(--soluk)}
+.ust nav a:hover{color:var(--krem)}
+
+/* kahraman: yağmur */
+.kahraman{position:relative;overflow:hidden;padding:72px 0 120px}
+.kahraman h1{font-size:clamp(40px,6.4vw,78px);font-weight:900;letter-spacing:-.025em;max-width:13ch}
+.kahraman h1 span{color:var(--kaplan)}
+.kahraman p{max-width:34rem;color:var(--soluk);font-size:clamp(18px,2vw,21px);margin:26px 0 0}
+.yagmur{position:absolute;inset:0;pointer-events:none;opacity:.5}
+.yagmur i{position:absolute;top:-80px;width:2px;height:56px;border-radius:2px;background:linear-gradient(transparent,var(--yagmur));animation:dus linear infinite}
+@keyframes dus{to{transform:translateY(900px)}}
+@media (prefers-reduced-motion:reduce){.yagmur{display:none}}
+
+/* oyun: tezgâh */
+.oyun{background:var(--ocak);color:var(--krem);padding:96px 0 0;position:relative}
+.oyun::before{content:"";position:absolute;left:0;right:0;top:-1px;height:22px;background:repeating-linear-gradient(90deg,#E9DCC6 0 46px,#D24A36 46px 92px);clip-path:polygon(0 0,100% 0,100% 30%,0 100%)}
+.oyun-bas{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+.oyun-bas img{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 0 var(--tahta)}
+.oyun h2{font-family:"Baloo 2",var(--f);font-weight:800;font-size:clamp(48px,7vw,88px);line-height:.95;color:#FFF4E4}
+.oyun .alt{font-size:clamp(18px,2.1vw,22px);color:#FFD9A0;margin:8px 0 0;font-weight:700}
+.oyun-govde{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;margin-top:56px;align-items:start}
+.oyun-govde p{margin:0 0 18px;max-width:34rem}
+.oyun-govde ul{margin:0 0 30px;padding:0;list-style:none}
+.oyun-govde li{padding:12px 0;border-top:1px solid rgba(255,244,228,.16)}
+.oyun-govde li b{color:#FFD9A0}
+.play{display:flex;width:fit-content;align-items:center;gap:12px;background:var(--gece);color:var(--krem);border-radius:14px;padding:12px 22px 12px 18px;font-weight:800;text-decoration:none;box-shadow:0 6px 0 #0A0E16}
+.play svg{width:26px;height:26px}
+.play small{display:block;font-weight:700;font-size:12px;color:var(--soluk);line-height:1.2}
+.play[aria-disabled=true]{cursor:default}
+.not{font-size:15px;color:#E7C9A8;margin:22px 0 0}
+.video{border-radius:18px;overflow:hidden;background:#000;box-shadow:0 12px 0 var(--tahta)}
+.video video{width:100%;aspect-ratio:20/9;object-fit:cover}
+.video figcaption{background:var(--tahta);padding:12px 18px;font-size:15px;color:#E7C9A8}
+
+/* raf */
+.raf{margin-top:80px;background:var(--tahta);padding:28px 0 36px}
+.raf-ic{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 24px 14px;max-width:1120px;margin:0 auto;scrollbar-color:var(--ocak2) transparent}
+.raf figure{margin:0;flex:0 0 min(78vw,520px);scroll-snap-align:start}
+.raf img{border-radius:12px;border:4px solid #2E1C12;width:100%;height:auto}
+.raf figcaption{font-size:15px;color:#E7C9A8;margin-top:8px}
+
+/* stüdyo */
+.studyo{padding:110px 0}
+.studyo .wrap{display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:start}
+.studyo img{width:148px;height:auto}
+.studyo h2{font-size:clamp(30px,3.6vw,42px);font-weight:900;margin-bottom:20px}
+.studyo p{max-width:38rem;color:var(--soluk);margin:0 0 16px}
+.studyo p b{color:var(--krem)}
+.studyo p b.ad{color:var(--yagmur)}.studyo p b.ad2{color:var(--kaplan)}
+
+/* alt */
+.alt-bilgi{border-top:1px solid #263049;padding:36px 0 48px;color:var(--soluk);font-size:15px}
+.alt-bilgi .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+.alt-bilgi nav{display:flex;flex-wrap:wrap;gap:12px 24px}
+.alt-bilgi a{color:var(--krem)}
+
+@media (max-width:820px){
+  .oyun-govde,.studyo .wrap{grid-template-columns:1fr}
+  .oyun-bas{grid-template-columns:1fr}
+  .oyun-bas img{width:88px;height:88px}
+  .ust nav{display:none}
+  .ust img{height:42px}
+}
+</style>
+</head>
+<body>
+<header class="ust">
+  <div class="wrap">
+    <a href="./" aria-label="Raintiger Studio ana sayfa"><img src="img/logo-koyu.png" alt="Raintiger Studio" width="1340" height="300"></a>
+    <nav><a href="#cay-ocagi">Çay Ocağı</a><a href="#studyo">Stüdyo</a><a href="cay-ocagi/gizlilik/">Gizlilik</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="kahraman">
+  <div class="yagmur" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1>Küçük oyunlar, <span>büyük özen.</span></h1>
+    <p>Raintiger Studio, Menemen'de mobil oyun yapan bağımsız bir stüdyo. Tanıdık yerlerden, tanıdık insanlardan oyunlar yapıyoruz.</p>
+  </div>
+</section>
+
+<section class="oyun" id="cay-ocagi" aria-labelledby="oyun-adi">
+  <div class="wrap">
+    <div class="oyun-bas">
+      <img src="img/cay-ocagi-ikon.png" alt="" width="192" height="192">
+      <div>
+        <h2 id="oyun-adi">Çay Ocağı</h2>
+        <p class="alt">Sanayinin en iyi çayı senin ocağından çıksın.</p>
+      </div>
+    </div>
+
+    <div class="oyun-govde">
+      <div>
+        <p>Dedenin sanayideki çay ocağı artık senin. Necati Amca açık ve şekersiz içer, Taksici Remzi koyu demli ister, Kurye Can'ın hiç vakti yoktur, Kemal Abi her zamanki gibi "deftere yaz" der.</p>
+        <p>Siparişi dinle, demliği doğru çizgiye kadar dök, tepsiyi kap, salona servis et.</p>
+        <ul>
+          <li><b>Tost, simit, oralet:</b> tostu yakmadan çıkar, simidi bayatlatma.</li>
+          <li><b>Dükkânı çevir:</b> akşam toptancıya sipariş ver, çay biterse bakkalı ara.</li>
+          <li><b>Maç akşamı:</b> gol olunca bütün salon aynı anda çay ister.</li>
+          <li><b>Reklam yok, internet gerekmez.</b></li>
+        </ul>
+        <a class="play" role="link" aria-disabled="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#6CC4F2" d="M4 2.6 13.6 12 4 21.4c-.4-.2-.6-.6-.6-1.1V3.7c0-.5.2-.9.6-1.1Z"/><path fill="#F5871F" d="m16.7 8.9-3.1 3.1L4 2.6c.2-.1.5-.1.8 0l11.9 6.3Z"/><path fill="#FFF4E4" d="M16.7 15.1 4.8 21.4c-.3.1-.6.1-.8 0l9.6-9.4 3.1 3.1Z"/><path fill="#F5871F" d="M20.4 12c0 .5-.3 1-.7 1.2l-3 1.9-3.1-3.1 3.1-3.1 3 1.9c.4.2.7.7.7 1.2Z"/></svg>
+          <span><small>Yakında</small>Google Play</span>
+        </a>
+        <p class="not">Son dokunuşları yapıyoruz. Yayın tarihi kesinleşince buraya yazacağız.</p>
+      </div>
+      <figure class="video">
+        <video src="img/tost-simit-oralet.mp4" poster="img/video-kapak.jpg" controls muted playsinline preload="none"></video>
+        <figcaption>Tost, simit ve oralet nasıl yapılır, 43 saniyede.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="raf" aria-label="Oyundan ekran görüntüleri">
+    <div class="raf-ic" tabindex="0">
+      <figure><img src="img/ekran-1.jpg" alt="Salonda masalara oturmuş müşteriler, başlarının üstünde siparişleri" loading="lazy" width="1280" height="576"><figcaption>Herkesin çayı başka.</figcaption></figure>
+      <figure><img src="img/ekran-2.jpg" alt="Ocak: semaverden demlik dökülüyor, tost makinesi ve oralet köşesi" loading="lazy" width="1280" height="576"><figcaption>Demle, doldur, şekerini at.</figcaption></figure>
+      <figure><img src="img/ekran-3.jpg" alt="Tepside çay ve tost, salonda servis" loading="lazy" width="1280" height="576"><figcaption>Tepsiyi kap, salona götür.</figcaption></figure>
+      <figure><img src="img/ekran-4.jpg" alt="Maç akşamı, ekranda büyük GOOOL yazısı" loading="lazy" width="1280" height="576"><figcaption>Gol olunca herkes çay ister.</figcaption></figure>
+      <figure><img src="img/ekran-5.jpg" alt="Duvardaki telefonda bakkal siparişi listesi" loading="lazy" width="1280" height="576"><figcaption>Çay bitti mi? Bakkalı ara.</figcaption></figure>
+      <figure><img src="img/ekran-6.jpg" alt="Akşam defteri, toptancı siparişleri" loading="lazy" width="1280" height="576"><figcaption>Akşam toptancıya sipariş ver.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="studyo" id="studyo" aria-labelledby="studyo-baslik">
+  <div class="wrap">
+    <img src="img/kaplan.png" alt="" width="180" height="168">
+    <div>
+      <h2 id="studyo-baslik">Neden Raintiger?</h2>
+      <p>Stüdyonun adı kurucusunun adından geliyor: <b class="ad">Baran</b> yağmur, <b class="ad2">Kaplan</b> kaplan demek. İkisi birleşince Raintiger oldu.</p>
+      <p>Oyunlarımızı tek başına, bir çay bardağının başında, oyuncuyu yormadan, reklamla boğmadan yapıyoruz. Bir fikrin ya da bir hata bildirimin varsa yaz, okuyoruz.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="alt-bilgi">
+  <div class="wrap">
+    <span>© 2026 Raintiger Studio · Menemen, İzmir</span>
+    <nav>
+      <a href="cay-ocagi/gizlilik/">Çay Ocağı gizlilik politikası</a>
+      <a href="https://github.com/BaranKaplan35">GitHub</a>
+      <a href="../">Baran Kaplan</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+// yağmur çizgileri: hareket azaltma açıksa hiç oluşturulmaz
+(function(){
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var y = document.querySelector('.yagmur'); if (!y) return;
+  for (var i = 0; i < 26; i++) {
+    var d = document.createElement('i');
+    d.style.left = (Math.random() * 100) + '%';
+    d.style.animationDuration = (1.4 + Math.random() * 1.6) + 's';
+    d.style.animationDelay = (-Math.random() * 3) + 's';
+    d.style.opacity = (0.3 + Math.random() * 0.7).toFixed(2);
+    y.appendChild(d);
+  }
+})();
+</script>
+</body>
+</html>
