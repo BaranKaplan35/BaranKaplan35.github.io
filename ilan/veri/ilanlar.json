@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-30T17:28:47.518Z",
+ "guncelleme": "2026-12-01T08:10:30.497Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR",
@@ -275,12 +275,12 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1315
+   "adet": 1197
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 596
+   "adet": 569
   },
   {
    "il": "İstanbul",
@@ -290,166 +290,10 @@
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1521
+   "adet": 1431
   }
  ],
  "ilanlar": [
-  {
-   "id": "2292309",
-   "url": "https://www.ilan.gov.tr/ilan/2292309/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-anadolu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "kurum": "ANADOLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilanNo": "DPB845590",
-   "sehir": "ESKİŞEHİR",
-   "yayim": "2026-11-16",
-   "baslik": "Anadolu Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-   "il": "Eskişehir",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Çevre Mühendisi",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Çevre Mühendisliği",
-     "cinsiyet": "erkek"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "KPSSP3"
-    ],
-    "tabanPuan": 60
-   },
-   "yasUst": 35,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-11-16",
-   "sonBasvuru": "2026-11-30",
-   "iptal": false,
-   "ekSartlar": [
-    "Alanında en az 3 yıl mesleki tecrübeye sahip olmak ve SGK hizmet dökümü ile belgelemek",
-    "Mesai saatleri dışında ve hafta sonları çalışmaya engeli olmamak"
-   ],
-   "ozet": "Anadolu Üniversitesi Rektörlüğü, 2026 KPSS P3 puanı ile 1 erkek Çevre Mühendisi sözleşmeli personel alacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
-  {
-   "id": "2292280",
-   "url": "https://www.ilan.gov.tr/ilan/2292280/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afet-ve-acil-durum-yonetimi-baskanligi-denetci-yardimcisi-giris-sinavi-ilani",
-   "kurum": "T.C. İÇİŞLERİ BAKANLIĞI AFET VE ACİL DURUM YÖNETİMİ BAŞKANLIĞI",
-   "ilanNo": "DPB845589",
-   "sehir": "ANKARA",
-   "yayim": "2026-11-16",
-   "baslik": "Afet ve Acil Durum Yönetimi Başkanlığı Denetçi Yardımcısı Alımı",
-   "il": "Ankara",
-   "ilce": null,
-   "tur": "memur",
-   "kadroSayisi": 7,
-   "kadrolar": [
-    {
-     "unvan": "Denetçi Yardımcısı",
-     "sayi": 4,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "İktisat, İşletme, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Uluslararası İlişkiler, Maliye, Çalışma Ekonomisi ve Endüstri İlişkileri",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Denetçi Yardımcısı",
-     "sayi": 3,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Endüstri Mühendisliği, Matematik Mühendisliği",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "KPSSP3",
-     "KPSSP13",
-     "KPSSP33",
-     "KPSSP48"
-    ],
-    "tabanPuan": 80
-   },
-   "yasUst": 35,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-11-23",
-   "sonBasvuru": "2026-11-30",
-   "iptal": false,
-   "ekSartlar": [
-    "01.01.1992 ve sonra doğmuş olmak",
-    "Türkiye'nin her yerinde görev yapmaya ve seyahat etmeye elverişli olmak",
-    "Erkek adaylar için askerlikle ilgisi bulunmamak"
-   ],
-   "ozet": "AFAD merkez teşkilatında istihdam edilmek üzere 7 Denetçi Yardımcısı alınacaktır. Başvurular 23-30 Kasım 2026 tarihleri arasında Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
-  {
-   "id": "2292235",
-   "url": "https://www.ilan.gov.tr/ilan/2292235/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afet-ve-acil-durum-yonetimi-baskanligi-uzman-yardimcisi-giris-sinavi-ilani",
-   "kurum": "T.C. İÇİŞLERİ BAKANLIĞI AFET VE ACİL DURUM YÖNETİMİ BAŞKANLIĞI",
-   "ilanNo": "DPB845588",
-   "sehir": "ANKARA",
-   "yayim": "2026-11-16",
-   "baslik": "Afet ve Acil Durum Yönetimi Uzman Yardımcısı Giriş Sınavı",
-   "il": "Ankara",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 13,
-   "kadrolar": [
-    {
-     "unvan": "Afet ve Acil Durum Yönetimi Uzman Yardımcısı (İktisat, İşletme vb.)",
-     "sayi": 10,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "İktisat, İşletme, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Uluslararası İlişkiler, Maliye, Çalışma Ekonomisi ve Endüstri İlişkileri",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Afet ve Acil Durum Yönetimi Uzman Yardımcısı (Hukuk)",
-     "sayi": 3,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Hukuk",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "KPSSP8",
-     "KPSSP9",
-     "KPSSP16",
-     "KPSSP21",
-     "KPSSP32",
-     "KPSSP43",
-     "KPSSP4"
-    ],
-    "tabanPuan": 70
-   },
-   "yasUst": 35,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-11-23",
-   "sonBasvuru": "2026-11-30",
-   "iptal": false,
-   "ekSartlar": [
-    "YDS veya denkliği kabul edilen yabancı dil sınavından en az 70 puan almış olmak",
-    "2027 yılı Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak",
-    "Erkek adaylar için askerlikle ilgisi bulunmamak"
-   ],
-   "ozet": "İçişleri Bakanlığı AFAD Başkanlığı merkez teşkilatına lisans mezunu 13 Uzman Yardımcısı alımı için Kariyer Kapısı üzerinden başvuru yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
   {
    "id": "2304217",
    "url": "https://www.ilan.gov.tr/ilan/2304217/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ozburun-belediye-baskanligi-surekli-isci-alim-ilani",
@@ -2918,6 +2762,65 @@
    "eklendi": "2026-11-28"
   },
   {
+   "id": "2309357",
+   "url": "https://www.ilan.gov.tr/ilan/2309357/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turkiye-bilimler-akademisi-baskanligi-2026-yili-tuba-uzmani-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TÜRKİYE BİLİMLER AKADEMİSİ BŞK. (TÜBA)",
+   "ilanNo": "DPB845627",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-01",
+   "baslik": "Türkiye Bilimler Akademisi Başkanlığı 2026 Yılı TÜBA Uzmanı Alımı İlanı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "TÜBA Uzmanı",
+     "sayi": 2,
+     "ogrenimMin": "yukseklisans",
+     "ogrenimMax": "yukseklisans",
+     "bolum": "Sosyal ve beşerî bilimler",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "TÜBA Uzmanı (Mali Hizmetler)",
+     "sayi": 1,
+     "ogrenimMin": "yukseklisans",
+     "ogrenimMax": "yukseklisans",
+     "bolum": "İktisat, işletme, maliye, kamu maliyesi, finans, bankacılık ve finans ve ilgili alanlar",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "TÜBA Uzmanı",
+     "sayi": 2,
+     "ogrenimMin": "yukseklisans",
+     "ogrenimMax": "yukseklisans",
+     "bolum": "Sosyal ve beşerî bilimler, fen ve mühendislik bilimleri, sağlık ve yaşam bilimleri",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": 40,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-04",
+   "sonBasvuru": "2026-12-14",
+   "iptal": false,
+   "ekSartlar": [
+    "İngilizce YDS'den en az (C) seviyesi veya denkliği kabul edilen belge",
+    "Doktora derecesine sahip olmak veya tezli yüksek lisans derecesine sahip olup alanında en az 5 yıl tecrübe sahibi olmak",
+    "Güvenlik soruşturması ve/vaya arşiv araştırması yapılmış olmak"
+   ],
+   "ozet": "Türkiye Bilimler Akademisi Başkanlığı, farklı alanlarda toplam 5 TÜBA Uzmanı alımı yapacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla alınacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-01"
+  },
+  {
    "id": "2308098",
    "url": "https://www.ilan.gov.tr/ilan/2308098/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bandirma%C2%A0onyedi%C2%A0eylul%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -2986,6 +2889,49 @@
    "ozet": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğü, lise mezunu 7 sözleşmeli destek personeli (temizlik, boya, mermer işleri) alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
    "v": 2,
    "eklendi": "2026-11-30"
+  },
+  {
+   "id": "2309323",
+   "url": "https://www.ilan.gov.tr/ilan/2309323/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk%C2%A0muhendis%C2%A0ve%C2%A0mimar%C2%A0odalari%C2%A0birligi%C2%A0orman%C2%A0muhendisleri%C2%A0odasindan-serbest-meslek-mensuplugu-sinav-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TMMOB ORMAN MÜHENDİSLERİ ODASI GENEL MERKEZİ",
+   "ilanNo": "DPB845625",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-01",
+   "baslik": "TMMOB Orman Mühendisleri Odası Serbest Meslek Mensupluğu Sınav İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "diger",
+   "kadroSayisi": null,
+   "kadrolar": [
+    {
+     "unvan": "Aday Meslek Mensubu (Orman Mühendisi / Orman Endüstri Mühendisi / Ağaç İşleri Endüstri Mühendisi)",
+     "sayi": null,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Orman Mühendisliği, Orman Endüstri Mühendisliği, Ağaç İşleri Endüstri Mühendisliği",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": null,
+   "sonBasvuru": "2026-12-16",
+   "iptal": false,
+   "ekSartlar": [
+    "Mesleki deneyim kazanma çalışmalarını başarıyla tamamlamış olmak",
+    "Tezkiye varakası almış olmak",
+    "Adli sicil belgesi"
+   ],
+   "ozet": "TMMOB Orman Mühendisleri Odası, mesleki deneyim kazanma çalışmalarını tamamlayan orman, orman endüstri ve ağaç işleri endüstri mühendisleri için serbest meslek mensupluğu sınavı düzenlemektedir. Başvurular kurumun online sistemi üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-01"
   },
   {
    "id": "2296809",
@@ -3631,6 +3577,80 @@
    "ozet": "İstanbul Su ve Kanalizasyon İdaresi (İSKİ) Genel Müdürlüğü, lisans mezunu 5 Müfettiş Yardımcısı alacaktır. Başvurular e-Devlet üzerinden yapılacaktır.",
    "v": 2,
    "eklendi": "2026-11-30"
+  },
+  {
+   "id": "2307838",
+   "url": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "SANAYİ VE TEKNOLOJİ BAKANLIĞI SANAYİ BÖLGELERİ GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "ILN02607779",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-29",
+   "baslik": "Sanayi ve Teknoloji Bakanlığı Bireysel Danışmanlık Hizmeti Alımı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 6,
+   "kadrolar": [
+    {
+     "unvan": "Elektrik Mühendisi",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Elektrik Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "İletişim ve Paydaş Katılım Uzmanı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Sosyal Uzman",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "İş Sağlığı ve Güvenliği Uzmanı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "İzleme ve Değerlendirme Uzmanı",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-12-01",
+   "sonBasvuru": "2026-12-29",
+   "iptal": false,
+   "ekSartlar": [
+    "Türkçe ve İngilizce özgeçmiş istenmektedir",
+    "Başvurular elektronik posta yoluyla PDF formatında gönderilmelidir"
+   ],
+   "ozet": "Sanayi ve Teknoloji Bakanlığı projesi kapsamında farklı unvanlarda 6 tam zamanlı danışman alacaktır. Başvurular kurumun belirttiği e-posta adresine Türkçe ve İngilizce CV ile yapılmaktadır.",
+   "v": 2,
+   "eklendi": "2026-12-01"
   },
   {
    "id": "2307844",
