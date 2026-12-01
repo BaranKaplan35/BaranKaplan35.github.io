@@ -121,6 +121,9 @@ p{margin:0}
 .alt-bilgi .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
 .alt-bilgi nav{display:flex;flex-wrap:wrap;gap:10px 22px}
 .alt-bilgi a{color:var(--krem)}
+.alt-bilgi .sol{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.godot{display:inline-flex;align-items:center;gap:10px;border:2px solid #478CBF;color:#CFE4F3!important;border-radius:999px;padding:5px 14px 5px 6px;font-weight:800;font-size:14px;text-decoration:none}
+.godot b{background:#478CBF;color:#fff;border-radius:999px;padding:1px 9px;font-size:12px}
 
 @media (max-width:980px){
   .kahraman .wrap,.video-bolum .wrap{grid-template-columns:1fr}
@@ -146,7 +149,7 @@ p{margin:0}
 <header class="ust">
   <div class="wrap">
     <a class="logo" href="./" aria-label="Raintiger Studio"><img src="img/logo-koyu.png" alt="Raintiger Studio" width="1340" height="300"></a>
-    <nav aria-label="Sayfa"><a href="#nasil">Nasıl oynanır</a><a href="#mudavimler">Müdavimler</a><a href="#video">Video</a><a href="#studyo">Stüdyo</a></nav>
+    <nav aria-label="Sayfa"><a href="#nasil">Nasıl oynanır</a><a href="#mudavimler">Müdavimler</a><a href="#video">Video</a><a href="#studyo">Stüdyo</a><a href="basin/">Basın kiti</a></nav>
   </div>
 </header>
 
@@ -249,8 +252,9 @@ p{margin:0}
 
 <footer class="alt-bilgi">
   <div class="wrap">
-    <span>© 2026 Raintiger Studio, Menemen</span>
+    <span class="sol">© 2026 Raintiger Studio, Menemen <a class="godot" href="https://godotengine.org" rel="noopener"><b>Godot</b>Godot Engine ile yapıldı</a></span>
     <nav aria-label="Alt bağlantılar">
+      <a href="basin/">Basın kiti</a>
       <a href="cay-ocagi/gizlilik/">Gizlilik politikası</a>
       <a href="https://github.com/BaranKaplan35">GitHub</a>
       <a href="../">Baran Kaplan</a>

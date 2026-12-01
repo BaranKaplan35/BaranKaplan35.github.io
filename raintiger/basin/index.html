@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Basın kiti · Çay Ocağı · Raintiger Studio</title>
+<meta name="description" content="Çay Ocağı basın kiti: oyun bilgileri, tanıtım metinleri, ekran görüntüleri, logolar ve video. Raintiger Studio.">
+<meta name="theme-color" content="#141A27">
+<link rel="icon" href="../img/kaplan.png">
+<meta property="og:title" content="Çay Ocağı basın kiti · Raintiger Studio">
+<meta property="og:image" content="https://barankaplan35.github.io/raintiger/img/og.jpg">
+<style>
+@font-face{font-family:"Nunito";src:url(../font/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+@font-face{font-family:"Baloo 2";src:url(../font/baloo2.woff2) format("woff2");font-weight:400 800;font-display:swap}
+:root{--gece:#141A27;--gece2:#1C2436;--cizgi:#283149;--krem:#FFF4E4;--kaplan:#F5871F;--yagmur:#6CC4F2;--soluk:#B9C2D6;--ocak:#5C341E;--tahta:#43291A;--altin:#FFD9A0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--gece);color:var(--krem);font:17px/1.65 "Nunito",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--yagmur)}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--yagmur);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}
+p{margin:0 0 14px}
+.ust{padding:22px 0;border-bottom:1px solid var(--cizgi)}
+.ust .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.ust img{height:42px;width:auto}
+.ust a.geri{color:var(--soluk);font-weight:800;text-decoration:none}
+.bas{padding:64px 0 40px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
+.bas h1{font-size:clamp(40px,6vw,68px);font-weight:900;letter-spacing:-.02em}
+.bas h1 span{font-family:"Baloo 2",sans-serif;font-weight:800}
+.bas p{color:var(--soluk);font-size:19px;margin-top:14px;max-width:36rem}
+.indir{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px;border-radius:14px;background:var(--kaplan);color:#2A1404;font-weight:900;text-decoration:none;box-shadow:0 5px 0 #B85F0E;white-space:nowrap}
+.indir small{font-weight:700;opacity:.75}
+.izgara{display:grid;grid-template-columns:340px minmax(0,1fr);gap:56px;padding:24px 0 80px;align-items:start}
+.bilgi{background:var(--gece2);border-radius:18px;padding:8px 22px;position:sticky;top:20px}
+.bilgi dl{margin:0}
+.bilgi div{padding:14px 0;border-bottom:1px solid var(--cizgi)}
+.bilgi div:last-child{border:0}
+.bilgi dt{font-size:14px;color:var(--soluk);font-weight:700}
+.bilgi dd{margin:2px 0 0;font-weight:800}
+.bolum{margin-bottom:64px}
+.bolum h2{font-size:30px;font-weight:900;margin-bottom:18px}
+.bolum h3{font-size:19px;font-weight:900;margin:26px 0 8px;color:var(--altin)}
+.bolum ul{margin:0 0 14px;padding-left:22px}
+.bolum li{margin-bottom:6px}
+.metin{background:var(--gece2);border-left:4px solid var(--kaplan);border-radius:10px;padding:18px 22px;color:#E3E7F0}
+.metin p:last-child{margin:0}
+.galeri{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.galeri a{display:block;border-radius:12px;overflow:hidden;box-shadow:0 0 0 2px var(--cizgi);transition:box-shadow .2s}
+.galeri a:hover{box-shadow:0 0 0 3px var(--kaplan)}
+.not{color:var(--soluk);font-size:15px;margin-top:12px}
+.logolar{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.logolar a{display:grid;place-items:center;aspect-ratio:4/3;border-radius:14px;padding:18px;text-decoration:none;box-shadow:0 0 0 2px var(--cizgi)}
+.logolar a.koyu{background:#141A27}.logolar a.acik{background:#FFF4E4}.logolar a.oyun{background:var(--ocak)}
+.logolar img{max-height:110px;width:auto}
+.logo-ad{display:block;margin-top:8px;font-size:14px;color:var(--soluk);font-weight:700;text-align:center}
+.godot{display:inline-flex;align-items:center;gap:10px;border:2px solid #478CBF;color:#CFE4F3;border-radius:999px;padding:6px 16px 6px 8px;font-weight:800;font-size:15px;text-decoration:none}
+.godot b{background:#478CBF;color:#fff;border-radius:999px;padding:2px 10px;font-size:13px}
+.alt-bilgi{border-top:1px solid var(--cizgi);padding:30px 0 44px;color:var(--soluk);font-size:15px}
+.alt-bilgi a{color:var(--krem)}
+@media (max-width:860px){.izgara{grid-template-columns:1fr}.bilgi{position:static}.bas{grid-template-columns:1fr}.logolar{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.galeri{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="ust"><div class="wrap">
+  <a href="../" aria-label="Raintiger Studio ana sayfa"><img src="../img/logo-koyu.png" alt="Raintiger Studio" width="1340" height="300"></a>
+  <a class="geri" href="../">Oyun sayfasına dön</a>
+</div></header>
+
+<main class="wrap">
+  <section class="bas" aria-labelledby="baslik">
+    <div>
+      <h1 id="baslik"><span>Çay Ocağı</span> basın kiti</h1>
+      <p>Oyun hakkında yazı, video ya da paylaşım hazırlayanlar için gereken her şey. Görselleri dilediğin gibi kullanabilirsin.</p>
+    </div>
+    <a class="indir" href="../img/raintiger-basin-kiti.zip" download>Tümünü indir <small>(ZIP, 1,8 MB)</small></a>
+  </section>
+
+  <div class="izgara">
+    <aside class="bilgi" aria-label="Oyun bilgileri">
+      <dl>
+        <div><dt>Geliştirici</dt><dd>Raintiger Studio</dd></div>
+        <div><dt>Konum</dt><dd>Menemen, İzmir</dd></div>
+        <div><dt>Platform</dt><dd>Android (Google Play)</dd></div>
+        <div><dt>Çıkış</dt><dd>Yakında</dd></div>
+        <div><dt>Fiyat</dt><dd>Ücretsiz, reklamsız</dd></div>
+        <div><dt>Tür</dt><dd>Zaman yönetimi, simülasyon</dd></div>
+        <div><dt>Dil</dt><dd>Türkçe</dd></div>
+        <div><dt>İnternet</dt><dd>Gerekmez</dd></div>
+        <div><dt>Motor</dt><dd><a class="godot" href="https://godotengine.org" rel="noopener"><b>Godot</b>Godot Engine ile yapıldı</a></dd></div>
+        <div><dt>Web</dt><dd><a href="https://barankaplan35.github.io/raintiger/">barankaplan35.github.io/raintiger</a></dd></div>
+      </dl>
+    </aside>
+
+    <div>
+      <section class="bolum" aria-labelledby="tanitim">
+        <h2 id="tanitim">Tanıtım metinleri</h2>
+        <h3>Tek cümle</h3>
+        <div class="metin"><p>Çay Ocağı, sanayideki bir çay ocağını işlettiğin, herkesin çayını tam istediği gibi demlemeye çalıştığın sıcak bir zaman yönetimi oyunu.</p></div>
+        <h3>Kısa</h3>
+        <div class="metin"><p>Dedenin sanayideki çay ocağı artık senin. Necati Amca açık ve şekersiz içer, Taksici Remzi koyu demli ister, Kurye Can'ın hiç vakti yoktur, Kemal Abi her zamanki gibi "deftere yaz" der. Siparişi dinle, demliği doğru çizgiye kadar dök, tepsiyi kap ve salona servis et. Tost makinesi, simit tablası, oralet köşesi, tavla ve maç akşamlarıyla ocağını büyüt.</p></div>
+        <h3>Uzun</h3>
+        <div class="metin">
+          <p>Çay Ocağı, Türkiye'nin her sanayi sitesinde, her iş hanında bir tane olan o küçük çay ocağını telefona taşıyor. Oyuncu, dedesinden kalan ocağı devralıyor ve mahallenin esnafına hizmet ediyor.</p>
+          <p>Her müşterinin kendi çayı var: kimi açık sever, kimi tavşan kanı, kimi "gece vardiyası gibi". Oyuncu demliği bardağa doğru seviyeye kadar döküyor, sıcak suyla tamamlıyor, şekerini atıp karıştırıyor ve tepsiyle salona götürüyor. Rengi tutturmak bahşişi, bekletmek de müşterinin söylenmesini getiriyor.</p>
+          <p>Gün ilerledikçe ocak büyüyor. Kaşarlı tost pişiyor, simitler rafta diziliyor, oralet köşesi kuruluyor. Akşamları toptancıya sipariş veriliyor, çay biterse duvardaki telefondan bakkal aranıyor. Televizyon alındıysa maç akşamları geliyor: gol olunca bütün salon aynı anda çay istiyor.</p>
+          <p>Oyun reklamsız, internetsiz ve tek parmakla oynanıyor.</p>
+        </div>
+      </section>
+
+      <section class="bolum" aria-labelledby="ozellik">
+        <h2 id="ozellik">Öne çıkanlar</h2>
+        <ul>
+          <li>Beş müdavim, her birinin kendi çayı, sözleri ve huyu</li>
+          <li>Demleme, doldurma, şeker ve karıştırma ile dokunmaya dayalı çay yapımı</li>
+          <li>Tost, simit ve oralet ile karışık siparişler</li>
+          <li>Stok, toptancı ve acil bakkal siparişi ile dükkân yönetimi</li>
+          <li>Tavla, radyo ve televizyon; maç akşamı olayları</li>
+          <li>Her gün değişen televizyon haberleri, sonsuz devam eden günler</li>
+        </ul>
+      </section>
+
+      <section class="bolum" aria-labelledby="gorsel">
+        <h2 id="gorsel">Ekran görüntüleri</h2>
+        <div class="galeri">
+          <a href="cay-ocagi-ocak.jpg"><img src="../img/ekran-2.jpg" alt="Ocak ekranı" loading="lazy" width="1280" height="576"></a>
+          <a href="cay-ocagi-salon.jpg"><img src="../img/ekran-1.jpg" alt="Salon ekranı" loading="lazy" width="1280" height="576"></a>
+          <a href="cay-ocagi-servis.jpg"><img src="../img/ekran-3.jpg" alt="Tepsiyle servis" loading="lazy" width="1280" height="576"></a>
+          <a href="cay-ocagi-mac-aksami.jpg"><img src="../img/ekran-4.jpg" alt="Maç akşamı" loading="lazy" width="1280" height="576"></a>
+          <a href="cay-ocagi-bakkal.jpg"><img src="../img/ekran-5.jpg" alt="Bakkal telefonu" loading="lazy" width="1280" height="576"></a>
+          <a href="cay-ocagi-aksam-defteri.jpg"><img src="../img/ekran-6.jpg" alt="Akşam defteri ve toptancı" loading="lazy" width="1280" height="576"></a>
+        </div>
+        <p class="not">Görsele dokununca 2400×1080 boyutundaki asıl ekran görüntüsü açılır.</p>
+      </section>
+
+      <section class="bolum" aria-labelledby="logo">
+        <h2 id="logo">Logolar ve ikon</h2>
+        <div class="logolar">
+          <div><a class="koyu" href="raintiger-logo-koyu.png"><img src="raintiger-logo-koyu.png" alt="Raintiger Studio logosu, koyu zemin" loading="lazy"></a><span class="logo-ad">Raintiger, koyu zemin</span></div>
+          <div><a class="acik" href="raintiger-logo-acik.png"><img src="raintiger-logo-acik.png" alt="Raintiger Studio logosu, açık zemin" loading="lazy"></a><span class="logo-ad">Raintiger, açık zemin</span></div>
+          <div><a class="oyun" href="cay-ocagi-ikon.png"><img src="cay-ocagi-ikon.png" alt="Çay Ocağı uygulama ikonu" loading="lazy"></a><span class="logo-ad">Çay Ocağı ikonu</span></div>
+        </div>
+        <p class="not">Stüdyo logosu yenileniyor. Yayın öncesinde güncel sürüm bu sayfada olacak.</p>
+      </section>
+
+      <section class="bolum" aria-labelledby="video">
+        <h2 id="video">Video</h2>
+        <p><a href="../img/tost-simit-oralet.mp4" download>Tost, simit, oralet (43 sn, MP4)</a></p>
+        <p><a href="../img/oynanis-kisa.mp4" download>Kısa oynanış döngüsü (14 sn, MP4, sessiz)</a></p>
+      </section>
+
+      <section class="bolum" aria-labelledby="studyo">
+        <h2 id="studyo">Raintiger Studio hakkında</h2>
+        <p>Raintiger Studio, Menemen'de kurulmuş bağımsız bir mobil oyun stüdyosu. Adı kurucusu Baran Kaplan'ın adından geliyor: Baran yağmur, Kaplan kaplan demek. Çay Ocağı stüdyonun ilk oyunu.</p>
+        <p>İletişim için: <a href="https://github.com/BaranKaplan35">GitHub</a></p>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="alt-bilgi"><div class="wrap">© 2026 Raintiger Studio · <a href="../">Çay Ocağı</a> · <a href="../cay-ocagi/gizlilik/">Gizlilik politikası</a></div></footer>
+</body>
+</html>
