@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-01T08:10:30.497Z",
+ "guncelleme": "2026-12-02T07:17:19.192Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR",
@@ -275,164 +275,25 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1197
+   "adet": 1173
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 569
+   "adet": 572
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 3558
+   "adet": 3264
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1431
+   "adet": 1446
   }
  ],
  "ilanlar": [
-  {
-   "id": "2304217",
-   "url": "https://www.ilan.gov.tr/ilan/2304217/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ozburun-belediye-baskanligi-surekli-isci-alim-ilani",
-   "kurum": "ÖZBURUN BELEDİYE BAŞKANLIĞI",
-   "ilanNo": "DPB845605",
-   "sehir": "AFYONKARAHİSAR",
-   "yayim": "2026-11-26",
-   "baslik": "Özburun Belediye Başkanlığı Sürekli İşçi Alım İlanı",
-   "il": "Afyonkarahisar",
-   "ilce": "Bolvadin",
-   "tur": "isci",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Beko Loder (Kazıcı - Yükleyici) Operatörü",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Kara Tankeri Operatörü (Tehlikeli Madde Taşımacılığı)",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": null,
-    "tabanPuan": null
-   },
-   "yasUst": 35,
-   "ikamet": "ilce",
-   "basvuruYolu": "İŞKUR",
-   "basvuruBaslangic": "2026-11-26",
-   "sonBasvuru": "2026-12-01",
-   "iptal": false,
-   "ekSartlar": [
-    "G sınıfı sürücü belgesi ve ilgili operatörlük belgesi",
-    "C veya CE sınıfı sürücü belgesi ve SRC-5 belgesi",
-    "Psikoteknik belgesi",
-    "En az 1 yıl mesleki deneyim",
-    "Askerlikle ilişiği olmamak"
-   ],
-   "ozet": "Özburun Belediye Başkanlığı, Bolvadin ilçesinde ikamet eden, lise mezunu 2 sürekli işçi (operatör) alımı yapacaktır. Başvurular İŞKUR üzerinden yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-28",
-   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009914726&isyeriTuru=Kamu"
-  },
-  {
-   "id": "iskur-00009917457",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009917457&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009917457",
-   "kurum": "KASTAMONU SULAMA BİRLİĞİ BAŞKANLIĞI",
-   "baslik": "Kastamonu Sulama Birliği Başkanlığı · Ziraat Mühendisi",
-   "il": "Kastamonu",
-   "ilce": "Kastamonu Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Ziraat Mühendisi",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-01",
-   "ozet": "Kastamonu Sulama Birliği Başkanlığı, Kastamonu Merkez için 1 Ziraat Mühendisi alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Ziraat Mühendisi alanında 3 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
-  {
-   "id": "iskur-00009917749",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009917749&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009917749",
-   "kurum": "NİKSAR BELEDİYE BAŞKANLIĞI MERKEZ DOSYASI",
-   "baslik": "Niksar Belediye Başkanlığı Merkez Dosyası · Fatura ve Hesap Tahsilatçısı",
-   "il": "Tokat",
-   "ilce": "Niksar",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Fatura ve Hesap Tahsilatçısı",
-     "sayi": 2,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": "engelli",
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-01",
-   "ozet": "Niksar Belediye Başkanlığı Merkez Dosyası, Niksar için 2 Fatura ve Hesap Tahsilatçısı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Fatura ve Hesap Tahsilatçısı alanında 1 yıl deneyim",
-    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
-    "16.12.2026 Tarihinde Yazılı Ve Sözlü Mülakat Yapılacaktır."
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
   {
    "id": "2274524",
    "url": "https://www.ilan.gov.tr/ilan/2274524/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yildiz-teknik-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
@@ -1890,6 +1751,614 @@
    "ozet": "İçişleri Bakanlığı tarafından 60 Kaymakam Adayı alınacaktır. Lisans mezuniyet şartı ve KPSS P32 puan şartı bulunan alım için başvurular ÖSYM üzerinden yapılacaktır.",
    "v": 2,
    "eklendi": "2026-11-28"
+  },
+  {
+   "id": "iskur-00009920404",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009920404&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009920404",
+   "kurum": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Et Ve Süt Kurumu Genel Müdürlüğü · Beden İşçisi (Genel)",
+   "il": "Erzincan",
+   "ilce": "Erzincan Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "Et Ve Süt Kurumu Genel Müdürlüğü, Erzincan Merkez için 1 Beden İşçisi (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "Talep Şartlarını Taşımadığı Sonradan Anlaşılan Adayların Başvuruları İlan, Kura, Sınav Ve Atama Süreçlerinin Her Aşamasında İdarece Sonlandı"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-02"
+  },
+  {
+   "id": "iskur-00009920414",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009920414&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009920414",
+   "kurum": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Et Ve Süt Kurumu Genel Müdürlüğü · Beden İşçisi (Genel)",
+   "il": "Van",
+   "ilce": "Tuşba",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "Et Ve Süt Kurumu Genel Müdürlüğü, Tuşba için 1 Beden İşçisi (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "Talep Şartlarını Taşımadığı Sonradan Anlaşılan Adayların Başvuruları İlan, Kura, Sınav Ve Atama Süreçlerinin Her Aşamasında İdarece Sonlandı"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-02"
+  },
+  {
+   "id": "iskur-00009920627",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009920627&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009920627",
+   "kurum": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Et Ve Süt Kurumu Genel Müdürlüğü · Şoför-Yük Taşıma",
+   "il": "Ankara",
+   "ilce": "Sincan",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Şoför-Yük Taşıma",
+     "sayi": 3,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "Et Ve Süt Kurumu Genel Müdürlüğü, Sincan için 3 Şoför-Yük Taşıma alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-02"
+  },
+  {
+   "id": "iskur-00009920636",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009920636&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009920636",
+   "kurum": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Et Ve Süt Kurumu Genel Müdürlüğü · Beden İşçisi (Genel)",
+   "il": "Van",
+   "ilce": "Tuşba",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "Et Ve Süt Kurumu Genel Müdürlüğü, Tuşba için 1 Beden İşçisi (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-02"
+  },
+  {
+   "id": "iskur-00009920662",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009920662&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009920662",
+   "kurum": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Et Ve Süt Kurumu Genel Müdürlüğü · Şoför-Yük Taşıma",
+   "il": "İstanbul",
+   "ilce": "Beylikdüzü",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Şoför-Yük Taşıma",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "Et Ve Süt Kurumu Genel Müdürlüğü, Beylikdüzü için 1 Şoför-Yük Taşıma alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-02"
+  },
+  {
+   "id": "iskur-00009920715",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009920715&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009920715",
+   "kurum": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Et Ve Süt Kurumu Genel Müdürlüğü · Beden İşçisi (Genel)",
+   "il": "Diyarbakır",
+   "ilce": "Yenişehir",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "Et Ve Süt Kurumu Genel Müdürlüğü, Yenişehir için 1 Beden İşçisi (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-02"
+  },
+  {
+   "id": "iskur-00009920779",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009920779&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009920779",
+   "kurum": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Et Ve Süt Kurumu Genel Müdürlüğü · Soğutmacı ve Havalandırmacı (İklimlendirme)",
+   "il": "Adana",
+   "ilce": "Yüreğir",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Soğutmacı ve Havalandırmacı (İklimlendirme)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "Et Ve Süt Kurumu Genel Müdürlüğü, Yüreğir için 1 Soğutmacı ve Havalandırmacı (İklimlendirme) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-02"
+  },
+  {
+   "id": "iskur-00009920785",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009920785&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009920785",
+   "kurum": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Et Ve Süt Kurumu Genel Müdürlüğü · Soğutmacı ve Havalandırmacı (İklimlendirme)",
+   "il": "Erzurum",
+   "ilce": "Aziziye",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Soğutmacı ve Havalandırmacı (İklimlendirme)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "Et Ve Süt Kurumu Genel Müdürlüğü, Aziziye için 1 Soğutmacı ve Havalandırmacı (İklimlendirme) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-02"
+  },
+  {
+   "id": "iskur-00009920833",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009920833&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009920833",
+   "kurum": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Et Ve Süt Kurumu Genel Müdürlüğü · Soğutmacı ve Havalandırmacı (İklimlendirme)",
+   "il": "İstanbul",
+   "ilce": "Beylikdüzü",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Soğutmacı ve Havalandırmacı (İklimlendirme)",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "Et Ve Süt Kurumu Genel Müdürlüğü, Beylikdüzü için 2 Soğutmacı ve Havalandırmacı (İklimlendirme) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-02"
+  },
+  {
+   "id": "iskur-00009921037",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009921037&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009921037",
+   "kurum": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Et Ve Süt Kurumu Genel Müdürlüğü · Makine Bakım ve Onarımcısı",
+   "il": "İstanbul",
+   "ilce": "Beylikdüzü",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Makine Bakım ve Onarımcısı",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "Et Ve Süt Kurumu Genel Müdürlüğü, Beylikdüzü için 3 Makine Bakım ve Onarımcısı alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-02"
+  },
+  {
+   "id": "iskur-00009922074",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009922074&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009922074",
+   "kurum": "İZMİR KONAK BELEDİYEBAŞKANLIĞI",
+   "baslik": "İzmir Konak Belediyebaşkanlığı · Beden İşçisi (Genel)",
+   "il": "İzmir",
+   "ilce": "Konak",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 40,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 40,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "İzmir Konak Belediyebaşkanlığı, Konak için 40 Beden İşçisi (Genel) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-02"
+  },
+  {
+   "id": "iskur-00009922111",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009922111&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009922111",
+   "kurum": "İZMİR KONAK BELEDİYEBAŞKANLIĞI",
+   "baslik": "İzmir Konak Belediyebaşkanlığı · Şoför-Yük Taşıma",
+   "il": "İzmir",
+   "ilce": "Konak",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 10,
+   "kadrolar": [
+    {
+     "unvan": "Şoför-Yük Taşıma",
+     "sayi": 10,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "İzmir Konak Belediyebaşkanlığı, Konak için 10 Şoför-Yük Taşıma alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Şoför-Yük Taşıma alanında 3 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-02"
+  },
+  {
+   "id": "iskur-00009922472",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009922472&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009922472",
+   "kurum": "19 MAYIS BELEDİYESİ",
+   "baslik": "19 Mayıs Belediyesi · Greyder Operatörü",
+   "il": "Samsun",
+   "ilce": "Ondokuzmayıs",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Greyder Operatörü",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lisans",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "19 Mayıs Belediyesi, Ondokuzmayıs için 1 Greyder Operatörü alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-02"
+  },
+  {
+   "id": "iskur-00009922560",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009922560&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009922560",
+   "kurum": "19 MAYIS BELEDİYESİ",
+   "baslik": "19 Mayıs Belediyesi · Beden İşçisi (Genel)",
+   "il": "Samsun",
+   "ilce": "Ondokuzmayıs",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lisans",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "19 Mayıs Belediyesi, Ondokuzmayıs için 3 Beden İşçisi (Genel) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-02"
+  },
+  {
+   "id": "iskur-00009922562",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009922562&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009922562",
+   "kurum": "19 MAYIS BELEDİYESİ",
+   "baslik": "19 Mayıs Belediyesi · Silindir Operatörü",
+   "il": "Samsun",
+   "ilce": "Ondokuzmayıs",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Silindir Operatörü",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lisans",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-07",
+   "ozet": "19 Mayıs Belediyesi, Ondokuzmayıs için 1 Silindir Operatörü alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-02"
   },
   {
    "id": "2271463",
@@ -3489,6 +3958,50 @@
    "ozet": "Akseki Belediye Başkanlığı, en az 75 KPSS puanı ile 1 lisans mezunu Mühendis (Harita/Jeodezi ve Fotogrametri/Geomatik) alacaktır. Başvurular 21-25 Aralık 2026 tarihlerinde Kurum sitesi / e-posta veya şahsen yapılacaktır.",
    "v": 2,
    "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2310991",
+   "url": "https://www.ilan.gov.tr/ilan/2310991/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yurtdisi%C2%A0turkler%C2%A0ve%C2%A0akraba%C2%A0topluluklar%C2%A0baskanligindan-alan-uzmani-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI",
+   "ilanNo": "DPB845628",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-02",
+   "baslik": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı Alan Uzmanı Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 11,
+   "kadrolar": [
+    {
+     "unvan": "Alan Uzmanı",
+     "sayi": 11,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Lisans düzeyinde eğitim veren bölümler",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-02",
+   "sonBasvuru": "2026-12-25",
+   "iptal": false,
+   "ekSartlar": [
+    "YDS'den en az B düzeyi puan veya denkliği olan yabancı dil belgesi",
+    "Belirtilen ülkelerde eğitim veya alan tecrübesi şartı",
+    "01.01.1991 ve sonraki doğumlu olmak",
+    "Kompozisyon şeklinde el yazısıyla yazılmış özgeçmiş"
+   ],
+   "ozet": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı, lisans mezunu 11 sözleşmeli Alan Uzmanı alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-02"
   },
   {
    "id": "2304234",
