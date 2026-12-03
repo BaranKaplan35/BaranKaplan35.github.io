@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-02T07:17:19.192Z",
+ "guncelleme": "2026-12-03T12:03:47.619Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR",
@@ -275,78 +275,25 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1173
+   "adet": 1168
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 572
+   "adet": 597
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 3264
+   "adet": 3254
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1446
+   "adet": 1443
   }
  ],
  "ilanlar": [
-  {
-   "id": "2274524",
-   "url": "https://www.ilan.gov.tr/ilan/2274524/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yildiz-teknik-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
-   "kurum": "YILDIZ TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilanNo": "DPB845557",
-   "sehir": "İSTANBUL",
-   "yayim": "2026-11-02",
-   "baslik": "Yıldız Teknik Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
-   "il": "İstanbul",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Bilgi Güvenliği Uzmanı",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği veya ilgili bölümler",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Network Uzmanı",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği veya ilgili bölümler",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P3"
-    ],
-    "tabanPuan": 70
-   },
-   "yasUst": null,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-11-02",
-   "sonBasvuru": "2026-12-02",
-   "iptal": false,
-   "ekSartlar": [
-    "En az 3 yıllık mesleki tecrübe",
-    "Güncel programlama dillerinden en az ikisini bildiğini belgelemek",
-    "Yabancı dil (İngilizce) puanı",
-    "Erkek adaylar için askerlikle ilişiği olmamak"
-   ],
-   "ozet": "Yıldız Teknik Üniversitesi Rektörlüğü, Bilgi İşlem Daire Başkanlığı'nda istihdam edilmek üzere 2 sözleşmeli bilişim personeli (Bilgi Güvenliği Uzmanı ve Network Uzmanı) alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
   {
    "id": "2294004",
    "url": "https://www.ilan.gov.tr/ilan/2294004/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-danismanlik-hizmeti-alinacak",
@@ -3403,6 +3350,52 @@
    "eklendi": "2026-12-01"
   },
   {
+   "id": "2312517",
+   "url": "https://www.ilan.gov.tr/ilan/2312517/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karayollari-genel-mudurlugu-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "DPB845634",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-03",
+   "baslik": "Karayolları Genel Müdürlüğü Sözleşmeli Personel Alımı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 14,
+   "kadrolar": [
+    {
+     "unvan": "Mühendis ve Tekniker / Büro Personeli",
+     "sayi": 14,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İlgili mühendislik, teknikerlik ve büro bölümleri",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP3",
+     "KPSSP93"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-03",
+   "sonBasvuru": "2026-12-17",
+   "iptal": false,
+   "ekSartlar": [
+    "2026 KPSS'den en az 70 puan almış olmak",
+    "B sınıfı sürücü belgesi (bazı pozisyonlar için)",
+    "MEB onaylı bilgisayar sertifikası veya transkript"
+   ],
+   "ozet": "Karayolları Genel Müdürlüğü, merkez ve taşra teşkilatında istihdam edilmek üzere 14 sözleşmeli personel alacağını duyurmuş olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-03"
+  },
+  {
    "id": "2296809",
    "url": "https://www.ilan.gov.tr/ilan/2296809/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sosyal-guvenlik-kurumu-baskanligi-mufettis-yardimciligi-giris-sinavi-ilani",
    "kurum": "SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI",
@@ -4092,6 +4085,52 @@
    "eklendi": "2026-11-30"
   },
   {
+   "id": "2308661",
+   "url": "https://www.ilan.gov.tr/ilan/2308661/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimcisi-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ (İSKİ)",
+   "ilanNo": "ILN02608383",
+   "sehir": "İSTANBUL",
+   "yayim": "2026-12-28",
+   "baslik": "İSKİ Müfettiş Yardımcısı Alım İlanı",
+   "il": "İstanbul",
+   "ilce": "Eyüpsultan",
+   "tur": "memur",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Müfettiş Yardımcısı",
+     "sayi": 5,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P48"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "e-Devlet",
+   "basvuruBaslangic": "2026-12-21",
+   "sonBasvuru": "2026-12-28",
+   "iptal": false,
+   "ekSartlar": [
+    "Yazılı sınavın yapıldığı yılın Ocak ayının birinci günü itibariyle 35 yaşını doldurmamış olmak",
+    "2025 veya 2026 yılında yapılan KPSS P48 puan türünden en az 70 puan almış olmak",
+    "Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakültelerinden mezun olmak",
+    "Bu sınava en fazla iki defa katılmış olmak"
+   ],
+   "ozet": "İSKİ Genel Müdürlüğü bünyesinde istihdam edilmek üzere 5 Müfettiş Yardımcısı alınacaktır. Lisans mezuniyet şartı ve KPSS P48 puanı aranan kadro için başvurular e-Devlet üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-03"
+  },
+  {
    "id": "2307838",
    "url": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -4219,6 +4258,48 @@
    "ozet": "Sağlık Bakanlığı Teftiş Kurulu Başkanlığı bünyesinde istihdam edilmek üzere İİBF, Siyasal Bilgiler, İktisat, İşletme ve Hukuk fakültesi mezunu 35 Müfettiş Yardımcısı alınacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
    "v": 2,
    "eklendi": "2026-11-30"
+  },
+  {
+   "id": "2309962",
+   "url": "https://www.ilan.gov.tr/ilan/2309962/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alinacaktir",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "SANAYİ VE TEKNOLOJİ BAKANLIĞI SANAYİ BÖLGELERİ GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "ILN02609140",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-31",
+   "baslik": "Sanayi ve Teknoloji Bakanlığı İş Sağlığı ve Güvenliği Uzmanı Alımı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "İş Sağlığı ve Güvenliği Uzmanı",
+     "sayi": 1,
+     "ogrenimMin": null,
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": null,
+   "sonBasvuru": "2026-12-31",
+   "iptal": false,
+   "ekSartlar": [
+    "Türkçe ve İngilizce özgeçmiş istenmektedir",
+    "Başvuru elektronik posta yoluyla PDF formatında yapılmalıdır"
+   ],
+   "ozet": "Sanayi ve Teknoloji Bakanlığı Sanayi Bölgeleri Genel Müdürlüğü bünyesinde istihdam edilmek üzere 1 İş Sağlığı ve Güvenliği Uzmanı alınacaktır. Başvurular kurumun e-posta adresine yapılmaktadır.",
+   "v": 2,
+   "eklendi": "2026-12-03"
   },
   {
    "id": "2283105",
@@ -4408,6 +4489,50 @@
    "ozet": "Karaman Başyayla Belediye Başkanlığı, inşaat mühendisliği bölümü mezunu 1 sözleşmeli mühendis alacaktır. Başvurular e-posta veya şahsen kurum adresine yapılabilir.",
    "v": 2,
    "eklendi": "2026-11-30"
+  },
+  {
+   "id": "2312483",
+   "url": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir%C2%A0ili%C2%A0mucur%C2%A0belediye%C2%A0baskanligindan-memur-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "MUCUR BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845632",
+   "sehir": "KIRŞEHİR",
+   "yayim": "2026-12-03",
+   "baslik": "Mucur Belediye Başkanlığından Memur Alım İlanı",
+   "il": "Kırşehir",
+   "ilce": "Mucur",
+   "tur": "memur",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Memur",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İşletme, İstatistik, İktisat",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 55
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2027-01-18",
+   "sonBasvuru": "2027-01-20",
+   "iptal": false,
+   "ekSartlar": [
+    "En az (B) sınıfı sürücü belgesine sahip olmak",
+    "Lisans düzeyinde belirtilen bölümlerden mezun olmak"
+   ],
+   "ozet": "Mucur Belediye Başkanlığı, 657 sayılı Kanuna tabi istihdam edilmek üzere lisans mezunu 1 memur alacaktır. Başvurular 18-20 Ocak 2027 tarihleri arasında elektronik ortamda veya şahsen/posta yoluyla yapılabilir.",
+   "v": 2,
+   "eklendi": "2026-12-03"
   },
   {
    "id": "2308476",
@@ -4660,6 +4785,181 @@
    "ozet": "Türk-Alman Üniversitesi Rektörlüğü bünyesinde istihdam edilmek üzere 5 sözleşmeli bilişim personeli alınacaktır.",
    "v": 2,
    "eklendi": "2026-11-30"
+  },
+  {
+   "id": "2312484",
+   "url": "https://www.ilan.gov.tr/ilan/2312484/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-duzeltme-ilani-izmir-ili-bergama-belediye-baskanligi-",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "BERGAMA BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845633",
+   "sehir": "İZMİR",
+   "yayim": "2026-12-03",
+   "baslik": "Bergama Belediye Başkanlığı Memur Alımı Düzeltme İlanı",
+   "il": "İzmir",
+   "ilce": "Bergama",
+   "tur": "memur",
+   "kadroSayisi": null,
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": null,
+   "sonBasvuru": null,
+   "iptal": true,
+   "ekSartlar": [],
+   "ozet": "Bergama Belediye Başkanlığı tarafından daha önce yayımlanan memur alım ilanının başvuru değerlendirme maddesi için düzeltme duyurusu yayımlanmıştır.",
+   "v": 2,
+   "eklendi": "2026-12-03"
+  },
+  {
+   "id": "2311977",
+   "url": "https://www.ilan.gov.tr/ilan/2311977/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-et-ve-sut-kurumu-genel-mudurlugunden-surekli-isci-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "DPB845631",
+   "sehir": "ANKARA",
+   "yayim": null,
+   "baslik": "Et ve Süt Kurumu Sürekli İşçi Alımı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "isci",
+   "kadroSayisi": 11,
+   "kadrolar": [
+    {
+     "unvan": "Şoför (Yük Taşıma)",
+     "sayi": 4,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Soğutmacı ve Havalandırmacı (İklimlendirme)",
+     "sayi": 4,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": "Tesisat Teknolojisi ve İklimlendirme Alanı",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Makine Bakım ve Onarımcısı",
+     "sayi": 3,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": "Endüstriyel Bakım Onarım, Endüstriyel Otomasyon Teknolojileri, Makine Bakım Onarım veya Mekatronik",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": 40,
+   "ikamet": "il",
+   "basvuruYolu": "İŞKUR",
+   "basvuruBaslangic": "2026-12-02",
+   "sonBasvuru": null,
+   "iptal": false,
+   "ekSartlar": [
+    "CE sınıfı sürücü belgesi, SRC3/SRC4 ve psikoteknik belgesi (şoför için)",
+    "Sağlık kurulu raporu (tehlikeli sınıfta çalışabilir ve kronik rahatsızlığı yok)",
+    "Vardiyalı çalışabilme şartı"
+   ],
+   "ozet": "Et ve Süt Kurumu Genel Müdürlüğü merkez ve taşra teşkilatına farklı illerde istihdam edilmek üzere 11 sürekli işçi alacaktır. Başvurular İŞKUR üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-03"
+  },
+  {
+   "id": "2311967",
+   "url": "https://www.ilan.gov.tr/ilan/2311967/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-et-ve-sut-kurumu-genel-mudurlugunden-engelli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "DPB845630",
+   "sehir": "ANKARA",
+   "yayim": null,
+   "baslik": "Et ve Süt Kurumu Genel Müdürlüğünden Engelli Personel Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "isci",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi-Genel (Engelli)",
+     "sayi": 2,
+     "ogrenimMin": "ortaokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": 35,
+   "ikamet": "il",
+   "basvuruYolu": "İŞKUR",
+   "basvuruBaslangic": "2026-12-02",
+   "sonBasvuru": null,
+   "iptal": false,
+   "ekSartlar": [
+    "En az %40 engelli sağlık kurulu raporuna sahip olmak",
+    "18-35 yaş arasında olmak",
+    "En az ortaöğretim mezunu olmak"
+   ],
+   "ozet": "Et ve Süt Kurumu Genel Müdürlüğü taşra teşkilatında istihdam edilmek üzere 2 engelli sürekli işçi alacaktır. Başvurular İŞKUR üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-03"
+  },
+  {
+   "id": "2311902",
+   "url": "https://www.ilan.gov.tr/ilan/2311902/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-et-ve-sut-kurumu-genel-mudurlugunden-eski-hukumlu-isci-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "DPB845629",
+   "sehir": "ANKARA",
+   "yayim": null,
+   "baslik": "Et ve Süt Kurumu Eski Hükümlü / TMY İşçi Alımı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "isci",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi-Genel",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": 35,
+   "ikamet": "il",
+   "basvuruYolu": "İŞKUR",
+   "basvuruBaslangic": "2026-12-02",
+   "sonBasvuru": null,
+   "iptal": false,
+   "ekSartlar": [
+    "Eski hükümlü veya terörle mücadelede malul sayılmayacak şekilde yaralanan statüsünde olmak",
+    "En az ortaöğretim (lise) mezunu olmak",
+    "Tehlikeli sınıfta çalışabilir ve vardiyalı çalışmaya uygun olmak (sağlık kurulu raporu ile)"
+   ],
+   "ozet": "Et ve Süt Kurumu Genel Müdürlüğü, taşra teşkilatında istihdam edilmek üzere lise mezunu 2 eski hükümlü/TMY statüsünde beden işçisi alımı yapacaktır. Başvurular İŞKUR üzerinden gerçekleştirilecektir.",
+   "v": 2,
+   "eklendi": "2026-12-03"
   }
  ]
 }
