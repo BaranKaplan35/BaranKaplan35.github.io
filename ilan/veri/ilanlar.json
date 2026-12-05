@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T14:36:28.106Z",
+ "guncelleme": "2026-12-05T23:32:22.289Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR",
@@ -275,68 +275,25 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1104
+   "adet": 1076
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 562
+   "adet": 537
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 3159
+   "adet": 3128
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1349
+   "adet": 1322
   }
  ],
  "ilanlar": [
-  {
-   "id": "2298125",
-   "url": "https://www.ilan.gov.tr/ilan/2298125/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bartin-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "kurum": "BARTIN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilanNo": "DPB845596",
-   "sehir": "BARTIN",
-   "yayim": "2026-11-20",
-   "baslik": "Bartın Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-   "il": "Bartın",
-   "ilce": "Merkez",
-   "tur": "sozlesmeli",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Büro Personeli",
-     "sayi": 1,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": "Herhangi bir ön lisans programı",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P93"
-    ],
-    "tabanPuan": 60
-   },
-   "yasUst": 35,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-11-20",
-   "sonBasvuru": "2026-12-05",
-   "iptal": false,
-   "ekSartlar": [
-    "01 Ocak 1991 ve sonrası doğumlu olmak",
-    "Aday başvuru bilgileri belgesinin elden teslim edilmesi gerekiyor"
-   ],
-   "ozet": "Bartın Üniversitesi 1 Büro Personeli alacak. Ön lisans mezunu adaylar Kariyer Kapısı üzerinden başvurabilir.",
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
   {
    "id": "2274511",
    "url": "https://www.ilan.gov.tr/ilan/2274511/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-dogu%C2%A0karadeniz%C2%A0kalkinma%C2%A0ajansindan%C2%A0-doka-personel-alim-ilani",
