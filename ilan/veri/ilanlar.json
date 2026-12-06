@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T14:52:21.384Z",
+ "guncelleme": "2026-12-06T23:39:53.296Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR",
@@ -275,158 +275,25 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1082
+   "adet": 1072
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 540
+   "adet": 538
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 3131
+   "adet": 3117
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1328
+   "adet": 1312
   }
  ],
  "ilanlar": [
-  {
-   "id": "2274511",
-   "url": "https://www.ilan.gov.tr/ilan/2274511/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-dogu%C2%A0karadeniz%C2%A0kalkinma%C2%A0ajansindan%C2%A0-doka-personel-alim-ilani",
-   "kurum": "DOĞU KARADENİZ KALKINMA AJANSI GENEL SEKRETERLİĞİ (DOKA)",
-   "ilanNo": "DPB845554",
-   "sehir": "TRABZON",
-   "yayim": "2026-11-02",
-   "baslik": "Doğu Karadeniz Kalkınma Ajansı (DOKA) Uzman Personel Alım İlanı",
-   "il": "Trabzon",
-   "ilce": "Ortahisar",
-   "tur": "sozlesmeli",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Uzman Personel",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "İktisat, Ekonomi, İşletme, Kamu Yönetimi, Uluslararası İlişkiler, İstatistik, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P12",
-     "P14",
-     "P24",
-     "P29",
-     "P34"
-    ],
-    "tabanPuan": 80
-   },
-   "yasUst": null,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-11-23",
-   "sonBasvuru": "2026-12-06",
-   "iptal": false,
-   "ekSartlar": [
-    "Son 5 yıl içinde YDS/e-YDS İngilizce dilinden en az C düzeyinde (70 puan) puan almış olmak",
-    "Askerlikle ilgisi bulunmamak veya muvazzaf askerlik hizmetini yapmış/ertelenmiş olmak",
-    "Seyahat engeli bulunmamak"
-   ],
-   "ozet": "Doğu Karadeniz Kalkınma Ajansı (DOKA), Trabzon Rize Yatırım Destek Ofisi'nde istihdam edilmek üzere 1 lisans mezunu uzman personel alacaktır. Başvurular 23.11.2026 - 06.12.2026 tarihleri arasında Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
-  {
-   "id": "2298310",
-   "url": "https://www.ilan.gov.tr/ilan/2298310/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-adli-tip-kurumu-baskanligi-sozlesmeli-personel-alim-ilani",
-   "kurum": "ADALET BAKANLIĞI ADLİ TIP KURUMU",
-   "ilanNo": "DPB845597",
-   "sehir": "İSTANBUL",
-   "yayim": "2026-11-20",
-   "baslik": "Adli Tıp Kurumu 2026-2 Sözleşmeli Personel Alımı",
-   "il": "İstanbul",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 181,
-   "kadrolar": [
-    {
-     "unvan": "Mühendis",
-     "sayi": 18,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Makine, Kimya veya Bilgisayar Mühendisliği",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Kimyager",
-     "sayi": 18,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Kimya veya Biyokimya",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Biyolog",
-     "sayi": 5,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Biyoloji ve Moleküler Biyoloji",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Laborant",
-     "sayi": 25,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": "Tıbbi Laboratuvar Teknikleri",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Tekniker",
-     "sayi": 15,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": "Elektrik, Sıhhi Tesisat, Silah, Bilgisayar",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Büro Personeli ve Sağlık Teknikeri",
-     "sayi": 100,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "lisans",
-     "bolum": "İktisat, İşletme, Arşivcilik, Tıbbi Sekreterlik, Otopsi",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P3",
-     "P93",
-     "P94"
-    ],
-    "tabanPuan": 70
-   },
-   "yasUst": null,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-11-30",
-   "sonBasvuru": "2026-12-06",
-   "iptal": false,
-   "ekSartlar": [
-    "657 sayılı Kanun'un 48. maddesindeki genel şartları taşımak",
-    "Son başvuru tarihi itibarıyla gerekli öğrenim niteliğini taşıyor olmak"
-   ],
-   "ozet": "Adalet Bakanlığı Adli Tıp Kurumu, farklı unvanlarda 181 sözleşmeli personel alımı için Kariyer Kapısı üzerinden KPSS puanı ile başvuru alacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
   {
    "id": "2299686",
    "url": "https://www.ilan.gov.tr/ilan/2299686/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-yildirim-beyazit-universitesi-sozlesmeli-bilisim-personeli-alim-ilani",
@@ -2150,6 +2017,697 @@
    "eklendi": "2026-11-28"
   },
   {
+   "id": "iskur-00009920508",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009920508&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009920508",
+   "kurum": "DSİ GENELMÜDÜRLÜĞÜ",
+   "baslik": "Dsi Genelmüdürlüğü · Beden İşçisi (Genel)",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 4,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Dsi Genelmüdürlüğü, Çankaya için 4 Beden İşçisi (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009920562",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009920562&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009920562",
+   "kurum": "DSİ GENELMÜDÜRLÜĞÜ",
+   "baslik": "Dsi Genelmüdürlüğü · Beden İşçisi (Genel)",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Dsi Genelmüdürlüğü, Çankaya için 2 Beden İşçisi (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009925104",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925104&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009925104",
+   "kurum": "ETİ MADEN İŞLETMELERİ GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Eti Maden İşletmeleri Genel Müdürlüğü · Proses İşçisi",
+   "il": "Balıkesir",
+   "ilce": "Bandırma",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Proses İşçisi",
+     "sayi": 4,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Eti Maden İşletmeleri Genel Müdürlüğü, Bandırma için 4 Proses İşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "*işkur Tarafından Gönderilen Kuraya Tabi Olan Adaylar Arasından; Sözlü Sınava Çağrılacak İşgücü Talep Sayımızın Dört Katı Kadar Asıl Aday (a"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009925254",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925254&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009925254",
+   "kurum": "ETİ MADEN İŞLETMELERİ GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Eti Maden İşletmeleri Genel Müdürlüğü · Proses İşçisi",
+   "il": "Balıkesir",
+   "ilce": "Bandırma",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Proses İşçisi",
+     "sayi": 3,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Eti Maden İşletmeleri Genel Müdürlüğü, Bandırma için 3 Proses İşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009925257",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925257&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009925257",
+   "kurum": "ETİ MADEN İŞLETMELERİ GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Eti Maden İşletmeleri Genel Müdürlüğü · Proses İşçisi",
+   "il": "Balıkesir",
+   "ilce": "Bigadiç",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Proses İşçisi",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Eti Maden İşletmeleri Genel Müdürlüğü, Bigadiç için 2 Proses İşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "*işkur Tarafından Gönderilen Kuraya Tabi Olan Adaylar Arasından; Sözlü Sınava Çağrılacak İşgücü Talep Sayımızın Dört Katı Kadar Asıl Aday (a"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009925351",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925351&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009925351",
+   "kurum": "ETİ MADEN İŞLETMELERİ GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Eti Maden İşletmeleri Genel Müdürlüğü · Proses İşçisi",
+   "il": "Eskişehir",
+   "ilce": "Seyitgazi",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Proses İşçisi",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Eti Maden İşletmeleri Genel Müdürlüğü, Seyitgazi için 1 Proses İşçisi alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "*işkur Tarafından Gönderilen Kuraya Tabi Olan Adaylar Arasından; Sözlü Sınava Çağrılacak İşgücü Talep Sayımızın Dört Katı Kadar Asıl Aday (a"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009925356",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925356&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009925356",
+   "kurum": "ETİ MADEN İŞLETMELERİ GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Eti Maden İşletmeleri Genel Müdürlüğü · Proses İşçisi",
+   "il": "Eskişehir",
+   "ilce": "Seyitgazi",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Proses İşçisi",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Eti Maden İşletmeleri Genel Müdürlüğü, Seyitgazi için 1 Proses İşçisi alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009925427",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925427&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009925427",
+   "kurum": "ETİ MADEN İŞLETMELERİ GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Eti Maden İşletmeleri Genel Müdürlüğü · Proses İşçisi",
+   "il": "Kütahya",
+   "ilce": "Emet",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Proses İşçisi",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Eti Maden İşletmeleri Genel Müdürlüğü, Emet için 2 Proses İşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009926283",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009926283&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009926283",
+   "kurum": "ESKİŞEHİR SAĞLIK MÜDÜRLÜĞÜ",
+   "baslik": "Eskişehir Sağlık Müdürlüğü · Temizlik Görevlisi",
+   "il": "Eskişehir",
+   "ilce": "Odunpazarı",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Eskişehir Sağlık Müdürlüğü, Odunpazarı için 1 Temizlik Görevlisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009927016",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009927016&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009927016",
+   "kurum": "SAĞLIK KÜLTÜR VE SPOR DAİRE BAŞKANLIĞI S.D.Ü.İ.M.İ.D",
+   "baslik": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d · Beden İşçisi (Genel)",
+   "il": "Isparta",
+   "ilce": "Isparta Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 19,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 19,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d, Isparta Merkez için 19 Beden İşçisi (Genel) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009927037",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009927037&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009927037",
+   "kurum": "SAĞLIK KÜLTÜR VE SPOR DAİRE BAŞKANLIĞI S.D.Ü.İ.M.İ.D",
+   "baslik": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d · Beden İşçisi (Genel)",
+   "il": "Isparta",
+   "ilce": "Isparta Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d, Isparta Merkez için 1 Beden İşçisi (Genel) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009927045",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009927045&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009927045",
+   "kurum": "SAĞLIK KÜLTÜR VE SPOR DAİRE BAŞKANLIĞI S.D.Ü.İ.M.İ.D",
+   "baslik": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d · Beden İşçisi (Genel)",
+   "il": "Isparta",
+   "ilce": "Isparta Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d, Isparta Merkez için 1 Beden İşçisi (Genel) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009927049",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009927049&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009927049",
+   "kurum": "SAĞLIK KÜLTÜR VE SPOR DAİRE BAŞKANLIĞI S.D.Ü.İ.M.İ.D",
+   "baslik": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d · Beden İşçisi (Genel)",
+   "il": "Isparta",
+   "ilce": "Isparta Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d, Isparta Merkez için 1 Beden İşçisi (Genel) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009927056",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009927056&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009927056",
+   "kurum": "SAĞLIK KÜLTÜR VE SPOR DAİRE BAŞKANLIĞI S.D.Ü.İ.M.İ.D",
+   "baslik": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d · Traktör Şoförü",
+   "il": "Isparta",
+   "ilce": "Isparta Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Traktör Şoförü",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d, Isparta Merkez için 2 Traktör Şoförü alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009927063",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009927063&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009927063",
+   "kurum": "SAĞLIK KÜLTÜR VE SPOR DAİRE BAŞKANLIĞI S.D.Ü.İ.M.İ.D",
+   "baslik": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d · İnşaat Boyacısı/Boyacı",
+   "il": "Isparta",
+   "ilce": "Isparta Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "İnşaat Boyacısı/Boyacı",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d, Isparta Merkez için 1 İnşaat Boyacısı/Boyacı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009927078",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009927078&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009927078",
+   "kurum": "SAĞLIK KÜLTÜR VE SPOR DAİRE BAŞKANLIĞI S.D.Ü.İ.M.İ.D",
+   "baslik": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d · Bulaşıkçı (Stevard)",
+   "il": "Isparta",
+   "ilce": "Isparta Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Bulaşıkçı (Stevard)",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d, Isparta Merkez için 4 Bulaşıkçı (Stevard) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
+   "id": "iskur-00009927084",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009927084&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009927084",
+   "kurum": "SAĞLIK KÜLTÜR VE SPOR DAİRE BAŞKANLIĞI S.D.Ü.İ.M.İ.D",
+   "baslik": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d · Cankurtaran",
+   "il": "Isparta",
+   "ilce": "Isparta Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Cankurtaran",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-11",
+   "ozet": "Sağlık Kültür Ve Spor Daire Başkanlığı S.d.ü.i.m.i.d, Isparta Merkez için 2 Cankurtaran alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
    "id": "2305859",
    "url": "https://www.ilan.gov.tr/ilan/2305859/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-selcuk-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
    "kurum": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -3477,7 +4035,8 @@
    ],
    "ozet": "Sanayi ve Teknoloji Bakanlığı projesi kapsamında farklı unvanlarda 6 tam zamanlı danışman alacaktır. Başvurular kurumun belirttiği e-posta adresine Türkçe ve İngilizce CV ile yapılmaktadır.",
    "v": 2,
-   "eklendi": "2026-12-01"
+   "eklendi": "2026-12-01",
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009914796&isyeriTuru=Kamu"
   },
   {
    "id": "2307844",
