@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T23:39:53.296Z",
+ "guncelleme": "2026-12-07T17:38:52.325Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR",
@@ -275,22 +275,22 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1072
+   "adet": 1161
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 538
+   "adet": 583
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 3117
+   "adet": 3234
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1312
+   "adet": 1434
   }
  ],
  "ilanlar": [
@@ -3358,6 +3358,51 @@
    "eklendi": "2026-11-30"
   },
   {
+   "id": "2316143",
+   "url": "https://www.ilan.gov.tr/ilan/2316143/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karayollari%C2%A0genel%C2%A0mudurlugunden-mufettis-yardimcisi-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "DPB845638",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-07",
+   "baslik": "Karayolları Genel Müdürlüğü Müfettiş Yardımcısı Alımı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "memur",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Müfettiş Yardımcısı",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İnşaat, Hukuk, İktisat, İşletme ve Siyasal Bilgiler",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSS-P2",
+     "KPSS-P48"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-07",
+   "sonBasvuru": "2026-12-18",
+   "iptal": false,
+   "ekSartlar": [
+    "Son 5 yılda YDS'den en az 60 puan almış olmak",
+    "35 yaşını doldurmamış olmak"
+   ],
+   "ozet": "Karayolları Genel Müdürlüğü, 80 KPSS puanı ile lisans mezunu 2 müfettiş yardımcısı alacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
    "id": "2302683",
    "url": "https://www.ilan.gov.tr/ilan/2302683/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-rekabet-kurumu-baskanligindan-uzman-yardimcisi-alim-ilani",
    "kurum": "REKABET KURUMU BAŞKANLIĞI",
@@ -4136,6 +4181,98 @@
    "eklendi": "2026-12-03"
   },
   {
+   "id": "2316149",
+   "url": "https://www.ilan.gov.tr/ilan/2316149/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim%C2%A0ve%C2%A0orman%C2%A0bakanligindan-uzman-yardimcisi-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TARIM VE ORMAN BAKANLIĞI",
+   "ilanNo": "DPB845640",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-07",
+   "baslik": "Tarım ve Orman Uzman Yardımcısı Alımı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 24,
+   "kadrolar": [
+    {
+     "unvan": "Tarım ve Orman Uzman Yardımcısı",
+     "sayi": 6,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Ziraat Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Tarım ve Orman Uzman Yardımcısı",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Gıda Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Tarım ve Orman Uzman Yardımcısı",
+     "sayi": 6,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Veteriner",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Tarım ve Orman Uzman Yardımcısı",
+     "sayi": 4,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İstatistik",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Tarım ve Orman Uzman Yardımcısı",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İktisat, İşletme, Kamu Yönetimi vb.",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Tarım ve Orman Uzman Yardımcısı",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Matematik ve Bilgisayar Mühendisliği",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P1",
+     "P3",
+     "P12",
+     "P14",
+     "P19",
+     "P24",
+     "P29",
+     "P39"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-14",
+   "sonBasvuru": "2026-12-31",
+   "iptal": false,
+   "ekSartlar": [
+    "Son 5 yıl içinde YDS/e-YDS'den en az D düzeyinde İngilizce, Rusça veya Çince puanı almış olmak.",
+    "01.01.1992 ve daha sonra doğmuş olmak.",
+    "Özgeçmişi Kariyer Kapısı üzerinden sisteme yüklemek."
+   ],
+   "ozet": "Tarım ve Orman Bakanlığı, 24 lisans mezunu uzman yardımcısını KPSS ve yarışma sınavı ile Kariyer Kapısı üzerinden alacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-07"
+  },
+  {
    "id": "2283105",
    "url": "https://www.ilan.gov.tr/ilan/2283105/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gundogmus-belediye-baskanligi-memur-alim-ilani",
    "kurum": "GÜNDOĞMUŞ BELEDİYE BAŞKANLIĞI",
@@ -4323,6 +4460,58 @@
    "ozet": "Karaman Başyayla Belediye Başkanlığı, inşaat mühendisliği bölümü mezunu 1 sözleşmeli mühendis alacaktır. Başvurular e-posta veya şahsen kurum adresine yapılabilir.",
    "v": 2,
    "eklendi": "2026-11-30"
+  },
+  {
+   "id": "2316148",
+   "url": "https://www.ilan.gov.tr/ilan/2316148/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-kalkinma-ajansi-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "ANKARA KALKINMA AJANSI",
+   "ilanNo": "DPB845639",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-05",
+   "baslik": "Ankara Kalkınma Ajansı Personel Alım İlanı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Uzman Personel",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "İstatistik, Ekonometri, İstatistik ve Bilgisayar Bilimleri, İşletme, İktisat, Ekonomi, Çalışma Ekonomisi ve Endüstri İlişkileri, Maliye, Sosyoloji",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Destek Personeli (Büro Görevlisi)",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Görsel İletişim Tasarımı, Görsel Sanatlar, Görsel Sanatlar ve İletişim Tasarımı, Grafik, Grafik Tasarımı, İletişim, İletişim Bilimleri, İletişim Sanatları, İletişim Tasarımı ve Yönetimi, İletişim ve Tasarımı, Medya ve İletişim, Medya ve Görsel Sanatlar, Radyo, Televizyon ve Sinema, Reklam Tasarımı ve İletişimi, Reklamcılık, Sinema ve Dijital Medya, Sinema ve Televizyon, Yeni Medya, Yeni Medya ve İletişim, Fotoğraf, Fotoğraf ve Video",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-25",
+   "sonBasvuru": "2027-01-11",
+   "iptal": false,
+   "ekSartlar": [
+    "Uzman personel için YDS/e-YDS İngilizce dilinden en az 70 puan almış olmak",
+    "Askerlikle ilgisi bulunmamak"
+   ],
+   "ozet": "Ankara Kalkınma Ajansı, farklı lisans mezuniyetlerine sahip 2 personel (1 Uzman, 1 Destek Personeli) alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-07"
   },
   {
    "id": "2314171",
@@ -4934,6 +5123,36 @@
    "ozet": "Doğa Koruma ve Millî Parklar Genel Müdürlüğü merkez ve taşra teşkilatına farklı unvanlarda 406 sözleşmeli personel alınacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
    "v": 2,
    "eklendi": "2026-12-04"
+  },
+  {
+   "id": "2316170",
+   "url": "https://www.ilan.gov.tr/ilan/2316170/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-duzeltme-ilani-mucur-belediye-baskanligi-",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "MUCUR BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845642",
+   "sehir": "KIRŞEHİR",
+   "yayim": "2026-12-05",
+   "baslik": "Mucur Belediye Başkanlığı Memur Alımı Düzeltme İlanı",
+   "il": "Kırşehir",
+   "ilce": "Mucur",
+   "tur": "memur",
+   "kadroSayisi": null,
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": null,
+   "sonBasvuru": null,
+   "iptal": true,
+   "ekSartlar": [],
+   "ozet": "Mucur Belediye Başkanlığı memur alımı ilanına ilişkin başvuru, sınav ve değerlendirme süreçlerini içeren bir düzeltme duyurusudur.",
+   "v": 2,
+   "eklendi": "2026-12-07"
   }
  ]
 }
