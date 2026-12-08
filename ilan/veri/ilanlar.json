@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T06:12:48.814Z",
+ "guncelleme": "2026-12-08T21:47:43.677Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR",
@@ -275,309 +275,25 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1153
+   "adet": 1154
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 577
+   "adet": 567
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 3196
+   "adet": 3187
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1424
+   "adet": 1440
   }
  ],
  "ilanlar": [
-  {
-   "id": "iskur-00009925798",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925798&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009925798",
-   "kurum": "POLİSEVİ ŞUBE MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Şube Müdürlüğü · Aşçı",
-   "il": "Manisa",
-   "ilce": "Yunusemre",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 3,
-   "kadrolar": [
-    {
-     "unvan": "Aşçı",
-     "sayi": 3,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-08",
-   "ozet": "Polisevi Şube Müdürlüğü, Yunusemre için 3 Aşçı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Aşçı alanında 3 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-04"
-  },
-  {
-   "id": "iskur-00009925847",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925847&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009925847",
-   "kurum": "POLİSEVİ ŞUBE MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Şube Müdürlüğü · Yemekhane servis işçisi",
-   "il": "Manisa",
-   "ilce": "Yunusemre",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Yemekhane servis işçisi",
-     "sayi": 2,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-08",
-   "ozet": "Polisevi Şube Müdürlüğü, Yunusemre için 2 Yemekhane servis işçisi alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-04"
-  },
-  {
-   "id": "iskur-00009925866",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925866&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009925866",
-   "kurum": "POLİSEVİ ŞUBE MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Şube Müdürlüğü · Erkek Berberi (Erkek Kuaförü)",
-   "il": "Manisa",
-   "ilce": "Yunusemre",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Erkek Berberi (Erkek Kuaförü)",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-08",
-   "ozet": "Polisevi Şube Müdürlüğü, Yunusemre için 1 Erkek Berberi (Erkek Kuaförü) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-04"
-  },
-  {
-   "id": "iskur-00009925882",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925882&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009925882",
-   "kurum": "POLİSEVİ ŞUBE MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Şube Müdürlüğü · Bahçe Bakım Elemanı(Park Bahçe ve Koruların Bakımı)",
-   "il": "Manisa",
-   "ilce": "Yunusemre",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Bahçe Bakım Elemanı(Park Bahçe ve Koruların Bakımı)",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-08",
-   "ozet": "Polisevi Şube Müdürlüğü, Yunusemre için 1 Bahçe Bakım Elemanı(Park Bahçe ve Koruların Bakımı) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-04"
-  },
-  {
-   "id": "iskur-00009925894",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925894&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009925894",
-   "kurum": "POLİSEVİ ŞUBE MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Şube Müdürlüğü · Bulaşıkçı (Stevard)",
-   "il": "Manisa",
-   "ilce": "Yunusemre",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Bulaşıkçı (Stevard)",
-     "sayi": 2,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-08",
-   "ozet": "Polisevi Şube Müdürlüğü, Yunusemre için 2 Bulaşıkçı (Stevard) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-04"
-  },
-  {
-   "id": "iskur-00009925922",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925922&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009925922",
-   "kurum": "POLİSEVİ ŞUBE MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Şube Müdürlüğü · Aşçı Yardımcısı",
-   "il": "Manisa",
-   "ilce": "Yunusemre",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Aşçı Yardımcısı",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-08",
-   "ozet": "Polisevi Şube Müdürlüğü, Yunusemre için 1 Aşçı Yardımcısı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Aşçı Yardımcısı alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-04"
-  },
-  {
-   "id": "iskur-00009925987",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925987&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009925987",
-   "kurum": "POLİSEVİ ŞUBE MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Şube Müdürlüğü · Servis Elemanı (Garson)",
-   "il": "Manisa",
-   "ilce": "Yunusemre",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 4,
-   "kadrolar": [
-    {
-     "unvan": "Servis Elemanı (Garson)",
-     "sayi": 4,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-08",
-   "ozet": "Polisevi Şube Müdürlüğü, Yunusemre için 4 Servis Elemanı (Garson) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-04"
-  },
   {
    "id": "2271463",
    "url": "https://www.ilan.gov.tr/ilan/2271463/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-elazig-il-ozel-idaresi-sozlesmeli-personel-alim-ilani",
@@ -2365,6 +2081,46 @@
    "eklendi": "2026-12-08"
   },
   {
+   "id": "iskur-00009931228",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009931228&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009931228",
+   "kurum": "SAĞLIK",
+   "baslik": "Sağlık · Temizlik Görevlisi",
+   "il": "Burdur",
+   "ilce": "Burdur Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 5,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lisans",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-14",
+   "ozet": "Sağlık, Burdur Merkez için 5 Temizlik Görevlisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-09"
+  },
+  {
    "id": "2308098",
    "url": "https://www.ilan.gov.tr/ilan/2308098/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bandirma%C2%A0onyedi%C2%A0eylul%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -2984,6 +2740,52 @@
    "eklendi": "2026-12-04"
   },
   {
+   "id": "2293975",
+   "url": "https://www.ilan.gov.tr/ilan/2293975/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-kaymakam-adayligi-sinav-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "İÇİŞLERİ BAKANLIĞI",
+   "ilanNo": "ILN02598517",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-21",
+   "baslik": "İçişleri Bakanlığı Kaymakam Adaylığı Sınav İlanı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "memur",
+   "kadroSayisi": 60,
+   "kadrolar": [
+    {
+     "unvan": "Kaymakam Adayı",
+     "sayi": 60,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "yukseklisans",
+     "bolum": "Uluslararası ilişkiler, siyaset bilimi, kamu yönetimi, iktisat, işletme, maliye, finans, ekonometri, çalışma ekonomisi ve endüstri ilişkileri, hukuk, mühendislik, tarih, sosyoloji, halkla ilişkiler ve tanıtım, psikoloji",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP32"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-01",
+   "sonBasvuru": "2026-12-21",
+   "iptal": false,
+   "ekSartlar": [
+    "1 Ocak 2027 tarihi itibariyle 35 yaşını doldurmamış olmak",
+    "Askerlikle ilişiği bulunmamak",
+    "Belirtilen lisans veya tezli lisansüstü mezuniyetine sahip olmak",
+    "KPSSP32 puan türünden en az 70 almak"
+   ],
+   "ozet": "İçişleri Bakanlığı tarafından 60 Kaymakam Adayı alınacaktır. Lisans veya ilgili alanda tezli lisansüstü mezunu, KPSSP32'den en az 70 alan ve 35 yaşını aşmamış adaylar Kariyer Kapısı/ÖSYM üzerinden başvurabilir.",
+   "v": 2,
+   "eklendi": "2026-12-09"
+  },
+  {
    "id": "2316219",
    "url": "https://www.ilan.gov.tr/ilan/2316219/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-t-c-istanbul-universitesi-cerrahpasa-rektorlugu-sozlesmeli-personel-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -3045,6 +2847,93 @@
    "ozet": "İstanbul Üniversitesi-Cerrahpaşa Rektörlüğü bünyesinde istihdam edilmek üzere 59 sözleşmeli personel (hemşire, teknisyen, destek personeli) alınacaktır. Başvurular Kariyer Kapısı üzerinden elektronik olarak yapılmakla birlikte çıktısının şahsen teslim edilmesi gerekmektedir.",
    "v": 2,
    "eklendi": "2026-12-08"
+  },
+  {
+   "id": "2317721",
+   "url": "https://www.ilan.gov.tr/ilan/2317721/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-alanya%C2%A0alaaddin%C2%A0keykubat%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845644",
+   "sehir": "ANTALYA",
+   "yayim": "2026-12-08",
+   "baslik": "Alanya Alaaddin Keykubat Üniversitesi 4/B Sözleşmeli Personel Alım İlanı",
+   "il": "Antalya",
+   "ilce": "Alanya",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 18,
+   "kadrolar": [
+    {
+     "unvan": "Psikolog",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Psikoloji",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Mühendis",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Makine Mühendisliği ve İlgili Bölümler",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Tekniker",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Biyomedikal Cihaz Teknolojisi",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Sağlık Teknikeri",
+     "sayi": 9,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Ağız ve Diş Sağlığı, Laboratuvar, İlk ve Acil Yardım",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Büro Personeli",
+     "sayi": 6,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İİBF ve Siyasal Bilgiler İlgili Bölümleri",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Destek Personeli (Temizlik)",
+     "sayi": 5,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": "Ortaöğretim (Lise) Mezunu",
+     "cinsiyet": "kadin"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P93",
+     "P94"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-08",
+   "sonBasvuru": "2026-12-22",
+   "iptal": false,
+   "ekSartlar": [
+    "35 yaş sınırı (bazı kadrolar için)",
+    "Örgün öğretimde kayıtlı olmama şartı",
+    "Her aday yalnızca bir pozisyona başvurabilir"
+   ],
+   "ozet": "Alanya Alaaddin Keykubat Üniversitesi çeşitli unvanlarda 18 sözleşmeli personel alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-09"
   },
   {
    "id": "2301151",
@@ -3521,6 +3410,58 @@
    "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009914796&isyeriTuru=Kamu"
   },
   {
+   "id": "2317758",
+   "url": "https://www.ilan.gov.tr/ilan/2317758/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligindan-sozlesmeli-restorator-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
+   "ilanNo": "DPB845646",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-08",
+   "baslik": "Kültür ve Turizm Bakanlığı 6 Sözleşmeli Restoratör Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 6,
+   "kadrolar": [
+    {
+     "unvan": "Restoratör-1",
+     "sayi": 3,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Kültür Varlıklarını Koruma ve Onarım, Restorasyon ve Konservasyon, Taşınabilir Kültür Varlıklarını Koruma ve Onarım, Sanat Eserleri Konservasyonu ve Restorasyonu, Rölöve-Restorasyon, Eser Koruma veya Mimari Restorasyon",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Restoratör-2",
+     "sayi": 3,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "yukseklisans",
+     "bolum": "Kültür Varlıklarını Koruma ve Onarım, Restorasyon ve Konservasyon, Taşınabilir Kültür Varlıklarını Koruma ve Onarım, Rölöve-Restorasyon, Eser Koruma veya Mimari Restorasyon",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-16",
+   "sonBasvuru": "2026-12-30",
+   "iptal": false,
+   "ekSartlar": [
+    "Deneyim belgesi veya çalışma belgesi ibraz etmek",
+    "Detaylı özgeçmiş yüklemek",
+    "Sağlık kurulu (heyet) raporu almak",
+    "Kağıt koruma ve onarımı alanında belge ibraz etmek (Restoratör-2 için)"
+   ],
+   "ozet": "Kültür ve Turizm Bakanlığı, taşra teşkilatında istihdam edilmek üzere mesleki uygulamalı sınavla 6 sözleşmeli restoratör alacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-09"
+  },
+  {
    "id": "2307844",
    "url": "https://www.ilan.gov.tr/ilan/2307844/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-teftis-kurulu-baskanligi-mufettis-yardimciligi-giris-sinavi-ilani",
    "kaynak": "ilan.gov.tr",
@@ -3944,6 +3885,52 @@
    "eklendi": "2026-12-08"
   },
   {
+   "id": "2317794",
+   "url": "https://www.ilan.gov.tr/ilan/2317794/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd-isletmesi-genel-mudurlugu-mufettis-yardimcisi-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "DPB845647",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-08",
+   "baslik": "TCDD İşletmesi Genel Müdürlüğü Müfettiş Yardımcısı Alım İlanı",
+   "il": "Ankara",
+   "ilce": "Altındağ",
+   "tur": "memur",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Müfettiş Yardımcısı",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP48"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Şahsen/Posta",
+   "basvuruBaslangic": "2026-12-09",
+   "sonBasvuru": "2027-01-08",
+   "iptal": false,
+   "ekSartlar": [
+    "01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak",
+    "KPSS P48 puan türünden en az 70 puan almış olmak ve en yüksek puanlı ilk 60 aday arasında yer almak",
+    "Sağlık durumu bakımından yurdun her tarafında görev yapmaya elverişli olmak",
+    "Sınava ilk veya ikinci defa giriyor olmak"
+   ],
+   "ozet": "TCDD İşletmesi Genel Müdürlüğü Teftiş Kurulu Başkanlığı bünyesinde istihdam edilmek üzere, ilgili fakültelerden mezun 3 Müfettiş Yardımcısı alınacaktır. Başvurular şahsen veya posta yoluyla Kuruma yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-09"
+  },
+  {
    "id": "2316148",
    "url": "https://www.ilan.gov.tr/ilan/2316148/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-kalkinma-ajansi-personel-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -4091,6 +4078,50 @@
    "ozet": "Mucur Belediye Başkanlığı, 657 sayılı Kanuna tabi istihdam edilmek üzere lisans mezunu 1 memur alacaktır. Başvurular 18-20 Ocak 2027 tarihleri arasında elektronik ortamda veya şahsen/posta yoluyla yapılabilir.",
    "v": 2,
    "eklendi": "2026-12-03"
+  },
+  {
+   "id": "2315317",
+   "url": "https://www.ilan.gov.tr/ilan/2315317/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ilk-defa-atanmak-uzere-memur-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "MUCUR BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "ILN02610890",
+   "sehir": "KIRŞEHİR",
+   "yayim": "2027-01-20",
+   "baslik": "Mucur Belediye Başkanlığı Memur Alım İlanı",
+   "il": "Kırşehir",
+   "ilce": "Mucur",
+   "tur": "memur",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Memur",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İşletme, İstatistik, İktisat",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 55
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2027-01-18",
+   "sonBasvuru": "2027-01-20",
+   "iptal": false,
+   "ekSartlar": [
+    "En az (B) sınıfı sürücü belgesine sahip olmak",
+    "2026 yılı KPSS P3 puan türünden en az 55 puan almış olmak"
+   ],
+   "ozet": "Mucur Belediye Başkanlığı, 1 lisans mezunu Memur alımı yapacağını duyurmuştur. Başvurular kurum mail adresi veya şahsen/posta yoluyla yapılabilmektedir.",
+   "v": 2,
+   "eklendi": "2026-12-09"
   },
   {
    "id": "2308476",
