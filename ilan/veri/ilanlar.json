@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T21:47:43.677Z",
+ "guncelleme": "2026-12-09T19:20:42.712Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR",
@@ -275,22 +275,22 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1154
+   "adet": 1172
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 567
+   "adet": 576
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 3187
+   "adet": 3301
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1440
+   "adet": 1507
   }
  ],
  "ilanlar": [
@@ -2936,6 +2936,52 @@
    "eklendi": "2026-12-09"
   },
   {
+   "id": "2317757",
+   "url": "https://www.ilan.gov.tr/ilan/2317757/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sivas-bilim-ve-teknoloji-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845645",
+   "sehir": "SİVAS",
+   "yayim": "2026-12-08",
+   "baslik": "Sivas Bilim ve Teknoloji Üniversitesi Sözleşmeli Personel Alımı",
+   "il": "Sivas",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Teknisyen",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": "Makine Teknolojisi veya Makine ve Tasarım Teknolojisi",
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P94"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-08",
+   "sonBasvuru": "2026-12-22",
+   "iptal": false,
+   "ekSartlar": [
+    "Bir yükseköğretim kurumunda ön lisans veya lisans örgün eğitiminde kaydı olmamak",
+    "Vardiyalı çalışma sistemine uygun olmak",
+    "Belirli pozisyonlar için en az 2 yıl mesleki deneyim şartı",
+    "Askerlik hizmetini yapmış, muaf veya tecilli olmak"
+   ],
+   "ozet": "Sivas Bilim ve Teknoloji Üniversitesi Rektörlüğü, 657 sayılı Kanunun 4/B maddesi kapsamında KPSS (P94) puan sıralamasına göre 2 erkek Teknisyen alacaktır. Başvurular Kariyer Kapısı üzerinden online yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-09"
+  },
+  {
    "id": "2301151",
    "url": "https://www.ilan.gov.tr/ilan/2301151/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-kultur-ve-turizm-uzman-yardimciligi-yarisma-sinav-ilani",
    "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
@@ -3069,6 +3115,87 @@
    "ozet": "Bozköy Belediye Başkanlığı, 657 sayılı Kanuna tabi istihdam edilmek üzere lisans mezunu 1 itfaiye eri alacaktır. Başvurular 21-23 Aralık 2026 tarihleri arasında şahsen yapılacaktır.",
    "v": 2,
    "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2319341",
+   "url": "https://www.ilan.gov.tr/ilan/2319341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-munzur-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845649",
+   "sehir": "TUNCELİ",
+   "yayim": "2026-12-09",
+   "baslik": "Munzur Üniversitesi 657/4-B Sözleşmeli Personel Alım İlanı",
+   "il": "Tunceli",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 10,
+   "kadrolar": [
+    {
+     "unvan": "Mühendis (Bilgisayar Mühendisliği)",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Yazılım Mühendisliği, Bilgisayar Bilimleri Mühendisliği, Bilgisayar Bilimi ve Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar ve Enformatik Mühendisliği, Kontrol ve Bilgisayar Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Destek Personeli (Şoför)",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "erkek"
+    },
+    {
+     "unvan": "Destek Personeli (Temizlik)",
+     "sayi": 5,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Destek Personeli (Aşçı)",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "erkek"
+    },
+    {
+     "unvan": "Tekniker (Makine Teknikeri)",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Makine, Makine Teknikerliği, Makine Teknolojisi, Makine Resim ve Konstrüksiyon, Mekatronik",
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P93",
+     "P94"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-09",
+   "sonBasvuru": "2026-12-23",
+   "iptal": false,
+   "ekSartlar": [
+    "Kariyer Kapısı üzerinden yapılan başvuru çıktısının Personel Daire Başkanlığına şahsen teslim edilmesi zorunludur.",
+    "Açık veya uzaktan öğretim dışında aktif öğrenci olmamak.",
+    "Şoför kadrosu için E ve G sınıfı sürücü belgesi ile Kepçe Operatörü belgesi gereklidir.",
+    "Kalorifer ateşçisi kadrosu için MEB onaylı katı, sıvı ve doğalgaz yakıtlı kalorifer ateşçisi belgesi gereklidir.",
+    "Aşçı kadrosu için MEB onaylı Aşçılık belgesi gereklidir."
+   ],
+   "ozet": "Munzur Üniversitesi Rektörlüğü bünyesinde istihdam edilmek üzere KPSS (B) grubu puan sırasına göre çeşitli unvanlarda 10 sözleşmeli personel alınacaktır. Başvurular Kariyer Kapısı üzerinden elektronik olarak yapılacak olup, çıktıların şahsen teslim edilmesi gerekmektedir.",
+   "v": 2,
+   "eklendi": "2026-12-09"
   },
   {
    "id": "2296742",
@@ -3931,6 +4058,52 @@
    "eklendi": "2026-12-09"
   },
   {
+   "id": "2318538",
+   "url": "https://www.ilan.gov.tr/ilan/2318538/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "T.C. DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ KURUMSAL İLETİŞİM DAİRE BAŞKANLIĞI",
+   "ilanNo": "ILN02615697",
+   "sehir": "ANKARA",
+   "yayim": "2027-01-08",
+   "baslik": "TCDD Müfettiş Yardımcılığı Giriş Sınavı Duyurusu",
+   "il": "Ankara",
+   "ilce": "Altındağ",
+   "tur": "memur",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Müfettiş Yardımcısı",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP48"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Şahsen/Posta",
+   "basvuruBaslangic": "2026-12-10",
+   "sonBasvuru": "2027-01-08",
+   "iptal": false,
+   "ekSartlar": [
+    "01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak",
+    "2025 veya 2026 KPSS P48 puan türünden en az 70 almak",
+    "En yüksek puanlı ilk 60 aday arasına girmek",
+    "Sağlık durumu açısından yurdun her tarafında görev yapmaya elverişli olmak"
+   ],
+   "ozet": "TCDD Genel Müdürlüğü Teftiş Kurulu Başkanlığı bünyesinde istihdam edilmek üzere lisans mezunu 3 Müfettiş Yardımcısı alınacaktır. Başvurular şahsen veya posta yoluyla kurum adresine yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-09"
+  },
+  {
    "id": "2316148",
    "url": "https://www.ilan.gov.tr/ilan/2316148/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-kalkinma-ajansi-personel-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -3981,6 +4154,59 @@
    "ozet": "Ankara Kalkınma Ajansı, farklı lisans mezuniyetlerine sahip 2 personel (1 Uzman, 1 Destek Personeli) alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
    "v": 2,
    "eklendi": "2026-12-07"
+  },
+  {
+   "id": "2319321",
+   "url": "https://www.ilan.gov.tr/ilan/2319321/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-istanbul%C2%A0ili%C2%A0zeytinburnu%C2%A0belediye%C2%A0baskanligindan-zabita-memuru-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "ZEYTİNBURNU BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845648",
+   "sehir": "İSTANBUL",
+   "yayim": "2026-12-09",
+   "baslik": "Zeytinburnu Belediye Başkanlığı Zabıta Memuru Alımı",
+   "il": "İstanbul",
+   "ilce": "Zeytinburnu",
+   "tur": "memur",
+   "kadroSayisi": 30,
+   "kadrolar": [
+    {
+     "unvan": "Zabıta Memuru",
+     "sayi": 27,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Herhangi bir önlisans programı",
+     "cinsiyet": "erkek"
+    },
+    {
+     "unvan": "Zabıta Memuru",
+     "sayi": 3,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Herhangi bir önlisans programı",
+     "cinsiyet": "kadin"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P93"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 30,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Şahsen/Posta",
+   "basvuruBaslangic": "2027-01-11",
+   "sonBasvuru": "2027-01-13",
+   "iptal": false,
+   "ekSartlar": [
+    "En az B sınıfı sürücü belgesi (erkek adaylar için)",
+    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boy",
+    "Boy ve kilo arasında (+,-) 10 kg'dan fazla fark olmamak"
+   ],
+   "ozet": "Zeytinburnu Belediye Başkanlığı, önlisans mezunu 30 zabıta memuru alımı için 11-13 Ocak 2027 tarihleri arasında şahsen başvuru alacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-09"
   },
   {
    "id": "2314171",

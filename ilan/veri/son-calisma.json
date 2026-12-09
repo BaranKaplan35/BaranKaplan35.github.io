@@ -1,20 +1,19 @@
 {
- "basla": "2026-12-08T21:43:41.617Z",
- "listelenen": 146,
- "yeni": 7,
- "okunan": 6,
+ "basla": "2026-12-09T19:17:40.036Z",
+ "listelenen": 153,
+ "yeni": 5,
+ "okunan": 5,
  "hatalar": [
   {
-   "id": "2317757",
-   "hata": "Error: AI 502"
+   "kaynak": "osym",
+   "hata": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.osym.gov.tr/\", waiting until \"domcontentloaded\"\n"
   }
  ],
  "iskurKamu": {
   "listelenen": 25,
-  "okunan": 1
+  "okunan": 0
  },
  "typ": 0,
- "osym": 12,
- "bitir": "2026-12-08T21:47:43.745Z",
- "toplam": 88
+ "bitir": "2026-12-09T19:20:42.772Z",
+ "toplam": 92
 }
