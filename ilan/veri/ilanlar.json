@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T19:20:42.712Z",
+ "guncelleme": "2026-12-10T21:18:34.033Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR",
@@ -275,17 +275,17 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1172
+   "adet": 1176
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 576
+   "adet": 587
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 3301
+   "adet": 3141
   },
   {
    "il": "Ankara",
@@ -294,406 +294,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "2271463",
-   "url": "https://www.ilan.gov.tr/ilan/2271463/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-elazig-il-ozel-idaresi-sozlesmeli-personel-alim-ilani",
-   "kurum": "ELAZIĞ İL ÖZEL İDARESİ",
-   "ilanNo": "DPB845543",
-   "sehir": "ELAZIĞ",
-   "yayim": "2026-10-28",
-   "baslik": "Elazığ İl Özel İdaresi Sözleşmeli Personel Alım İlanı",
-   "il": "Elazığ",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 3,
-   "kadrolar": [
-    {
-     "unvan": "Psikolog",
-     "sayi": 2,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Psikoloji",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Sosyal Çalışmacı",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Sosyal Hizmetler",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P3"
-    ],
-    "tabanPuan": 60
-   },
-   "yasUst": null,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kurum sitesi",
-   "basvuruBaslangic": "2026-11-30",
-   "sonBasvuru": "2026-12-09",
-   "iptal": false,
-   "ekSartlar": [
-    "Daha önce çalıştığı kamu kurum ve kuruluşlarından disiplinsizlik veya ahlaki nedenlerle çıkarılmamış olmak",
-    "Erkek adaylar için askerlik durumu ile ilgisi bulunmamak veya askerliğini yapmış/ertelenmiş olmak"
-   ],
-   "ozet": "Elazığ İl Özel İdaresi bünyesinde istihdam edilmek üzere lisans mezunu 2 Psikolog ve 1 Sosyal Çalışmacı olmak üzere toplam 3 sözleşmeli personel alınacaktır. Başvurular e-posta yoluyla veya şahsen/posta ile kurum adresine yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
-  {
-   "id": "2307873",
-   "url": "https://www.ilan.gov.tr/ilan/2307873/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
-   "ilanNo": "DPB845618",
-   "sehir": "ANKARA",
-   "yayim": "2026-11-29",
-   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli (Şoför) Alım İlanı",
-   "il": "Ankara",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 27,
-   "kadrolar": [
-    {
-     "unvan": "Destek Personeli (Şoför)",
-     "sayi": 27,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": "Otobüs Şoförlüğü (Kaptanlık), Otobüs Şoförlüğü, Otobüs Kaptanlığı ön lisans programları",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P93"
-    ],
-    "tabanPuan": 70
-   },
-   "yasUst": 35,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-02",
-   "sonBasvuru": "2026-12-09",
-   "iptal": false,
-   "ekSartlar": [
-    "Geçerlilik süresi dolmamış D sınıfı sürücü belgesine sahip olmak",
-    "01.01.1991 tarih ve sonraki doğumlu olmak"
-   ],
-   "ozet": "Gelir İdaresi Başkanlığı merkez ve taşra teşkilatına ön lisans mezunu 27 sözleşmeli şoför alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-30"
-  },
-  {
-   "id": "2307847",
-   "url": "https://www.ilan.gov.tr/ilan/2307847/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
-   "ilanNo": "DPB845617",
-   "sehir": "ANKARA",
-   "yayim": "2026-11-29",
-   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli Alım İlanı",
-   "il": "Ankara",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 45,
-   "kadrolar": [
-    {
-     "unvan": "Destek Personeli (Hizmetli)",
-     "sayi": 45,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": "Ortaöğretim kurumlarının herhangi bir alanı",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P94"
-    ],
-    "tabanPuan": 70
-   },
-   "yasUst": 35,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-02",
-   "sonBasvuru": "2026-12-09",
-   "iptal": false,
-   "ekSartlar": [
-    "01.01.1991 tarih ve sonraki doğumlu olmak"
-   ],
-   "ozet": "Gelir İdaresi Başkanlığı, merkez ve taşra teşkilatında istihdam edilmek üzere lise mezunu 45 sözleşmeli destek personeli alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-30"
-  },
-  {
-   "id": "2307846",
-   "url": "https://www.ilan.gov.tr/ilan/2307846/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-tekniker-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
-   "ilanNo": "DPB845616",
-   "sehir": "ANKARA",
-   "yayim": "2026-11-29",
-   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Tekniker Alımı",
-   "il": "Ankara",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 23,
-   "kadrolar": [
-    {
-     "unvan": "Tekniker (Elektrik)",
-     "sayi": null,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": "Elektrik, Elektrik-Elektronik Teknolojisi, Endüstriyel Otomasyon Teknolojileri, Endüstriyel Elektronik",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Tekniker (İnşaat)",
-     "sayi": null,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": "İnşaat, İnşaat Teknikerliği, İnşaat Teknolojisi",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Tekniker (İklimlendirme)",
-     "sayi": null,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": "İklimlendirme-Soğutma, Soğutma Tesisatçılığı, Soğutma Tesisatı, Soğutma ve Havalandırma, İklimlendirme Teknolojisi, İklimlendirme ve Soğutma Teknolojisi",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Tekniker (Tesisat)",
-     "sayi": null,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": "Doğalgaz, Isıtma ve Sıhhi Tesisat Teknolojisi, Sıhhi Tesisat, Sıhhi Tesisat ve Doğalgaz, Doğalgaz ve Isıtma, Tesisat Teknolojisi, Yapı Tesisat Teknolojisi",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Tekniker (Bilgisayar)",
-     "sayi": null,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": "Bilgisayar Programcılığı, Bilgisayar Teknolojisi, Bilgisayar Destekli Tasarım ve Animasyon, Bilgisayar Operatörlüğü",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P93"
-    ],
-    "tabanPuan": 70
-   },
-   "yasUst": 35,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-02",
-   "sonBasvuru": "2026-12-09",
-   "iptal": false,
-   "ekSartlar": [
-    "01.01.2026 tarihi itibarıyla 35 yaşını doldurmamış olmak",
-    "2026 yılı KPSS P93 puan türünden en az 70 puan almış olmak"
-   ],
-   "ozet": "Gelir İdaresi Başkanlığı merkez ve taşra teşkilatına ön lisans mezunu 23 sözleşmeli tekniker alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-30"
-  },
-  {
-   "id": "2307843",
-   "url": "https://www.ilan.gov.tr/ilan/2307843/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-koruma-ve-guvenlik-gorevlisi-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
-   "ilanNo": "DPB845614",
-   "sehir": "ANKARA",
-   "yayim": "2026-11-29",
-   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Koruma ve Güvenlik Görevlisi Alım İlanı",
-   "il": "Ankara",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 21,
-   "kadrolar": [
-    {
-     "unvan": "Koruma ve Güvenlik Görevlisi",
-     "sayi": 21,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": "Özel Güvenlik ve Koruma, Savunma ve Güvenlik, Güvenlik ön lisans programları",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P93"
-    ],
-    "tabanPuan": 70
-   },
-   "yasUst": 35,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-02",
-   "sonBasvuru": "2026-12-09",
-   "iptal": false,
-   "ekSartlar": [
-    "Geçerli özel güvenlik görevlisi kimlik kartına sahip olmak",
-    "01.01.1991 ve sonraki doğumlu olmak",
-    "KPSS P93 puan türünden en az 70 puan almış olmak"
-   ],
-   "ozet": "Gelir İdaresi Başkanlığı taşra teşkilatına 21 sözleşmeli Koruma ve Güvenlik Görevlisi alacaktır. Ön lisans mezunu adaylar KPSS P93 puanı ile Kariyer Kapısı üzerinden başvurabilir.",
-   "v": 2,
-   "eklendi": "2026-11-30"
-  },
-  {
-   "id": "2307839",
-   "url": "https://www.ilan.gov.tr/ilan/2307839/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-avukat-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "GELİR İDARESİ BAŞKANLIĞI",
-   "ilanNo": "DPB845613",
-   "sehir": "ANKARA",
-   "yayim": "2026-11-29",
-   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Avukat Alım İlanı",
-   "il": "Ankara",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 22,
-   "kadrolar": [
-    {
-     "unvan": "Avukat",
-     "sayi": 22,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Hukuk Fakültesi",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P3"
-    ],
-    "tabanPuan": 70
-   },
-   "yasUst": 35,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-02",
-   "sonBasvuru": "2026-12-09",
-   "iptal": false,
-   "ekSartlar": [
-    "Avukatlık ruhsatnamesine sahip olmak",
-    "01.01.2026 tarihi itibarıyla 35 yaşını doldurmamış olmak"
-   ],
-   "ozet": "Gelir İdaresi Başkanlığı taşra teşkilatına 22 sözleşmeli avukat alacaktır. Başvurular hukuk fakültesi mezunları için KPSS P3 puanı ile Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-30"
-  },
-  {
-   "id": "2304216",
-   "url": "https://www.ilan.gov.tr/ilan/2304216/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
-   "kurum": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilanNo": "DPB845604",
-   "sehir": "MERSİN",
-   "yayim": "2026-11-26",
-   "baslik": "Mersin Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
-   "il": "Mersin",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Sistem Yöneticisi",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "Yönetmelikte belirtilen ilgili bölümler",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P3"
-    ],
-    "tabanPuan": null
-   },
-   "yasUst": 45,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-11-26",
-   "sonBasvuru": "2026-12-10",
-   "iptal": false,
-   "ekSartlar": [
-    "Erkek adaylar için askerliğini yapmış, muaf veya tecilli olmak",
-    "En az 5 yıllık mesleki tecrübe",
-    "Güncel programlama dillerinden en az ikisini bildiğini belgelemek",
-    "Özel şartlarda istenen sertifikaları belgelendirmek"
-   ],
-   "ozet": "Mersin Üniversitesi Rektörlüğü, 1 adet sözleşmeli Sistem Yöneticisi alımı yapacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda gerçekleştirilecektir.",
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
-  {
-   "id": "2274512",
-   "url": "https://www.ilan.gov.tr/ilan/2274512/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eyyubiye-belediye-baskanligi-zabita-memuru-alim-ilani",
-   "kurum": "EYYÜBİYE BELEDİYE BAŞKANLIĞI",
-   "ilanNo": "DPB845555",
-   "sehir": "ŞANLIURFA",
-   "yayim": "2026-11-01",
-   "baslik": "Eyyübiye Belediye Başkanlığı Zabıta Memuru Alım İlanı",
-   "il": "Şanlıurfa",
-   "ilce": "Eyyübiye",
-   "tur": "memur",
-   "kadroSayisi": 9,
-   "kadrolar": [
-    {
-     "unvan": "Zabıta Memuru",
-     "sayi": 3,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Herhangi bir lisans programından mezun olmak",
-     "cinsiyet": "kadin"
-    },
-    {
-     "unvan": "Zabıta Memuru",
-     "sayi": 6,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Herhangi bir lisans programından mezun olmak",
-     "cinsiyet": "erkek"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P3"
-    ],
-    "tabanPuan": 60
-   },
-   "yasUst": 30,
-   "ikamet": "yok",
-   "basvuruYolu": "Şahsen/Posta",
-   "basvuruBaslangic": "2026-12-07",
-   "sonBasvuru": "2026-12-10",
-   "iptal": false,
-   "ekSartlar": [
-    "En az (B) sınıfı sürücü belgesine sahip olmak",
-    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak ve boy-kilo şartını sağlamak",
-    "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak"
-   ],
-   "ozet": "Eyyübiye Belediye Başkanlığı lisans mezunu 9 zabıta memuru (3 kadın, 6 erkek) alacaktır. Başvurular şahsen Eyyübiye Belediyesi'ne yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
   {
    "id": "2279181",
    "url": "https://www.ilan.gov.tr/ilan/2279181/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eleskirt-belediye-baskanligi-itfaiye-eri-alim-ilani",
@@ -2121,6 +1721,48 @@
    "eklendi": "2026-12-09"
   },
   {
+   "id": "iskur-00009931527",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009931527&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009931527",
+   "kurum": "ELEŞKİRT BELEDİYE BAŞKANLIĞI",
+   "baslik": "Eleşkirt Belediye Başkanlığı · Şoför-Yük Taşıma",
+   "il": "Ağrı",
+   "ilce": "Eleşkirt",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Şoför-Yük Taşıma",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-14",
+   "ozet": "Eleşkirt Belediye Başkanlığı, Eleşkirt için 1 Şoför-Yük Taşıma alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Şoför-Yük Taşıma alanında 5 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-11"
+  },
+  {
    "id": "2308098",
    "url": "https://www.ilan.gov.tr/ilan/2308098/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bandirma%C2%A0onyedi%C2%A0eylul%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -3462,6 +3104,51 @@
    "eklendi": "2026-12-03"
   },
   {
+   "id": "2320896",
+   "url": "https://www.ilan.gov.tr/ilan/2320896/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bursa-teknik-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845650",
+   "sehir": "BURSA",
+   "yayim": "2026-12-10",
+   "baslik": "Bursa Teknik Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "il": "Bursa",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Destek Personeli",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": "Ortaöğretim (Lise ve dengi)",
+     "cinsiyet": "kadin"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P94"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-10",
+   "sonBasvuru": "2026-12-28",
+   "iptal": false,
+   "ekSartlar": [
+    "Yükseköğretim kurumlarının örgün eğitim programlarında aktif veya pasif öğrenci kaydı bulunmamak",
+    "Tam teşekküllü bir sağlık kuruluşundan sağlık kurulu raporu almak",
+    "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almamak"
+   ],
+   "ozet": "Bursa Teknik Üniversitesi Rektörlüğü, lise mezunu 2 kadın sözleşmeli destek personeli alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-11"
+  },
+  {
    "id": "2307838",
    "url": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -3776,6 +3463,52 @@
    "ozet": "Tarım ve Orman Bakanlığı, 24 lisans mezunu uzman yardımcısını KPSS ve yarışma sınavı ile Kariyer Kapısı üzerinden alacaktır.",
    "v": 2,
    "eklendi": "2026-12-07"
+  },
+  {
+   "id": "2320958",
+   "url": "https://www.ilan.gov.tr/ilan/2320958/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nukleer%C2%A0duzenleme%C2%A0kurumundan-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "NÜKLEER DÜZENLEME KURUMU",
+   "ilanNo": "DPB845653",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-10",
+   "baslik": "Nükleer Düzenleme Kurumu Veri Hazırlama ve Kontrol İşletmeni Alımı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "memur",
+   "kadroSayisi": 7,
+   "kadrolar": [
+    {
+     "unvan": "Veri Hazırlama ve Kontrol İşletmeni",
+     "sayi": 7,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İktisadi ve İdari Bilimler Fakültesi, İktisat, İşletme, Siyasal Bilgiler ve ilgili fakülteler",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP3"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-21",
+   "sonBasvuru": "2026-12-31",
+   "iptal": false,
+   "ekSartlar": [
+    "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
+    "Belirtilen lisans programlarından mezun olmak",
+    "Denklik belgesi gerekenler için sisteme yükleme zorunluluğu",
+    "Özgeçmiş formu doldurularak sisteme yüklenmesi"
+   ],
+   "ozet": "Nükleer Düzenleme Kurumu, 7 lisans mezunu Veri Hazırlama ve Kontrol İşletmeni alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-11"
   },
   {
    "id": "2283105",
@@ -4348,6 +4081,95 @@
    "ozet": "Mucur Belediye Başkanlığı, 1 lisans mezunu Memur alımı yapacağını duyurmuştur. Başvurular kurum mail adresi veya şahsen/posta yoluyla yapılabilmektedir.",
    "v": 2,
    "eklendi": "2026-12-09"
+  },
+  {
+   "id": "2320946",
+   "url": "https://www.ilan.gov.tr/ilan/2320946/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nigde%C2%A0ili%C2%A0bozkoy%C2%A0belediye%C2%A0baskanligindan-zabita-memuru-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "BOZKÖY BELEDİYE BŞK.",
+   "ilanNo": "DPB845652",
+   "sehir": "NİĞDE",
+   "yayim": "2026-12-10",
+   "baslik": "Bozköy Belediye Başkanlığı Zabıta Memuru Alımı",
+   "il": "Niğde",
+   "ilce": "Çiftlik",
+   "tur": "memur",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Zabıta Memuru",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "antrenörlük eğitimi, beden eğitimi ve spor öğretmenliği, spor yöneticiliği, egzersiz ve spor bilimleri, rekreasyon, engellilerde beden eğitimi ve spor öğretmenliği, engellilerde egzersiz ve spor bilimleri",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 65
+   },
+   "yasUst": 30,
+   "ikamet": "yok",
+   "basvuruYolu": "Şahsen/Posta",
+   "basvuruBaslangic": "2027-01-18",
+   "sonBasvuru": "2027-01-20",
+   "iptal": false,
+   "ekSartlar": [
+    "En az (B) sınıfı sürücü belgesine sahip olmak",
+    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak ve boy-kilo şartını taşımak",
+    "Şahsen başvuru esnasında boy ve kilo ölçümü yapılacaktır"
+   ],
+   "ozet": "Niğde Bozköy Belediye Başkanlığı, 1 lisans mezunu antrenörlük/spor bilimleri mezunu zabıta memuru alacak. Başvurular 18-20 Ocak 2027 tarihleri arasında şahsen belediyeye yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-11"
+  },
+  {
+   "id": "2320918",
+   "url": "https://www.ilan.gov.tr/ilan/2320918/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karabuk%C2%A0ili%C2%A0safranbolu%C2%A0belediye%C2%A0baskanligindan-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "SAFRANBOLU BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845651",
+   "sehir": "KARABÜK",
+   "yayim": "2026-12-10",
+   "baslik": "Safranbolu Belediye Başkanlığı Sözleşmeli Şehir Plancısı Alımı",
+   "il": "Karabük",
+   "ilce": "Safranbolu",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Şehir Plancısı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Şehir ve Bölge Planlama",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2027-01-25",
+   "sonBasvuru": "2027-01-27",
+   "iptal": false,
+   "ekSartlar": [
+    "En az (B) sınıfı sürücü belgesine sahip olmak",
+    "657 sayılı Kanun'un 48. maddesindeki genel şartları taşımak"
+   ],
+   "ozet": "Safranbolu Belediye Başkanlığı, Şehir ve Bölge Planlama lisans mezunu 1 sözleşmeli Şehir Plancısı alacaktır. Başvurular e-posta veya şahsen/posta yoluyla kurumun ilgili adresine yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-11"
   },
   {
    "id": "2308476",
