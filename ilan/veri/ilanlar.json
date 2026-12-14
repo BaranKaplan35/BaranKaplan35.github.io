@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T20:13:50.153Z",
+ "guncelleme": "2026-12-14T22:46:16.114Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR",
@@ -275,556 +275,25 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1008
+   "adet": 1016
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 539
+   "adet": 533
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 3055
+   "adet": 240
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1240
+   "adet": 1267
   }
  ],
  "ilanlar": [
-  {
-   "id": "2305859",
-   "url": "https://www.ilan.gov.tr/ilan/2305859/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-selcuk-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
-   "kurum": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilanNo": "DPB845609",
-   "sehir": "KONYA",
-   "yayim": "2026-11-27",
-   "baslik": "Selçuk Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alımı",
-   "il": "Konya",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Sözleşmeli Bilişim Personeli (Frontend/Mobil)",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Yazılım Mühendisliği veya ilgili bilişim alanları",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Sözleşmeli Bilişim Personeli (Yapay Zeka)",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Yapay Zeka veya Yazılım Mühendisliği",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [
-     "P3"
-    ],
-    "tabanPuan": null
-   },
-   "yasUst": null,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-11-27",
-   "sonBasvuru": "2026-12-14",
-   "iptal": false,
-   "ekSartlar": [
-    "En az 5 yıllık mesleki tecrübe",
-    "Güncel programlama dillerinden en az ikisini bildiğini belgelemek",
-    "Erkek adaylar için askerlik ile ilişiği olmamak"
-   ],
-   "ozet": "Selçuk Üniversitesi Rektörlüğü, lisans mezunu 2 sözleşmeli bilişim personeli alacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılmaktadır.",
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
-  {
-   "id": "2305857",
-   "url": "https://www.ilan.gov.tr/ilan/2305857/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-disisleri-bakanligi-avrupa-birligi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
-   "kurum": "T.C DIŞİŞLERİ BAKANLIĞI AVRUPA BİRLİĞİ BAŞKANLIĞI",
-   "ilanNo": "DPB845607",
-   "sehir": "ANKARA",
-   "yayim": "2026-11-27",
-   "baslik": "Dışişleri Bakanlığı Avrupa Birliği Başkanlığı Sözleşmeli Destek Personeli Alım İlanı",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "sozlesmeli",
-   "kadroSayisi": 5,
-   "kadrolar": [
-    {
-     "unvan": "Destek Personeli (Şoför)",
-     "sayi": 5,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "onlisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P94",
-     "P93"
-    ],
-    "tabanPuan": 70
-   },
-   "yasUst": null,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-11-27",
-   "sonBasvuru": "2026-12-14",
-   "iptal": false,
-   "ekSartlar": [
-    "En az B sınıfı sürücü belgesine en az 3 yıldır sahip olmak",
-    "7/24 saat esasına göre vardiyalı çalışmaya engel durumu olmamak",
-    "Yurdun her yerinde ve her türlü iklim koşullarında görev yapmaya elverişli olmak"
-   ],
-   "ozet": "Dışişleri Bakanlığı Avrupa Birliği Başkanlığı, Ankara'da istihdam edilmek üzere lise veya ön lisans mezunu 5 sözleşmeli şoför alacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
-  {
-   "id": "2290015",
-   "url": "https://www.ilan.gov.tr/ilan/2290015/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yuksekogretim-kalite-kurulu-baskanligi-uzman-yardimcisi-alim-ilani",
-   "kurum": "YÜKSEKÖĞRETİM KALİTE KURULU BAŞKANLIĞI",
-   "ilanNo": "DPB845587",
-   "sehir": "ANKARA",
-   "yayim": "2026-11-13",
-   "baslik": "Yükseköğretim Kalite Kurulu Başkanlığı Uzman Yardımcısı Alım İlanı",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "sozlesmeli",
-   "kadroSayisi": 5,
-   "kadrolar": [
-    {
-     "unvan": "Yükseköğretim Kalite Kurulu Uzman Yardımcısı",
-     "sayi": 5,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "İktisat, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İlişkiler, Siyaset Bilimi ve Uluslararası İlişkiler, İletişim Fakültesi",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P3",
-     "P14",
-     "P15",
-     "P16",
-     "P17",
-     "P18",
-     "P29",
-     "P30",
-     "P31",
-     "P32",
-     "P33",
-     "P34",
-     "P35",
-     "P36",
-     "P37",
-     "P38"
-    ],
-    "tabanPuan": 75
-   },
-   "yasUst": 35,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-01",
-   "sonBasvuru": "2026-12-14",
-   "iptal": false,
-   "ekSartlar": [
-    "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-    "ÖSYM tarafından 2025 veya 2026 yıllarında yapılan KPSS'den en az 75 puan almış olmak",
-    "01.01.2026 tarihi itibariyle 35 yaşını doldurmamış olmak"
-   ],
-   "ozet": "Yükseköğretim Kalite Kurulu Başkanlığı, lisans mezunu 5 uzman yardımcısı alacaktır. Başvurular 01.12.2026 - 14.12.2026 tarihleri arasında Kariyer Kapısı üzerinden alınacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
-  {
-   "id": "2277600",
-   "url": "https://www.ilan.gov.tr/ilan/2277600/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-zafer-kalkinma-ajansi-personel-alim-ilani",
-   "kurum": "ZAFER KALKINMA AJANSI GENEL SEKRETERLİK",
-   "ilanNo": "DPB845563",
-   "sehir": "KÜTAHYA",
-   "yayim": "2026-11-04",
-   "baslik": "Zafer Kalkınma Ajansı Uzman Personel Alım İlanı",
-   "il": "Kütahya",
-   "ilce": "Merkez",
-   "tur": "sozlesmeli",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Uzman Personel",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Mühendislik Bölümleri, Şehir ve Bölge Planlama",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Uzman Personel",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "İstatistik, Ekonometri, İktisat, Maliye, İşletme, Kamu Yönetimi, Uluslararası İlişkiler, Çalışma Ekonomisi ve Endüstri İlişkileri",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P1",
-     "P2",
-     "P3",
-     "P12",
-     "P13",
-     "P14",
-     "P15",
-     "P19",
-     "P20",
-     "P24",
-     "P25",
-     "P29",
-     "P30",
-     "P34",
-     "P35",
-     "P39",
-     "P40"
-    ],
-    "tabanPuan": 80
-   },
-   "yasUst": null,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-11-25",
-   "sonBasvuru": "2026-12-14",
-   "iptal": false,
-   "ekSartlar": [
-    "YDS veya e-YDS İngilizce dilinden en az 70 puan almış olmak",
-    "Seyahat engeli bulunmamak",
-    "Askerlikle ilgisi bulunmamak"
-   ],
-   "ozet": "Zafer Kalkınma Ajansı, Kütahya merkezli olarak farklı lisans bölümlerinden toplam 2 uzman personel alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-28"
-  },
-  {
-   "id": "2309357",
-   "url": "https://www.ilan.gov.tr/ilan/2309357/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turkiye-bilimler-akademisi-baskanligi-2026-yili-tuba-uzmani-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "TÜRKİYE BİLİMLER AKADEMİSİ BŞK. (TÜBA)",
-   "ilanNo": "DPB845627",
-   "sehir": "ANKARA",
-   "yayim": "2026-12-01",
-   "baslik": "Türkiye Bilimler Akademisi Başkanlığı 2026 Yılı TÜBA Uzmanı Alımı İlanı",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "sozlesmeli",
-   "kadroSayisi": 5,
-   "kadrolar": [
-    {
-     "unvan": "TÜBA Uzmanı",
-     "sayi": 2,
-     "ogrenimMin": "yukseklisans",
-     "ogrenimMax": "yukseklisans",
-     "bolum": "Sosyal ve beşerî bilimler",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "TÜBA Uzmanı (Mali Hizmetler)",
-     "sayi": 1,
-     "ogrenimMin": "yukseklisans",
-     "ogrenimMax": "yukseklisans",
-     "bolum": "İktisat, işletme, maliye, kamu maliyesi, finans, bankacılık ve finans ve ilgili alanlar",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "TÜBA Uzmanı",
-     "sayi": 2,
-     "ogrenimMin": "yukseklisans",
-     "ogrenimMax": "yukseklisans",
-     "bolum": "Sosyal ve beşerî bilimler, fen ve mühendislik bilimleri, sağlık ve yaşam bilimleri",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasUst": 40,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-04",
-   "sonBasvuru": "2026-12-14",
-   "iptal": false,
-   "ekSartlar": [
-    "İngilizce YDS'den en az (C) seviyesi veya denkliği kabul edilen belge",
-    "Doktora derecesine sahip olmak veya tezli yüksek lisans derecesine sahip olup alanında en az 5 yıl tecrübe sahibi olmak",
-    "Güvenlik soruşturması ve/vaya arşiv araştırması yapılmış olmak"
-   ],
-   "ozet": "Türkiye Bilimler Akademisi Başkanlığı, farklı alanlarda toplam 5 TÜBA Uzmanı alımı yapacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla alınacaktır.",
-   "v": 2,
-   "eklendi": "2026-12-01"
-  },
-  {
-   "id": "iskur-00009924360",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009924360&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009924360",
-   "kurum": "ANKARA POLİS MORAL EĞİTİM MERKEZ MÜDÜRLÜĞÜ",
-   "baslik": "Ankara Polis Moral Eğitim Merkez Müdürlüğü · Aşçı Yardımcısı",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Aşçı Yardımcısı",
-     "sayi": 2,
-     "ogrenimMin": "lise",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-14",
-   "ozet": "Ankara Polis Moral Eğitim Merkez Müdürlüğü, Çankaya için 2 Aşçı Yardımcısı alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Aşçı Yardımcısı alanında 2 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-08"
-  },
-  {
-   "id": "iskur-00009924450",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009924450&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009924450",
-   "kurum": "ANKARA POLİS MORAL EĞİTİM MERKEZ MÜDÜRLÜĞÜ",
-   "baslik": "Ankara Polis Moral Eğitim Merkez Müdürlüğü · Pastacı",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Pastacı",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-14",
-   "ozet": "Ankara Polis Moral Eğitim Merkez Müdürlüğü, Çankaya için 1 Pastacı alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Pastacı alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-08"
-  },
-  {
-   "id": "iskur-00009924472",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009924472&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009924472",
-   "kurum": "ANKARA POLİS MORAL EĞİTİM MERKEZ MÜDÜRLÜĞÜ",
-   "baslik": "Ankara Polis Moral Eğitim Merkez Müdürlüğü · Temizlik Görevlisi(Kat Hizmetleri Elemanı)",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Temizlik Görevlisi(Kat Hizmetleri Elemanı)",
-     "sayi": 2,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-14",
-   "ozet": "Ankara Polis Moral Eğitim Merkez Müdürlüğü, Çankaya için 2 Temizlik Görevlisi(Kat Hizmetleri Elemanı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-08"
-  },
-  {
-   "id": "iskur-00009927971",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009927971&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009927971",
-   "kurum": "DSİ 53.ŞUBE MÜDÜRLÜĞÜ SOSYAL TESİSLERİ",
-   "baslik": "Dsi 53.şube Müdürlüğü Sosyal Tesisleri · Beden İşçisi (Genel)",
-   "il": "Bolu",
-   "ilce": "Bolu Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 3,
-   "kadrolar": [
-    {
-     "unvan": "Beden İşçisi (Genel)",
-     "sayi": 3,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": "engelli",
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-14",
-   "ozet": "Dsi 53.şube Müdürlüğü Sosyal Tesisleri, Bolu Merkez için 3 Beden İşçisi (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Sadece \"Engelli\" belgesi olanlar başvurabilir"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-08"
-  },
-  {
-   "id": "iskur-00009931228",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009931228&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009931228",
-   "kurum": "SAĞLIK",
-   "baslik": "Sağlık · Temizlik Görevlisi",
-   "il": "Burdur",
-   "ilce": "Burdur Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 5,
-   "kadrolar": [
-    {
-     "unvan": "Temizlik Görevlisi",
-     "sayi": 5,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-14",
-   "ozet": "Sağlık, Burdur Merkez için 5 Temizlik Görevlisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-09"
-  },
-  {
-   "id": "iskur-00009931527",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009931527&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009931527",
-   "kurum": "ELEŞKİRT BELEDİYE BAŞKANLIĞI",
-   "baslik": "Eleşkirt Belediye Başkanlığı · Şoför-Yük Taşıma",
-   "il": "Ağrı",
-   "ilce": "Eleşkirt",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Şoför-Yük Taşıma",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-14",
-   "ozet": "Eleşkirt Belediye Başkanlığı, Eleşkirt için 1 Şoför-Yük Taşıma alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Şoför-Yük Taşıma alanında 5 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-11"
-  },
   {
    "id": "2308098",
    "url": "https://www.ilan.gov.tr/ilan/2308098/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bandirma%C2%A0onyedi%C2%A0eylul%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
@@ -2904,6 +2373,419 @@
    "eklendi": "2026-12-07"
   },
   {
+   "id": "2324612",
+   "url": "https://www.ilan.gov.tr/ilan/2324612/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd-isletmesi-genel-mudurlugu-engelli-ve-eski-hukumlu-isci-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "DPB845664",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-14",
+   "baslik": "TCDD İşletmesi Genel Müdürlüğü Engelli ve Eski Hükümlü İşçi Alım İlanı",
+   "il": "ankara",
+   "ilce": null,
+   "tur": "isci",
+   "kadroSayisi": 67,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi / Sanatsız İşçi (Engelli)",
+     "sayi": 47,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "onlisans",
+     "bolum": "Meslek Lisesi ve MYO ilgili bölümleri",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Demiryolu Hattı Bakım Onarımcısı (Eski Hükümlü/TMY)",
+     "sayi": 20,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "MYO Raylı Sistemler, İnşaat, Elektrik, Makine vb. programları",
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": 46,
+   "ikamet": "il",
+   "basvuruYolu": "İŞKUR",
+   "basvuruBaslangic": "2026-12-14",
+   "sonBasvuru": "2026-12-18",
+   "iptal": false,
+   "ekSartlar": [
+    "Engelli veya eski hükümlü/TMY belgesi",
+    "Sağlık kurulu raporu ve uyuşturucu/uyarıcı madde testi raporu",
+    "Askerlikle ilişiği olmamak (eski hükümlü için erkek aday şartı)",
+    "Güvenlik soruşturması ve arşiv araştırmasının olumlu olması",
+    "Atandığı işyerinde en az 5 yıl çalışabilme şartı"
+   ],
+   "ozet": "TCDD İşletmesi Genel Müdürlüğü, İŞKUR üzerinden farklı illerde istihdam edilmek üzere toplam 67 engelli ve eski hükümlü işçi alımı yapacaktır. Başvurular İŞKUR üzerinden 14.12.2026 - 18.12.2026 tarihleri arasında yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-15",
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934524&isyeriTuru=Kamu"
+  },
+  {
+   "id": "2324499",
+   "url": "https://www.ilan.gov.tr/ilan/2324499/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sure-uzatimi-ilani-icisleri-bakanligi-",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "T.C. İÇİŞLERİ BAKANLIĞI",
+   "ilanNo": "DPB845660",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-12",
+   "baslik": "İçişleri Bakanlığı 4/B Sözleşmeli Personel Alımı Süre Uzatımı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": null,
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Diğer",
+   "basvuruBaslangic": null,
+   "sonBasvuru": "2026-12-18",
+   "iptal": false,
+   "ekSartlar": [
+    "Daha önce yayımlanan 4/B sözleşmeli personel alım ilanının süresi uzatılmıştır."
+   ],
+   "ozet": "İçişleri Bakanlığı'nın daha önce yayımlanan sözleşmeli personel alım ilanının son başvuru süresi 18 Aralık 2026 saat 16.00'ya kadar uzatılmıştır.",
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009934596",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934596&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009934596",
+   "kurum": "İZMİR DSİ 2.BÖLGE MÜDÜRLÜĞÜ",
+   "baslik": "İzmir Dsi 2.bölge Müdürlüğü · Beden İşçisi (Genel)",
+   "il": "İzmir",
+   "ilce": "Bornova",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-18",
+   "ozet": "İzmir Dsi 2.bölge Müdürlüğü, Bornova için 1 Beden İşçisi (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "17) Ataması Yapılacak Olan Aday Doğrudan Noter Kurasıyla Belirlenecektir. (sınava Tabi Tutulmaksızın) Noter Kura Çekimi İle Açık İş Sayısı K"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009935146",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009935146&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009935146",
+   "kurum": "YÜKSEKOVA POLİS EVİ BÜRO AMİRLİĞİ",
+   "baslik": "Yüksekova Polis Evi Büro Amirliği · Aşçı",
+   "il": "Hakkari",
+   "ilce": "Yüksekova",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Aşçı",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lisans",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-18",
+   "ozet": "Yüksekova Polis Evi Büro Amirliği, Yüksekova için 3 Aşçı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009935196",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009935196&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009935196",
+   "kurum": "YÜKSEKOVA POLİS EVİ BÜRO AMİRLİĞİ",
+   "baslik": "Yüksekova Polis Evi Büro Amirliği · Aşçı Yardımcısı",
+   "il": "Hakkari",
+   "ilce": "Yüksekova",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Aşçı Yardımcısı",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lisans",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-18",
+   "ozet": "Yüksekova Polis Evi Büro Amirliği, Yüksekova için 2 Aşçı Yardımcısı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009935348",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009935348&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009935348",
+   "kurum": "YÜKSEKOVA POLİS EVİ BÜRO AMİRLİĞİ",
+   "baslik": "Yüksekova Polis Evi Büro Amirliği · Beden İşçisi (Genel)",
+   "il": "Hakkari",
+   "ilce": "Yüksekova",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lisans",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-18",
+   "ozet": "Yüksekova Polis Evi Büro Amirliği, Yüksekova için 3 Beden İşçisi (Genel) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009935374",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009935374&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009935374",
+   "kurum": "YÜKSEKOVA POLİS EVİ BÜRO AMİRLİĞİ",
+   "baslik": "Yüksekova Polis Evi Büro Amirliği · Pide Ustası",
+   "il": "Hakkari",
+   "ilce": "Yüksekova",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Pide Ustası",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lisans",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-18",
+   "ozet": "Yüksekova Polis Evi Büro Amirliği, Yüksekova için 1 Pide Ustası alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Pide Ustası alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009935388",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009935388&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009935388",
+   "kurum": "YÜKSEKOVA POLİS EVİ BÜRO AMİRLİĞİ",
+   "baslik": "Yüksekova Polis Evi Büro Amirliği · Servis Elemanı (Garson)",
+   "il": "Hakkari",
+   "ilce": "Yüksekova",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Servis Elemanı (Garson)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lisans",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-18",
+   "ozet": "Yüksekova Polis Evi Büro Amirliği, Yüksekova için 1 Servis Elemanı (Garson) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Servis Elemanı (Garson) alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009935399",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009935399&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009935399",
+   "kurum": "YÜKSEKOVA POLİS EVİ BÜRO AMİRLİĞİ",
+   "baslik": "Yüksekova Polis Evi Büro Amirliği · Pastacı",
+   "il": "Hakkari",
+   "ilce": "Yüksekova",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Pastacı",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lisans",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-18",
+   "ozet": "Yüksekova Polis Evi Büro Amirliği, Yüksekova için 1 Pastacı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009935514",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009935514&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009935514",
+   "kurum": "YÜKSEKOVA POLİS EVİ BÜRO AMİRLİĞİ",
+   "baslik": "Yüksekova Polis Evi Büro Amirliği · Bulaşıkhane Görevlisi",
+   "il": "Hakkari",
+   "ilce": "Yüksekova",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Bulaşıkhane Görevlisi",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lisans",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-18",
+   "ozet": "Yüksekova Polis Evi Büro Amirliği, Yüksekova için 1 Bulaşıkhane Görevlisi alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
    "id": "2302683",
    "url": "https://www.ilan.gov.tr/ilan/2302683/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-rekabet-kurumu-baskanligindan-uzman-yardimcisi-alim-ilani",
    "kurum": "REKABET KURUMU BAŞKANLIĞI",
@@ -3155,6 +3037,1414 @@
    "ozet": "İçişleri Bakanlığı tarafından 60 Kaymakam Adayı alınacaktır. Lisans veya ilgili alanda tezli lisansüstü mezunu, KPSSP32'den en az 70 alan ve 35 yaşını aşmamış adaylar Kariyer Kapısı/ÖSYM üzerinden başvurabilir.",
    "v": 2,
    "eklendi": "2026-12-09"
+  },
+  {
+   "id": "iskur-00009933154",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933154&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933154",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Avukat",
+   "il": "Kırklareli",
+   "ilce": "Lüleburgaz",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Avukat",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Lüleburgaz için 1 Avukat alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Avukat alanında 3 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933159",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933159&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933159",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Avukat",
+   "il": "Şırnak",
+   "ilce": "Şırnak Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Avukat",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Şırnak Merkez için 1 Avukat alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933182",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933182&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933182",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Diğer Teknisyen ve Teknikerler",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Diğer Teknisyen ve Teknikerler",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Ankara Merkez için 2 Diğer Teknisyen ve Teknikerler alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933204",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933204&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933204",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Büro Memuru (Genel)",
+   "il": "Kırklareli",
+   "ilce": "Lüleburgaz",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Büro Memuru (Genel)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Lüleburgaz için 1 Büro Memuru (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933293",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933293&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933293",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Avukat",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Avukat",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Ankara Merkez için 3 Avukat alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Avukat alanında 3 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933307",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933307&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933307",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Diğer Teknisyen ve Teknikerler",
+   "il": "Şırnak",
+   "ilce": "Şırnak Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Diğer Teknisyen ve Teknikerler",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Şırnak Merkez için 1 Diğer Teknisyen ve Teknikerler alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933358",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933358&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933358",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Büro Memuru (Genel)",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 7,
+   "kadrolar": [
+    {
+     "unvan": "Büro Memuru (Genel)",
+     "sayi": 7,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Ankara Merkez için 7 Büro Memuru (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933369",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933369&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933369",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Büro Memuru (Genel)",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Büro Memuru (Genel)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Ankara Merkez için 1 Büro Memuru (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933389",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933389&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933389",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Diyetisyen (Beslenme Uzmanı)",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Diyetisyen (Beslenme Uzmanı)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Ankara Merkez için 1 Diyetisyen (Beslenme Uzmanı) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933512",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933512&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933512",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Ambar/Depo Görevlisi",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Ambar/Depo Görevlisi",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Ankara Merkez için 1 Ambar/Depo Görevlisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933603",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933603&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933603",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Ambar/Depo Görevlisi",
+   "il": "Şırnak",
+   "ilce": "Şırnak Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Ambar/Depo Görevlisi",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Şırnak Merkez için 1 Ambar/Depo Görevlisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933612",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933612&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933612",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Ambar/Depo Görevlisi",
+   "il": "Kırklareli",
+   "ilce": "Lüleburgaz",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Ambar/Depo Görevlisi",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Lüleburgaz için 1 Ambar/Depo Görevlisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933650",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933650&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933650",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Arşivci",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Arşivci",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Ankara Merkez için 1 Arşivci alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933670",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933670&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933670",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Diğer Teknisyen ve Teknikerler",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Diğer Teknisyen ve Teknikerler",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Çankaya için 1 Diğer Teknisyen ve Teknikerler alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933679",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933679&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933679",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Diğer Teknisyen ve Teknikerler",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Diğer Teknisyen ve Teknikerler",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Çankaya için 2 Diğer Teknisyen ve Teknikerler alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933694",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933694&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933694",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Diğer Teknisyen ve Teknikerler",
+   "il": "Kırklareli",
+   "ilce": "Lüleburgaz",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Diğer Teknisyen ve Teknikerler",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Lüleburgaz için 1 Diğer Teknisyen ve Teknikerler alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933698",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933698&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933698",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Muhasebe Meslek Elemanı",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Muhasebe Meslek Elemanı",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Ankara Merkez için 1 Muhasebe Meslek Elemanı alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933705",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933705&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933705",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Diğer Teknisyen ve Teknikerler",
+   "il": "Kırklareli",
+   "ilce": "Lüleburgaz",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Diğer Teknisyen ve Teknikerler",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Lüleburgaz için 1 Diğer Teknisyen ve Teknikerler alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933772",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933772&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933772",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Diğer Teknisyen ve Teknikerler",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Diğer Teknisyen ve Teknikerler",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Ankara Merkez için 1 Diğer Teknisyen ve Teknikerler alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933780",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933780&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933780",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Muhasebe Meslek Elemanı",
+   "il": "Batman",
+   "ilce": "Batman Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Muhasebe Meslek Elemanı",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Batman Merkez için 1 Muhasebe Meslek Elemanı alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933785",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933785&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933785",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Diğer Teknisyen ve Teknikerler",
+   "il": "Kırklareli",
+   "ilce": "Lüleburgaz",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Diğer Teknisyen ve Teknikerler",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Lüleburgaz için 1 Diğer Teknisyen ve Teknikerler alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933786",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933786&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933786",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Diğer Teknisyen ve Teknikerler",
+   "il": "Şırnak",
+   "ilce": "Şırnak Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Diğer Teknisyen ve Teknikerler",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Şırnak Merkez için 1 Diğer Teknisyen ve Teknikerler alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933789",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933789&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933789",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Büro Yönetimi ve Yönetici Asistanı",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Büro Yönetimi ve Yönetici Asistanı",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Ankara Merkez için 1 Büro Yönetimi ve Yönetici Asistanı alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933817",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933817&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933817",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Muhasebe Meslek Elemanı",
+   "il": "Kırklareli",
+   "ilce": "Lüleburgaz",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Muhasebe Meslek Elemanı",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Lüleburgaz için 1 Muhasebe Meslek Elemanı alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933819",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933819&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933819",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Harita Teknisyeni",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Harita Teknisyeni",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Ankara Merkez için 1 Harita Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933823",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933823&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933823",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Harita Teknisyeni",
+   "il": "Batman",
+   "ilce": "Batman Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Harita Teknisyeni",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Batman Merkez için 1 Harita Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Harita Teknisyeni alanında 2 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933878",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933878&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933878",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Diğer Teknisyen ve Teknikerler",
+   "il": "Diyarbakır",
+   "ilce": "Diyarbakır Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Diğer Teknisyen ve Teknikerler",
+     "sayi": 5,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Diyarbakır Merkez için 5 Diğer Teknisyen ve Teknikerler alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933880",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933880&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933880",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Diğer Teknisyen ve Teknikerler",
+   "il": "Şırnak",
+   "ilce": "Şırnak Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Diğer Teknisyen ve Teknikerler",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Şırnak Merkez için 1 Diğer Teknisyen ve Teknikerler alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933912",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933912&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933912",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Harita Teknisyeni",
+   "il": "Şırnak",
+   "ilce": "Şırnak Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Harita Teknisyeni",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Şırnak Merkez için 2 Harita Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933925",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933925&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933925",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Diğer Teknisyen ve Teknikerler",
+   "il": "Kırklareli",
+   "ilce": "Lüleburgaz",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Diğer Teknisyen ve Teknikerler",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Lüleburgaz için 1 Diğer Teknisyen ve Teknikerler alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933928",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933928&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933928",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Tıbbi Laboratuvar Teknisyeni/ Laboratuvar Teknisyeni",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Tıbbi Laboratuvar Teknisyeni/ Laboratuvar Teknisyeni",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Ankara Merkez için 4 Tıbbi Laboratuvar Teknisyeni/ Laboratuvar Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009933965",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933965&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933965",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Diğer Teknisyen ve Teknikerler",
+   "il": "Kırklareli",
+   "ilce": "Lüleburgaz",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Diğer Teknisyen ve Teknikerler",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Lüleburgaz için 1 Diğer Teknisyen ve Teknikerler alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Diğer Teknisyen ve Teknikerler alanında 2 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009934097",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934097&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009934097",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Büro Yönetimi ve Yönetici Asistanı",
+   "il": "Batman",
+   "ilce": "Batman Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Büro Yönetimi ve Yönetici Asistanı",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Batman Merkez için 1 Büro Yönetimi ve Yönetici Asistanı alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009934101",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934101&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009934101",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Büro Yönetimi ve Yönetici Asistanı",
+   "il": "Kırklareli",
+   "ilce": "Lüleburgaz",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Büro Yönetimi ve Yönetici Asistanı",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Lüleburgaz için 1 Büro Yönetimi ve Yönetici Asistanı alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "iskur-00009934115",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934115&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009934115",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Diğer Teknisyen ve Teknikerler",
+   "il": "Şırnak",
+   "ilce": "Şırnak Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 8,
+   "kadrolar": [
+    {
+     "unvan": "Diğer Teknisyen ve Teknikerler",
+     "sayi": 8,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Şırnak Merkez için 8 Diğer Teknisyen ve Teknikerler alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-15"
   },
   {
    "id": "2316219",
@@ -3898,7 +5188,8 @@
    ],
    "ozet": "Türkiye Su Enstitüsü Başkanlığı, İstanbul'da istihdam edilmek üzere 1 Bilgisayar Mühendisi alımı yapacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda gerçekleştirilecektir.",
    "v": 2,
-   "eklendi": "2026-11-28"
+   "eklendi": "2026-11-28",
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933816&isyeriTuru=Kamu"
   },
   {
    "id": "2307880",
@@ -4037,6 +5328,107 @@
    "eklendi": "2026-12-11"
   },
   {
+   "id": "2324484",
+   "url": "https://www.ilan.gov.tr/ilan/2324484/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ataturk%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845659",
+   "sehir": "ERZURUM",
+   "yayim": "2026-12-14",
+   "baslik": "Atatürk Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "il": "Erzurum",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Psikolog",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "yukseklisans",
+     "bolum": "Psikoloji",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Destek Personeli",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": "Hasta ve Yaşlı Hizmetleri",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P94"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-14",
+   "sonBasvuru": "2026-12-28",
+   "iptal": false,
+   "ekSartlar": [
+    "Psikolog pozisyonu için Klinik Psikoloji Alanında Yüksek Lisans yapmış olmak",
+    "Erkek adaylar için askerliğini yapmış, muaf veya tecilli olmak",
+    "İhtiyaç halinde vardiyalı ve nöbet usulü çalışma düzenine uyum sağlamak"
+   ],
+   "ozet": "Atatürk Üniversitesi Rektörlüğü, lise ve lisans mezunu 5 sözleşmeli personel (Psikolog, Destek Personeli) alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
+   "id": "2324482",
+   "url": "https://www.ilan.gov.tr/ilan/2324482/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim%C2%A0ve%C2%A0orman%C2%A0bakanligi%C2%A0orman%C2%A0genel%C2%A0mudurlugunden-koruma-ve-guvenlik-gorevlisi-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TARIM VE ORMAN BAKANLIĞI ORMAN GENEL MÜDÜRLÜĞÜ (OGM)",
+   "ilanNo": "DPB845658",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-14",
+   "baslik": "Orman Genel Müdürlüğü 76 Sözleşmeli Koruma ve Güvenlik Görevlisi Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 76,
+   "kadrolar": [
+    {
+     "unvan": "Koruma ve Güvenlik Görevlisi",
+     "sayi": 76,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": "Ortaöğretim kurumlarının (lise ve dengi) herhangi bir alanı",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P94"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-14",
+   "sonBasvuru": "2026-12-28",
+   "iptal": false,
+   "ekSartlar": [
+    "Geçerli silahlı özel güvenlik görevlisi kimlik kartına sahip olmak",
+    "Erkekler için en az 170 cm, kadınlar için en az 160 cm boyunda olmak",
+    "29/12/1991 ve sonrası doğumlu olmak",
+    "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olmamak",
+    "7/24 vardiyalı çalışmaya engel durumu olmamak"
+   ],
+   "ozet": "Orman Genel Müdürlüğü bünyesinde istihdam edilmek üzere KPSS P94 puanıyla 76 lise mezunu sözleşmeli koruma ve güvenlik görevlisi alınacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
    "id": "2307838",
    "url": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -4110,6 +5502,93 @@
    "v": 2,
    "eklendi": "2026-12-01",
    "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009914796&isyeriTuru=Kamu"
+  },
+  {
+   "id": "2324500",
+   "url": "https://www.ilan.gov.tr/ilan/2324500/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gazi%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845661",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-14",
+   "baslik": "Gazi Üniversitesi Rektörlüğü 4/B Sözleşmeli Personel Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 20,
+   "kadrolar": [
+    {
+     "unvan": "Destek Personeli (Temizlik)",
+     "sayi": 9,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": "Ortaöğretim kurumlarından mezun olmak",
+     "cinsiyet": "erkek"
+    },
+    {
+     "unvan": "Diğer Sağlık Personeli (Perfüzyonist)",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Perfüzyon lisans programı",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Mühendis (Bilgisayar)",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Bilgisayar, Yazılım, Bilişim Sistemleri Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Koruma ve Güvenlik Görevlisi",
+     "sayi": 4,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Güvenlik ve Koruma ön lisans programları",
+     "cinsiyet": "erkek"
+    },
+    {
+     "unvan": "Tekniker (İnşaat)",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "İnşaat, İnşaat Teknikerliği, İnşaat Teknolojisi",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Sağlık Teknikeri (İlk ve Acil Yardım)",
+     "sayi": 3,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "İlk ve Acil Yardım, Paramedik",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P93",
+     "P94"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-14",
+   "sonBasvuru": "2026-12-29",
+   "iptal": false,
+   "ekSartlar": [
+    "Vardiyalı çalışmaya engel durumu olmamak",
+    "Güvenlik görevlisi için boy-kilo ve silahlı/silahsız kimlik kartı şartı",
+    "Aktif örgün eğitim öğrencisi olmamak (bazı kadrolar için)"
+   ],
+   "ozet": "Gazi Üniversitesi bünyesinde istihdam edilmek üzere KPSS puan sıralamasıyla çeşitli unvanlarda 20 sözleşmeli personel alımı yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-15"
   },
   {
    "id": "2317758",
@@ -5061,6 +6540,77 @@
    "eklendi": "2026-12-11"
   },
   {
+   "id": "2324522",
+   "url": "https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ",
+   "ilanNo": "DPB845662",
+   "sehir": "GAZİANTEP",
+   "yayim": "2026-12-14",
+   "baslik": "İpekyolu Kalkınma Ajansı Personel Alım İlanı",
+   "il": "Gaziantep",
+   "ilce": "Şehitkamil",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Uzman Personel",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Mühendislik, İşletme, İktisat, İstatistik, Ekonometri, Çalışma Ekonomisi, Hukuk, Maliye, Kamu Yönetimi, Siyaset Bilimi, Uluslararası İlişkiler",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Destek Personeli (Büro Görevlisi)",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P1",
+     "P2",
+     "P3",
+     "P12",
+     "P13",
+     "P14",
+     "P15",
+     "P16",
+     "P19",
+     "P20",
+     "P21",
+     "P24",
+     "P25",
+     "P26",
+     "P29",
+     "P30",
+     "P31",
+     "P34",
+     "P39"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2027-01-06",
+   "sonBasvuru": "2027-01-20",
+   "iptal": false,
+   "ekSartlar": [
+    "Uzman personel için YDS'den en az C düzeyinde puan almış olmak",
+    "Her aday yalnızca bir pozisyon için başvuru yapabilir",
+    "Askerlikle ilgisi bulunmamak"
+   ],
+   "ozet": "İpekyolu Kalkınma Ajansı, Gaziantep ve bölge illerinde görevlendirmek üzere lisans mezunu 1 Uzman ve 1 Destek Personeli alımı yapacaktır. Başvurular Kariyer Kapısı üzerinden online olarak yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-15"
+  },
+  {
    "id": "2320918",
    "url": "https://www.ilan.gov.tr/ilan/2320918/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karabuk%C2%A0ili%C2%A0safranbolu%C2%A0belediye%C2%A0baskanligindan-sozlesmeli-personel-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -5647,6 +7197,102 @@
    "ozet": "Mucur Belediye Başkanlığı memur alımı ilanına ilişkin başvuru, sınav ve değerlendirme süreçlerini içeren bir düzeltme duyurusudur.",
    "v": 2,
    "eklendi": "2026-12-07"
+  },
+  {
+   "id": "2324575",
+   "url": "https://www.ilan.gov.tr/ilan/2324575/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-siber-guvenlik-baskanligi-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "CUMHURBAŞKANLIĞI SİBER GÜVENLİK BAŞKANLIĞI",
+   "ilanNo": "DPB845663",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-14",
+   "baslik": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alımı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 255,
+   "kadrolar": [
+    {
+     "unvan": "Avukat",
+     "sayi": 4,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Hukuk",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Mühendis",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Elektrik / Makine Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Diyetisyen",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Beslenme ve Diyetetik",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Büro Personeli",
+     "sayi": 33,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İşletme, İktisat, Maliye, Büro Yönetimi vb.",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Teknisyen",
+     "sayi": 20,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": "Mesleki ve teknik lise ilgili alanlar",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Koruma ve Güvenlik Görevlisi",
+     "sayi": 60,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "onlisans",
+     "bolum": "null",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Destek Personeli",
+     "sayi": 133,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "onlisans",
+     "bolum": "Şoför, Temizlik, Aşçı",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P93",
+     "P94"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": 35,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": null,
+   "sonBasvuru": null,
+   "iptal": false,
+   "ekSartlar": [
+    "Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak",
+    "2026 yılı KPSS puanına sahip olmak",
+    "Vardiyalı çalışmaya engel durumu bulunmamak",
+    "Avukatlar için avukatlık ruhsatnamesine sahip olmak"
+   ],
+   "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı merkez ve İstanbul birimlerinde istihdam edilmek üzere 255 sözleşmeli personel alacaktır. Alım KPSS puanı ve sözlü/uygulamalı sınav ile yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-15"
   }
  ]
 }
