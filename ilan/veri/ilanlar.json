@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T16:17:47.660Z",
+ "guncelleme": "2026-12-16T23:42:10.343Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR",
@@ -275,12 +275,12 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1059
+   "adet": 1020
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 542
+   "adet": 521
   },
   {
    "il": "İstanbul",
@@ -290,53 +290,10 @@
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1270
+   "adet": 1210
   }
  ],
  "ilanlar": [
-  {
-   "id": "2309323",
-   "url": "https://www.ilan.gov.tr/ilan/2309323/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk%C2%A0muhendis%C2%A0ve%C2%A0mimar%C2%A0odalari%C2%A0birligi%C2%A0orman%C2%A0muhendisleri%C2%A0odasindan-serbest-meslek-mensuplugu-sinav-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "TMMOB ORMAN MÜHENDİSLERİ ODASI GENEL MERKEZİ",
-   "ilanNo": "DPB845625",
-   "sehir": "ANKARA",
-   "yayim": "2026-12-01",
-   "baslik": "TMMOB Orman Mühendisleri Odası Serbest Meslek Mensupluğu Sınav İlanı",
-   "il": "Ankara",
-   "ilce": null,
-   "tur": "diger",
-   "kadroSayisi": null,
-   "kadrolar": [
-    {
-     "unvan": "Aday Meslek Mensubu (Orman Mühendisi / Orman Endüstri Mühendisi / Ağaç İşleri Endüstri Mühendisi)",
-     "sayi": null,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Orman Mühendisliği, Orman Endüstri Mühendisliği, Ağaç İşleri Endüstri Mühendisliği",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasUst": null,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kurum sitesi",
-   "basvuruBaslangic": null,
-   "sonBasvuru": "2026-12-16",
-   "iptal": false,
-   "ekSartlar": [
-    "Mesleki deneyim kazanma çalışmalarını başarıyla tamamlamış olmak",
-    "Tezkiye varakası almış olmak",
-    "Adli sicil belgesi"
-   ],
-   "ozet": "TMMOB Orman Mühendisleri Odası, mesleki deneyim kazanma çalışmalarını tamamlayan orman, orman endüstri ve ağaç işleri endüstri mühendisleri için serbest meslek mensupluğu sınavı düzenlemektedir. Başvurular kurumun online sistemi üzerinden yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-12-01"
-  },
   {
    "id": "2312517",
    "url": "https://www.ilan.gov.tr/ilan/2312517/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karayollari-genel-mudurlugu-sozlesmeli-personel-alim-ilani",
@@ -2909,6 +2866,557 @@
    "nitelik": null,
    "v": 2,
    "eklendi": "2026-12-16"
+  },
+  {
+   "id": "2327734",
+   "url": "https://www.ilan.gov.tr/ilan/2327734/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden-118-personel-alimi-hakkinda-duyuru",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "ilanNo": "DPB845674",
+   "sehir": "ANKARA",
+   "yayim": null,
+   "baslik": "TPAO Genel Müdürlüğünden 118 Personel Alımı",
+   "il": "ankara",
+   "ilce": "Çankaya",
+   "tur": "isci",
+   "kadroSayisi": 118,
+   "kadrolar": [
+    {
+     "unvan": "Petrol ve Doğal Gaz Mühendisi",
+     "sayi": 39,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Petrol veya Petrol ve Doğal Gaz Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Jeoloji Mühendisi",
+     "sayi": 15,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Jeoloji Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Jeofizik Mühendisi",
+     "sayi": 6,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Jeofizik Mühendisliği",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP3"
+    ],
+    "tabanPuan": null
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "İŞKUR",
+   "basvuruBaslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-21",
+   "iptal": false,
+   "ekSartlar": [
+    "Seyahat engeli ve arazi çalışmasına mani hali bulunmamak.",
+    "Erkek adaylar için askerlik ile ilişiği bulunmamak.",
+    "Bazı pozisyonlar için YDS İngilizce (C düzeyi) veya %100 İngilizce eğitim şartı."
+   ],
+   "ozet": "TPAO merkez ve taşra teşkilatlarına KPSS P3 puan türüyle lisans mezunu 118 mühendis alımı yapacaktır. Başvurular İŞKUR üzerinden gerçekleştirilecektir.",
+   "v": 2,
+   "eklendi": "2026-12-17"
+  },
+  {
+   "id": "2327733",
+   "url": "https://www.ilan.gov.tr/ilan/2327733/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden23-personel-alimi-hakkinda-duyuru",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "ilanNo": "DPB845673",
+   "sehir": "ANKARA",
+   "yayim": null,
+   "baslik": "TPAO Merkez Teşkilatına 23 Ön Lisans Personel Alımı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "isci",
+   "kadroSayisi": 23,
+   "kadrolar": [
+    {
+     "unvan": "Elektrikçi",
+     "sayi": 2,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Elektrik ve ilgili ön lisans programları",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Ambarcı",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Makine, Motor, İşletme ve ilgili programlar",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Harita Teknisyeni",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Harita ve Kadastro programları",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "İK ve Servis Görevlisi",
+     "sayi": 9,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Büro Yönetimi, İK, İşletme programları",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Servis Görevlisi (Adalet)",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Adalet Ön Lisans programı",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Tesisatçı, İş Güvenliği, Sistem Destekçisi ve Arşivci",
+     "sayi": 9,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "İlgili teknik ve idari ön lisans programları",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP93"
+    ],
+    "tabanPuan": null
+   },
+   "yasUst": 35,
+   "ikamet": "il",
+   "basvuruYolu": "İŞKUR",
+   "basvuruBaslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-21",
+   "iptal": false,
+   "ekSartlar": [
+    "Seyahat engeli ve arazi çalışmasına mani hali bulunmamak",
+    "Erkek adaylar için askerlik ile ilişiği olmamak",
+    "B sınıfı sürücü belgesine sahip olmak (tercih sebebi)"
+   ],
+   "ozet": "TPAO merkez teşkilatına İŞKUR üzerinden 23 ön lisans mezunu personel alınacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-17"
+  },
+  {
+   "id": "2327724",
+   "url": "https://www.ilan.gov.tr/ilan/2327724/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-3-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "ilanNo": "DPB845672",
+   "sehir": "BATMAN",
+   "yayim": null,
+   "baslik": "TPAO Batman Bölge Müdürlüğü 3 Personel Alım İlanı",
+   "il": "Batman",
+   "ilce": null,
+   "tur": "isci",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Harita Teknisyeni-B",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Harita ve Kadastro, Harita Kadastro, Harita, Harita Teknikerliği, Harita ve Maden Ölçme",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "İK Servis Görevlisi-B",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Büro Yönetimi, İnsan Kaynakları Yönetimi, İşletme ve ilgili ön lisans programları",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Muhasebe Servis Görevlisi-B",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Muhasebe ve Vergi Uygulamaları, Bilgisayarlı Muhasebe, Muhasebe ve Finans",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P93"
+    ],
+    "tabanPuan": null
+   },
+   "yasUst": 35,
+   "ikamet": "il",
+   "basvuruYolu": "İŞKUR",
+   "basvuruBaslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-21",
+   "iptal": false,
+   "ekSartlar": [
+    "Seyahat engeli ve arazi çalışmasına mani hali bulunmamak",
+    "Erkek adaylar için askerlik ile ilişiği bulunmamak",
+    "Harita teknisyeni pozisyonu için en az 2 yıl meslek deneyimi",
+    "B sınıfı sürücü belgesine sahip olmak tercih sebebi",
+    "Microsoft Office uygulamalarını iyi derecede kullanabilmek tercih sebebi"
+   ],
+   "ozet": "TPAO Batman Bölge Müdürlüğü bünyesinde istihdam edilmek üzere Batman il düzeyi ikamet şartlı 3 ön lisans mezunu işçi (harita teknisyeni, ik servis görevlisi ve muhasebe servis görevlisi) alımı yapılacaktır. Başvurular İŞKUR üzerinden gerçekleştirilecektir.",
+   "v": 2,
+   "eklendi": "2026-12-17"
+  },
+  {
+   "id": "2327674",
+   "url": "https://www.ilan.gov.tr/ilan/2327674/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-5-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "ilanNo": "DPB845671",
+   "sehir": "BATMAN",
+   "yayim": null,
+   "baslik": "TPAO Batman Bölge Müdürlüğü 5 Personel Alımı",
+   "il": "Batman",
+   "ilce": null,
+   "tur": "isci",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Üretim Operatör Yardımcısı",
+     "sayi": 5,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Motor, Makine, Mekatronik, Sondajcılık, Sondaj Teknolojisi, Petrol Sondajı ve Üretimi, Proses/Rafineri Teknolojisi, Kimya/Kimya Teknolojisi, Rafineri ve Petrokimya Teknolojisi, Otomasyon, Metal İşleri, Elektrik, Elektrik Teknolojisi, Elektrik Makineleri Bakım ve Onarımı, Elektrik Makine Tamir ve Bakım, Endüstriyel Elektrik, Elektrik-Elektronik, Elektrik Enerjisi Üretim-İletim-Dağıtım, Gaz ve Tesisatı Teknolojisi, Doğalgaz ve Tesisatı Teknolojisi, Yapı Tesisat Teknolojisi",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP93"
+    ],
+    "tabanPuan": null
+   },
+   "yasUst": 35,
+   "ikamet": "il",
+   "basvuruYolu": "İŞKUR",
+   "basvuruBaslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-21",
+   "iptal": false,
+   "ekSartlar": [
+    "Seyahat engeli ve arazi çalışmasına mani hali bulunmamak",
+    "Erkek adaylar için askerlik ile ilişiği bulunmamak",
+    "B sınıfı sürücü belgesine sahip olmak",
+    "Microsoft Office uygulamalarını iyi derecede kullanabilmek"
+   ],
+   "ozet": "TPAO Batman Bölge Müdürlüğü Diyarbakır üretim sahası için İŞKUR üzerinden ön lisans mezunu 5 Üretim Operatör Yardımcısı alacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-17"
+  },
+  {
+   "id": "2327666",
+   "url": "https://www.ilan.gov.tr/ilan/2327666/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-sirnak-bolge-mudurlugunden-14-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "ilanNo": "DPB845670",
+   "sehir": "ŞIRNAK",
+   "yayim": null,
+   "baslik": "TPAO Şırnak Bölge Müdürlüğü 14 Personel Alımı",
+   "il": "Şırnak",
+   "ilce": null,
+   "tur": "isci",
+   "kadroSayisi": 14,
+   "kadrolar": [
+    {
+     "unvan": "Üretim Operatör Yardımcısı",
+     "sayi": 8,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Motor, Makine, Sondaj, Proses ve ilgili programlar",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Ambarcı",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Makine, Motor, İşletme ve ilgili programlar",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Harita Teknisyeni-B",
+     "sayi": 2,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Harita, Harita Kadastro ve ilgili programlar",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Servis Görevlisi-B",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Makine, Elektrik, Elektronik ve ilgili programlar",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "İnşaat Teknisyeni-B",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "İnşaat Teknolojisi ve ilgili programlar",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Sistem Destekçisi",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Bilgisayar, Bilişim, Elektronik ve ilgili programlar",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP93"
+    ],
+    "tabanPuan": null
+   },
+   "yasUst": 35,
+   "ikamet": "il",
+   "basvuruYolu": "İŞKUR",
+   "basvuruBaslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-21",
+   "iptal": false,
+   "ekSartlar": [
+    "35 yaşını doldurmamış olmak",
+    "Seyahat engeli ve arazi çalışmasına mani hali bulunmamak",
+    "Erkek adaylar için askerlik ile ilişiği olmamak"
+   ],
+   "ozet": "TPAO Şırnak Bölge Müdürlüğü bünyesinde istihdam edilmek üzere ön lisans mezunu 14 işçi alımı için başvurular İŞKUR üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-17"
+  },
+  {
+   "id": "2327558",
+   "url": "https://www.ilan.gov.tr/ilan/2327558/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-trakya-bolge-mudurlugunden-9-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)",
+   "ilanNo": "DPB845669",
+   "sehir": "KIRKLARELİ",
+   "yayim": null,
+   "baslik": "TPAO Trakya Bölge Müdürlüğü 9 Personel Alımı",
+   "il": "Kırklareli",
+   "ilce": "Lüleburgaz",
+   "tur": "isci",
+   "kadroSayisi": 9,
+   "kadrolar": [
+    {
+     "unvan": "Ambarcı ve Bakım Onarımcı",
+     "sayi": 2,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Makine, Motor, Otomotiv, İş Makineleri ve İlgili Bölümler",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Servis Görevlisi ve İK Servis Görevlisi",
+     "sayi": 2,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Büro Yönetimi, İnsan Kaynakları, İşletme",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "İnşaat Teknisyeni",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "İnşaat Teknolojisi, İnşaat",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "İş Güvenliği Teknisyeni",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "İş Sağlığı ve Güvenliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Denetim ve Kontrol Sorumlusu",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Güvenlik, Sivil Savunma ve İtfaiyecilik",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Sistem Destekçisi ve Muhasebe Görevlisi",
+     "sayi": 2,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Bilgisayar Programcılığı, Muhasebe",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP93"
+    ],
+    "tabanPuan": null
+   },
+   "yasUst": 35,
+   "ikamet": "il",
+   "basvuruYolu": "İŞKUR",
+   "basvuruBaslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-21",
+   "iptal": false,
+   "ekSartlar": [
+    "Seyahat engeli ve arazi çalışmasına mani hali bulunmamak",
+    "Erkek adaylar için askerlik ile ilişiği bulunmamak",
+    "B sınıfı sürücü belgesi sahibi olmak tercih sebebidir"
+   ],
+   "ozet": "TPAO Trakya Bölge Müdürlüğü bünyesinde istihdam edilmek üzere Kırklareli il düzeyinde 9 ön lisans mezunu personel İŞKUR üzerinden alınacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-17"
+  },
+  {
+   "id": "iskur-00009940114",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009940114&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009940114",
+   "kurum": "12 İNCİ MEK.PİY.TUG.ORDUEVİ MÜDÜRLÜĞĞÜ",
+   "baslik": "12 İnci Mek.piy.tug.orduevi Müdürlüğğü · Muhasebeci",
+   "il": "Ağrı",
+   "ilce": "Ağrı Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Muhasebeci",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lisans",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "12 İnci Mek.piy.tug.orduevi Müdürlüğğü, Ağrı Merkez için 1 Muhasebeci alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Muhasebeci alanında 5 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-17"
+  },
+  {
+   "id": "iskur-00009940144",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009940144&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009940144",
+   "kurum": "12 İNCİ MEK.PİY.TUG.ORDUEVİ MÜDÜRLÜĞĞÜ",
+   "baslik": "12 İnci Mek.piy.tug.orduevi Müdürlüğğü · Sıhhi Tesisatçı",
+   "il": "Ağrı",
+   "ilce": "Ağrı Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Sıhhi Tesisatçı",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "12 İnci Mek.piy.tug.orduevi Müdürlüğğü, Ağrı Merkez için 1 Sıhhi Tesisatçı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Sıhhi Tesisatçı alanında 5 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-17"
+  },
+  {
+   "id": "iskur-00009940155",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009940155&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009940155",
+   "kurum": "12 İNCİ MEK.PİY.TUG.ORDUEVİ MÜDÜRLÜĞĞÜ",
+   "baslik": "12 İnci Mek.piy.tug.orduevi Müdürlüğğü · Aşçı",
+   "il": "Ağrı",
+   "ilce": "Ağrı Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Aşçı",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "12 İnci Mek.piy.tug.orduevi Müdürlüğğü, Ağrı Merkez için 2 Aşçı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Aşçı alanında 5 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-17"
   },
   {
    "id": "2316219",
