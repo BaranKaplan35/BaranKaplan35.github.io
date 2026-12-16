@@ -1,16 +1,21 @@
 {
- "basla": "2026-12-16T01:11:28.533Z",
+ "basla": "2026-12-16T16:02:37.418Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
- "hatalar": [],
+ "hatalar": [
+  {
+   "id": "iskur-00009940024",
+   "hata": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009940024&isyeri"
+  }
+ ],
  "iskurOzel": {
   "Ankara": {
-   "listelenen": 1237,
-   "okunan": 67,
-   "toplam": 1233,
+   "listelenen": 1271,
+   "okunan": 54,
+   "toplam": 1270,
    "eksik": 0
   }
  },
- "bitir": "2026-12-16T01:21:47.405Z"
+ "bitir": "2026-12-16T16:14:52.747Z"
 }
