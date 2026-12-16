@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T22:46:16.114Z",
+ "guncelleme": "2026-12-16T01:28:35.864Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR",
@@ -275,1761 +275,25 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1016
+   "adet": 1015
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 533
+   "adet": 526
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 240
+   "adet": 330
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1267
+   "adet": 1233
   }
  ],
  "ilanlar": [
-  {
-   "id": "2308098",
-   "url": "https://www.ilan.gov.tr/ilan/2308098/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bandirma%C2%A0onyedi%C2%A0eylul%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilanNo": "DPB845622",
-   "sehir": "BALIKESİR",
-   "yayim": "2026-11-30",
-   "baslik": "Bandırma Onyedi Eylül Üniversitesi 4/B Sözleşmeli Personel Alım İlanı",
-   "il": "Balıkesir",
-   "ilce": "Bandırma",
-   "tur": "sozlesmeli",
-   "kadroSayisi": 7,
-   "kadrolar": [
-    {
-     "unvan": "Destek Personeli (Temizlik - Erkek)",
-     "sayi": 3,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "erkek"
-    },
-    {
-     "unvan": "Destek Personeli (Temizlik - Kadın)",
-     "sayi": 2,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "kadin"
-    },
-    {
-     "unvan": "Destek Personeli (Badana/Boya)",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "erkek"
-    },
-    {
-     "unvan": "Destek Personeli (Fayans/Mermer)",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "erkek"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P94"
-    ],
-    "tabanPuan": 60
-   },
-   "yasUst": null,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-11-30",
-   "sonBasvuru": "2026-12-15",
-   "iptal": false,
-   "ekSartlar": [
-    "Ortaöğretim (lise) mezunu olmak",
-    "İlgili alanlarda mesleki tecrübe veya belgelere sahip olmak",
-    "Vardiyalı çalışmaya engel durumu olmamak",
-    "Askerlikle ilişiği olmamak (erkek adaylar için)"
-   ],
-   "ozet": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğü, lise mezunu 7 sözleşmeli destek personeli (temizlik, boya, mermer işleri) alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-11-30"
-  },
-  {
-   "id": "iskur-00009930701",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009930701&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009930701",
-   "kurum": "TARIM VE ORMAN BAKANLIĞI KAFETERYASI",
-   "baslik": "Tarım Ve Orman Bakanlığı Kafeteryası · Kahve ve Kakao Hazırlayıcısı (Barista)",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 3,
-   "kadrolar": [
-    {
-     "unvan": "Kahve ve Kakao Hazırlayıcısı (Barista)",
-     "sayi": 3,
-     "ogrenimMin": "lise",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Tarım Ve Orman Bakanlığı Kafeteryası, Çankaya için 3 Kahve ve Kakao Hazırlayıcısı (Barista) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Kahve ve Kakao Hazırlayıcısı (Barista) alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009930824",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009930824&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009930824",
-   "kurum": "TARIM VE ORMAN BAKANLIĞI KAFETERYASI",
-   "baslik": "Tarım Ve Orman Bakanlığı Kafeteryası · Lahmacun Ustası",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Lahmacun Ustası",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Tarım Ve Orman Bakanlığı Kafeteryası, Çankaya için 1 Lahmacun Ustası alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Lahmacun Ustası alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009930827",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009930827&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009930827",
-   "kurum": "TARIM VE ORMAN BAKANLIĞI KAFETERYASI",
-   "baslik": "Tarım Ve Orman Bakanlığı Kafeteryası · Pide Ustası",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Pide Ustası",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Tarım Ve Orman Bakanlığı Kafeteryası, Çankaya için 1 Pide Ustası alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Pide Ustası alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009930842",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009930842&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009930842",
-   "kurum": "TARIM VE ORMAN BAKANLIĞI KAFETERYASI",
-   "baslik": "Tarım Ve Orman Bakanlığı Kafeteryası · Aşçı",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Aşçı",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Tarım Ve Orman Bakanlığı Kafeteryası, Çankaya için 1 Aşçı alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Aşçı alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009930854",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009930854&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009930854",
-   "kurum": "TARIM VE ORMAN BAKANLIĞI KAFETERYASI",
-   "baslik": "Tarım Ve Orman Bakanlığı Kafeteryası · Temizlik Görevlisi(Kat Hizmetleri Elemanı)",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Temizlik Görevlisi(Kat Hizmetleri Elemanı)",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Tarım Ve Orman Bakanlığı Kafeteryası, Çankaya için 1 Temizlik Görevlisi(Kat Hizmetleri Elemanı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Temizlik Görevlisi(Kat Hizmetleri Elemanı) alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009930888",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009930888&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009930888",
-   "kurum": "TARIM VE ORMAN BAKANLIĞI KAFETERYASI",
-   "baslik": "Tarım Ve Orman Bakanlığı Kafeteryası · Kadın Kuaförü",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Kadın Kuaförü",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Tarım Ve Orman Bakanlığı Kafeteryası, Çankaya için 1 Kadın Kuaförü alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Kadın Kuaförü alanında 4 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009930946",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009930946&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009930946",
-   "kurum": "TARIM VE ORMAN BAKANLIĞI KAFETERYASI",
-   "baslik": "Tarım Ve Orman Bakanlığı Kafeteryası · Genel Alan Temizleme Görevlisi/Meydancı",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 4,
-   "kadrolar": [
-    {
-     "unvan": "Genel Alan Temizleme Görevlisi/Meydancı",
-     "sayi": 4,
-     "ogrenimMin": "lise",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Tarım Ve Orman Bakanlığı Kafeteryası, Çankaya için 4 Genel Alan Temizleme Görevlisi/Meydancı alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Genel Alan Temizleme Görevlisi/Meydancı alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009930963",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009930963&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009930963",
-   "kurum": "TARIM VE ORMAN BAKANLIĞI KAFETERYASI",
-   "baslik": "Tarım Ve Orman Bakanlığı Kafeteryası · Erkek Berberi (Erkek Kuaförü)",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Erkek Berberi (Erkek Kuaförü)",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Tarım Ve Orman Bakanlığı Kafeteryası, Çankaya için 1 Erkek Berberi (Erkek Kuaförü) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Erkek Berberi (Erkek Kuaförü) alanında 3 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009930980",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009930980&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009930980",
-   "kurum": "TARIM VE ORMAN BAKANLIĞI KAFETERYASI",
-   "baslik": "Tarım Ve Orman Bakanlığı Kafeteryası · Bulaşıkçı (Stevard)",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Bulaşıkçı (Stevard)",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Tarım Ve Orman Bakanlığı Kafeteryası, Çankaya için 1 Bulaşıkçı (Stevard) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Bulaşıkçı (Stevard) alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009930989",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009930989&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009930989",
-   "kurum": "TARIM VE ORMAN BAKANLIĞI KAFETERYASI",
-   "baslik": "Tarım Ve Orman Bakanlığı Kafeteryası · Servis Elemanı (Garson)",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Servis Elemanı (Garson)",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Tarım Ve Orman Bakanlığı Kafeteryası, Çankaya için 1 Servis Elemanı (Garson) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Servis Elemanı (Garson) alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933319",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933319&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933319",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Teknik Servis Elemanı",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Teknik Servis Elemanı",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 1 Teknik Servis Elemanı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Teknik Servis Elemanı alanında 2 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933342",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933342&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933342",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Aşçıbaşı",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Aşçıbaşı",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 1 Aşçıbaşı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Aşçıbaşı alanında 2 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933463",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933463&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933463",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Temizlik Görevlisi",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 6,
-   "kadrolar": [
-    {
-     "unvan": "Temizlik Görevlisi",
-     "sayi": 6,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 6 Temizlik Görevlisi alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Temizlik Görevlisi alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933468",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933468&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933468",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Temizlik Görevlisi",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 4,
-   "kadrolar": [
-    {
-     "unvan": "Temizlik Görevlisi",
-     "sayi": 4,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 4 Temizlik Görevlisi alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Temizlik Görevlisi alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933482",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933482&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933482",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Servis Elemanı (Garson)",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 6,
-   "kadrolar": [
-    {
-     "unvan": "Servis Elemanı (Garson)",
-     "sayi": 6,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 6 Servis Elemanı (Garson) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Servis Elemanı (Garson) alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933498",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933498&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933498",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Bulaşıkçı (Stevard)",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Bulaşıkçı (Stevard)",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 1 Bulaşıkçı (Stevard) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933528",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933528&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933528",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Izgara Ustası",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Izgara Ustası",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 1 Izgara Ustası alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933547",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933547&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933547",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Servis Elemanı (Garson)",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Servis Elemanı (Garson)",
-     "sayi": 2,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "onlisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 2 Servis Elemanı (Garson) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Servis Elemanı (Garson) alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933560",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933560&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933560",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Bulaşıkçı (Stevard)",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 5,
-   "kadrolar": [
-    {
-     "unvan": "Bulaşıkçı (Stevard)",
-     "sayi": 5,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "onlisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 5 Bulaşıkçı (Stevard) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Bulaşıkçı (Stevard) alanında 2 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933577",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933577&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933577",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Tatlı Ustası",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Tatlı Ustası",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 1 Tatlı Ustası alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Tatlı Ustası alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933584",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933584&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933584",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Tatlı Ustası",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Tatlı Ustası",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 1 Tatlı Ustası alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Tatlı Ustası alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933590",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933590&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933590",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Fırıncı",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Fırıncı",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 1 Fırıncı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Fırıncı alanında 3 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933597",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933597&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933597",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Fırıncı",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Fırıncı",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 1 Fırıncı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933604",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933604&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933604",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Aşçı Yardımcısı",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 6,
-   "kadrolar": [
-    {
-     "unvan": "Aşçı Yardımcısı",
-     "sayi": 6,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 6 Aşçı Yardımcısı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933644",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933644&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933644",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Aşçı",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Aşçı",
-     "sayi": 2,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 2 Aşçı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Aşçı alanında 3 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933709",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933709&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933709",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Aşçı",
-   "il": "Hakkari",
-   "ilce": "Yüksekova",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 3,
-   "kadrolar": [
-    {
-     "unvan": "Aşçı",
-     "sayi": 3,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Yüksekova için 3 Aşçı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Aşçı alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933714",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933714&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933714",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Aşçı Yardımcısı",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Aşçı Yardımcısı",
-     "sayi": 2,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 2 Aşçı Yardımcısı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Aşçı Yardımcısı alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933742",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933742&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933742",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Aşçı",
-   "il": "Hakkari",
-   "ilce": "Hakkari Merkez",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Aşçı",
-     "sayi": 2,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Hakkari Merkez için 2 Aşçı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Aşçı alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933910",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933910&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933910",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Fırıncı",
-   "il": "Hakkari",
-   "ilce": "Yüksekova",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Fırıncı",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Yüksekova için 1 Fırıncı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Fırıncı alanında 2 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933815",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933815&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933815",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Aşçı Yardımcısı",
-   "il": "Hakkari",
-   "ilce": "Yüksekova",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 4,
-   "kadrolar": [
-    {
-     "unvan": "Aşçı Yardımcısı",
-     "sayi": 4,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Yüksekova için 4 Aşçı Yardımcısı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Aşçı Yardımcısı alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933834",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933834&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933834",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Bulaşıkçı (Stevard)",
-   "il": "Hakkari",
-   "ilce": "Yüksekova",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 4,
-   "kadrolar": [
-    {
-     "unvan": "Bulaşıkçı (Stevard)",
-     "sayi": 4,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "onlisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Yüksekova için 4 Bulaşıkçı (Stevard) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Bulaşıkçı (Stevard) alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933876",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933876&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933876",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Temizlik Görevlisi",
-   "il": "Hakkari",
-   "ilce": "Yüksekova",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Temizlik Görevlisi",
-     "sayi": 2,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "onlisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Yüksekova için 2 Temizlik Görevlisi alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Temizlik Görevlisi alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933947",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933947&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933947",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Servis Elemanı (Garson)",
-   "il": "Hakkari",
-   "ilce": "Yüksekova",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Servis Elemanı (Garson)",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Yüksekova için 1 Servis Elemanı (Garson) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Servis Elemanı (Garson) alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933977",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933977&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933977",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Aşçı",
-   "il": "Hakkari",
-   "ilce": "Şemdinli",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Aşçı",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Şemdinli için 1 Aşçı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Aşçı alanında 2 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009933993",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933993&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009933993",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Aşçı Yardımcısı",
-   "il": "Hakkari",
-   "ilce": "Şemdinli",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Aşçı Yardımcısı",
-     "sayi": 2,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Şemdinli için 2 Aşçı Yardımcısı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009934014",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934014&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009934014",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Bulaşıkçı (Stevard)",
-   "il": "Hakkari",
-   "ilce": "Şemdinli",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Bulaşıkçı (Stevard)",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Şemdinli için 1 Bulaşıkçı (Stevard) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Bulaşıkçı (Stevard) alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009934031",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934031&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009934031",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Aşçı",
-   "il": "Hakkari",
-   "ilce": "Çukurca",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Aşçı",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Çukurca için 1 Aşçı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Aşçı alanında 2 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009934046",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934046&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009934046",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Servis Elemanı (Garson)",
-   "il": "Hakkari",
-   "ilce": "Çukurca",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Servis Elemanı (Garson)",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Çukurca için 1 Servis Elemanı (Garson) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009934117",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934117&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009934117",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Servis Elemanı (Garson)",
-   "il": "Hakkari",
-   "ilce": "Şemdinli",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Servis Elemanı (Garson)",
-     "sayi": 2,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Şemdinli için 2 Servis Elemanı (Garson) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Servis Elemanı (Garson) alanında 1 yıl deneyim"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
-  {
-   "id": "iskur-00009934135",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934135&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009934135",
-   "kurum": "POLİSEVİ MÜDÜRLÜĞÜ",
-   "baslik": "Polisevi Müdürlüğü · Aşçı Yardımcısı",
-   "il": "Hakkari",
-   "ilce": "Çukurca",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 3,
-   "kadrolar": [
-    {
-     "unvan": "Aşçı Yardımcısı",
-     "sayi": 3,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": "lisans",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-15",
-   "ozet": "Polisevi Müdürlüğü, Çukurca için 3 Aşçı Yardımcısı alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-12"
-  },
   {
    "id": "2309323",
    "url": "https://www.ilan.gov.tr/ilan/2309323/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk%C2%A0muhendis%C2%A0ve%C2%A0mimar%C2%A0odalari%C2%A0birligi%C2%A0orman%C2%A0muhendisleri%C2%A0odasindan-serbest-meslek-mensuplugu-sinav-ilani",
@@ -4447,6 +2711,206 @@
    "eklendi": "2026-12-15"
   },
   {
+   "id": "iskur-00009933163",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933163&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933163",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Uzman Yardımcısı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Uzman Yardımcısı",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Çankaya için 4 Uzman Yardımcısı alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-16"
+  },
+  {
+   "id": "iskur-00009933174",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933174&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933174",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Uzman Yardımcısı",
+   "il": "Batman",
+   "ilce": "Batman Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Uzman Yardımcısı",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Batman Merkez için 1 Uzman Yardımcısı alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-16"
+  },
+  {
+   "id": "iskur-00009933184",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933184&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933184",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Uzman Yardımcısı",
+   "il": "Şırnak",
+   "ilce": "Şırnak Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Uzman Yardımcısı",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Şırnak Merkez için 3 Uzman Yardımcısı alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-16"
+  },
+  {
+   "id": "iskur-00009933322",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933322&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933322",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Uzman Yardımcısı",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Uzman Yardımcısı",
+     "sayi": 5,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Çankaya için 5 Uzman Yardımcısı alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-16"
+  },
+  {
+   "id": "iskur-00009933348",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933348&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009933348",
+   "kurum": "TÜRKİYE PETROLLERİ AO.",
+   "baslik": "Türkiye Petrolleri Ao. · Uzman Yardımcısı",
+   "il": "Batman",
+   "ilce": "Batman Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Uzman Yardımcısı",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-21",
+   "ozet": "Türkiye Petrolleri Ao., Batman Merkez için 2 Uzman Yardımcısı alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-16"
+  },
+  {
    "id": "2316219",
    "url": "https://www.ilan.gov.tr/ilan/2316219/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-t-c-istanbul-universitesi-cerrahpasa-rektorlugu-sozlesmeli-personel-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -5591,6 +4055,105 @@
    "eklendi": "2026-12-15"
   },
   {
+   "id": "2326068",
+   "url": "https://www.ilan.gov.tr/ilan/2326068/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mardin-artuklu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845666",
+   "sehir": "MARDİN",
+   "yayim": "2026-12-15",
+   "baslik": "Mardin Artuklu Üniversitesi 4/B Sözleşmeli Personel Alım İlanı",
+   "il": "Mardin",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": null,
+   "kadrolar": [
+    {
+     "unvan": "Destek Personeli (Tespihçi)",
+     "sayi": null,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Telkari Ustası",
+     "sayi": null,
+     "ogrenimMin": null,
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P94"
+    ],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-29",
+   "iptal": false,
+   "ekSartlar": [
+    "Tespihçilik Ustalık Yeterlilik Belgesi",
+    "Mesleki tecrübe şartı (SGK hizmet dökümü veya çalışma belgesi ile)",
+    "Yükseköğretim kurumlarında eğitmenlik yaptığını belgelemek",
+    "Kariyer Kapısı başvuru belgesinin şahsen elden teslim edilmesi"
+   ],
+   "ozet": "Mardin Artuklu Üniversitesi Rektörlüğü, KPSS P94 puanı ve mesleki yeterlilik şartlarıyla sözleşmeli personel alacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-16"
+  },
+  {
+   "id": "2326061",
+   "url": "https://www.ilan.gov.tr/ilan/2326061/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-muhendis-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "ADALET BAKANLIĞI",
+   "ilanNo": "DPB845665",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-15",
+   "baslik": "Adalet Bakanlığı Sözleşmeli Mühendis Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 18,
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Mühendis",
+     "sayi": 18,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Bilgisayar Mühendisliği, Bilgisayar ve Yazılım Mühendisliği, Bilgisayar Sistemleri Mühendisliği, Bilişim Sistemleri Mühendisliği, Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği, Endüstri Mühendisliği, Matematik Mühendisliği veya Yazılım Mühendisliği",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP3"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": null,
+   "sonBasvuru": "2026-12-29",
+   "iptal": false,
+   "ekSartlar": [
+    "İlgili mühendislik bölümlerinden mezun olmak",
+    "Alanına göre en az 2 veya 3 yıl mesleki tecrübe sahibi olmak ve bunu belgelemek",
+    "657 sayılı Kanunun 48. maddesindeki genel şartları taşımak"
+   ],
+   "ozet": "Adalet Bakanlığı Bilgi İşlem Genel Müdürlüğü bünyesinde istihdam edilmek üzere KPSS P3 puanından en az 60 alan 18 sözleşmeli mühendis alınacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-16"
+  },
+  {
    "id": "2317758",
    "url": "https://www.ilan.gov.tr/ilan/2317758/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligindan-sozlesmeli-restorator-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -5641,6 +4204,65 @@
    "ozet": "Kültür ve Turizm Bakanlığı, taşra teşkilatında istihdam edilmek üzere mesleki uygulamalı sınavla 6 sözleşmeli restoratör alacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla yapılacaktır.",
    "v": 2,
    "eklendi": "2026-12-09"
+  },
+  {
+   "id": "2326128",
+   "url": "https://www.ilan.gov.tr/ilan/2326128/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hacettepe-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845668",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-15",
+   "baslik": "Hacettepe Üniversitesi Sözleşmeli Bilişim Personeli Alımı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Kıdemli Yazılım Geliştirme Uzmanı (Java)",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Bilgisayar, yazılım, elektrik-elektronik ve endüstri mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Frontend Yazılım Geliştirme Uzmanı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Mühendislik, fen-edebiyat, eğitim ve istatistik/matematik/fizik",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Sistem Uzmanı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Mühendislik, fen-edebiyat, eğitim ve istatistik/matematik/fizik",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-30",
+   "iptal": false,
+   "ekSartlar": [
+    "En az 3 ila 5 yıl mesleki tecrübe",
+    "Programlama dillerini gösteren onaylı belge veya transkript",
+    "Erkek adaylar için askerlik durumunu tamamlamış veya muaf olmak"
+   ],
+   "ozet": "Hacettepe Üniversitesi Rektörlüğü, lisans mezunu 3 sözleşmeli bilişim personeli alımını Kariyer Kapısı üzerinden gerçekleştirecektir.",
+   "v": 2,
+   "eklendi": "2026-12-16"
   },
   {
    "id": "2307844",
@@ -7293,6 +5915,66 @@
    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı merkez ve İstanbul birimlerinde istihdam edilmek üzere 255 sözleşmeli personel alacaktır. Alım KPSS puanı ve sözlü/uygulamalı sınav ile yapılacaktır.",
    "v": 2,
    "eklendi": "2026-12-15"
+  },
+  {
+   "id": "2326086",
+   "url": "https://www.ilan.gov.tr/ilan/2326086/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-bilisim-personeli-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "ADALET BAKANLIĞI",
+   "ilanNo": "DPB845667",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-15",
+   "baslik": "Adalet Bakanlığı Sözleşmeli Bilişim Personeli Alımı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 22,
+   "kadrolar": [
+    {
+     "unvan": "Kıdemli DevOps Mühendisi",
+     "sayi": null,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Endüstri Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Kıdemli Java Yazılım Geliştirme Uzmanı",
+     "sayi": null,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Endüstri Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Kıdemli Oracle Veri Tabanı Uzmanı",
+     "sayi": null,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Endüstri Mühendisliği",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": null,
+   "sonBasvuru": null,
+   "iptal": false,
+   "ekSartlar": [
+    "En az 3 veya 5 yıl mesleki tecrübe şartı",
+    "Güncel programlama dillerinden en az ikisini bildiğini belgelemek",
+    "657 sayılı Kanunun 48. maddesindeki genel şartları taşımak",
+    "Pozisyonlara göre özel teknik şartlar ve tecrübeler"
+   ],
+   "ozet": "Adalet Bakanlığı Bilgi İşlem Genel Müdürlüğü bünyesinde istihdam edilmek üzere sözlü sınav sonucuna göre 22 sözleşmeli bilişim personeli alınacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-16"
   }
  ]
 }
