@@ -1,16 +1,16 @@
 {
- "basla": "2026-12-16T23:25:30.701Z",
+ "basla": "2026-12-17T11:38:07.316Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
  "hatalar": [],
  "iskurOzel": {
   "Manisa": {
-   "listelenen": 523,
-   "okunan": 0,
-   "toplam": 521,
+   "listelenen": 527,
+   "okunan": 11,
+   "toplam": 527,
    "eksik": 0
   }
  },
- "bitir": "2026-12-16T23:27:49.521Z"
+ "bitir": "2026-12-17T11:40:37.188Z"
 }
