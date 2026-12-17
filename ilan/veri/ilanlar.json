@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T23:42:10.343Z",
+ "guncelleme": "2026-12-17T12:00:54.291Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR",
@@ -275,22 +275,22 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1020
+   "adet": 1033
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 521
+   "adet": 527
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 450
+   "adet": 525
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1210
+   "adet": 1254
   }
  ],
  "ilanlar": [
@@ -2926,7 +2926,8 @@
    ],
    "ozet": "TPAO merkez ve taşra teşkilatlarına KPSS P3 puan türüyle lisans mezunu 118 mühendis alımı yapacaktır. Başvurular İŞKUR üzerinden gerçekleştirilecektir.",
    "v": 2,
-   "eklendi": "2026-12-17"
+   "eklendi": "2026-12-17",
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933778&isyeriTuru=Kamu"
   },
   {
    "id": "2327733",
@@ -3011,7 +3012,8 @@
    ],
    "ozet": "TPAO merkez teşkilatına İŞKUR üzerinden 23 ön lisans mezunu personel alınacaktır.",
    "v": 2,
-   "eklendi": "2026-12-17"
+   "eklendi": "2026-12-17",
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933734&isyeriTuru=Kamu"
   },
   {
    "id": "2327724",
@@ -3205,7 +3207,8 @@
    ],
    "ozet": "TPAO Şırnak Bölge Müdürlüğü bünyesinde istihdam edilmek üzere ön lisans mezunu 14 işçi alımı için başvurular İŞKUR üzerinden yapılacaktır.",
    "v": 2,
-   "eklendi": "2026-12-17"
+   "eklendi": "2026-12-17",
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933764&isyeriTuru=Kamu"
   },
   {
    "id": "2327558",
@@ -4399,6 +4402,143 @@
    "ozet": "Orman Genel Müdürlüğü bünyesinde istihdam edilmek üzere KPSS P94 puanıyla 76 lise mezunu sözleşmeli koruma ve güvenlik görevlisi alınacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
    "v": 2,
    "eklendi": "2026-12-15"
+  },
+  {
+   "id": "2329060",
+   "url": "https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+   "ilanNo": "DPB845677",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-17",
+   "baslik": "Diyanet İşleri Uzman Yardımcısı Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 10,
+   "kadrolar": [
+    {
+     "unvan": "Diyanet İşleri Uzman Yardımcısı",
+     "sayi": 10,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "en az dört yıllık dini yükseköğrenim",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP3"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-12-18",
+   "sonBasvuru": "2026-12-28",
+   "iptal": false,
+   "ekSartlar": [
+    "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
+    "Sınavın yapılacağı yılın ilk günü itibarıyla 35 yaşını doldurmamış olmak",
+    "2025 veya 2026 yılları KPSS P3 puan türünden en az 70 puan almış olmak",
+    "En az dört yıllık dini yükseköğrenim mezunu olmak",
+    "Sınav ücretini yatırmak"
+   ],
+   "ozet": "Diyanet İşleri Başkanlığı merkez teşkilatına en az dört yıllık dini yükseköğrenim mezunu 10 Diyanet İşleri Uzman Yardımcısı alınacaktır. Başvurular Diyanet İşleri Başkanlığının internet sitesi üzerinden yapılacak olup KPSS şartı aranmaktadır.",
+   "v": 2,
+   "eklendi": "2026-12-17"
+  },
+  {
+   "id": "2329053",
+   "url": "https://www.ilan.gov.tr/ilan/2329053/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-din-isleri-yuksek-kurulu-uzman-yardimcisi-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+   "ilanNo": "DPB845676",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-17",
+   "baslik": "Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu Uzman Yardımcısı Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 7,
+   "kadrolar": [
+    {
+     "unvan": "Din İşleri Yüksek Kurulu Uzman Yardımcısı",
+     "sayi": 7,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Dini yükseköğrenim (en az dört yıllık)",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP3"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-12-18",
+   "sonBasvuru": "2026-12-28",
+   "iptal": false,
+   "ekSartlar": [
+    "Sınavın yapılacağı yılın ilk günü itibariyle 35 yaşını doldurmamış olmak",
+    "2025 veya 2026 yılları KPSS P3 puanından en az 70 puan almış olmak",
+    "En az dört yıllık dini yükseköğrenim mezunu olmak"
+   ],
+   "ozet": "Diyanet İşleri Başkanlığı, en az dört yıllık dini yükseköğrenim mezunu 7 Din İşleri Yüksek Kurulu uzman yardımcısı alacaktır. Başvurular kurumun internet sitesi üzerinden yapılmaktadır.",
+   "v": 2,
+   "eklendi": "2026-12-17"
+  },
+  {
+   "id": "2329050",
+   "url": "https://www.ilan.gov.tr/ilan/2329050/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+   "ilanNo": "DPB845675",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-17",
+   "baslik": "Diyanet İşleri Başkanlığı Muhasebeci Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Muhasebeci",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Muhasebe ve Finans Yönetimi, Maliye",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP3"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-12-18",
+   "sonBasvuru": "2026-12-28",
+   "iptal": false,
+   "ekSartlar": [
+    "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
+    "Güvenlik soruşturması ve arşiv araştırması olumlu olmak",
+    "Belirtilen lisans bölümlerinden mezun olmak"
+   ],
+   "ozet": "Diyanet İşleri Başkanlığı, merkez teşkilatında istihdam edilmek üzere KPSS P3 puanı ile 3 muhasebeci alacaktır. Başvurular sinav.diyanet.gov.tr adresi üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-17"
   },
   {
    "id": "2307838",
@@ -5836,6 +5976,70 @@
    "eklendi": "2026-11-30"
   },
   {
+   "id": "2329129",
+   "url": "https://www.ilan.gov.tr/ilan/2329129/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-vergi-denetim-kurulu-baskanligi",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "T.C. HAZİNE VE MALİYE BAKANLIĞI VERGİ DENETİM KURULU BAŞKANLIĞI",
+   "ilanNo": "DPB845678",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-17",
+   "baslik": "Vergi Müfettiş Yardımcılığı Giriş Sınavı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 100,
+   "kadrolar": [
+    {
+     "unvan": "Vergi Müfettiş Yardımcısı",
+     "sayi": 80,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Vergi Müfettiş Yardımcısı",
+     "sayi": 20,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "endüstri mühendisliği, elektrik-elektronik mühendisliği, elektrik mühendisliği, inşaat mühendisliği, makine mühendisliği, bilgisayar mühendisliği, yazılım mühendisliği, bilişim sistemleri mühendisliği, fizik mühendisliği, kimya mühendisliği, işletme mühendisliği, matematik mühendisliği",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP1",
+     "KPSSP2",
+     "KPSSP3",
+     "KPSSP17",
+     "KPSSP18",
+     "KPSSP22",
+     "KPSSP23",
+     "KPSSP27",
+     "KPSSP28",
+     "KPSSP47",
+     "KPSSP48"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2027-03-01",
+   "sonBasvuru": "2027-03-12",
+   "iptal": false,
+   "ekSartlar": [
+    "Erkek adaylar için askerlikle ilişiği olmamak",
+    "Daha önce Vergi Müfettiş Yardımcılığı Giriş Sınavı’na katılmamış veya en fazla iki kez katılmış olmak",
+    "Sağlıkla ilgili görevini devamlı yapmaya engel bir durumu olmamak",
+    "İlgili KPSS puan türlerinden 80 ve üzeri alıp sıralamada kontenjana (400 veya 100 aday) girmek"
+   ],
+   "ozet": "Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı bünyesinde istihdam edilmek üzere, belirtilen fakülte ve mühendislik bölümlerinden mezun 100 Vergi Müfettiş Yardımcısı alınacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-17"
+  },
+  {
    "id": "2305858",
    "url": "https://www.ilan.gov.tr/ilan/2305858/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iptal-ilani-bozkoy-belediye-baskanligi-",
    "kurum": "BOZKÖY BELEDİYE BŞK.",
@@ -6483,6 +6687,68 @@
    "ozet": "Adalet Bakanlığı Bilgi İşlem Genel Müdürlüğü bünyesinde istihdam edilmek üzere sözlü sınav sonucuna göre 22 sözleşmeli bilişim personeli alınacaktır.",
    "v": 2,
    "eklendi": "2026-12-16"
+  },
+  {
+   "id": "2329288",
+   "url": "https://www.ilan.gov.tr/ilan/2329288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-saglik-bilgi-sistemleri-sozlesmeli-bilisim-personeli-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "SAĞLIK BAKANLIĞI SAĞLIK BİLGİ SİSTEMLERİ GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "DPB845679",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-17",
+   "baslik": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Sözleşmeli Bilişim Personeli Alımı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 9,
+   "kadrolar": [
+    {
+     "unvan": "Kıdemli Yazılım Uzmanı",
+     "sayi": 4,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Kıdemli Yapay Zekâ Uzmanı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Kıdemli Sızma Testi Uzmanı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP3"
+    ],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": null,
+   "sonBasvuru": null,
+   "iptal": false,
+   "ekSartlar": [
+    "En az 5 yıllık mesleki tecrübe sahibi olmak",
+    "Güncel programlama dillerinden en az ikisini bildiğini belgelemek",
+    "YDS veya dengi yabancı dil puanı bulunmak",
+    "Erkek adaylar için askerlikle ilişiği olmamak"
+   ],
+   "ozet": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Genel Müdürlüğü bünyesinde istihdam edilmek üzere farklı unvanlarda 9 sözleşmeli bilişim personeli alınacaktır. Başvurular KPSS ve YDS puan sıralamasına göre mülakata çağrılarak gerçekleştirilecektir.",
+   "v": 2,
+   "eklendi": "2026-12-17"
   }
  ]
 }
