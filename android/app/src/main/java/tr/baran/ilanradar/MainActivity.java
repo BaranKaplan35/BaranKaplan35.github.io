@@ -18,7 +18,7 @@ import android.webkit.WebViewClient;
 import androidx.activity.ComponentActivity;
 import androidx.activity.OnBackPressedCallback;
 
-/** Uygulamanın ekranı: İlan Radar web uygulamasını tam ekran açar, dış bağlantıları tarayıcıya yollar. */
+/** Uygulamanın ekranı: Güzel İşim web uygulamasını tam ekran açar, dış bağlantıları tarayıcıya yollar. */
 public class MainActivity extends ComponentActivity {
     static final String SITE = "https://barankaplan35.github.io/ilan/";
     private WebView web;

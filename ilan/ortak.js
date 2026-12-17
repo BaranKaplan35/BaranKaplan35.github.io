@@ -2,7 +2,7 @@
 (function (g) {
   const E = g.Eslestir, A = g.Arama;
   const low = s => (s || '').toLocaleLowerCase('tr-TR');
-  // Yakın ilçeler (komşu / kısa ulaşım). Şimdilik İzmir; başka iller eklenebilir.
+  // Yakın ilçeler (komşu / kısa ulaşım). Tablosu olmayan illerde "yakını" bütün il demektir.
   const KOMSU = {
     'İzmir': {
       Menemen: ['Çiğli', 'Aliağa', 'Foça', 'Karşıyaka'], Çiğli: ['Menemen', 'Karşıyaka', 'Bayraklı'], Aliağa: ['Menemen', 'Foça', 'Bergama'],
@@ -20,6 +20,17 @@
       Salihli: ['Alaşehir', 'Ahmetli', 'Köprübaşı', 'Gölmarmara', 'Kula'], Turgutlu: ['Ahmetli', 'Saruhanlı', 'Yunusemre', 'Şehzadeler'], Saruhanlı: ['Yunusemre', 'Şehzadeler', 'Akhisar', 'Gölmarmara', 'Turgutlu'],
       Alaşehir: ['Salihli', 'Sarıgöl'], Soma: ['Kırkağaç'], Kırkağaç: ['Soma', 'Akhisar'], Gölmarmara: ['Akhisar', 'Saruhanlı', 'Salihli', 'Ahmetli'], Ahmetli: ['Salihli', 'Turgutlu', 'Gölmarmara'],
       Demirci: ['Gördes', 'Köprübaşı', 'Selendi'], Gördes: ['Akhisar', 'Demirci', 'Köprübaşı'], Kula: ['Salihli', 'Selendi', 'Köprübaşı'], Sarıgöl: ['Alaşehir'], Selendi: ['Kula', 'Demirci'], Köprübaşı: ['Gördes', 'Demirci', 'Kula', 'Salihli'],
+    },
+    'Kocaeli': {
+      İzmit: ['Derince', 'Kartepe', 'Başiskele', 'Körfez'], Derince: ['İzmit', 'Körfez'], Körfez: ['Derince', 'Dilovası', 'İzmit'], Dilovası: ['Gebze', 'Körfez'],
+      Gebze: ['Darıca', 'Çayırova', 'Dilovası'], Darıca: ['Gebze', 'Çayırova'], Çayırova: ['Gebze', 'Darıca'], Başiskele: ['İzmit', 'Kartepe', 'Gölcük'],
+      Kartepe: ['İzmit', 'Başiskele'], Gölcük: ['Başiskele', 'Karamürsel'], Karamürsel: ['Gölcük'], Kandıra: ['İzmit'],
+    },
+    'Bursa': {
+      Osmangazi: ['Yıldırım', 'Nilüfer', 'Mudanya', 'Gürsu'], Yıldırım: ['Osmangazi', 'Gürsu', 'Kestel'], Nilüfer: ['Osmangazi', 'Mudanya'], Gürsu: ['Kestel', 'Yıldırım', 'Osmangazi'],
+      Kestel: ['Gürsu', 'Yıldırım', 'İnegöl'], İnegöl: ['Kestel', 'Yenişehir'], Yenişehir: ['İnegöl', 'İznik'], İznik: ['Orhangazi', 'Yenişehir'], Orhangazi: ['Gemlik', 'İznik'],
+      Gemlik: ['Orhangazi', 'Osmangazi', 'Mudanya'], Mudanya: ['Nilüfer', 'Osmangazi', 'Gemlik'], Karacabey: ['Mustafakemalpaşa', 'Nilüfer'], Mustafakemalpaşa: ['Karacabey'],
+      Orhaneli: ['Keles', 'Harmancık', 'Büyükorhan'], Keles: ['Orhaneli'], Harmancık: ['Orhaneli', 'Büyükorhan'], Büyükorhan: ['Orhaneli', 'Harmancık'],
     },
   };
   const ILCELER = { 'İstanbul': ["Adalar", "Arnavutköy", "Ataşehir", "Avcılar", "Bağcılar", "Bahçelievler", "Bakırköy", "Başakşehir", "Bayrampaşa", "Beşiktaş", "Beykoz", "Beylikdüzü", "Beyoğlu", "Büyükçekmece", "Çatalca", "Çekmeköy", "Esenler", "Esenyurt", "Eyüpsultan", "Fatih", "Gaziosmanpaşa", "Güngören", "Kadıköy", "Kağıthane", "Kartal", "Küçükçekmece", "Maltepe", "Pendik", "Sancaktepe", "Sarıyer", "Silivri", "Sultanbeyli", "Sultangazi", "Şile", "Şişli", "Tuzla", "Ümraniye", "Üsküdar", "Zeytinburnu"], 'Ankara': ["Akyurt", "Altındağ", "Ayaş", "Bala", "Beypazarı", "Çamlıdere", "Çankaya", "Çubuk", "Elmadağ", "Etimesgut", "Evren", "Gölbaşı", "Güdül", "Haymana", "Kahramankazan", "Kalecik", "Keçiören", "Kızılcahamam", "Mamak", "Nallıhan", "Polatlı", "Pursaklar", "Sincan", "Şereflikoçhisar", "Yenimahalle"] };
@@ -75,11 +86,21 @@
       return false;
     });
   }
-  // Bildirim için: tam uygun ve kullanıcının aradığı işlere uyan ilanlar
+  // Bildirim için: tam uygun ve aranan işlere uyan ilanlar
+  const uygunlar = (veri, ozel, p) => sonuclar(veri, ozel, p).filter(x => x.s.durum === 'uygun' && A.herhangi(x.i, p.isler));
+  // Kaydedilen ilanın bitmesine 2 gün ya da daha az kaldıysa hatırlat
+  const hatirlatmalar = takip => (takip || []).map(t => ({ t, g: E.gun(t.s) })).filter(x => x.g != null && x.g >= 0 && x.g <= 2)
+    .map(({ t, g: n }) => ({ id: 'son:' + t.id, baslik: (n === 0 ? 'Son gün bugün: ' : `Son ${n} gün: `) + t.b, yer: t.y || '' }));
+  // Telefonda kayıtlı diğer kişiler (anne, kardeş...) için yeni çıkanlar; "bilinen" uygulamada zaten görülenlerdir
+  const yakinIlanlari = (veri, ozel, l) => (l || []).flatMap(y => {
+    const b = new Set(y.bilinen || []);
+    return uygunlar(veri, ozel, y.profil).filter(x => !b.has(x.i.id)).map(x => ({ id: y.id + ':' + x.i.id, baslik: `${y.ad} için: ${x.i.baslik}`, yer: x.i.ilce || x.i.il || '' }));
+  });
   function bildirimListesi(veri, ozel, profil) {
-    return sonuclar(veri, ozel, profil).filter(x => x.s.durum === 'uygun' && A.herhangi(x.i, profil.isler))
-      .map(x => ({ id: x.i.id, baslik: x.i.baslik, yer: x.i.ilce || x.i.il || '' }))
+    return hatirlatmalar(profil.takip).concat(uygunlar(veri, ozel, profil)
+      .map(x => ({ id: x.i.id, baslik: x.i.baslik, yer: x.i.ilce || x.i.il || '' })))
+      .concat(yakinIlanlari(veri, ozel, profil.yakinlar))
       .concat(duyurular(veri, profil).map(d => ({ id: d.id, baslik: 'ÖSYM: ' + d.baslik, yer: '' })));
   }
-  g.Radar = { ilceler, sonuclar, bildirimListesi, yakinlar, duyurular, kamuYerTutar };
+  g.Radar = { ilceler, sonuclar, uygunlar, bildirimListesi, yakinlar, duyurular, kamuYerTutar };
 })(typeof window !== 'undefined' ? window : globalThis);

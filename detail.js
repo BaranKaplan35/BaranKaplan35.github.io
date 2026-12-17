@@ -15,7 +15,7 @@ const STATS={
  mahkeme:[['6','rol, her biri ayrı ajan'],['3','itiraz hakkı'],['1','gerekçeli karar']],
  kaptorix:[['32','araç'],['16','eylem modülü'],['3','erişim yolu']],
  ders:[['77','ders'],['~40 GB','içerik'],['0','internet bağlantısı']],
- radar:[['4','resmi kaynak'],['4','tarama / gün'],['0 TL','ücret, reklam yok']]};
+ radar:[['3','resmi kaynak'],['4','tarama / gün'],['0 TL','ücret, reklam yok']]};
 const ORDER=['radar','arena','mahkeme','kaptorix','devre','nabiz','agentoffice','ders','emanet','lab','yarisma','ag','izinde','saksi','kelebek'];
 const media=id=>{const p=byId[id];
  if(VID[id])return '<div class="frame dv"><div class="bar"><i></i><i></i><i></i><span>'+esc(p.name)+' · gerçek kayıt</span></div><video src="'+VID[id].src+'" poster="'+VID[id].poster+'" muted loop playsinline preload="metadata" aria-label="'+esc(p.name)+' tanıtım videosu"></video><button class="vplay" aria-label="Sesi aç/kapat" hidden></button></div>';

@@ -35,7 +35,7 @@ public class Kopru {
         try {
             File klasor = new File(a.getCacheDir(), "paylas");
             if (!klasor.exists()) klasor.mkdirs();
-            File f = new File(klasor, "ilan-radar.png");
+            File f = new File(klasor, "guzel-isim.png");
             try (FileOutputStream o = new FileOutputStream(f)) { o.write(Base64.decode(base64, Base64.DEFAULT)); }
             Uri u = FileProvider.getUriForFile(a, "tr.baran.ilanradar.dosyalar", f);
             Intent i = new Intent(Intent.ACTION_SEND).setType("image/png")

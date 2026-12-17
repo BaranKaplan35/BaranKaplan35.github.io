@@ -7,7 +7,8 @@
   const puanAd = p => String(p || '').toUpperCase().replace(/^KPSS\s*/, '').replace(/\s/g, '');
   // Uzun puan türü listelerini kısalt: "P1, P2, P3, P4 ve 26 tür daha"
   const turYaz = t => t.length > 5 ? `${t.slice(0, 4).join(', ')} ve ${t.length - 4} tür daha` : t.join(', ');
-  const gun = iso => iso ? Math.ceil((new Date(iso + 'T23:59:59+03:00') - Date.now()) / 864e5) : null;
+  // Takvim günü farkı (Türkiye saati): bugün bitiyorsa 0, yarın 1, dün bittiyse -1
+  const gun = iso => iso ? Math.floor((new Date(iso + 'T23:59:59+03:00') - Date.now()) / 864e5) : null;
   const tarih = iso => iso ? new Date(iso + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' }) : '';
 
   // Kullanıcının bölümü ilanın istediği bölümle örtüşüyor mu (kelime kökü düzeyinde, kaba bir kontrol)
@@ -20,6 +21,7 @@
   const ISTEGE_BAGLI = /tercih|artı|avantaj|faydalı|varsa|olabilir|gerekmez|şart değil|aranmaz|aranmamaktadır|önemli değil|olması durumunda|bulunması durumunda/;
   function metinSartlari(i, p) {
     const c = Array.isArray(i.ms) ? i.ms.map(low) : low([i.nitelik, i.ozet].filter(Boolean).join('\n')).split(/[\n•*;]|\.\s|,\s|\s-\s/).map(s => s.trim()).filter(Boolean);
+    const acemi = etiketler(i).includes('deneyimsiz');
     const n = [], ekle = t => { if (!n.includes(t)) n.push(t); };
     for (const s of c) {
       const yas = s.match(/(\d{2})\s*[-–]\s*(\d{2})\s*yaş/);
@@ -30,11 +32,30 @@
       const yil = s.match(/(\d{1,2})(?:\s*[-–]\s*\d{1,2})?\s*yıl\S*\s*(?:\S+\s+){0,3}?(tecrübe|deneyim)/);
       if (!ISTEGE_BAGLI.test(s)) {
         if (yil) ekle(`En az ${yil[1]} yıl tecrübe isteniyor olabilir`);
-        else if (/tecrübeli|deneyimli|(tecrübe|deneyim)(si|i|ye|e)?\s*(sahibi|olan|olmak|şart)/.test(s)) ekle('Tecrübe isteniyor olabilir');
+        else if (!acemi && /tecrübeli|deneyimli|(tecrübe|deneyim)(si|i|ye|e)?\s*(sahibi|olan|olmak|şart)/.test(s)) ekle('Tecrübe isteniyor olabilir');
       }
     }
     return n.slice(0, 4);
   }
+
+  // İlan metninde açıkça yazan çalışma koşulları. Yazmıyorsa etiket çıkmaz; "yok" yazıyorsa da çıkmaz.
+  const ETIKET = [
+    ['servis', 'Servis var', /servis(imiz|imkan)|servis(in|i)?\s*(hizmet\S*\s*|araç\S*\s*|imk[aâ]n\S*\s*|güzerg\S*\s*|olana\S*\s*)*(var|mevcut|mecvut|bulunmaktadır|sağlan|güzerg|imk[aâ]n|hizmetimiz)|servis\s*:|personel servisi\s*(var|mevcut|ile|bulun)|(yemek|yol|sgk|maaş|prim|ücret)\s*(\+|,|-|\/|ve)\s*servis(?!\s*(eleman|personel|görevli|şof))|servis\s*(\+|,|\/|ve)\s*yemek\s*(\+|,|var|mevcut|imk|olana|sağlan|\.|$)/,
+      /servis\S*\s*:?\s*(hizmet\S*\s*|imk[aâ]n\S*\s*|araç\S*\s*|güzerg\S*\s*|\(ilçeler\)\s*)*:?\s*(yok|bulunmama|mevcut değil|olmadığı|servis ücret)/],
+    ['yemek', 'Yemek var', /yemek\s*(kart|ücret|para|imk[aâ]n|olana|destek|desteğ|yardım|çek)\S*|yemek\s*:?\s*(var|mevcut|bizden|dahil|sağlan|verilmekte|verilecek|verilir|firma\w* tarafından|iş\s?yer|şirket)|öğün yemek|(yol|servis|sgk|ücret|maaş|prim|ikramiye)\s*(\+|,|-|\/|ve)\s*yemek|yemek\s*\+|multinet|sodexo|setcard|ticket\s*rest/,
+      /yemek\s*:?\s*(imk[aâ]n\S*\s*)?(yok|bulunmama)/],
+    ['tekvardiya', 'Vardiya yok', /vardiya\S*\s*(yok|bulunmama)|vardiyasız|tek vardiya/, /vardiyalı\s*(ve|veya|ya da|\/|-)\s*vardiyasız|vardiyasız\s*(ve|veya|ya da|\/|-)\s*vardiyalı/],
+    ['vardiya', 'Vardiyalı', /vardiyalı|(2|3|iki|üç|ikili|üçlü)\s*('?l[ıiuü])?\s*vardiya|vardiya\s*(sistem|var|düzen|usul|şeklinde)|vardiyadır|gece vardiya|vardiyalar/, /vardiya\S*\s*(yok|bulunmama)|vardiyasız|tek vardiya/],
+    ['deneyimsiz', 'Deneyimsiz olur', /deneyimsiz|tecrübesiz|yetiştirilmek üzere|yetiştirilecek|(deneyim|tecrübe)\S*\s*(şartı\s*)?(aranmıyor|aranmama|aranmaz|gerekmi|gerekmez|gerekmemek|şart değil|önemli değil)/, /(deneyimsiz|tecrübesiz).{0,40}(değerlendirilme|alınma|kabul edilme|başvurma|aramasın)/],
+    ['haftasonu', 'Hafta sonu tatil', /cumartesi\s*(-|–|ve|\/|,|\+|&)?\s*pazar\s*(günleri\s*|günü\s*)?(tatil|izin|çalışma yok|çalışılmamak)|hafta\s*sonu\s*(tatil|izin|çalışma yok|çalışılmamak)|hafta\s*sonları\s*(tatil|izin)|h\.\s?sonu\s*tatil|(haftada|haftanın)\s*(5|beş)\s*gün/, null],
+  ];
+  function etiketler(i) {
+    if (Array.isArray(i.et)) return i.et;
+    if (i.sektor !== 'ozel') return [];
+    const m = low([i.nitelik, i.ozet].filter(Boolean).join('\n') || (i.ms || []).join('\n')).replace(/\s+/g, ' ');
+    return ETIKET.filter(([, , var_, yok]) => var_.test(m) && !(yok && yok.test(m))).map(e => e[0]);
+  }
+  const ETIKET_AD = Object.fromEntries(ETIKET.map(e => [e[0], e[1]]));
 
   function kadroUygun(k, p) {
     // ret: 'ok' | 'q' | 'x' ve sebep
@@ -143,5 +164,5 @@
   const cap = s => s ? s[0].toLocaleUpperCase('tr-TR') + s.slice(1) : s;
   // İlanın hangi kategoriye girdiği (profilde açılıp kapatılabilir)
   const kategori = i => i.sektor === 'ozel' ? 'ozel' : i.tur === 'typ' ? 'typ' : i.tur === 'kpss' ? 'kpss' : i.tur === 'isci' ? 'isci' : i.tur === 'memur' ? 'memur' : i.tur === 'sozlesmeli' ? 'sozlesmeli' : 'diger';
-  g.Eslestir = { eslestir, gun, tarih, SEV_AD, kategori };
+  g.Eslestir = { eslestir, gun, tarih, SEV_AD, kategori, etiketler, ETIKET_AD };
 })(window);

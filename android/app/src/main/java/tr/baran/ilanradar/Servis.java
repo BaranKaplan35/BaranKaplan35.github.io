@@ -157,7 +157,12 @@ public class Servis extends Worker {
             nm.createNotificationChannel(new NotificationChannel(KANAL, "Yeni uygun ilanlar", NotificationManager.IMPORTANCE_DEFAULT));
         PendingIntent ac = PendingIntent.getActivity(c, 0, new Intent(c, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP),
                 PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
-        String baslik = yeni.size() == 1 ? "Sana uygun yeni bir ilan var" : yeni.size() + " yeni ilan sana uygun";
+        // Son gün hatırlatmalarının kimliği "son:" ile başlar (ortak.js)
+        int son = 0;
+        for (String[] y : yeni) if (y[0].startsWith("son:")) son++;
+        int ilan = yeni.size() - son;
+        String baslik = ilan == 0 ? (son == 1 ? "Kaydettiğin ilanın süresi bitiyor" : "Kaydettiğin " + son + " ilanın süresi bitiyor")
+                : ilan == 1 ? "Uygun yeni bir ilan var" : ilan + " yeni uygun ilan var";
         StringBuilder metin = new StringBuilder();
         NotificationCompat.InboxStyle kutu = new NotificationCompat.InboxStyle();
         for (int i = 0; i < Math.min(5, yeni.size()); i++) {

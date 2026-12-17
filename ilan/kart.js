@@ -22,11 +22,11 @@
 
   function logo(c, x, y, b) {
     c.save(); c.translate(x, y);
-    c.fillStyle = '#fff'; c.globalAlpha = .14; yuvarlak(c, 0, 0, b, b, b * .25); c.fill(); c.globalAlpha = 1;
-    c.strokeStyle = '#fff'; c.lineWidth = b * .065; c.lineCap = 'round';
-    c.globalAlpha = .45; c.beginPath(); c.arc(b / 2, b / 2, b * .3, 0, 7); c.stroke(); c.globalAlpha = 1;
-    c.beginPath(); c.arc(b / 2, b / 2, b * .15, 0, 7); c.stroke();
-    c.beginPath(); c.moveTo(b / 2, b / 2); c.lineTo(b * .715, b * .285); c.stroke();
+    const o = b / 320; c.scale(o, o); c.translate(-96, -102);
+    c.strokeStyle = '#fff'; c.lineWidth = 30; c.beginPath(); c.moveTo(196, 192); c.lineTo(196, 168); c.arcTo(196, 132, 232, 132, 36); c.lineTo(280, 132); c.arcTo(316, 132, 316, 168, 36); c.lineTo(316, 192); c.stroke();
+    c.fillStyle = '#fff'; yuvarlak(c, 104, 186, 304, 206, 46); c.fill();
+    c.fillStyle = R.marka; for (const g of [202, 310]) { c.beginPath(); c.arc(g, 262, 18, 0, 7); c.fill(); }
+    c.strokeStyle = R.marka; c.lineWidth = 28; c.lineCap = 'round'; c.beginPath(); c.moveTo(194, 310); c.quadraticCurveTo(256, 366, 318, 310); c.stroke();
     c.restore();
   }
   function yuvarlak(c, x, y, w, h, r) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); }
@@ -58,7 +58,7 @@
     // Üst şerit
     c.fillStyle = R.marka; c.fillRect(0, 0, W, 190);
     logo(c, KENAR, 55, 80);
-    c.fillStyle = '#fff'; c.font = font(600, 42); c.textBaseline = 'middle'; c.fillText('İlan Radar', KENAR + 104, 95);
+    c.fillStyle = '#fff'; c.font = font(600, 42); c.textBaseline = 'middle'; c.fillText('Güzel İşim', KENAR + 104, 95);
     c.font = font(400, 28); c.fillStyle = '#c3cde0'; c.textAlign = 'right'; c.fillText(TUR[i.sektor === 'ozel' ? 'ozel' : i.tur] || 'İş ilanı', W - KENAR, 95); c.textAlign = 'left';
 
     let y = 270; c.textBaseline = 'alphabetic';
@@ -72,11 +72,11 @@
 
     // Bilgi kutuları
     y += 24;
-    const gun = i.sonBasvuru ? Math.ceil((new Date(i.sonBasvuru + 'T23:59:59+03:00') - Date.now()) / 864e5) : null;
+    const gun = i.sonBasvuru ? Math.floor((new Date(i.sonBasvuru + 'T23:59:59+03:00') - Date.now()) / 864e5) : null;
     const tarih = i.sonBasvuru ? new Date(i.sonBasvuru + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' }) : '';
     const kutular = [
       ['Çalışma yeri', i.ilce ? `${i.ilce}, ${i.il}` : (i.il || 'Belirtilmemiş')],
-      ['Son başvuru', tarih ? `${tarih}${gun != null && gun >= 0 ? ` (${gun} gün)` : ''}` : 'Belirtilmemiş'],
+      ['Son başvuru', tarih ? `${tarih}${gun != null && gun >= 0 ? ` (${gun ? gun + ' gün' : 'bugün'})` : ''}` : 'Belirtilmemiş'],
       ['Alınacak kişi', i.kadroSayisi ? `${i.kadroSayisi} kişi` : 'Belirtilmemiş'],
     ];
     const kh = 128, kw = (W - KENAR * 2 - 24) / 2;

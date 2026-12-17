@@ -12,6 +12,9 @@ const deneyimDuzelt = i => {
   return i;
 };
 import { kpssDuyurular } from './osym.mjs';
+// Etiketler (servis var, yemek var...) uygulamayla aynı kuraldan çıksın diye eslestir.js burada da kullanılır
+globalThis.window = globalThis;
+await import('../eslestir.js');
 
 const BASE = 'https://www.ilan.gov.tr';
 const LIST = p => `${BASE}/ilan/tum-ilanlar/personel-alimi?ats=5&currentPage=${p}`;
@@ -32,6 +35,8 @@ const OZEL_ILLER = [
   { il: 'Manisa', maxSayfa: 80, maxDetay: 600 },
   { il: 'İstanbul', maxSayfa: 300, maxDetay: 700 },
   { il: 'Ankara', maxSayfa: 200, maxDetay: 700 },
+  { il: 'Bursa', maxSayfa: 150, maxDetay: 700 },
+  { il: 'Kocaeli', maxSayfa: 150, maxDetay: 700 },
 ];
 const slug = s => s.toLocaleLowerCase('tr-TR').replace(/[çğıöşü]/g, c => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' }[c])).replace(/[^a-z0-9]+/g, '-');       // çıkarım şeması değişince eski ilanlar yeniden okunur
 
@@ -157,7 +162,7 @@ async function ozelTopla(page, { il, maxSayfa, maxDetay }) {
     if (satir.length) {
       const t = today();
       const ilanlar = sonuc.filter(i => !i.sonBasvuru || i.sonBasvuru >= t).sort((a, b) => (b.eklendi || '').localeCompare(a.eklendi || '') || (a.sonBasvuru || '9').localeCompare(b.sonBasvuru || '9'));
-      for (const i of ilanlar) i.ms = metinCumleleri(i);
+      for (const i of ilanlar) { i.ms = metinCumleleri(i); delete i.et; i.et = globalThis.Eslestir.etiketler(i); }
       await fs.writeFile(dosya, JSON.stringify({ guncelleme: new Date().toISOString(), kaynak: 'İŞKUR', il, ilanlar }));
       st.toplam = ilanlar.length;
       st.eksik = ilanlar.filter(i => i.eksik).length;
