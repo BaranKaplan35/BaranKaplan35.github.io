@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="../fontlar/plex.css">
 <style>
 :root{
-  --zemin:#ffffff; --zemin2:#f4f5f7; --metin:#18202c; --ikincil:#5d6878; --ucuncul:#8a94a3; --cizgi:#e3e7ed;
+  --zemin:#ffffff; --zemin2:#f4f5f7; --metin:#18202c; --ikincil:#5d6878; --ucuncul:#687384; --cizgi:#e3e7ed;
   --marka:#1b3a6b; --ok:#1e7a46; --marka-k:#132b52; --marka-a:#e8eef8; --uyari:#8a5300; --hata:#b42318; --koyu:#0f1d33;
 }
 *{box-sizing:border-box}
@@ -108,14 +108,13 @@ section.gri{background:var(--zemin2)}
 .tablo thead th{font-weight:600;font-size:15px;color:var(--ikincil);background:#fafbfc}
 .tablo thead th:last-child{color:var(--marka-k)}
 .tablo tbody th{font-weight:500;width:32%}
-.tablo td:first-of-type{color:var(--ikincil)}
 .tablo td:last-child{font-weight:500}
 .tablo tr:last-child>*{border-bottom:0}
 .tablo .y{display:flex;gap:8px;align-items:flex-start}
 .tablo .y svg.i{color:var(--ok);margin-top:3px;width:16px;height:16px}
 @media (max-width:640px){.tablo th,.tablo td{padding:11px 12px;font-size:14.5px}}
 
-.kaynaklar{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+.kaynaklar{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:36px}
 .kaynak{background:#fff;border:1px solid var(--cizgi);border-radius:14px;padding:20px}
 .kaynak b{display:block;font-size:34px;line-height:1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .kaynak strong{display:block;margin-top:10px;font-weight:600}
@@ -217,7 +216,7 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <li><svg class="i"><use href="#i-tik"/></svg><div><b>Yaş aralığı</b><span>“18-30 yaş arası” gibi şartlar</span></div></li>
         <li><svg class="i"><use href="#i-tik"/></svg><div><b>Oturduğun yer</b><span>İŞKUR'un ilçe ve il ikamet şartı</span></div></li>
         <li><svg class="i"><use href="#i-tik"/></svg><div><b>Cinsiyet</b><span>Tek cinsiyete açılan kadrolar</span></div></li>
-        <li><svg class="i"><use href="#i-tik"/></svg><div><b>Ehliyet</b><span>Şoför, operatör gibi işler</span></div></li>
+        <li><svg class="i"><use href="#i-tik"/></svg><div><b>Ehliyet</b><span>Şoför, kurye, forklift gibi işler</span></div></li>
         <li><svg class="i"><use href="#i-tik"/></svg><div><b>Özel durum</b><span>Engelli ve eski hükümlü kontenjanları</span></div></li>
         <li><svg class="i"><use href="#i-tik"/></svg><div><b>Son başvuru</b><span>Süresi geçen ilan görünmez</span></div></li>
       </ul>
@@ -239,21 +238,19 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <section id="fark">
   <div class="sar">
-    <h2>Diğer ilan uygulamalarından farkı</h2>
-    <p class="giris">Çoğu ilan uygulaması ilanları listeler, hangisine başvurabileceğini senin bulmanı bekler. Üstüne aylık ücret ya da reklam ister.</p>
+    <h2>Neyi farklı yapıyor</h2>
+    <p class="giris">İlanları sadece listelemez. Hangisine başvurabileceğini senin yerine kontrol eder ve nedenini gösterir.</p>
     <div class="tablo">
       <table>
-        <thead><tr><td></td><th scope="col">Çoğu ilan uygulaması</th><th scope="col">İlan Radar</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Ücret</th><td>Aylık abonelik ya da jeton</td><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>Ücretsiz</span></td></tr>
-          <tr><th scope="row">Reklam</th><td>Var</td><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>Yok</span></td></tr>
-          <tr><th scope="row">Üyelik</th><td>Genelde gerekli</td><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>Gerekmez</span></td></tr>
-          <tr><th scope="row">Başvurabilir miyim?</th><td>İlan metnini sen okursun</td><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>Şartları kontrol edip yazar</span></td></tr>
-          <tr><th scope="row">Oturduğun ilçe</th><td>Hesaba katılmaz</td><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>İkamet şartı ve yakın ilçeler</span></td></tr>
-          <tr><th scope="row">Özel sektör</th><td>Genelde sadece kamu</td><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>Kamu ve özel bir arada</span></td></tr>
-          <tr><th scope="row">KPSS tercih dönemi</th><td>Haberi kendin takip edersin</td><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>Açılınca bildirim gelir</span></td></tr>
-          <tr><th scope="row">Başvuru takibi</th><td>Nadiren</td><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>Kaydettim, başvurdum, sınav, sonuç</span></td></tr>
-          <tr><th scope="row">Bilgilerin</th><td>Sunucuda hesabında</td><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>Sadece telefonunda</span></td></tr>
+          <tr><th scope="row">Ücret</th><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>Ücretsiz, uygulama içi satın alma yok</span></td></tr>
+          <tr><th scope="row">Reklam ve üyelik</th><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>Yok</span></td></tr>
+          <tr><th scope="row">Başvurabilir miyim?</th><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>İlanın şartlarını kontrol eder, nedenini yazar</span></td></tr>
+          <tr><th scope="row">Emin olamadığı ilan</th><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>“Kontrol et” diye ayrılır, sana uygun diye gösterilmez</span></td></tr>
+          <tr><th scope="row">Oturduğun ilçe</th><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>İkamet şartını ve yakın ilçeleri hesaba katar</span></td></tr>
+          <tr><th scope="row">İlan türü</th><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>Kamu ve özel sektör bir arada</span></td></tr>
+          <tr><th scope="row">Başvuru takibi</th><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>Kaydettim, başvurdum, sınav, sonuç</span></td></tr>
+          <tr><th scope="row">Bilgilerin</th><td><span class="y"><svg class="i"><use href="#i-tik"/></svg>Telefonunda kalır</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -267,7 +264,6 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <div class="kaynaklar">
       <div class="kaynak"><b id="k-gov">–</b><strong>ilan.gov.tr</strong><span>Kamu memur, sözleşmeli ve işçi alımları</span></div>
       <div class="kaynak"><b id="k-iskur">–</b><strong>İŞKUR</strong><span>İzmir, Manisa, İstanbul, Ankara özel sektör ve tüm Türkiye kamu işçi ilanları</span></div>
-      <div class="kaynak"><b id="k-osym">–</b><strong>ÖSYM</strong><span>KPSS tercih dönemleri ve sonuç duyuruları</span></div>
       <div class="kaynak"><b>4</b><strong>tarama / gün</strong><span id="k-son">Son tarama bilgisi yükleniyor</span></div>
     </div>
   </div>
@@ -293,7 +289,7 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       </ol>
       <p class="surum" style="margin-top:24px">iPhone'da uygulama yok ama <a href="../ilan/" style="color:#fff">tarayıcı sürümü</a> aynı işi yapar; Safari'de “Ana Ekrana Ekle” dersen uygulama gibi açılır.</p>
     </div>
-    <div class="telefon"><img src="img/liste.jpg" alt="Uygulamanın ana ekranı: 84 uygun ilan, arama kutusu ve ilan kartları" loading="lazy"></div>
+    <div class="telefon"><img src="img/liste.jpg" alt="Uygulamanın ana ekranı: uygun ilan sayısı, arama kutusu ve ilan kartları" loading="lazy"></div>
   </div>
 </section>
 
@@ -305,6 +301,7 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <details><summary>Başvuruyu uygulama mı yapıyor?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Hayır. Uygulama ilanları süzer ve sana uygun olanları gösterir. Başvuru için ilanın resmi sayfasına (İŞKUR, ilan.gov.tr ya da kurumun sitesi) gidersin; uygulama seni oraya götürür.</p></details>
       <details><summary>Bilgilerimi kim görüyor?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Kimse. Okulun, puanın, yaşın ve ilçen sadece telefonunda saklanır, hiçbir sunucuya gönderilmez. Uygulama ilan listesini indirir, eşleştirmeyi telefonunda yapar. Ayrıntılar <a href="gizlilik.html">gizlilik politikasında</a>.</p></details>
       <details><summary>İlan bilgileri hatalı olabilir mi?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Olabilir. Kamu ilanlarının özetleri yapay zekâyla çıkarılır ve bazen yanılabilir. Başvurmadan önce resmi ilan metnini mutlaka oku; uygulama her ilanda bu bağlantıyı verir.</p></details>
+      <details><summary>KPSS tercih dönemini haber veriyor mu?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Hayır. ÖSYM sitesi otomatik okumaya izin vermiyor. Tercih tarihlerini <a href="https://www.osym.gov.tr/">osym.gov.tr</a> üzerinden takip et.</p></details>
       <details><summary>Hangi illerin ilanları var?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Kamu ilanları Türkiye'nin her yerinden geliyor. Özel sektör ilanları il il okunuyor; şu an İzmir, Manisa, İstanbul ve Ankara var. Başka iller de sırayla eklenecek.</p></details>
       <details><summary>Telefon “zararlı olabilir” diye uyarıyor, güvenli mi?<svg class="i"><use href="#i-asagi"/></svg></summary><p>Android, Play Store dışından gelen her uygulama için bu uyarıyı gösterir. İlan Radar sadece internet ve bildirim izni ister; rehberine, konumuna ya da dosyalarına erişmez. Kaynak kodu da herkese açık.</p></details>
     </div>
@@ -313,14 +310,14 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <footer>
   <div class="sar">
-    <span>İlan Radar'ı <a href="../">Baran Kaplan</a> yaptı. Resmî bir kurum uygulaması değildir.</span>
-    <span><a href="gizlilik.html">Gizlilik politikası</a> &nbsp; <a href="https://github.com/BaranKaplan35/barankaplan35.github.io/tree/main/android">Kaynak kodu</a></span>
+    <span>İlan Radar'ı <a href="../">Baran Kaplan</a> yaptı. Bir <a href="https://raintigerstudio.com">Raintiger Studio</a> uygulaması. Resmî bir kurum uygulaması değildir.</span>
+    <span><a href="mailto:raintigerstudio@gmail.com?subject=İlan Radar">raintigerstudio@gmail.com</a> &nbsp; <a href="gizlilik.html">Gizlilik politikası</a> &nbsp; <a href="https://github.com/BaranKaplan35/barankaplan35.github.io/tree/main/android">Kaynak kodu</a></span>
   </div>
 </footer>
 
-<script src="../ilan/eslestir.js?v=13"></script>
+<script src="../ilan/eslestir.js?v=14"></script>
 <script src="../ilan/arama.js?v=8"></script>
-<script src="../ilan/ortak.js?v=13"></script>
+<script src="../ilan/ortak.js?v=14"></script>
 <script>
 (function () {
   const $ = s => document.querySelector(s);
@@ -382,7 +379,6 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     const iskur = ozelToplam + v.ilanlar.filter(i => i.kaynak === 'İŞKUR').length;
     $('#k-gov').textContent = sayi(v.ilanlar.filter(i => !i.kaynak || i.kaynak === 'ilan.gov.tr').length);
     $('#k-iskur').textContent = sayi(iskur);
-    $('#k-osym').textContent = sayi((v.duyurular || []).length);
     const g = new Date(v.guncelleme);
     const saat = g.toLocaleString('tr-TR', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
     $('#k-son').textContent = 'Son tarama ' + saat;

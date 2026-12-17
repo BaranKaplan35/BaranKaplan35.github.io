@@ -22,6 +22,12 @@
       Demirci: ['Gördes', 'Köprübaşı', 'Selendi'], Gördes: ['Akhisar', 'Demirci', 'Köprübaşı'], Kula: ['Salihli', 'Selendi', 'Köprübaşı'], Sarıgöl: ['Alaşehir'], Selendi: ['Kula', 'Demirci'], Köprübaşı: ['Gördes', 'Demirci', 'Kula', 'Salihli'],
     },
   };
+  const ILCELER = { 'İstanbul': ["Adalar", "Arnavutköy", "Ataşehir", "Avcılar", "Bağcılar", "Bahçelievler", "Bakırköy", "Başakşehir", "Bayrampaşa", "Beşiktaş", "Beykoz", "Beylikdüzü", "Beyoğlu", "Büyükçekmece", "Çatalca", "Çekmeköy", "Esenler", "Esenyurt", "Eyüpsultan", "Fatih", "Gaziosmanpaşa", "Güngören", "Kadıköy", "Kağıthane", "Kartal", "Küçükçekmece", "Maltepe", "Pendik", "Sancaktepe", "Sarıyer", "Silivri", "Sultanbeyli", "Sultangazi", "Şile", "Şişli", "Tuzla", "Ümraniye", "Üsküdar", "Zeytinburnu"], 'Ankara': ["Akyurt", "Altındağ", "Ayaş", "Bala", "Beypazarı", "Çamlıdere", "Çankaya", "Çubuk", "Elmadağ", "Etimesgut", "Evren", "Gölbaşı", "Güdül", "Haymana", "Kahramankazan", "Kalecik", "Keçiören", "Kızılcahamam", "Mamak", "Nallıhan", "Polatlı", "Pursaklar", "Sincan", "Şereflikoçhisar", "Yenimahalle"] };
+  // İlçe listesi bilinen illerde seçim kutusu gösterilir; yazım hatası yüzünden ilan kaçmasın
+  function ilceler(il) {
+    const k = Object.keys(KOMSU).find(x => low(x) === low(il)); if (k) return Object.keys(KOMSU[k]).sort((a, b) => a.localeCompare(b, 'tr'));
+    return ILCELER[Object.keys(ILCELER).find(x => low(x) === low(il))] || [];
+  }
   function yakinlar(il, ilce) {
     const t = Object.entries(KOMSU).find(([k]) => low(k) === low(il)); if (!t) return [];
     const e = Object.entries(t[1]).find(([k]) => low(k) === low(ilce)); return e ? e[1] : [];
@@ -75,5 +81,5 @@
       .map(x => ({ id: x.i.id, baslik: x.i.baslik, yer: x.i.ilce || x.i.il || '' }))
       .concat(duyurular(veri, profil).map(d => ({ id: d.id, baslik: 'ÖSYM: ' + d.baslik, yer: '' })));
   }
-  g.Radar = { sonuclar, bildirimListesi, yakinlar, duyurular, kamuYerTutar };
+  g.Radar = { ilceler, sonuclar, bildirimListesi, yakinlar, duyurular, kamuYerTutar };
 })(typeof window !== 'undefined' ? window : globalThis);

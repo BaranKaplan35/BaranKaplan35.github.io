@@ -8,7 +8,7 @@
     { k: 'sozlesmeli', ad: 'Kamu sözleşmeli', acik: '4/B sözleşmeli personel alımları', hazir: true },
     { k: 'isci', ad: 'Kamu işçi', acik: 'İŞKUR üzerinden kura ile alınan sürekli işçiler', hazir: true },
     { k: 'ozel', ad: 'Özel sektör', acik: 'İŞKUR\'daki yakınındaki özel sektör ilanları', hazir: true },
-    { k: 'kpss', ad: 'KPSS tercih dönemleri', acik: 'ÖSYM merkezi yerleştirme, P94 ile binlerce kadro', hazir: true },
+    { k: 'kpss', ad: 'KPSS tercih hatırlatması', acik: 'Tarihleri otomatik okuyamıyorum; ÖSYM sayfasına kısayol koyarım', hazir: true },
     { k: 'typ', ad: 'TYP (Toplum Yararına Program)', acik: 'Okul, belediye gibi yerlerde geçici işler', hazir: true },
   ];
   const OZEL_DURUM = [['engelli', 'Engelli belgem var'], ['eski hükümlü', 'Eski hükümlüyüm'], ['tmy', 'TMY kapsamındayım']];
@@ -63,20 +63,23 @@
   function kurulumCiz() {
     const s = taslak;
     const ozelVar = (veri.ozelIller || []).some(x => low(x.il) === low(s.il));
+    const ilceListe = window.Radar.ilceler(s.il);
     const yakin = s.ilce ? window.Radar.yakinlar(s.il, s.ilce) : [];
     const sayfalar = [
       ['Seni tanıyalım', 'İlanların şartlarını bu bilgilerle kontrol edeceğim. Bilgilerin sadece bu telefonda saklanır.', () => `
         <div class="alan"><span class="etiket">Bitirdiğin en son okul</span><div class="secenek" data-k="egitim">${E.SEV_AD.map((a, i) => opt(a, i, s.egitim == i)).join('')}</div></div>
         ${s.egitim >= 3 ? `<div class="alan"><label for="k-bolum">Bölümün</label><input id="k-bolum" type="text" data-k="bolum" value="${esc(s.bolum || '')}" placeholder="Örneğin bilgisayar programcılığı"><small>Ön lisans ve lisans ilanlarının çoğu belirli bölüm ister; bölümünü yazarsan buna göre kontrol ederim.</small></div>` : ''}
         <div class="alan"><span class="etiket">Cinsiyet</span><div class="secenek" data-k="cinsiyet">${opt('Kadın', 'kadin', s.cinsiyet === 'kadin')}${opt('Erkek', 'erkek', s.cinsiyet === 'erkek')}</div><small>Bazı kadrolar yalnızca tek cinsiyete açılır.</small></div>
-        <div class="alan"><span class="etiket">Sürücü belgen var mı?</span><div class="secenek" data-k="ehliyet">${opt('Var', 'var', s.ehliyet === 'var')}${opt('Yok', 'yok', s.ehliyet === 'yok')}</div><small>Şoförlük ve operatörlük ilanlarında aranır.</small></div>
+        <div class="alan"><span class="etiket">Sürücü belgen var mı?</span><div class="secenek" data-k="ehliyet">${opt('Var', 'var', s.ehliyet === 'var')}${opt('Yok', 'yok', s.ehliyet === 'yok')}</div><small>Şoförlük, kuryelik ve forklift ilanlarında aranır.</small></div>
         <div class="alan"><label for="k-yas">Yaşın</label><input id="k-yas" type="number" inputmode="numeric" data-k="yas" value="${esc(s.yas)}" placeholder="Örneğin 19"></div>`],
       ['KPSS puanın', 'Sınava girmediysen bu adımı boş geçebilirsin.', () => `
         <div class="alan"><span class="etiket">Puan türü</span><div class="secenek" data-k="puanTuru">${['P94', 'P93', 'P3', 'P10'].map(p => opt(p, p, s.puanTuru === p)).join('')}</div><small>Lise için P94, ön lisans için P93, lisans için P3.</small></div>
         <div class="alan"><label for="k-puan">Puan</label><input id="k-puan" type="number" inputmode="decimal" step="0.01" data-k="puan" value="${esc(s.puan)}" placeholder="Örneğin 70"></div>`],
       ['Nerede oturuyorsun?', 'Kamu işçi ilanlarında e-Devlet\'teki adresin esas alınır. Özel sektörde evine yakın işleri öne çıkarırım.', () => `
         <div class="alan"><label for="k-il">İl</label><select id="k-il" data-k="il">${ILLER.map(i => `<option${i === s.il ? ' selected' : ''}>${i}</option>`).join('')}</select></div>
-        <div class="alan"><label for="k-ilce">İlçe</label><input id="k-ilce" type="text" data-k="ilce" value="${esc(s.ilce)}" placeholder="Örneğin Menemen"></div>
+        <div class="alan"><label for="k-ilce">İlçe</label>${ilceListe.length
+          ? `<select id="k-ilce" data-k="ilce"><option value="">Seç</option>${ilceListe.map(x => `<option${low(x) === low(s.ilce) ? ' selected' : ''}>${esc(x)}</option>`).join('')}</select>`
+          : `<input id="k-ilce" type="text" data-k="ilce" value="${esc(s.ilce)}" placeholder="İlçeni yaz">`}</div>
         <div class="alan"><span class="etiket">Kamu ilanlarını nereden göstereyim?</span><div class="secenek" data-k="kamuKapsam">${opt('Sadece ' + s.il, 'il', (s.kamuKapsam || 'il') === 'il')}${opt('Tüm Türkiye', 'turkiye', s.kamuKapsam === 'turkiye')}</div><small>Memur ve sözleşmeli ilanların çoğunda ikamet şartı yok; başka şehre taşınabilirsen Tüm Türkiye'yi seç.</small></div>`],
       ['Hangi ilanları görmek istersin?', 'Seçimlerini daha sonra Profil\'den değiştirebilirsin.', () => `
         <div class="alan"><div class="kat" data-k="kategoriler">${KATEGORI.map(x => `<button class="${s.kategoriler.includes(x.k) ? 'on' : ''}" data-v="${x.k}"><span class="kutu">${ic('tik')}</span><span><b>${esc(x.ad)}</b><span>${esc(x.acik)}${x.k === 'ozel' && !ozelVar ? `. ${esc(s.il)} için henüz eklenmedi.` : ''}</span></span></button>`).join('')}</div></div>
@@ -96,10 +99,18 @@
       const k = o.dataset.k, v = b.dataset.v;
       if ('coklu' in o.dataset || k === 'kategoriler') { const a = s[k]; a.includes(v) ? a.splice(a.indexOf(v), 1) : a.push(v); }
       else s[k] = k === 'egitim' ? +v : (s[k] === v && (k === 'cinsiyet' || k === 'ehliyet') ? '' : v);
+      if (k === 'egitim' && !s.puan) s.puanTuru = s.egitim >= 4 ? 'P3' : s.egitim === 3 ? 'P93' : 'P94';
       kurulumCiz();
     }));
-    document.querySelectorAll('input[data-k],select[data-k]').forEach(i => i.addEventListener('input', () => { s[i.dataset.k] = i.value; }));
+    document.querySelectorAll('input[data-k],select[data-k]').forEach(i => i.addEventListener('input', () => {
+      s[i.dataset.k] = i.value;
+      if (i.dataset.k === 'il') { s.ilce = ''; kurulumCiz(); }
+    }));
     $('#ileri').onclick = () => {
+      const hata = adim === 0 && s.yas !== '' && s.yas != null && !(+s.yas >= 15 && +s.yas <= 80) ? 'Yaşını kontrol et'
+        : adim === 1 && s.puan !== '' && s.puan != null && !(+s.puan > 0 && +s.puan <= 100) ? 'KPSS puanı 0 ile 100 arasında olmalı'
+        : adim === 2 && ilceListe.length && !ilceListe.some(x => low(x) === low(s.ilce)) ? 'İlçeni seç' : '';
+      if (hata) { toast(hata); return; }
       if (adim < sayfalar.length - 1) { adim++; kurulumCiz(); window.scrollTo(0, 0); return; }
       const ilDegisti = !profil || low(profil.il) !== low(s.il);
       profil = { ...s, puan: s.puan ? +s.puan : null, yas: s.yas ? +s.yas : null, ilce: String(s.ilce).trim() };
@@ -122,12 +133,19 @@
     const sira = { x: 0, q: 1, ok: 2 };
     const nedenler = s.nedenler.filter(n => !/^Son başvuru/.test(n.t)).sort((a, b) => sira[a.k] - sira[b.k]).slice(0, 3);
     return `<div class="kart" data-id="${esc(i.id)}" role="button" tabindex="0">
-      <div class="ust"><div style="flex:1"><h3>${esc(i.baslik)}</h3><div class="kurum">${kurum}</div></div>${rozet}</div>
+      <div class="ust"><div style="flex:1"><h3>${esc(unvan(i.baslik))}</h3><div class="kurum">${kurum}</div></div>${rozet}</div>
       <div class="meta"><span class="${s.ilceAyni ? 'yakin' : ''}">${ic('pin')}${esc(yerAd(i))}</span>${i.kadroSayisi ? `<span>${ic('kisi')}${i.kadroSayisi} kişi</span>` : ''}${g != null ? `<span class="${g <= 3 ? 'acil' : ''}">${ic('saat')}${g <= 0 ? 'Bugün son gün' : g + ' gün kaldı'}</span>` : ''}</div>
       ${nedenGoster && nedenler.length ? `<ul class="neden">${nedenler.map(n => `<li class="${n.k}">${ic(n.k === 'ok' ? 'tik' : n.k === 'q' ? 'soru' : 'carpi')}<span>${esc(n.t)}</span></li>`).join('')}</ul>` : ''}
     </div>`;
   }
   // Kurum adları büyük harfle geliyor: "MENEMEN BELEDİYESİ" -> "Menemen Belediyesi"
+  // İŞKUR metinlerinin çoğu TAMAMEN BÜYÜK HARF: okunur cümle düzenine çevir
+  function cumle(s) {
+    s = String(s || '').replace(/\*{2,}/g, '').trim(); const h = s.replace(/[^A-Za-zÇĞİÖŞÜçğıöşü]/g, '');
+    if (h.length < 20 || h.replace(/[^A-ZÇĞİÖŞÜ]/g, '').length / h.length < .6) return s;
+    return s.toLocaleLowerCase('tr-TR').replace(/(^|[.!?:;•\n]\s*)([a-zçğıöşü])/g, (m, a, c) => a + c.toLocaleUpperCase('tr-TR')).replace(/(^|[^a-zçğıöşü])(sgk|cnc|işkur|avm|src|myk|kpss|osb|kdv|erp|sap)(?![a-zçğıöşü])/gi, (m, a, w) => a + w.toLocaleUpperCase('tr-TR'));
+  }
+  const unvan = s => String(s || '').replace(/(\S)\(/g, '$1 (').replace(/\)(?=[^\s)/,.])/g, ') ').replace(/\s+\)/g, ')');
   function bas(s) { if (!s) return ''; return s === s.toLocaleUpperCase('tr-TR') ? s.toLocaleLowerCase('tr-TR').replace(/(^|[\s(./-])(\S)/g, (m, a, c) => a + c.toLocaleUpperCase('tr-TR')).replace(/\b(Ve|İle|Ait)\b/g, w => w.toLocaleLowerCase('tr-TR')) : s; }
   function ust(baslik, alt) {
     const t = veri.guncelleme ? new Date(veri.guncelleme).toLocaleString('tr-TR', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }) : '';
@@ -262,11 +280,14 @@
   function mesafeCipleri() {
     if (!profil.kategoriler.includes('ozel') || !profil.ilce) return '';
     const k = profil.ozelKapsam || 'yakin';
-    return `<div class="filtre"><span class="etk">Özel sektör</span>${[['ilce', profil.ilce], ['yakin', profil.ilce + ' ve yakını'], ['il', 'Tüm ' + profil.il]].map(([v, a]) => `<button class="chip${k === v ? ' on' : ''}" data-kapsam="${v}">${esc(a)}</button>`).join('')}</div>`;
+    return `<div class="filtre"><span class="etk">Özel sektör</span>${[['ilce', profil.ilce], ['yakin', 'Yakını dahil'], ['il', 'Tüm ' + profil.il]].map(([v, a]) => `<button class="chip${k === v ? ' on' : ''}" data-kapsam="${v}">${esc(a)}</button>`).join('')}</div>`;
   }
   function duyuruKartlari() {
     const tip = { tercih: 'Tercih dönemi', sonuc: 'Sonuçlar açıklandı', sinav: 'Sınav başvurusu' };
-    return window.Radar.duyurular(veri, profil).slice(0, 2).map(d => `<a class="kart duyuru" href="${esc(d.url)}" target="_blank" rel="noopener"><div class="ust"><div style="flex:1"><h3>${esc(d.baslik)}</h3><div class="kurum">ÖSYM${d.yayim ? ', ' + esc(E.tarih(d.yayim)) : ''}</div></div><span class="rozet">${tip[d.tip] || 'Duyuru'}</span></div></a>`).join('');
+    // ÖSYM sitesi otomatik okumaya izin vermiyor: yeni duyuru yoksa kullanıcıyı açıkça ÖSYM'ye yönlendir
+    const taze = window.Radar.duyurular(veri, profil).slice(0, 2);
+    if (!taze.length) return profil.puan && profil.kategoriler.includes('kpss') ? `<a class="kart duyuru" href="https://www.osym.gov.tr/" target="_blank" rel="noopener"><div class="ust"><div style="flex:1"><h3>KPSS tercihini ÖSYM'den takip et</h3><div class="kurum">Tercih dönemlerini otomatik takip edemiyorum, buradan bildirim gelmez.</div></div>${ic('dis')}</div></a>` : '';
+    return taze.map(d => `<a class="kart duyuru" href="${esc(d.url)}" target="_blank" rel="noopener"><div class="ust"><div style="flex:1"><h3>${esc(d.baslik)}</h3><div class="kurum">ÖSYM${d.yayim ? ', ' + esc(E.tarih(d.yayim)) : ''}</div></div><span class="rozet">${tip[d.tip] || 'Duyuru'}</span></div></a>`).join('');
   }
   // Şartları açıkça tutan ilanlar önce: cinsiyet/yaş açıkça uyan, kendi ilçesinde, il içinde
   const onPuan = ({ i, s }) => s.nedenler.filter(n => n.k === 'ok').length + (s.ilceAyni ? 2 : 0) + (s.yakin ? 1 : 0)
@@ -328,8 +349,9 @@
           : `<p style="padding-top:12px">Yeni uygun ilan çıktığında bildirim almak için uygulamayı Android telefonuna kur. Play Store dışından indirildiği için telefon kurulumda bir kez onay ister.</p>`}</div>
         ${uygulamaIcinde() ? '' : `<a class="btn" href="indir/ilan-radar.apk" download>${ic('indir')}Android uygulamasını indir</a>`}
         <div class="bolum-baslik">Kaynaklar</div>
-        <div class="blok"><dl>${satir('ilan.gov.tr', 'Kamu personel alımları')}${satir('İŞKUR', `Kamu işçi ilanları ve ${esc((veri.ozelIller || []).map(x => x.il).join(', ') || 'seçili iller')} özel sektör ilanları`)}${satir('İŞKUR TYP', 'Toplum Yararına Program başvuruları')}${satir('ÖSYM', 'KPSS tercih ve sonuç duyuruları')}</dl></div>
-        <p class="dipnot">İlanlar günde dört kez resmi kaynaklardan okunur. Kamu ilanlarının özetleri yapay zekâ ile çıkarılır ve hatalı olabilir; başvurmadan önce resmi ilan metnini oku. Başvurular ilgili kurumun sitesinden yapılır. <a href="../radar/gizlilik.html" target="_blank" rel="noopener" style="color:inherit">Gizlilik politikası</a></p>`;
+        <div class="blok"><dl>${satir('ilan.gov.tr', 'Kamu personel alımları')}${satir('İŞKUR', `Kamu işçi ilanları ve ${esc((veri.ozelIller || []).map(x => x.il).join(', ') || 'seçili iller')} özel sektör ilanları`)}${satir('İŞKUR TYP', 'Toplum Yararına Program başvuruları')}</dl></div>
+        <p class="dipnot">İlanlar günde dört kez resmi kaynaklardan okunur. Kamu ilanlarının özetleri yapay zekâ ile çıkarılır ve hatalı olabilir; başvurmadan önce resmi ilan metnini oku. Başvurular ilgili kurumun sitesinden yapılır. <a href="../radar/gizlilik.html" target="_blank" rel="noopener" style="color:inherit">Gizlilik politikası</a></p>
+        <p class="dipnot">İlan Radar, Baran Kaplan tarafından <a href="https://raintigerstudio.com" target="_blank" rel="noopener" style="color:inherit">Raintiger Studio</a> adıyla geliştirildi. Öneri ve hata için <a href="mailto:raintigerstudio@gmail.com?subject=İlan Radar" style="color:inherit">raintigerstudio@gmail.com</a></p>`;
     }
     $('#app').innerHTML = `<div class="wrap">${h}</div>`;
     document.querySelectorAll('.kart[data-id]').forEach(c => { c.onclick = () => ac(c.dataset.id); c.onkeydown = e => { if (e.key === 'Enter') ac(c.dataset.id); }; });
@@ -354,7 +376,7 @@
     const sh = $('#sheet');
     sh.innerHTML = `<div class="wrap">
       <div class="bar"><button class="geri" id="kapat" aria-label="Geri">${ic('geri')}</button><div><h1>İlan ayrıntısı</h1></div></div>
-      <div class="baslik"><div class="kurum">${i.sektor === 'ozel' ? 'Özel sektör' : esc(bas(i.kurum))}</div><h2>${esc(i.baslik)}</h2></div>
+      <div class="baslik"><div class="kurum">${i.sektor === 'ozel' ? 'Özel sektör' : esc(bas(i.kurum))}</div><h2>${esc(unvan(i.baslik))}</h2></div>
       <div class="blok"><h3>${s.durum === 'uygun' ? 'Neden sana uygun' : s.durum === 'belki' ? 'Kontrol etmen gerekenler' : 'Neden uygun değil'}</h3>
         <ul class="neden">${s.nedenler.map(n => `<li class="${n.k}">${ic(n.k === 'ok' ? 'tik' : n.k === 'q' ? 'soru' : 'carpi')}<span>${esc(n.t)}</span></li>`).join('')}</ul></div>
       <div class="blok"><dl>
@@ -365,15 +387,16 @@
         ${satir('Başvuru yeri', esc(i.basvuruYolu || ''))}
         ${satir('İşveren', i.sektor === 'ozel' ? 'İŞKUR\'a giriş yapınca görünür' : '')}
       </dl></div>
-      ${i.ozet ? `<div class="blok"><h3>İlan özeti</h3><p>${esc(i.ozet)}</p></div>` : ''}
-      <div class="blok"><h3>${i.sektor === 'ozel' ? 'Pozisyon' : 'Kadrolar'}</h3><div style="height:8px"></div>${s.kadrolar.map(k => `<div class="kadro"><b>${esc(k.unvan)}</b>${k.sayi ? `, ${k.sayi} kişi` : ''}
+      ${String(i.ozet || '').trim().length > 3 ? `<div class="blok"><h3>${i.sektor === 'ozel' ? 'İlan metninden' : 'İlan özeti'}</h3><p>${esc(cumle(i.ozet))}</p></div>` : ''}
+      <div class="blok"><h3>${i.sektor === 'ozel' ? 'Pozisyon' : 'Kadrolar'}</h3><div style="height:8px"></div>${s.kadrolar.map(k => `<div class="kadro"><b>${esc(unvan(k.unvan))}</b>${k.sayi ? `, ${k.sayi} kişi` : ''}
         <div class="m">${k.ogrenimMin ? sevAd(k.ogrenimMin) + (k.ogrenimMax && k.ogrenimMax !== k.ogrenimMin ? ' ile ' + sevAd(k.ogrenimMax).toLocaleLowerCase('tr-TR') + ' arası' : ' ve üstü') : 'Öğrenim şartı okunamadı'}${k.bolum ? `, ${esc(k.bolum)}` : ''}${k.cinsiyet && k.cinsiyet !== 'farketmez' ? `, yalnızca ${k.cinsiyet === 'kadin' ? 'kadın' : 'erkek'}` : ''}
         ${k.sonuc[0] === 'ok' ? '<br><span class="ok">Sana uygun</span>' : k.sonuc[0] === 'x' ? `<br><span class="x">${esc(k.sonuc[1])}</span>` : ''}</div></div>`).join('') || '<div class="kadro"><div class="m">Kadro bilgisi okunamadı</div></div>'}
-        ${i.nitelik ? `<div class="kadro"><b>Aranan nitelikler</b><div class="m">${esc(i.nitelik)}</div></div>` : ''}</div>
+        ${i.nitelik ? `<div class="kadro"><b>Aranan nitelikler</b><div class="m">${esc(cumle(i.nitelik))}</div></div>` : ''}</div>
       <div class="blok"><h3>Başvuru durumun</h3><div class="takip">${DURUMLAR.map(d => `<button class="opt${b && b.d === d ? ' on' : ''}" data-d="${d}">${d}</button>`).join('')}</div></div>
       <a class="btn" href="${esc(i.url)}" target="_blank" rel="noopener">${iskur ? 'İlanı İŞKUR\'da aç' : 'Resmi ilanı aç'} ${ic('dis')}</a>
       ${i.iskurUrl ? `<a class="btn ikinci" href="${esc(i.iskurUrl)}" target="_blank" rel="noopener">İŞKUR başvuru sayfası ${ic('dis')}</a>` : ''}
       <button class="btn ikinci" id="paylas">${ic('paylas')}Paylaş</button>
+      <p class="dipnot"><a href="mailto:raintigerstudio@gmail.com?subject=${encodeURIComponent('İlan Radar: hatalı ilan ' + (i.ilanNo || i.id))}&body=${encodeURIComponent('İlan: ' + i.baslik + '\n' + i.url + '\n\nYanlış olan: ')}" style="color:inherit">Bu ilanda hata mı var? Bildir</a></p>
       <p class="dipnot">Kaynak: ${esc(i.kaynak || 'ilan.gov.tr')}, ilan numarası ${esc(i.ilanNo || 'yok')}${i.yayim ? `, yayım tarihi ${esc(E.tarih(i.yayim))}` : ''}. ${iskur ? 'İŞKUR\'da başvuru için e-Devlet ile giriş yapman gerekir.' : 'Özet yapay zekâ ile çıkarılmıştır; resmi ilan metni esastır.'}</p>
     </div>`;
     sh.classList.add('on');

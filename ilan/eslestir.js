@@ -14,6 +14,28 @@
   const sade = s => (s || '').toLocaleLowerCase('tr-TR').replace(/[çğıöşü]/g, c => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' }[c]));
   const bolumUyar = (ilan, benim) => { const m = sade(ilan); return sade(benim).split(/[^a-z]+/).filter(w => w.length >= 4).some(w => m.includes(w.slice(0, 5))); };
 
+  // Araç / iş makinesi kullanılan işler. CNC, torna, pres gibi tezgâh operatörlükleri ehliyet istemez, buraya girmez.
+  const ARAC = /şoför|sürücü|kurye|forklift|vinç|kamyon|ekskavatör|greyder|loder|dozer|iş makine|traktör/i;
+  // Serbest yazılmış özel sektör metnindeki şartlar. Kesin bilgi değil; ilanı elemez, "kontrol et"e düşürür.
+  const ISTEGE_BAGLI = /tercih|artı|avantaj|faydalı|varsa|olabilir|gerekmez|şart değil|aranmaz|aranmamaktadır|önemli değil|olması durumunda|bulunması durumunda/;
+  function metinSartlari(i, p) {
+    const c = Array.isArray(i.ms) ? i.ms.map(low) : low([i.nitelik, i.ozet].filter(Boolean).join('\n')).split(/[\n•*;]|\.\s|,\s|\s-\s/).map(s => s.trim()).filter(Boolean);
+    const n = [], ekle = t => { if (!n.includes(t)) n.push(t); };
+    for (const s of c) {
+      const yas = s.match(/(\d{2})\s*[-–]\s*(\d{2})\s*yaş/);
+      if (yas && p.yas && !ISTEGE_BAGLI.test(s) && (p.yas < +yas[1] || p.yas > +yas[2])) ekle(`İlan metninde ${yas[1]}-${yas[2]} yaş arası yazıyor, sen ${p.yas}`);
+      if (p.cinsiyet === 'kadin' && /(^|\s)(erkek|bay)\s+(personel|eleman|çalışan|takım|işçi|aday aran|arkadaş|\S*\s*alınacak)/.test(s) && !/kadın|bayan/.test(s)) ekle('İlan metninde erkek eleman arandığı yazıyor');
+      if (p.cinsiyet === 'erkek' && /(^|\s)(kadın|bayan)\s+(personel|eleman|çalışan|takım|işçi|aday aran|arkadaş|prezentabl|üretim)/.test(s) && !/erkek|(^|\s)bay\s/.test(s)) ekle('İlan metninde kadın eleman arandığı yazıyor');
+      if (p.ehliyet !== 'var' && /ehliyet|sürücü belge|araç kullan/.test(s) && !ISTEGE_BAGLI.test(s)) ekle('İlan metninde ehliyet ya da araç kullanma geçiyor');
+      const yil = s.match(/(\d{1,2})(?:\s*[-–]\s*\d{1,2})?\s*yıl\S*\s*(?:\S+\s+){0,3}?(tecrübe|deneyim)/);
+      if (!ISTEGE_BAGLI.test(s)) {
+        if (yil) ekle(`En az ${yil[1]} yıl tecrübe isteniyor olabilir`);
+        else if (/tecrübeli|deneyimli|(tecrübe|deneyim)(si|i|ye|e)?\s*(sahibi|olan|olmak|şart)/.test(s)) ekle('Tecrübe isteniyor olabilir');
+      }
+    }
+    return n.slice(0, 4);
+  }
+
   function kadroUygun(k, p) {
     // ret: 'ok' | 'q' | 'x' ve sebep
     const min = SEV[k.ogrenimMin];
@@ -23,7 +45,10 @@
     if (max != null && max < p.egitim && max < 2) return ['x', 'en fazla ' + SEV_AD[max] + ' mezunu isteniyor'];
     if (p.cinsiyet && k.cinsiyet && k.cinsiyet !== 'farketmez' && k.cinsiyet !== p.cinsiyet)
       return ['x', (k.cinsiyet === 'erkek' ? 'erkek' : 'kadın') + ' adaylar için'];
-    if (p.ehliyet === 'yok' && /şoför|sürücü|kurye|operatör|forklift/i.test(k.unvan || '')) return ['x', 'ehliyet / sürücü belgesi gerektiren iş'];
+    if (p.ehliyet === 'yok' && ARAC.test(k.unvan || '')) return ['x', 'ehliyet / sürücü belgesi gerektiren iş'];
+    // Profilde boş bırakılan bilgi "uyuyor" sayılmaz
+    if (!p.cinsiyet && k.cinsiyet && k.cinsiyet !== 'farketmez') return ['q', `sadece ${k.cinsiyet === 'erkek' ? 'erkek' : 'kadın'} adaylar için, profilinde cinsiyet boş`];
+    if (!p.ehliyet && ARAC.test(k.unvan || '')) return ['q', 'ehliyet gerekebilir, profilinde ehliyet bilgisi boş'];
     // Bölüm şartı: ön lisans/lisans kadrolarının çoğu belirli bölüm ister
     const bolum = (k.bolum || '').trim();
     if (bolum && !/^(tüm|her|herhangi|fark etmez|farketmez|belirtilmemiş)/i.test(bolum)) {
@@ -70,6 +95,8 @@
     if (p.yas && i.yasAlt && p.yas < i.yasAlt) { n.push({ t: `En az ${i.yasAlt} yaş isteniyor`, k: 'x' }); kotu = true; }
     if (i.yasAlt && i.yasUst && p.yas && p.yas >= i.yasAlt && p.yas <= i.yasUst) n.push({ t: `${i.yasAlt}-${i.yasUst} yaş arası, sen ${p.yas}`, k: 'ok' });
 
+    if (!p.yas && (i.yasAlt || i.yasUst)) { n.push({ t: `Yaş şartı var (${i.yasAlt && i.yasUst ? i.yasAlt + '-' + i.yasUst : i.yasUst ? 'en fazla ' + i.yasUst : 'en az ' + i.yasAlt}), profilinde yaşın boş`, k: 'q' }); supheli = true; }
+
     // Engelli / eski hükümlü / TMY gibi özel gruplara açılan ilanlar
     if (i.ozelGrup && !(p.ozelDurum || []).some(d => i.ozelGrup.includes(d))) {
       n.unshift({ t: `Sadece "${i.ozelGrup}" belgesi olanlar başvurabilir`, k: 'x' }); kotu = true;
@@ -107,6 +134,8 @@
       if (ehl && p.ehliyet === 'var') { n.push({ t: s + ' (süresine dikkat)', k: 'q' }); return; }
       n.push({ t: s, k: 'q' });
     });
+
+    if (i.sektor === 'ozel') metinSartlari(i, p).forEach(t => { n.push({ t, k: 'q' }); supheli = true; });
 
     const durum = kotu ? 'degil' : supheli ? 'belki' : 'uygun';
     return { durum, nedenler: n, kadrolar: ks, yakin: ilAyni, ilceAyni };

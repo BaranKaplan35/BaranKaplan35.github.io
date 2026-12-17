@@ -118,6 +118,11 @@ async function extract(m, text) {
   }
 }
 
+// Özel sektör metnindeki yaş, cinsiyet, ehliyet ve tecrübe cümleleri. Bildirim servisi uzun metinleri
+// (ozet, nitelik) sildiği için eslestir.js bu kısa alanı okur; ayırma kuralı eslestir.js ile aynı kalmalı.
+const metinCumleleri = i => [i.nitelik, i.ozet].filter(Boolean).join('\n').split(/[\n•*;]|\.\s|,\s|\s-\s/).map(s => s.trim())
+  .filter(s => /yaş|erkek|(^|\s)bay\s|bayan|kadın|ehliyet|sürücü belge|araç kullan|tecrübe|deneyim/i.test(s.toLocaleLowerCase('tr-TR'))).map(s => s.slice(0, 200)).slice(0, 12);
+
 // Uygulamanın yükleyeceği özel sektör dosyaları: yalnızca toplanmış olanlar
 async function mevcutIller() {
   const l = [];
@@ -152,6 +157,7 @@ async function ozelTopla(page, { il, maxSayfa, maxDetay }) {
     if (satir.length) {
       const t = today();
       const ilanlar = sonuc.filter(i => !i.sonBasvuru || i.sonBasvuru >= t).sort((a, b) => (b.eklendi || '').localeCompare(a.eklendi || '') || (a.sonBasvuru || '9').localeCompare(b.sonBasvuru || '9'));
+      for (const i of ilanlar) i.ms = metinCumleleri(i);
       await fs.writeFile(dosya, JSON.stringify({ guncelleme: new Date().toISOString(), kaynak: 'İŞKUR', il, ilanlar }));
       st.toplam = ilanlar.length;
       st.eksik = ilanlar.filter(i => i.eksik).length;
@@ -263,7 +269,7 @@ async function main() {
   const ilanlar = [...known.values()]
     .filter(i => !i.sonBasvuru || i.sonBasvuru >= t)
     .sort((a, b) => (a.sonBasvuru || '9999').localeCompare(b.sonBasvuru || '9999'));
-  await fs.writeFile(OUT, JSON.stringify({ guncelleme: new Date().toISOString(), kaynaklar: ['ilan.gov.tr', 'İŞKUR', 'ÖSYM'], duyurular, ozelIller: await mevcutIller(), ilanlar }, null, 1));
+  await fs.writeFile(OUT, JSON.stringify({ guncelleme: new Date().toISOString(), kaynaklar: ['ilan.gov.tr', 'İŞKUR'], duyurular, ozelIller: await mevcutIller(), ilanlar }, null, 1));
   log.bitir = new Date().toISOString();
   log.toplam = ilanlar.length;
   await fs.writeFile(LOG, JSON.stringify(log, null, 1));
