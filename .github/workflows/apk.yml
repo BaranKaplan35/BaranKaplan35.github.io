@@ -1,0 +1,55 @@
+name: Android APK
+
+# Uygulamayı derler ve imzasız sayılacak halini "apk" dalına koyar.
+# Gerçek imza anahtarı GitHub'da tutulmaz: burada tek kullanımlık bir anahtar üretilir,
+# yayınlanacak dosya sonradan stüdyonun kendi anahtarıyla yeniden imzalanır.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'android/**'
+      - '.github/workflows/apk.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-apk
+  cancel-in-progress: true
+
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.13'
+      - name: Derle
+        working-directory: android
+        run: |
+          export GI_KEYSTORE="$RUNNER_TEMP/gecici.jks" GI_KS_PASS=gecici-anahtar
+          keytool -genkeypair -keystore "$GI_KEYSTORE" -storetype PKCS12 -alias guzelisim -keyalg RSA -keysize 2048 -validity 1 -storepass "$GI_KS_PASS" -dname "CN=gecici"
+          gradle --no-daemon assembleRelease bundleRelease 2>&1 | tee "$RUNNER_TEMP/derleme.txt"
+        shell: bash
+      - name: Sonucu apk dalına koy
+        if: always()
+        run: |
+          mkdir "$RUNNER_TEMP/cikti"
+          cd "$RUNNER_TEMP/cikti"
+          cp "$RUNNER_TEMP/derleme.txt" . || true
+          cp "$GITHUB_WORKSPACE/android/app/build/outputs/apk/release/app-release.apk" yeniden-imzalanacak.apk || true
+          cp "$GITHUB_WORKSPACE/android/app/build/outputs/bundle/release/app-release.aab" yeniden-imzalanacak.aab || true
+          echo "$GITHUB_SHA" > kaynak.txt
+          git init -q -b apk
+          git config user.name ilan-botu
+          git config user.email actions@users.noreply.github.com
+          git add -A
+          git commit -q -m "Derleme $GITHUB_SHA"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" apk
