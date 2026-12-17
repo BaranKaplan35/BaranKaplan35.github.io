@@ -1,16 +1,19 @@
 {
- "basla": "2026-12-17T18:13:11.727Z",
+ "basla": "2026-12-17T18:31:39.743Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
- "hatalar": [],
+ "hatalar": [
+  {
+   "kaynak": "iskur-ozel-Ankara",
+   "hata": "TimeoutError: page.waitForSelector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#ctl04_ctlIl') to be visible\n"
+  }
+ ],
  "iskurOzel": {
   "Ankara": {
-   "listelenen": 1283,
-   "okunan": 35,
-   "toplam": 1283,
-   "eksik": 0
+   "listelenen": 0,
+   "okunan": 0
   }
  },
- "bitir": "2026-12-17T18:20:23.065Z"
+ "bitir": "2026-12-17T18:32:10.730Z"
 }
