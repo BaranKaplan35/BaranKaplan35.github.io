@@ -27,7 +27,7 @@
     </activity>
     <provider
         android:name="androidx.core.content.FileProvider"
-        android:authorities="tr.baran.ilanradar.dosyalar"
+        android:authorities="com.raintigerstudio.guzelisim.dosyalar"
         android:exported="false"
         android:grantUriPermissions="true">
       <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/paylasim_yollari" />
