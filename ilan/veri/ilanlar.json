@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T20:22:05.878Z",
+ "guncelleme": "2026-12-17T22:56:43.104Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -9,7 +9,7 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1039
+   "adet": 1043
   },
   {
    "il": "Manisa",
@@ -24,56 +24,10 @@
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1281
+   "adet": 1282
   }
  ],
  "ilanlar": [
-  {
-   "id": "2312517",
-   "url": "https://www.ilan.gov.tr/ilan/2312517/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karayollari-genel-mudurlugu-sozlesmeli-personel-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ",
-   "ilanNo": "DPB845634",
-   "sehir": "ANKARA",
-   "yayim": "2026-12-03",
-   "baslik": "Karayolları Genel Müdürlüğü Sözleşmeli Personel Alımı",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "sozlesmeli",
-   "kadroSayisi": 14,
-   "kadrolar": [
-    {
-     "unvan": "Mühendis ve Tekniker / Büro Personeli",
-     "sayi": 14,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "lisans",
-     "bolum": "İlgili mühendislik, teknikerlik ve büro bölümleri",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "KPSSP3",
-     "KPSSP93"
-    ],
-    "tabanPuan": 70
-   },
-   "yasUst": null,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-03",
-   "sonBasvuru": "2026-12-17",
-   "iptal": false,
-   "ekSartlar": [
-    "2026 KPSS'den en az 70 puan almış olmak",
-    "B sınıfı sürücü belgesi (bazı pozisyonlar için)",
-    "MEB onaylı bilgisayar sertifikası veya transkript"
-   ],
-   "ozet": "Karayolları Genel Müdürlüğü, merkez ve taşra teşkilatında istihdam edilmek üzere 14 sözleşmeli personel alacağını duyurmuş olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-12-03"
-  },
   {
    "id": "2296809",
    "url": "https://www.ilan.gov.tr/ilan/2296809/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sosyal-guvenlik-kurumu-baskanligi-mufettis-yardimciligi-giris-sinavi-ilani",
@@ -3350,6 +3304,46 @@
    "ozet": "Sivas Bilim ve Teknoloji Üniversitesi Rektörlüğü, 657 sayılı Kanunun 4/B maddesi kapsamında KPSS (P94) puan sıralamasına göre 2 erkek Teknisyen alacaktır. Başvurular Kariyer Kapısı üzerinden online yapılacaktır.",
    "v": 2,
    "eklendi": "2026-12-09"
+  },
+  {
+   "id": "iskur-00009941874",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009941874&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941874",
+   "kurum": "YUNAK BELEDİYE BAŞKANLIĞI",
+   "baslik": "Yunak Belediye Başkanlığı · Elektronik Haberleşme (Telekomünikasyon) Teknikeri",
+   "il": "Konya",
+   "ilce": "Yunak",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Elektronik Haberleşme (Telekomünikasyon) Teknikeri",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-22",
+   "ozet": "Yunak Belediye Başkanlığı, Yunak için 1 Elektronik Haberleşme (Telekomünikasyon) Teknikeri alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-18"
   },
   {
    "id": "2301151",
