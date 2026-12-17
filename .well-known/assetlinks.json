@@ -5,18 +5,6 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "tr.baran.ilanradar",
-      "sha256_cert_fingerprints": [
-        "D2:25:EE:56:7E:27:36:E4:53:CE:CA:55:1B:17:10:3A:CA:BD:2D:21:61:FF:CF:59:E7:92:0E:2F:0F:D9:9E:18"
-      ]
-    }
-  },
-  {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
-    "target": {
-      "namespace": "android_app",
       "package_name": "com.raintigerstudio.guzelisim",
       "sha256_cert_fingerprints": [
         "FF:D9:19:7D:5B:9E:B6:A5:5E:A4:1A:04:1A:3F:A1:9A:A8:5A:6E:24:14:4B:74:BB:0C:3E:3F:2C:D6:03:A0:19"
