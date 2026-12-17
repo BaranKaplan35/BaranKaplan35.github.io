@@ -24,6 +24,26 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: Eski paket adını ve eski dosyaları temizle (işi bitince bir daha bir şey yapmaz)
+        run: |
+          J=android/app/src/main/java
+          if [ -d "$J/tr" ]; then
+            mkdir -p "$J/com/raintigerstudio"
+            git mv "$J/tr/baran/ilanradar" "$J/com/raintigerstudio/guzelisim"
+            sed -i 's/tr\.baran\.ilanradar/com.raintigerstudio.guzelisim/g; s/IlanRadarApp/GuzelIsimApp/g; s/RadarApp/GuzelIsimApp/g; s/"radar"/"guzelisim"/g; s/Radar\.bildirimListesi/GuzelIsim.bildirimListesi/g' "$J"/com/raintigerstudio/guzelisim/*.java android/app/build.gradle android/app/proguard-rules.pro
+            sed -i 's/IlanRadar/GuzelIsim/' android/settings.gradle
+          fi
+          if [ -f guzel-isim/index.html ] && [ -f ilan/indir/guzel-isim.apk ]; then
+            git rm -rq --ignore-unmatch radar/img ilan/indir/ilan-radar.apk
+          fi
+          git add -A
+          if ! git diff --cached --quiet; then
+            git config user.name ilan-botu
+            git config user.email actions@users.noreply.github.com
+            git commit -q -m "Eski ad temizlendi"
+            git pull -q --rebase origin main
+            git push -q origin HEAD:main
+          fi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
