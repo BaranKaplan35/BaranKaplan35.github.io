@@ -57,7 +57,7 @@ jobs:
       fail-fast: false
       max-parallel: 2
       matrix:
-        il: [İzmir, Manisa, İstanbul, Ankara]
+        il: [İzmir, Manisa, İstanbul, Ankara, Bursa, Kocaeli]
     steps:
       - uses: actions/checkout@v4
         with:
