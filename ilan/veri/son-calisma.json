@@ -1,15 +1,24 @@
 {
- "basla": "2026-12-17T18:21:02.450Z",
+ "basla": "2026-12-17T18:33:36.034Z",
  "listelenen": 169,
  "yeni": 2,
  "okunan": 2,
- "hatalar": [],
+ "hatalar": [
+  {
+   "kaynak": "iskur-kamu",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx\nCall log:\n  - navigating to \"https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "kaynak": "typ",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Typ/TypArama.aspx\nCall log:\n  - navigating to \"https://esube.iskur.gov.tr/Typ/TypArama.aspx\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
  "iskurKamu": {
-  "listelenen": 142,
+  "listelenen": 0,
   "okunan": 0
  },
  "typ": 0,
  "osym": 0,
- "bitir": "2026-12-17T18:24:32.705Z",
+ "bitir": "2026-12-17T18:34:59.030Z",
  "toplam": 132
 }
