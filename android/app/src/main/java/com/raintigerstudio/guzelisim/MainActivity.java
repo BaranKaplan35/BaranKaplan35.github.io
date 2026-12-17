@@ -1,4 +1,4 @@
-package tr.baran.ilanradar;
+package com.raintigerstudio.guzelisim;
 
 import android.Manifest;
 import android.annotation.SuppressLint;
@@ -33,8 +33,8 @@ public class MainActivity extends ComponentActivity {
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
         s.setCacheMode(WebSettings.LOAD_DEFAULT);
-        s.setUserAgentString(s.getUserAgentString() + " IlanRadarApp/" + BuildConfigSurum.KOD);
-        web.addJavascriptInterface(new Kopru(this), "RadarApp");
+        s.setUserAgentString(s.getUserAgentString() + " GuzelIsimApp/" + BuildConfigSurum.KOD);
+        web.addJavascriptInterface(new Kopru(this), "GuzelIsimApp");
         web.setWebViewClient(new WebViewClient() {
             @Override
             public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {

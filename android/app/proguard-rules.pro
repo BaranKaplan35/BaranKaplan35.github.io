@@ -1,1 +1,1 @@
--keepclassmembers class tr.baran.ilanradar.Kopru { @android.webkit.JavascriptInterface <methods>; }
+-keepclassmembers class com.raintigerstudio.guzelisim.Kopru { @android.webkit.JavascriptInterface <methods>; }

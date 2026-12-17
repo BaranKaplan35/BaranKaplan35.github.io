@@ -1,4 +1,4 @@
-package tr.baran.ilanradar;
+package com.raintigerstudio.guzelisim;
 
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
@@ -65,7 +65,7 @@ public class Servis extends Worker {
     @Override
     public Result doWork() {
         Context c = getApplicationContext();
-        SharedPreferences sp = c.getSharedPreferences("radar", Context.MODE_PRIVATE);
+        SharedPreferences sp = c.getSharedPreferences("guzelisim", Context.MODE_PRIVATE);
         String profil = sp.getString("profil", null);
         if (profil == null) return Result.success();
         try {
@@ -108,7 +108,7 @@ public class Servis extends Worker {
             js.evaluateJavaScriptAsync("var V = {ilanlar: []}; var O = " + (ozel != null ? "{il: " + JSONObject.quote(ozel.optString("il")) + ", ilanlar: []}" : "null") + ";").get(10, TimeUnit.SECONDS);
             parcaParca(js, "V", veri.optJSONArray("ilanlar"));
             if (ozel != null) parcaParca(js, "O", ozelIlan);
-            String sonuc = js.evaluateJavaScriptAsync("JSON.stringify(Radar.bildirimListesi(V, O, " + profil + "))").get(60, TimeUnit.SECONDS);
+            String sonuc = js.evaluateJavaScriptAsync("JSON.stringify(GuzelIsim.bildirimListesi(V, O, " + profil + "))").get(60, TimeUnit.SECONDS);
             JSONArray a = new JSONArray(sonuc);
             List<String[]> l = new ArrayList<>();
             for (int i = 0; i < a.length(); i++) {

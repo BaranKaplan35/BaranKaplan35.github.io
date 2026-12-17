@@ -1,7 +1,7 @@
 plugins { id 'com.android.application' }
 
 android {
-  namespace 'tr.baran.ilanradar'
+  namespace 'com.raintigerstudio.guzelisim'
   compileSdk 36
   defaultConfig {
     applicationId 'com.raintigerstudio.guzelisim'

@@ -1,4 +1,4 @@
-package tr.baran.ilanradar;
+package com.raintigerstudio.guzelisim;
 
 import android.app.Activity;
 import android.content.Context;
@@ -12,7 +12,7 @@ import androidx.core.content.FileProvider;
 import java.io.File;
 import java.io.FileOutputStream;
 
-/** Web uygulamasının çağırdığı köprü (window.RadarApp). */
+/** Web uygulamasının çağırdığı köprü (window.GuzelIsimApp). */
 public class Kopru {
     private final Activity a;
     Kopru(Activity a) { this.a = a; }
@@ -20,7 +20,7 @@ public class Kopru {
     /** Profil kaydedilince bildirim servisi aynı profille ilan süzer. Profil sadece telefonda kalır. */
     @JavascriptInterface
     public void profilKaydet(String json) {
-        a.getSharedPreferences("radar", Context.MODE_PRIVATE).edit().putString("profil", json).apply();
+        a.getSharedPreferences("guzelisim", Context.MODE_PRIVATE).edit().putString("profil", json).apply();
     }
 
     @JavascriptInterface
