@@ -37,7 +37,7 @@ public class Kopru {
             if (!klasor.exists()) klasor.mkdirs();
             File f = new File(klasor, "guzel-isim.png");
             try (FileOutputStream o = new FileOutputStream(f)) { o.write(Base64.decode(base64, Base64.DEFAULT)); }
-            Uri u = FileProvider.getUriForFile(a, "tr.baran.ilanradar.dosyalar", f);
+            Uri u = FileProvider.getUriForFile(a, "com.raintigerstudio.guzelisim.dosyalar", f);
             Intent i = new Intent(Intent.ACTION_SEND).setType("image/png")
                     .putExtra(Intent.EXTRA_STREAM, u).putExtra(Intent.EXTRA_TEXT, metin)
                     .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
