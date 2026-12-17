@@ -25,7 +25,7 @@ projects:[
   solutionTitle:'Her rolü başka bir ajan oynuyor.',solution:'Dava yazılınca savcı suçlar, avukat savunur, tanıklar sorgulanır, hâkim gerekçeli bir karar verir. Her ajan yalnızca kendi rolünü bilir ve diğerlerinin söylediklerine cevap verir.',
   steps:[['Davayı yaz','Kimin neyle suçlandığını birkaç cümleyle anlat.'],['Duruşmayı izle','Ajanlar sırayla söz alır, itiraz eder, sorgular.'],['Kararı oku','Hâkim gerekçesiyle hükmü açıklar.']],
   next:'Jüri modu ve ziyaretçinin avukatlardan birini kendisinin oynaması.'},
- {id:'radar',name:'Güzel İşim',kind:'Mobil uygulama',cat:'sw',status:'Yayında',link:'radar/',cta:'Uygulamayı gör',
+ {id:'guzelisim',name:'Güzel İşim',kind:'Mobil uygulama',cat:'sw',status:'Yayında',link:'guzel-isim/',cta:'Uygulamayı gör',
   desc:'Kamu ve özel sektör iş ilanlarını okuyup kişinin eğitimine, KPSS puanına, yaşına ve oturduğu ilçeye göre süzen ücretsiz Android uygulaması. Her ilanın yanında neden uygun olduğunu yazıyor.',
   tags:['Android','Playwright','GitHub Actions','Gemini'],role:'Tek başıma, Claude ile birlikte',stack:'JavaScript, Java (Android, WorkManager, JavaScriptSandbox), Node.js + Playwright, GitHub Actions, Cloudflare Workers, Gemini',
   problemTitle:'İlan çok, hangisine başvurulabileceği belli değil.',problem:'Kız arkadaşım KPSS\'ye girip iş aramaya başladı. Piyasadaki uygulamalar ücretliydi ya da reklam doluydu; üstelik ilanları sadece listeliyor, hangisine başvurabileceğini kişinin kendisinin bulmasını bekliyordu.',
@@ -104,6 +104,6 @@ timeline:[
  ['10 Kasım 2026','İZİNDE ve Gizli Rota','Anma günü için iki oyun yapıp sundum.'],
  ['Kasım 2026','Ders Kütüphanesi kurumda','77 ders internetsiz olarak kurumdaki bütün bilgisayarlara kuruldu.'],
  ['Kasım 2026','AgentOffice açık kaynak','3D ofisli çoklu ajan uygulamamı GitHub\'da herkese açtım.'],
- ['28 Kasım 2026','Güzel İşim','Kamu ve özel sektör iş ilanlarını kişiye göre süzen Android uygulamasını ve tanıtım sitesini yayına aldım. İlk adı İlan Radar\'dı.'],
+ ['28 Kasım 2026','Güzel İşim','Kamu ve özel sektör iş ilanlarını kişiye göre süzen Android uygulamasını ve tanıtım sitesini yayına aldım.'],
  ['Şimdi','Mahalle Arena ve Mahkeme','Kendi kendine yaşayan bir mahalle ve ajanların dava tartıştığı bir mahkeme.']
 ]};

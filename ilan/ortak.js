@@ -102,5 +102,6 @@
       .concat(yakinIlanlari(veri, ozel, profil.yakinlar))
       .concat(duyurular(veri, profil).map(d => ({ id: d.id, baslik: 'ÖSYM: ' + d.baslik, yer: '' })));
   }
-  g.Radar = { ilceler, sonuclar, uygunlar, bildirimListesi, yakinlar, duyurular, kamuYerTutar };
+  g.GuzelIsim = { ilceler, sonuclar, uygunlar, bildirimListesi, yakinlar, duyurular, kamuYerTutar };
+  g.Radar = g.GuzelIsim; // telefonunda eski uygulama kalanlar için; herkes yenisine geçince silinebilir
 })(typeof window !== 'undefined' ? window : globalThis);

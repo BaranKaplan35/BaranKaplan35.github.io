@@ -15,8 +15,8 @@
   const DURUMLAR = ['Kaydettim', 'Başvurdum', 'Sınav / mülakat', 'Kazandım', 'Olmadı'];
   const SEV_KEY = ['ilkokul', 'ortaokul', 'lise', 'onlisans', 'lisans', 'yukseklisans'];
   const store = {
-    get(k, d) { try { return JSON.parse(localStorage.getItem('radar.' + k)) ?? d; } catch { return d; } },
-    set(k, v) { try { localStorage.setItem('radar.' + k, JSON.stringify(v)); } catch {} },
+    get(k, d) { try { return JSON.parse(localStorage.getItem('guzelisim.' + k)) ?? d; } catch { return d; } },
+    set(k, v) { try { localStorage.setItem('guzelisim.' + k, JSON.stringify(v)); } catch {} },
   };
   const VARSAYILAN = { egitim: 2, puanTuru: 'P94', puan: '', il: 'İzmir', ilce: '', cinsiyet: '', yas: '', ehliyet: '', kategoriler: KATEGORI.map(x => x.k), ozelKapsam: 'yakin', ozelDurum: [], isler: [], bolum: '', kamuKapsam: 'il', surum: 2 };
   let profil = store.get('profil', null);
@@ -84,8 +84,8 @@
   function kurulumCiz() {
     const s = taslak, o = !!yeniKisi || !ben(), K = (sen, oo) => o ? oo : sen; // o: yakını için dolduruluyor
     const ozelVar = (veri.ozelIller || []).some(x => low(x.il) === low(s.il));
-    const ilceListe = window.Radar.ilceler(s.il);
-    const yakin = s.ilce ? window.Radar.yakinlar(s.il, s.ilce) : [];
+    const ilceListe = window.GuzelIsim.ilceler(s.il);
+    const yakin = s.ilce ? window.GuzelIsim.yakinlar(s.il, s.ilce) : [];
     const sayfalar = [
       [K('Seni tanıyalım', yeniKisi ? 'Kimin için arıyorsun?' : aktifKisi()?.ad + ' hakkında'), K('İlanların şartlarını bu bilgilerle kontrol edeceğim. Bilgilerin sadece bu telefonda saklanır.', 'Onun bilgileriyle ayrı bir liste hazırlayacağım. Bilgiler sadece bu telefonda saklanır.'), () => `
         ${yeniKisi ? `<div class="alan"><label for="k-ad">Adı ya da yakınlığı</label><input id="k-ad" type="text" maxlength="20" value="${esc(yeniKisi.ad)}" placeholder="Örneğin Annem"><div class="secenek" style="margin-top:8px">${['Annem', 'Babam', 'Eşim', 'Kardeşim', 'Arkadaşım'].map(a => `<button class="opt${yeniKisi.ad === a ? ' on' : ''}" data-ad="${a}">${a}</button>`).join('')}</div></div>` : ''}
@@ -148,7 +148,7 @@
   }
 
   // ---------- Listeler ----------
-  const sonuclar = () => window.Radar.sonuclar(veri, ozel, profil, arama);
+  const sonuclar = () => window.GuzelIsim.sonuclar(veri, ozel, profil, arama);
   const yerAd = i => i.ilce ? `${i.ilce}, ${i.il || ''}` : (i.il || 'Yer belirtilmemiş');
   const etiketSatiri = (i, n) => { const l = E.etiketler(i).slice(0, n); return l.length ? `<div class="et">${l.map(k => `<span>${E.ETIKET_AD[k]}</span>`).join('')}</div>` : ''; };
   function kart({ i, s }, nedenGoster) {
@@ -204,11 +204,11 @@
   }
   let yeniSurum = null;
   fetch('indir/surum.json?t=' + Math.floor(Date.now() / 36e5)).then(r => r.json()).then(s => { yeniSurum = s; if (!taslak && !$('#sheet').classList.contains('on')) ciz(); }).catch(() => {});
-  const uygulamaIcinde = () => !!window.RadarApp;
+  const uygulamaIcinde = () => !!window.GuzelIsimApp;
   // Uygulama içindeyse ve sitede daha yeni APK varsa güncelleme kartı
   function uygulamaKarti() {
     if (!yeniSurum || !uygulamaIcinde()) return '';
-    let k = 0; try { k = window.RadarApp.surum(); } catch {}
+    let k = 0; try { k = window.GuzelIsimApp.surum(); } catch {}
     return k < yeniSurum.kod ? `<a class="kart duyuru" href="${esc(yeniSurum.apk)}" style="margin-top:12px"><div class="ust"><div style="flex:1"><h3>Yeni sürüm hazır (${esc(yeniSurum.surum)})</h3><div class="kurum">${esc(yeniSurum.notlar || '')}</div></div><span class="rozet">Güncelle</span></div></a>` : '';
   }
   // ---------- Kişi değiştirme ----------
@@ -321,7 +321,7 @@
     const kat = profil.kategoriler.filter(k => ['memur', 'sozlesmeli', 'isci', 'typ'].includes(k));
     if (!kat.length) return '';
     const acik = (veri.ilanlar || []).filter(i => i.sektor !== 'ozel' && kat.includes(E.kategori(i)) && (i.sonBasvuru == null || E.gun(i.sonBasvuru) >= 0) && E.eslestir(i, profil).durum !== 'degil');
-    const ilde = acik.filter(i => window.Radar.kamuYerTutar(i, { ...profil, kamuKapsam: 'il' })).length;
+    const ilde = acik.filter(i => window.GuzelIsim.kamuYerTutar(i, { ...profil, kamuKapsam: 'il' })).length;
     const k = profil.kamuKapsam || 'il';
     return `<div class="filtre"><span class="etk">Kamu ilanları</span>${[['il', `${profil.il} ${ilde}`], ['turkiye', `Tüm Türkiye ${acik.length}`]].map(([v, a]) => `<button class="chip${k === v ? ' on' : ''}" data-kamu="${v}">${esc(a)}</button>`).join('')}</div>`;
   }
@@ -334,7 +334,7 @@
   function duyuruKartlari() {
     const tip = { tercih: 'Tercih dönemi', sonuc: 'Sonuçlar açıklandı', sinav: 'Sınav başvurusu' };
     // ÖSYM sitesi otomatik okumaya izin vermiyor: yeni duyuru yoksa kullanıcıyı açıkça ÖSYM'ye yönlendir
-    const taze = window.Radar.duyurular(veri, profil).slice(0, 2);
+    const taze = window.GuzelIsim.duyurular(veri, profil).slice(0, 2);
     if (!taze.length) return profil.puan && profil.kategoriler.includes('kpss') ? `<a class="kart duyuru" href="https://www.osym.gov.tr/" target="_blank" rel="noopener"><div class="ust"><div style="flex:1"><h3>KPSS tercihini ÖSYM'den takip et</h3><div class="kurum">Tercih dönemlerini otomatik takip edemiyorum, buradan bildirim gelmez.</div></div>${ic('dis')}</div></a>` : '';
     return taze.map(d => `<a class="kart duyuru" href="${esc(d.url)}" target="_blank" rel="noopener"><div class="ust"><div style="flex:1"><h3>${esc(d.baslik)}</h3><div class="kurum">ÖSYM${d.yayim ? ', ' + esc(E.tarih(d.yayim)) : ''}</div></div><span class="rozet">${tip[d.tip] || 'Duyuru'}</span></div></a>`).join('');
   }
@@ -401,10 +401,10 @@
         <div class="blok">${uygulamaIcinde()
           ? `<p style="padding-top:12px">Bildirimler açık. Uygulama birkaç saatte bir yeni ilanları kontrol eder ve sana uygun yeni bir ilan çıktığında bildirim gönderir. “Kaydettim” dediğin ilanın bitmesine 2 gün kala da hatırlatır.</p>`
           : `<p style="padding-top:12px">Yeni uygun ilan çıktığında bildirim almak için uygulamayı Android telefonuna kur. Play Store dışından indirildiği için telefon kurulumda bir kez onay ister.</p>`}</div>
-        ${uygulamaIcinde() ? '' : `<a class="btn" href="indir/ilan-radar.apk" download="guzel-isim.apk">${ic('indir')}Android uygulamasını indir</a>`}
+        ${uygulamaIcinde() ? '' : `<a class="btn" href="indir/guzel-isim.apk" download="guzel-isim.apk">${ic('indir')}Android uygulamasını indir</a>`}
         <div class="bolum-baslik">Kaynaklar</div>
         <div class="blok"><dl>${satir('ilan.gov.tr', 'Kamu personel alımları')}${satir('İŞKUR', `Kamu işçi ilanları ve ${esc((veri.ozelIller || []).map(x => x.il).join(', ') || 'seçili iller')} özel sektör ilanları`)}${satir('İŞKUR TYP', 'Toplum Yararına Program başvuruları')}</dl></div>
-        <p class="dipnot">İlanlar günde dört kez resmi kaynaklardan okunur. Kamu ilanlarının özetleri yapay zekâ ile çıkarılır ve hatalı olabilir; başvurmadan önce resmi ilan metnini oku. Başvurular ilgili kurumun sitesinden yapılır. <a href="../radar/gizlilik.html" target="_blank" rel="noopener" style="color:inherit">Gizlilik politikası</a></p>
+        <p class="dipnot">İlanlar günde dört kez resmi kaynaklardan okunur. Kamu ilanlarının özetleri yapay zekâ ile çıkarılır ve hatalı olabilir; başvurmadan önce resmi ilan metnini oku. Başvurular ilgili kurumun sitesinden yapılır. <a href="../guzel-isim/gizlilik.html" target="_blank" rel="noopener" style="color:inherit">Gizlilik politikası</a></p>
         <p class="dipnot">Güzel İşim bir <a href="https://raintigerstudio.com" target="_blank" rel="noopener" style="color:inherit">Raintiger Studio</a> uygulamasıdır. Geliştiren: Baran Kaplan. Öneri ve hata için <a href="mailto:raintigerstudio@gmail.com?subject=Güzel İşim" style="color:inherit">raintigerstudio@gmail.com</a></p>`;
     }
     $('#app').innerHTML = `<div class="wrap">${h}</div>`;
@@ -477,8 +477,8 @@
       let cv = null;
       try { cv = await window.IlanKarti.ciz(i); } catch {}
       try {
-        if (window.RadarApp && window.RadarApp.paylasGorsel && cv) { window.RadarApp.paylasGorsel(cv.toDataURL('image/png').split(',')[1], metin); return; }
-        if (window.RadarApp && window.RadarApp.paylas) { window.RadarApp.paylas(metin); return; }
+        if (window.GuzelIsimApp && window.GuzelIsimApp.paylasGorsel && cv) { window.GuzelIsimApp.paylasGorsel(cv.toDataURL('image/png').split(',')[1], metin); return; }
+        if (window.GuzelIsimApp && window.GuzelIsimApp.paylas) { window.GuzelIsimApp.paylas(metin); return; }
         const blob = cv && await new Promise(r => cv.toBlob(r, 'image/png'));
         const dosya = blob && new File([blob], 'guzel-isim.png', { type: 'image/png' });
         if (dosya && navigator.canShare && navigator.canShare({ files: [dosya] })) { await navigator.share({ files: [dosya], text: metin, title: i.baslik }); return; }
@@ -514,7 +514,7 @@
   // Android uygulaması içindeyse bildirim servisine gereken her şeyi profille birlikte ver:
   // kendi profilin, kaydettiğin ilanların son günleri ve yakınlarının profilleri. Hepsi telefonda kalır.
   function android() {
-    if (!window.RadarApp) return;
+    if (!window.GuzelIsimApp) return;
     try {
       const p = eskiGet('profil', null); if (!p) return;
       const takip = [['', eskiGet('basvuru', {})], ...kisiler.map(k => [k.ad + ' için: ', k.basvuru || {}])].flatMap(([on, l]) => Object.values(l)
@@ -523,11 +523,11 @@
       // Yakınların o an listede olan ilanları "bilinen" sayılır; bildirim yalnızca sonradan çıkanlar için gider
       for (const k of kisiler) {
         if (!(veri.ilanlar || []).length) continue;
-        k.bilinen = [...new Set([...(k.bilinen || []), ...window.Radar.uygunlar(veri, ozel, { ...VARSAYILAN, ...k.profil }).map(x => x.i.id)])].slice(-4000);
+        k.bilinen = [...new Set([...(k.bilinen || []), ...window.GuzelIsim.uygunlar(veri, ozel, { ...VARSAYILAN, ...k.profil }).map(x => x.i.id)])].slice(-4000);
       }
       if (kisiler.length) eskiSet('kisiler', kisiler);
       const yakinlar = kisiler.map(k => ({ id: k.id, ad: k.ad, profil: { ...VARSAYILAN, ...k.profil }, bilinen: k.bilinen || [] }));
-      window.RadarApp.profilKaydet(JSON.stringify({ ...VARSAYILAN, ...p, takip, yakinlar }));
+      window.GuzelIsimApp.profilKaydet(JSON.stringify({ ...VARSAYILAN, ...p, takip, yakinlar }));
     } catch {}
   }
   const eskiGet = store.get, eskiSet = store.set;

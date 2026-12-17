@@ -3,9 +3,9 @@
 const S=window.SITE,P=S.projects,X=window.BK,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const {esc,byId,href,TAG,COL,CATN,ICO,ARROW,CHK,UP}=X;
 const VID={arena:{src:'vid/arena-web.mp4',poster:'img/arena-kahve.jpg'},mahkeme:{src:'vid/mahkeme-web.mp4',poster:'img/mahkeme-itiraz.jpg'}};
-const HERO={radar:'radar/img/og.jpg',kaptorix:'img/kaptorix-chat.jpg',devre:'img/devre.jpg'};
+const HERO={guzelisim:'guzel-isim/img/og.jpg',kaptorix:'img/kaptorix-chat.jpg',devre:'img/devre.jpg'};
 const GAL={
- radar:[['radar/img/og.jpg','Tanıtım sitesi: bilgilerini seç, sana uyan ilan sayısı anında değişsin'],['radar/img/liste.jpg','Uygulama: sana uyan ilanlar ve nedenleri'],['radar/img/detay.jpg','İlan ayrıntısı: hangi şart neden tutuyor'],['radar/img/arama.jpg','Arama eş anlamlıları biliyor: kasa yazınca kasiyer']],
+ guzelisim:[['guzel-isim/img/og.jpg','Tanıtım sitesi: bilgilerini seç, sana uyan ilan sayısı anında değişsin'],['guzel-isim/img/liste.jpg','Uygulama: sana uyan ilanlar ve nedenleri'],['guzel-isim/img/detay.jpg','İlan ayrıntısı: hangi şart neden tutuyor'],['guzel-isim/img/arama.jpg','Arama eş anlamlıları biliyor: kasa yazınca kasiyer']],
  arena:[['img/arena-kahve.jpg','Kahvehanede satranç ve tavla aynı anda oynanıyor'],['img/arena-chess.jpg','Satranç hamlelerini kendi yazdığım motor seçiyor'],['img/arena-gece.jpg','Akşam: sokak lambaları yanıyor, sohbet sürüyor'],['img/arena-full.jpg','Uygulamanın tamamı: mahalle, olay akışı, komşu kartları']],
  mahkeme:[['img/mahkeme-itiraz.jpg','Avukat itiraz ediyor, hâkim karar veriyor'],['img/mahkeme-karar.jpg','Gerekçeli ve damgalı karar'],['img/mahkeme.jpg','Duruşma salonu ve tutanak']],
  kaptorix:[['img/kaptorix.jpg','KAPTORIX\'in web sürümü: dönen 3B atom'],['img/kaptorix-chat.jpg','Soruya göre ilgili projeleri kart olarak gösteriyor']],
@@ -15,8 +15,8 @@ const STATS={
  mahkeme:[['6','rol, her biri ayrı ajan'],['3','itiraz hakkı'],['1','gerekçeli karar']],
  kaptorix:[['32','araç'],['16','eylem modülü'],['3','erişim yolu']],
  ders:[['77','ders'],['~40 GB','içerik'],['0','internet bağlantısı']],
- radar:[['3','resmi kaynak'],['4','tarama / gün'],['0 TL','ücret, reklam yok']]};
-const ORDER=['radar','arena','mahkeme','kaptorix','devre','nabiz','agentoffice','ders','emanet','lab','yarisma','ag','izinde','saksi','kelebek'];
+ guzelisim:[['3','resmi kaynak'],['4','tarama / gün'],['0 TL','ücret, reklam yok']]};
+const ORDER=['guzelisim','arena','mahkeme','kaptorix','devre','nabiz','agentoffice','ders','emanet','lab','yarisma','ag','izinde','saksi','kelebek'];
 const media=id=>{const p=byId[id];
  if(VID[id])return '<div class="frame dv"><div class="bar"><i></i><i></i><i></i><span>'+esc(p.name)+' · gerçek kayıt</span></div><video src="'+VID[id].src+'" poster="'+VID[id].poster+'" muted loop playsinline preload="metadata" aria-label="'+esc(p.name)+' tanıtım videosu"></video><button class="vplay" aria-label="Sesi aç/kapat" hidden></button></div>';
  if(HERO[id])return '<div class="frame dv"><div class="bar"><i></i><i></i><i></i><span>'+esc(p.name)+'</span></div><img src="'+HERO[id]+'" alt="'+esc(p.name)+' ekranı"></div>';

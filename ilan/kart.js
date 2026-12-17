@@ -99,7 +99,7 @@
     // Alt bilgi
     c.fillStyle = R.cizgi; c.fillRect(KENAR, H - 170, W - KENAR * 2, 2);
     c.fillStyle = R.metin; c.font = font(600, 32); c.fillText('Sana uyan ilanları gör', KENAR, H - 105);
-    c.fillStyle = R.ikincil; c.font = font(400, 28); c.fillText('barankaplan35.github.io/radar', KENAR, H - 62);
+    c.fillStyle = R.ikincil; c.font = font(400, 28); c.fillText('barankaplan35.github.io/guzel-isim', KENAR, H - 62);
     c.fillStyle = R.ikincil; c.font = font(400, 22); c.textAlign = 'right';
     c.fillText(`Kaynak: ${i.kaynak || 'ilan.gov.tr'}`, W - KENAR, H - 105);
     c.fillText('Resmi ilan metni esastır', W - KENAR, H - 66); c.textAlign = 'left';

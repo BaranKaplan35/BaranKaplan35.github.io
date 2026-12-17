@@ -230,11 +230,18 @@ input:focus,select:focus{outline:none;border-color:var(--marka);box-shadow:0 0 0
   <button data-t="basvuru"><svg class="i"><use href="#i-ayrac"/></svg>Takip</button>
   <button data-t="profil"><svg class="i"><use href="#i-profil"/></svg>Profil</button>
 </nav>
-<script>try{if(window.RadarApp&&RadarApp.surum()<6)document.documentElement.classList.add("eski-apk")}catch(e){}</script>
+<script>
+/* Eski uygulamadan ve eski adresten geçiş: köprünün adını ve kayıtlı bilgileri taşır. Herkes yenisine geçince silinebilir. */
+try{
+  if(window.RadarApp&&!window.GuzelIsimApp)window.GuzelIsimApp=window.RadarApp;
+  if(window.GuzelIsimApp&&GuzelIsimApp.surum()<6)document.documentElement.classList.add("eski-apk");
+  Object.keys(localStorage).filter(k=>k.startsWith("radar.")).forEach(k=>{const y="guzelisim."+k.slice(6);if(localStorage.getItem(y)===null)localStorage.setItem(y,localStorage.getItem(k));localStorage.removeItem(k)});
+}catch(e){}
+</script>
 <script src="eslestir.js?v=15"></script>
 <script src="arama.js?v=8"></script>
-<script src="ortak.js?v=15"></script>
-<script src="kart.js?v=3"></script>
-<script src="uygulama.js?v=22"></script>
+<script src="ortak.js?v=16"></script>
+<script src="kart.js?v=4"></script>
+<script src="uygulama.js?v=23"></script>
 </body>
 </html>
