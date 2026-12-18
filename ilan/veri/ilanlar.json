@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T22:56:43.104Z",
+ "guncelleme": "2026-12-18T13:54:04.479Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -9,7 +9,7 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1043
+   "adet": 1040
   },
   {
    "il": "Manisa",
@@ -19,12 +19,12 @@
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 570
+   "adet": 600
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1282
+   "adet": 1286
   }
  ],
  "ilanlar": [
@@ -364,49 +364,6 @@
     "Daha önce yayımlanan 4/B sözleşmeli personel alım ilanının süresi uzatılmıştır."
    ],
    "ozet": "İçişleri Bakanlığı'nın daha önce yayımlanan sözleşmeli personel alım ilanının son başvuru süresi 18 Aralık 2026 saat 16.00'ya kadar uzatılmıştır.",
-   "v": 2,
-   "eklendi": "2026-12-15"
-  },
-  {
-   "id": "iskur-00009934596",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934596&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009934596",
-   "kurum": "İZMİR DSİ 2.BÖLGE MÜDÜRLÜĞÜ",
-   "baslik": "İzmir Dsi 2.bölge Müdürlüğü · Beden İşçisi (Genel)",
-   "il": "İzmir",
-   "ilce": "Bornova",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Beden İşçisi (Genel)",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": "engelli",
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-18",
-   "ozet": "İzmir Dsi 2.bölge Müdürlüğü, Bornova için 1 Beden İşçisi (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
-    "17) Ataması Yapılacak Olan Aday Doğrudan Noter Kurasıyla Belirlenecektir. (sınava Tabi Tutulmaksızın) Noter Kura Çekimi İle Açık İş Sayısı K"
-   ],
-   "nitelik": null,
    "v": 2,
    "eklendi": "2026-12-15"
   },
@@ -5405,6 +5362,52 @@
    "eklendi": "2026-12-04"
   },
   {
+   "id": "2330529",
+   "url": "https://www.ilan.gov.tr/ilan/2330529/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-teftis-baskanligi-mufettis-yardimciligi-giris-sinav-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "T.C. HAZİNE VE MALİYE BAKANLIĞI",
+   "ilanNo": "DPB845682",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-18",
+   "baslik": "Hazine ve Maliye Müfettiş Yardımcılığı Giriş Sınavı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 6,
+   "kadrolar": [
+    {
+     "unvan": "Hazine ve Maliye Müfettiş Yardımcısı",
+     "sayi": 6,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "iktisat, siyasal bilgiler, işletme, iktisadi ve idari bilimler fakülteleri",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP48"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2027-01-04",
+   "sonBasvuru": "2027-01-15",
+   "iptal": false,
+   "ekSartlar": [
+    "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
+    "01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak",
+    "Erkek adaylar için askerlikle ilişiği olmamak",
+    "Daha önce giriş sınavına en fazla iki kez katılmış olmak"
+   ],
+   "ozet": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı bünyesinde istihdam edilmek üzere 6 Müfettiş Yardımcısı alınacaktır. Başvurular lisans mezuniyet şartı ve KPSSP48 puanı ile Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-18"
+  },
+  {
    "id": "2312483",
    "url": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir%C2%A0ili%C2%A0mucur%C2%A0belediye%C2%A0baskanligindan-memur-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -5653,6 +5656,49 @@
    "eklendi": "2026-12-11"
   },
   {
+   "id": "2330446",
+   "url": "https://www.ilan.gov.tr/ilan/2330446/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adiyaman-belediye-baskanligi-memur-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "ADIYAMAN BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845681",
+   "sehir": "ADIYAMAN",
+   "yayim": "2026-12-18",
+   "baslik": "Adıyaman Belediye Başkanlığı Memur Alım İlanı",
+   "il": "Adıyaman",
+   "ilce": "Merkez",
+   "tur": "memur",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Mimar",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "mimarlık programı",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 65
+   },
+   "yasUst": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2027-01-25",
+   "sonBasvuru": "2027-01-27",
+   "iptal": false,
+   "ekSartlar": [
+    "En az (B) sınıfı sürücü belgesine sahip olmak"
+   ],
+   "ozet": "Adıyaman Belediye Başkanlığı, lisans mezunu 3 Mimar kadrosu için memur alımı yapacaktır. Başvurular e-posta veya şahsen/posta yoluyla kurumun ilgili adresine yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-18"
+  },
+  {
    "id": "2308476",
    "url": "https://www.ilan.gov.tr/ilan/2308476/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligindan-devlet-gelir-uzman-yardimcisi-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -5702,6 +5748,53 @@
    "ozet": "Gelir İdaresi Başkanlığı merkez teşkilatına 40 Devlet Gelir Uzman Yardımcısı alınacaktır. Başvurular ÖSYM üzerinden yapılacak olup, adayların ilgili lisans bölümlerinden mezun ve 2025/2026 KPSS'den en az 70 puan almış olması gerekmektedir.",
    "v": 2,
    "eklendi": "2026-11-30"
+  },
+  {
+   "id": "2330442",
+   "url": "https://www.ilan.gov.tr/ilan/2330442/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-buyuksehir-belediye-baskanligi-40-zabita-memuru-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "MERSİN BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845680",
+   "sehir": "MERSİN",
+   "yayim": "2026-12-18",
+   "baslik": "Mersin Büyükşehir Belediye Başkanlığı 40 Zabıta Memuru Alım İlanı",
+   "il": "Mersin",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 40,
+   "kadrolar": [
+    {
+     "unvan": "İtfaiye Eri",
+     "sayi": 40,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "İtfaiyecilik ve Sivil Savunma, İtfaiyecilik ve Yangın Güvenliği, Sivil Savunma ve İtfaiyecilik",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P93"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": 30,
+   "ikamet": "yok",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2027-02-15",
+   "sonBasvuru": "2027-02-19",
+   "iptal": false,
+   "ekSartlar": [
+    "En az (C) sınıfı sürücü belgesine sahip olmak",
+    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak ve boy-kilo şartını taşımak",
+    "Kapalı mekân, dar alan ve yükseklik fobisi olmamak",
+    "Şahsen başvuru esnasında boy ve kilo ölçümü yapılacaktır",
+    "Askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş/yapmış/ertelenmiş olmak"
+   ],
+   "ozet": "Mersin Büyükşehir Belediyesi, İtfaiyecilik ve Sivil Savunma benzeri önlisans bölümlerinden mezun, KPSS P93 puan türünden en az 60 alan 40 itfaiye eri alacaktır. Başvurular kurumun internet sitesinden form doldurularak şahsen yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-18"
   },
   {
    "id": "2329129",
