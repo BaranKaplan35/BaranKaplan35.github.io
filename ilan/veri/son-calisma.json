@@ -1,20 +1,15 @@
 {
- "basla": "2026-12-18T13:18:31.048Z",
+ "basla": "2026-12-18T20:07:55.188Z",
  "listelenen": 160,
- "yeni": 5,
- "okunan": 5,
- "hatalar": [
-  {
-   "id": "iskur-00009930700",
-   "hata": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009930700&isyeriTuru=Kamu\", waiting until \"domcontentloa"
-  }
- ],
+ "yeni": 2,
+ "okunan": 2,
+ "hatalar": [],
  "iskurKamu": {
   "listelenen": 142,
   "okunan": 0
  },
  "typ": 0,
- "osym": "robots.txt izin vermiyor",
- "bitir": "2026-12-18T13:54:04.525Z",
+ "osym": 12,
+ "bitir": "2026-12-18T20:42:48.384Z",
  "toplam": 134
 }
