@@ -65,7 +65,8 @@ const tarayici = await chromium.launch();
 const page = await tarayici.newPage();
 // İŞKUR ilan sayfası ancak arama yapıldıktan sonra açılıyor; önce ilin açık ilanlarını listele.
 const satir = await iskur.listele(page, { kamu: false, il: IL, maxSayfa: 400 });
-const acik = new Set(satir.map(r => 'iskur-' + r.no));
+const link = new Map(satir.map(r => ['iskur-' + r.no, r.link]));
+const acik = new Set(link.keys());
 console.log(IL, 'listede açık ilan', acik.size);
 const ilanlar = veri.ilanlar.filter(i => i.url && i.sektor === 'ozel' && (acik.has(i.id) || hazir.get(i.id)?.tum)).slice(0, ADET);
 const sonuc = [];
@@ -74,7 +75,8 @@ for (const i of ilanlar) {
   if (hazir.get(i.id)?.tum) { sonuc.push(hazir.get(i.id)); continue; }
   const k = { id: i.id, il: IL, baslik: i.baslik, url: i.url, ozet: i.ozet, nitelik: i.nitelik, kural: { et: i.et || [], yasAlt: i.yasAlt ?? null, yasUst: i.yasUst ?? null, cinsiyet: i.kadrolar?.[0]?.cinsiyet || null } };
   try {
-    await page.goto(i.url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    k.url = link.get(i.id) || i.url;
+    await page.goto(k.url, { waitUntil: 'domcontentloaded', timeout: 60000 });
     await page.waitForFunction(() => /Öğrenim|Meslek Bilgileri/.test(document.body.innerText), null, { timeout: 20000 }).catch(() => {});
     const tum = await page.evaluate(() => document.body.innerText);
     if (/İlan bulunamadı/.test(tum) && tum.length < 300) throw new Error('ilan bulunamadı');
