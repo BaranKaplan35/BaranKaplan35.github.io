@@ -153,6 +153,7 @@ async function ozelTopla(page, { il, maxSayfa, maxDetay }) {
     let acilan = 0;
     for (const r of satir) {
       const id = 'iskur-' + r.no;
+      if (onceki.has(id) && r.link) onceki.get(id).url = r.link;   // eski numaralı adresler artık açılmıyor
       if (onceki.has(id) && !onceki.get(id).eksik) { sonuc.push(onceki.get(id)); continue; }
       if (acilan >= maxDetay) { sonuc.push(onceki.get(id) || { ...iskur.satirdan(r, false), eklendi: today() }); continue; }
       try { sonuc.push({ ...(await iskur.detay(page, r, false)), eklendi: today() }); acilan++; st.okunan++; }
