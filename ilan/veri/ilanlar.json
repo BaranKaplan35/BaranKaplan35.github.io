@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T19:50:23.202Z",
+ "guncelleme": "2026-12-20T09:10:08.756Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -274,12 +274,12 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1007
+   "adet": 990
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 345
+   "adet": 500
   },
   {
    "il": "İstanbul",
@@ -289,7 +289,7 @@
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1269
+   "adet": 1210
   }
  ],
  "ilanlar": [
@@ -2214,7 +2214,7 @@
    "ozet": "TPAO merkez ve taşra teşkilatlarına KPSS P3 puan türüyle lisans mezunu 118 mühendis alımı yapacaktır. Başvurular İŞKUR üzerinden gerçekleştirilecektir.",
    "v": 2,
    "eklendi": "2026-12-17",
-   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933778&isyeriTuru=Kamu"
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=uBlI6UYapojVs6PzbubCzg%3d%3d&isyeriTuru=Kamu"
   },
   {
    "id": "2327733",
@@ -2300,7 +2300,7 @@
    "ozet": "TPAO merkez teşkilatına İŞKUR üzerinden 23 ön lisans mezunu personel alınacaktır.",
    "v": 2,
    "eklendi": "2026-12-17",
-   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933734&isyeriTuru=Kamu"
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=F%2bF7Ey5nQTIx6B%2b2QV6jsw%3d%3d&isyeriTuru=Kamu"
   },
   {
    "id": "2327724",
@@ -2495,7 +2495,7 @@
    "ozet": "TPAO Şırnak Bölge Müdürlüğü bünyesinde istihdam edilmek üzere ön lisans mezunu 14 işçi alımı için başvurular İŞKUR üzerinden yapılacaktır.",
    "v": 2,
    "eklendi": "2026-12-17",
-   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933764&isyeriTuru=Kamu"
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=lgbb2rTPV61PFTBwpQu%2fdw%3d%3d&isyeriTuru=Kamu"
   },
   {
    "id": "2327558",
@@ -3491,7 +3491,7 @@
    "ozet": "Türkiye Su Enstitüsü Başkanlığı, İstanbul'da istihdam edilmek üzere 1 Bilgisayar Mühendisi alımı yapacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda gerçekleştirilecektir.",
    "v": 2,
    "eklendi": "2026-11-28",
-   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933816&isyeriTuru=Kamu"
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=OMBGuDfYOGi7dJtMJxIZDg%3d%3d&isyeriTuru=Kamu"
   },
   {
    "id": "2307880",
