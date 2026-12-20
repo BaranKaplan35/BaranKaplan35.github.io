@@ -3,6 +3,7 @@
 // Uygulamanın verisine dokunmaz; sadece Güzel İşim'in küçük modelini eğitmek ve ölçmek için.
 import { chromium } from 'playwright';
 import fs from 'node:fs/promises';
+import * as iskur from '../toplayici/iskur.mjs';
 
 const AI = 'https://baran-ai.barankaplan1233.workers.dev';
 const ORIGIN = 'https://barankaplan35.github.io';
@@ -60,10 +61,14 @@ const veri = JSON.parse(await fs.readFile(GIRDI, 'utf8'));
 let eski = [];
 try { eski = JSON.parse(await fs.readFile(CIKTI, 'utf8')); } catch {}
 const hazir = new Map(eski.map(i => [i.id, i]));
-const ilanlar = veri.ilanlar.filter(i => i.url && i.sektor === 'ozel').slice(0, ADET);
-const sonuc = [];
 const tarayici = await chromium.launch();
 const page = await tarayici.newPage();
+// İŞKUR ilan sayfası ancak arama yapıldıktan sonra açılıyor; önce ilin açık ilanlarını listele.
+const satir = await iskur.listele(page, { kamu: false, il: IL, maxSayfa: 400 });
+const acik = new Set(satir.map(r => 'iskur-' + r.no));
+console.log(IL, 'listede açık ilan', acik.size);
+const ilanlar = veri.ilanlar.filter(i => i.url && i.sektor === 'ozel' && (acik.has(i.id) || hazir.get(i.id)?.tum)).slice(0, ADET);
+const sonuc = [];
 let n = 0;
 for (const i of ilanlar) {
   if (hazir.get(i.id)?.tum) { sonuc.push(hazir.get(i.id)); continue; }
@@ -72,6 +77,7 @@ for (const i of ilanlar) {
     await page.goto(i.url, { waitUntil: 'domcontentloaded', timeout: 60000 });
     await page.waitForFunction(() => /Öğrenim|Meslek Bilgileri/.test(document.body.innerText), null, { timeout: 20000 }).catch(() => {});
     const tum = await page.evaluate(() => document.body.innerText);
+    if (/İlan bulunamadı/.test(tum) && tum.length < 300) throw new Error('ilan bulunamadı');
     k.tum = tum.slice(0, 15000);
     k.govde = govde(tum);
   } catch (e) { k.hata = String(e).slice(0, 160); }
@@ -83,7 +89,7 @@ await tarayici.close();
 await fs.writeFile(CIKTI, JSON.stringify(sonuc));
 console.log(IL, 'metinler bitti', sonuc.length, 'hatalı', sonuc.filter(i => i.hata).length);
 
-const ogretilecek = sonuc.filter(i => !i.ogretmen && (i.govde || i.ozet));
+const ogretilecek = sonuc.filter(i => !i.ogretmen && i.govde);
 for (let s = 0; s < ogretilecek.length; s += 8) {
   await ogret(ogretilecek.slice(s, s + 8));
   if ((s / 8) % 10 === 0) { console.log(IL, 'öğretmen', s, '/', ogretilecek.length); await fs.writeFile(CIKTI, JSON.stringify(sonuc)); }
