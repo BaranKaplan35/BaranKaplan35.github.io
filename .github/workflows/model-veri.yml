@@ -1,0 +1,72 @@
+name: Model verisi
+
+# Elle çalıştırılır. Özel sektör ilanlarının tam metnini ve Gemini'nin etiketlerini toplar,
+# sonucu "model-veri" dalına yazar. Uygulamanın verisine (main) dokunmaz.
+on:
+  workflow_dispatch:
+    inputs:
+      adet:
+        description: 'Her ilden kaç ilan (deneme için 20 yaz, hepsi için boş bırak)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  topla:
+    name: Metin ve öğretmen ${{ matrix.il }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        il: [İzmir, Manisa, İstanbul, Ankara]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Bağımlılıklar
+        working-directory: ilan/model
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Topla
+        working-directory: ilan/model
+        env:
+          IL: ${{ matrix.il }}
+          ADET: ${{ github.event.inputs.adet }}
+        run: |
+          mkdir -p ../model-veri
+          node model-veri.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: model-veri-${{ strategy.job-index }}
+          path: ilan/model-veri/*.json
+          if-no-files-found: ignore
+
+  kaydet:
+    name: model-veri dalına kaydet
+    needs: topla
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: parcalar
+          pattern: model-veri-*
+          merge-multiple: true
+      - name: Kaydet
+        run: |
+          ls -la parcalar
+          mkdir yeni && cd yeni
+          git init -q -b model-veri
+          cp ../parcalar/*.json .
+          printf '# Güzel İşim model verisi\nÖzel sektör ilanlarının tam metinleri ve Gemini etiketleri. Elle çalıştırılan "Model verisi" görevi üretir.\n' > README.md
+          git config user.name "ilan-botu"
+          git config user.email "BaranKaplan35@users.noreply.github.com"
+          git add . && git commit -qm "Model verisi $(date -u +%F)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" model-veri
