@@ -51,8 +51,11 @@ export async function listele(page, { kamu, il = null, maxSayfa = 120 }) {
     const satirlar = await page.$$eval('a[id*="_flag_"]', as => as.map(a => {
       const tr = a.closest('tr');
       const q = suf => (tr.querySelector(`[id$="${suf}"]`) || {}).innerText || '';
+      // İŞKUR Aralık 2026'dan beri ilan adresinde numara değil şifreli bir kod kullanıyor; adresi bağlantının kendisinden al
+      const pm = (a.getAttribute('onclick') || '').match(/PopupJobDetails\('([^']+)'\s*,\s*'([^']*)'/);
       return {
         no: a.id.split('_flag_')[1], unvan: a.innerText.trim(),
+        link: pm ? location.origin + pm[1] + '&isyeriTuru=' + encodeURIComponent(pm[2]) : null,
         isveren: q('ctlIsverenDL'), tur: q('ctlIsverenTurDL'), periyot: q('ctlCalismaPeriyotDL'), sekil: q('ctlCalismaSekliDL'),
         sayi: q('Label9'), yer: q('ctlCalismaYeriDL'), son: q('ctlSonBasvuruTarihi'),
       };
@@ -74,7 +77,7 @@ export function satirdan(r, kamu) {
   const ym = r.yer.match(/Çalışma Yeri:\s*([^/)]+)\/\s*([^)]+)\)/);
   const sayi = parseInt(r.sayi) || null;
   return {
-    id: 'iskur-' + r.no, url: DETAY(r.no, kamu ? 'Kamu' : 'Özel'), kaynak: 'İŞKUR', ilanNo: r.no, kurum: kamu ? r.isveren : null,
+    id: 'iskur-' + r.no, url: r.link || DETAY(r.no, kamu ? 'Kamu' : 'Özel'), kaynak: 'İŞKUR', ilanNo: r.no, kurum: kamu ? r.isveren : null,
     baslik: r.unvan, il: ym ? bas(ym[1].trim()) : null, ilce: ym ? bas(ym[2].trim()) : null,
     tur: kamu ? 'isci' : 'ozel', sektor: kamu ? 'kamu' : 'ozel', calisma: [r.periyot, r.sekil].filter(Boolean).join(' / '),
     kadroSayisi: sayi, kadrolar: [{ unvan: r.unvan, sayi, ogrenimMin: null, ogrenimMax: null, bolum: null, cinsiyet: 'farketmez' }],
@@ -84,7 +87,7 @@ export function satirdan(r, kamu) {
 }
 
 export async function detay(page, r, kamu) {
-  const url = DETAY(r.no, kamu ? 'Kamu' : 'Özel');
+  const url = r.link || DETAY(r.no, kamu ? 'Kamu' : 'Özel');
   await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await page.waitForFunction(() => /Öğrenim|Meslek Bilgileri/.test(document.body.innerText), null, { timeout: 20000 }).catch(() => {});
   const text = await page.evaluate(() => document.body.innerText);
