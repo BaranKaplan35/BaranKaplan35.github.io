@@ -1,5 +1,5 @@
 {
- "basla": "2026-12-20T09:46:04.853Z",
+ "basla": "2026-12-20T11:13:27.483Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
@@ -7,10 +7,10 @@
  "iskurOzel": {
   "Kocaeli": {
    "listelenen": 878,
-   "okunan": 700,
+   "okunan": 178,
    "toplam": 878,
-   "eksik": 178
+   "eksik": 0
   }
  },
- "bitir": "2026-12-20T10:03:52.612Z"
+ "bitir": "2026-12-20T11:20:39.301Z"
 }
