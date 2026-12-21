@@ -1,24 +1,24 @@
 {
- "basla": "2026-12-21T13:20:30.967Z",
- "listelenen": 160,
- "yeni": 14,
- "okunan": 12,
+ "basla": "2026-12-21T21:43:17.678Z",
+ "listelenen": 143,
+ "yeni": 3,
+ "okunan": 3,
  "hatalar": [
   {
-   "id": "2332240",
-   "hata": "Error: AI 502"
+   "kaynak": "iskur-kamu",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx\nCall log:\n  - navigating to \"https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx\", waiting until \"domcontentloaded\"\n"
   },
   {
-   "id": "2274518",
-   "hata": "Error: AI 502"
+   "kaynak": "typ",
+   "hata": "Error: page.goto: Navigation to \"https://esube.iskur.gov.tr/Typ/TypArama.aspx\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"https://esube.iskur.gov.tr/Typ/TypArama.aspx\", waiting until \"domcontentloaded\"\n"
   }
  ],
  "iskurKamu": {
-  "listelenen": 120,
-  "okunan": 2
+  "listelenen": 0,
+  "okunan": 0
  },
  "typ": 0,
  "osym": 12,
- "bitir": "2026-12-21T13:28:05.970Z",
- "toplam": 133
+ "bitir": "2026-12-21T21:45:12.628Z",
+ "toplam": 81
 }
