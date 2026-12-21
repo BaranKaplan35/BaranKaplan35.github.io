@@ -1,16 +1,19 @@
 {
- "basla": "2026-12-21T12:54:23.404Z",
+ "basla": "2026-12-21T21:39:11.455Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
- "hatalar": [],
+ "hatalar": [
+  {
+   "kaynak": "iskur-ozel-Manisa",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx\nCall log:\n  - navigating to \"https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
  "iskurOzel": {
   "Manisa": {
-   "listelenen": 512,
-   "okunan": 20,
-   "toplam": 512,
-   "eksik": 0
+   "listelenen": 0,
+   "okunan": 0
   }
  },
- "bitir": "2026-12-21T12:57:28.020Z"
+ "bitir": "2026-12-21T21:39:12.892Z"
 }
