@@ -1,16 +1,19 @@
 {
- "basla": "2026-12-21T12:58:07.670Z",
+ "basla": "2026-12-21T21:40:22.488Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
- "hatalar": [],
+ "hatalar": [
+  {
+   "kaynak": "iskur-ozel-İstanbul",
+   "hata": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
  "iskurOzel": {
   "İstanbul": {
-   "listelenen": 2633,
-   "okunan": 73,
-   "toplam": 2633,
-   "eksik": 0
+   "listelenen": 0,
+   "okunan": 0
   }
  },
- "bitir": "2026-12-21T13:13:19.718Z"
+ "bitir": "2026-12-21T21:41:22.677Z"
 }
