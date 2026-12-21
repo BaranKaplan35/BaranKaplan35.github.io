@@ -1,16 +1,19 @@
 {
- "basla": "2026-12-21T12:54:11.136Z",
+ "basla": "2026-12-21T21:39:08.600Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
- "hatalar": [],
+ "hatalar": [
+  {
+   "kaynak": "iskur-ozel-İzmir",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx\nCall log:\n  - navigating to \"https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
  "iskurOzel": {
   "İzmir": {
-   "listelenen": 1009,
-   "okunan": 40,
-   "toplam": 1007,
-   "eksik": 0
+   "listelenen": 0,
+   "okunan": 0
   }
  },
- "bitir": "2026-12-21T12:59:26.838Z"
+ "bitir": "2026-12-21T21:39:09.985Z"
 }
