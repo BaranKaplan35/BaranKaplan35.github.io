@@ -1,15 +1,24 @@
 {
- "basla": "2026-12-20T18:12:48.778Z",
- "listelenen": 142,
- "yeni": 2,
- "okunan": 2,
- "hatalar": [],
+ "basla": "2026-12-21T13:20:30.967Z",
+ "listelenen": 160,
+ "yeni": 14,
+ "okunan": 12,
+ "hatalar": [
+  {
+   "id": "2332240",
+   "hata": "Error: AI 502"
+  },
+  {
+   "id": "2274518",
+   "hata": "Error: AI 502"
+  }
+ ],
  "iskurKamu": {
-  "listelenen": 79,
-  "okunan": 0
+  "listelenen": 120,
+  "okunan": 2
  },
  "typ": 0,
  "osym": 12,
- "bitir": "2026-12-20T18:14:46.541Z",
- "toplam": 120
+ "bitir": "2026-12-21T13:28:05.970Z",
+ "toplam": 133
 }
