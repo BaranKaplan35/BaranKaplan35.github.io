@@ -19,6 +19,29 @@
   const ARAC = /şoför|sürücü|kurye|forklift|vinç|kamyon|ekskavatör|greyder|loder|dozer|iş makine|traktör/i;
   // Serbest yazılmış özel sektör metnindeki şartlar. Kesin bilgi değil; ilanı elemez, "kontrol et"e düşürür.
   const ISTEGE_BAGLI = /tercih|artı|avantaj|faydalı|varsa|olabilir|gerekmez|şart değil|aranmaz|aranmamaktadır|önemli değil|olması durumunda|bulunması durumunda/;
+  // Küçük Okur'un (kendi modelimiz) ilan metninden çıkardığı şartlar: i.sart. Bunlar da ilanı elemez.
+  function modelSartlari(i, p) {
+    const s = i.sart, n = [], kontrol = t => n.push({ t, k: 'q' });
+    if (s.yas) {
+      const [a, b] = s.yas, yazi = a && b ? `${a}-${b} yaş arası` : b ? `en fazla ${b} yaş` : `en az ${a} yaş`;
+      if (!p.yas || (a && p.yas < a) || (b && p.yas > b)) kontrol(`İlanda ${yazi} geçiyor${p.yas ? `, sen ${p.yas}` : ''}`);
+    }
+    if (s.cinsiyet && s.cinsiyet !== p.cinsiyet) kontrol(`İlan metninde ${s.cinsiyet === 'erkek' ? 'erkek' : 'kadın'} eleman arandığı yazıyor`);
+    if (s.ehliyet) {
+      const ad = s.ehliyet[0] === '?' ? 'Ehliyet' : s.ehliyet.join(' ve ') + ' sınıfı ehliyet';
+      if (p.ehliyet !== 'var') kontrol(ad + ' isteniyor');
+      else if (s.ehliyet[0] === '?' || s.ehliyet.includes('B')) n.push({ t: ad + ' isteniyor, ehliyetin var', k: 'ok' });
+      else kontrol(ad + ' isteniyor, seninkinin sınıfına bak');
+    }
+    if (s.askerlik && p.cinsiyet === 'erkek') kontrol('Askerliğini yapmış ya da tecilli olman isteniyor');
+    // İŞKUR'un kendi deneyim alanı doluysa o esas alınır
+    if (!(i.ekSartlar || []).some(e => /tecrübe|deneyim/i.test(e))) {
+      if (s.yil) kontrol(`En az ${s.yil} yıl deneyim isteniyor`);
+      else if (s.deneyim === 'gerekli') kontrol('Deneyim isteniyor');
+      else if (s.deneyim === 'gerekmez') n.push({ t: 'Deneyim şart değil', k: 'ok' });
+    }
+    return n;
+  }
   function metinSartlari(i, p) {
     const c = Array.isArray(i.ms) ? i.ms.map(low) : low([i.nitelik, i.ozet].filter(Boolean).join('\n')).split(/[\n•*;]|\.\s|,\s|\s-\s/).map(s => s.trim()).filter(Boolean);
     const acemi = etiketler(i).includes('deneyimsiz');
@@ -156,7 +179,8 @@
       n.push({ t: s, k: 'q' });
     });
 
-    if (i.sektor === 'ozel') metinSartlari(i, p).forEach(t => { n.push({ t, k: 'q' }); supheli = true; });
+    if (i.sart) modelSartlari(i, p).forEach(x => { n.push(x); if (x.k === 'q') supheli = true; });
+    else if (i.sektor === 'ozel') metinSartlari(i, p).forEach(t => { n.push({ t, k: 'q' }); supheli = true; });
 
     const durum = kotu ? 'degil' : supheli ? 'belki' : 'uygun';
     return { durum, nedenler: n, kadrolar: ks, yakin: ilAyni, ilceAyni };

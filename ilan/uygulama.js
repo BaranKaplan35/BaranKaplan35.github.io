@@ -48,7 +48,7 @@
   let sekme = 'uygun', filtre = 'hepsi', ufiltre = 'hepsi';
   let taslak = null, adim = 0, yeniKisi = null;
   let arama = '', hepsiniGoster = false;
-  const F0 = { sirala: 'onerilen', turler: [], ilceler: [], calisma: '', sure: '', etiket: [], sadeceUygun: false };
+  const F0 = { sirala: 'onerilen', turler: [], ilceler: [], calisma: '', sure: '', etiket: [], ucret: false, sadeceUygun: false };
   let F = { ...F0, ...store.get('filtreler', {}) };
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const toast = t => { const el = $('#toast'); el.textContent = t; el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 1800); };
@@ -151,6 +151,7 @@
   const sonuclar = () => window.GuzelIsim.sonuclar(veri, ozel, profil, arama);
   const yerAd = i => i.ilce ? `${i.ilce}, ${i.il || ''}` : (i.il || 'Yer belirtilmemiş');
   const etiketSatiri = (i, n) => { const l = E.etiketler(i).slice(0, n); return l.length ? `<div class="et">${l.map(k => `<span>${E.ETIKET_AD[k]}</span>`).join('')}</div>` : ''; };
+  const ucretEk = i => ((i.ucret && i.ucret.ek) || []).map(e => '+ ' + e).join(' ');
   function kart({ i, s }, nedenGoster) {
     const g = E.gun(i.sonBasvuru);
     const b = basvuru[i.id];
@@ -161,6 +162,7 @@
     return `<div class="kart" data-id="${esc(i.id)}" role="button" tabindex="0">
       <div class="ust"><div style="flex:1"><h3>${esc(unvan(i.baslik))}</h3><div class="kurum">${kurum}</div></div>${rozet}</div>
       <div class="meta"><span class="${s.ilceAyni ? 'yakin' : ''}">${ic('pin')}${esc(yerAd(i))}</span>${i.kadroSayisi ? `<span>${ic('kisi')}${i.kadroSayisi} kişi</span>` : ''}${g != null ? `<span class="${g <= 3 ? 'acil' : ''}">${ic('saat')}${g <= 0 ? 'Bugün son gün' : g + ' gün kaldı'}</span>` : ''}</div>
+      ${i.ucret ? `<div class="ucret">${ic('para')}<b>${esc(i.ucret.yazi)}</b>${ucretEk(i) ? `<span>${esc(ucretEk(i))}</span>` : ''}</div>` : ''}
       ${etiketSatiri(i, 3)}
       ${nedenGoster && nedenler.length ? `<ul class="neden">${nedenler.map(n => `<li class="${n.k}">${ic(n.k === 'ok' ? 'tik' : n.k === 'q' ? 'soru' : 'carpi')}<span>${esc(dil(n.t))}</span></li>`).join('')}</ul>` : ''}
     </div>`;
@@ -227,9 +229,9 @@
     document.body.appendChild(kok);
   }
   // ---------- Filtreler ----------
-  const SIRALA = [['onerilen', 'Önerilen'], ['yeni', 'En yeni'], ['son', 'Son başvurusu yakın'], ['kisi', 'En çok kişi alan']];
+  const SIRALA = [['onerilen', 'Önerilen'], ['yeni', 'En yeni'], ['son', 'Son başvurusu yakın'], ['kisi', 'En çok kişi alan'], ['ucret', 'Ücreti yüksek olan']];
   const SURE = [['3', '3 gün içinde bitenler'], ['7', 'Bu hafta bitenler'], ['14', '2 hafta içinde bitenler']];
-  const aktifFiltre = () => F.turler.length + F.ilceler.length + F.etiket.length + (F.calisma ? 1 : 0) + (F.sure ? 1 : 0) + (F.sadeceUygun ? 1 : 0) + (F.sirala !== 'onerilen' ? 1 : 0);
+  const aktifFiltre = () => F.turler.length + F.ilceler.length + F.etiket.length + (F.calisma ? 1 : 0) + (F.sure ? 1 : 0) + (F.sadeceUygun ? 1 : 0) + (F.ucret ? 1 : 0) + (F.sirala !== 'onerilen' ? 1 : 0);
   function filtreUygula(l, f = F) {
     return l.filter(({ i, s }) => {
       if (f.turler.length && !f.turler.includes(E.kategori(i))) return false;
@@ -238,6 +240,7 @@
       if (f.calisma === 'kismi' && !/kısmi/i.test(i.calisma || '')) return false;
       if (f.sure) { const g = E.gun(i.sonBasvuru); if (g == null || g > +f.sure) return false; }
       if (f.etiket.length) { const e = E.etiketler(i); if (!f.etiket.every(k => e.includes(k))) return false; }
+      if (f.ucret && !i.ucret) return false;
       if (f.sadeceUygun && s.durum !== 'uygun') return false;
       return true;
     });
@@ -246,6 +249,9 @@
     const sb = x => x.i.sonBasvuru || '9999';
     if (f.sirala === 'yeni') return l.sort((a, b) => (b.i.eklendi || b.i.yayim || '').localeCompare(a.i.eklendi || a.i.yayim || '') || sb(a).localeCompare(sb(b)));
     if (f.sirala === 'son') return l.sort((a, b) => sb(a).localeCompare(sb(b)));
+    // Aylık karşılığına göre: günlük ücret 26 iş günü, "asgari ücret" rakamsız olduğu için rakamlıların altında
+    const aylik = ({ ucret: u }) => !u ? -1 : u.asgari ? 1 : u.enAz * (u.donem === 'gun' ? 26 : 1);
+    if (f.sirala === 'ucret') return l.sort((a, b) => aylik(b.i) - aylik(a.i));
     if (f.sirala === 'kisi') return l.sort((a, b) => (b.i.kadroSayisi || 0) - (a.i.kadroSayisi || 0));
     return l;
   }
@@ -257,6 +263,7 @@
     F.etiket.forEach(t => c.push(['et:' + t, E.ETIKET_AD[t] || t]));
     if (F.calisma) c.push(['calisma', F.calisma === 'tam' ? 'Tam zamanlı' : 'Kısmi zamanlı']);
     if (F.sure) c.push(['sure', SURE.find(x => x[0] === F.sure)[1]]);
+    if (F.ucret) c.push(['ucret', 'Ücreti yazan']);
     if (F.sadeceUygun) c.push(['uygun', 'Yalnızca uygunlar']);
     if (!c.length) return '';
     return `<div class="filtre">${c.map(([k, a]) => `<button class="chip on" data-fkaldir="${esc(k)}">${esc(a)} ${ic('carpi')}</button>`).join('')}<button class="chip" id="filtreTemizle">Temizle</button></div>`;
@@ -268,6 +275,7 @@
     else if (k.startsWith('et:')) F.etiket = F.etiket.filter(x => x !== k.slice(3));
     else if (k === 'calisma') F.calisma = '';
     else if (k === 'sure') F.sure = '';
+    else if (k === 'ucret') F.ucret = false;
     else if (k === 'uygun') F.sadeceUygun = false;
     store.set('filtreler', F); ciz();
   }
@@ -281,6 +289,7 @@
     const ilceler = Object.entries(ilceSay).sort((a, b) => b[1] - a[1]);
     const etSay = {}; havuz.forEach(({ i }) => E.etiketler(i).forEach(k => etSay[k] = (etSay[k] || 0) + 1));
     const ets = Object.keys(E.ETIKET_AD).filter(k => etSay[k]);
+    const ucSay = havuz.filter(x => x.i.ucret).length;
     let tumIlce = false;
     const secim = (ad, deger, secili, veri) => `<button class="opt${secili ? ' on' : ''}" ${veri}="${esc(deger)}">${esc(ad)}</button>`;
     const kisa = () => {
@@ -291,6 +300,7 @@
           <div class="alan"><span class="etiket">Sıralama</span><div class="secenek">${SIRALA.map(([k, a]) => secim(a, k, T.sirala === k, 'data-ps')).join('')}</div></div>
           <div class="alan"><span class="etiket">İlan türü</span><div class="secenek">${kats.map(k => secim(TUR[k] || k, k, T.turler.includes(k), 'data-pt')).join('')}</div></div>
           ${ilceler.length > 1 ? `<div class="alan"><span class="etiket">İlçe</span><div class="secenek">${(tumIlce ? ilceler : ilceler.slice(0, 12)).map(([k, n]) => secim(`${k} (${n})`, k, T.ilceler.includes(k), 'data-pi')).join('')}${ilceler.length > 12 && !tumIlce ? '<button class="opt" id="pTumIlce">Tümünü göster</button>' : ''}</div></div>` : ''}
+          ${ucSay ? `<div class="alan"><span class="etiket">Ücret</span><div class="secenek">${secim(`Ücreti yazan ilanlar (${ucSay})`, '1', T.ucret, 'data-pm')}</div><small>İlanların çoğu ücreti yazmıyor, görüşmede söylüyor.</small></div>` : ''}
           <div class="alan"><span class="etiket">Son başvuru</span><div class="secenek">${SURE.map(([k, a]) => secim(a, k, T.sure === k, 'data-pu')).join('')}</div></div>
           ${ets.length ? `<div class="alan"><span class="etiket">Çalışma koşulları</span><div class="secenek">${ets.map(k => secim(`${E.ETIKET_AD[k]} (${etSay[k]})`, k, T.etiket.includes(k), 'data-pe')).join('')}</div><small>Özel sektör ilanlarının yalnızca bir kısmı bunları yazıyor; yazmayan ilanlar gizlenir.</small></div>` : ''}
           <div class="alan"><span class="etiket">Çalışma şekli</span><div class="secenek">${secim('Tam zamanlı', 'tam', T.calisma === 'tam', 'data-pc')}${secim('Kısmi zamanlı', 'kismi', T.calisma === 'kismi', 'data-pc')}</div><small>Kamu ilanları tam zamanlı sayılır.</small></div>
@@ -305,6 +315,7 @@
       tik('[data-pe]', b => ac_kapa(T.etiket, b.dataset.pe));
       tik('[data-pu]', b => T.sure = T.sure === b.dataset.pu ? '' : b.dataset.pu);
       tik('[data-pc]', b => T.calisma = T.calisma === b.dataset.pc ? '' : b.dataset.pc);
+      tik('[data-pm]', () => T.ucret = !T.ucret);
       tik('[data-pg]', () => T.sadeceUygun = !T.sadeceUygun);
       if (kok.querySelector('#pTumIlce')) kok.querySelector('#pTumIlce').onclick = () => { tumIlce = true; kisa(); };
       kok.querySelector('#pSifirla').onclick = () => { T = JSON.parse(JSON.stringify(F0)); kisa(); };
@@ -442,6 +453,7 @@
       <div class="blok"><dl>
         ${satir('Tür', esc(TUR[E.kategori(i)] || 'Diğer'))}
         ${satir('Çalışma yeri', esc(yerAd(i)))}
+        ${satir('Ücret', i.ucret ? `<b>${esc(i.ucret.yazi)}</b>${ucretEk(i) ? ' ' + esc(ucretEk(i)) : ''}` : i.sektor === 'ozel' && !i.eksik ? 'İlanda yazmıyor, görüşmede sor' : '')}
         ${satir('Çalışma şekli', esc(i.calisma || ''))}
         ${satir('Son başvuru', i.sonBasvuru ? `${esc(E.tarih(i.sonBasvuru))}${g != null ? ` (${g <= 0 ? 'bugün' : g + ' gün kaldı'})` : ''}` : '')}
         ${satir('Başvuru yeri', esc(i.basvuruYolu || ''))}

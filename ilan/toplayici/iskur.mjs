@@ -1,5 +1,6 @@
 // İŞKUR e-Şube açık iş ilanları: herkese açık arama sayfası, normal bir ziyaretçi gibi kullanılır.
 // Kamu ilanları tüm Türkiye için, özel sektör ilanları seçilen iller için okunur.
+import { ucretBul } from './ucret.mjs';
 const ARA = 'https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx';
 const DETAY = (no, tur) => `https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=${no}&isyeriTuru=${encodeURIComponent(tur)}`;
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -129,6 +130,7 @@ export async function detay(page, r, kamu) {
       ? `${bas(r.isveren)}, ${ilce || il} için ${sayi || ''} ${r.unvan} alacak (${kapsam === 'ilce' ? 'sadece ilçede oturanlar' : kapsam === 'il' ? 'sadece ilde oturanlar' : 'ikamet şartı yok'}). Başvuru İŞKUR e-Şube'den, kura ile.`
       : (serbest.split('\n').filter(s => s.trim()).slice(0, 4).join(' ').slice(0, 320) || `${ilce} bölgesinde ${r.unvan}.`),
     ekSartlar: ek, nitelik: nitelik && nitelik.length > 2 ? nitelik.slice(0, 200) : null,
+    ...(kamu ? (ucretBul(serbest) ? { ucret: ucretBul(serbest) } : {}) : { sayfa: text }),   // Küçük Okur tam metni okusun diye; kaydedilmeden önce silinir (topla.mjs)
   };
 }
 

@@ -79,9 +79,11 @@
       ['Son başvuru', tarih ? `${tarih}${gun != null && gun >= 0 ? ` (${gun ? gun + ' gün' : 'bugün'})` : ''}` : 'Belirtilmemiş'],
       ['Alınacak kişi', i.kadroSayisi ? `${i.kadroSayisi} kişi` : 'Belirtilmemiş'],
     ];
+    if (i.ucret) kutular.push(['Ücret', i.ucret.yazi]);
+    const tek = kutular.length === 3;
     const kh = 128, kw = (W - KENAR * 2 - 24) / 2;
     kutular.forEach(([a, b], n) => {
-      const x = KENAR + (n === 2 ? 0 : (n % 2) * (kw + 24)), yy = y + (n === 2 ? kh + 20 : 0), w = n === 2 ? W - KENAR * 2 : kw;
+      const x = KENAR + (n % 2) * (kw + 24), yy = y + Math.floor(n / 2) * (kh + 20), w = n === 2 && tek ? W - KENAR * 2 : kw;
       c.fillStyle = R.zemin; yuvarlak(c, x, yy, w, kh, 22); c.fill();
       c.fillStyle = R.ikincil; c.font = font(400, 26); c.fillText(a, x + 28, yy + 48);
       c.fillStyle = R.metin; c.font = font(600, 34); c.fillText(sar(c, b, w - 56, 1)[0], x + 28, yy + 96);

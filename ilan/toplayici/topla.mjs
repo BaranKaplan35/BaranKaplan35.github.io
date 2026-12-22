@@ -4,6 +4,7 @@
 import { chromium } from 'playwright';
 import fs from 'node:fs/promises';
 import * as iskur from './iskur.mjs';
+import { oku, govde } from './okur.mjs';
 
 // Eski kayıtlardaki yarım deneyim satırlarını düzelt ("1 Yıl  3 deneyim" -> "1 yıl 3 ay deneyim")
 const deneyimDuzelt = i => {
@@ -28,6 +29,7 @@ const MAX_PAGES = 15;       // 12 ilan/sayfa
 const MAX_NEW = 80;         // bir çalışmada en fazla bu kadar yeni ilan okunur
 const PAUSE = 1500;
 const SURUM = 2;
+const TAZELE = 200;         // tam metni henüz okunmamış eski özel ilanlardan bir çalışmada yeniden açılacak sayı
 // Özel sektör ilanları toplanan iller. maxSayfa: İŞKUR listesinde gezilecek sayfa (15 ilan/sayfa),
 // maxDetay: bir çalışmada açılacak yeni ilan sayısı (büyük illerde birkaç çalışmada dolar).
 const OZEL_ILLER = [
@@ -150,11 +152,19 @@ async function ozelTopla(page, { il, maxSayfa, maxDetay }) {
     const satir = await iskur.listele(page, { kamu: false, il, maxSayfa });
     st.listelenen = satir.length;
     const sonuc = [];
-    let acilan = 0;
+    let acilan = 0, tazelenen = 0;
     for (const r of satir) {
       const id = 'iskur-' + r.no;
       if (onceki.has(id) && r.link) onceki.get(id).url = r.link;   // eski numaralı adresler artık açılmıyor
-      if (onceki.has(id) && !onceki.get(id).eksik) { sonuc.push(onceki.get(id)); continue; }
+      const eskisi = onceki.get(id);
+      if (eskisi && !eskisi.eksik && (eskisi.tam || tazelenen >= TAZELE)) { sonuc.push(eskisi); continue; }
+      if (eskisi && !eskisi.eksik) {   // eski ilan: Küçük Okur tam metni okusun diye bir kez daha açılır
+        tazelenen++;
+        try { sonuc.push({ ...(await iskur.detay(page, r, false)), eklendi: eskisi.eklendi }); st.tazelenen = (st.tazelenen || 0) + 1; }
+        catch { sonuc.push(eskisi); }
+        await wait(600);
+        continue;
+      }
       if (acilan >= maxDetay) { sonuc.push(onceki.get(id) || { ...iskur.satirdan(r, false), eklendi: today() }); continue; }
       try { sonuc.push({ ...(await iskur.detay(page, r, false)), eklendi: today() }); acilan++; st.okunan++; }
       catch (e) { log.hatalar.push({ id, hata: String(e).slice(0, 160) }); }
@@ -163,7 +173,13 @@ async function ozelTopla(page, { il, maxSayfa, maxDetay }) {
     if (satir.length) {
       const t = today();
       const ilanlar = sonuc.filter(i => !i.sonBasvuru || i.sonBasvuru >= t).sort((a, b) => (b.eklendi || '').localeCompare(a.eklendi || '') || (a.sonBasvuru || '9').localeCompare(b.sonBasvuru || '9'));
-      for (const i of ilanlar) { i.ms = metinCumleleri(i); delete i.et; i.et = globalThis.Eslestir.etiketler(i); }
+      for (const i of ilanlar) {
+        const metin = i.sayfa && govde(i.sayfa); delete i.sayfa;
+        i.ms = metinCumleleri(i);
+        if (i.eksik) { delete i.et; i.et = globalThis.Eslestir.etiketler(i); }
+        else if (metin || !i.tam) oku(i, metin);   // tam metni zaten okunmuş ilanın sonucu korunur
+      }
+      st.tamMetin = ilanlar.filter(i => i.tam).length;
       await fs.writeFile(dosya, JSON.stringify({ guncelleme: new Date().toISOString(), kaynak: 'İŞKUR', il, ilanlar }));
       st.toplam = ilanlar.length;
       st.eksik = ilanlar.filter(i => i.eksik).length;
