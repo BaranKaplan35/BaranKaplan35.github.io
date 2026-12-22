@@ -1,19 +1,19 @@
 {
- "basla": "2026-12-22T19:59:02.641Z",
+ "basla": "2026-12-22T21:07:56.066Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
- "hatalar": [
-  {
-   "kaynak": "iskur-ozel-Bursa",
-   "hata": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx\", waiting until \"domcontentloaded\"\n"
-  }
- ],
+ "hatalar": [],
  "iskurOzel": {
   "Bursa": {
-   "listelenen": 0,
-   "okunan": 0
+   "listelenen": 45,
+   "okunan": 38,
+   "tazelenen": 7,
+   "korunan": 1076,
+   "tamMetin": 43,
+   "toplam": 1121,
+   "eksik": 0
   }
  },
- "bitir": "2026-12-22T20:00:02.811Z"
+ "bitir": "2026-12-22T21:23:39.301Z"
 }
