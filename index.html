@@ -29,7 +29,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">İçeriğe geç</a>
@@ -237,14 +237,13 @@
 
     <!-- About & Working Style -->
     <section class="section" id="hakkimda">
-      <div class="container">
-        <div class="section-header">
+      <div class="container about-layout">
+        <img class="about-foto" src="img/baran.jpg" alt="Baran, deniz kenarında" data-i18n-alt="altFoto" width="600" height="600" loading="lazy">
+        <div class="about-metin">
           <h2 class="section-title" data-i18n="aboutTitle">Nasıl çalışıyorum</h2>
           <p class="section-subtitle" data-i18n="aboutLead">Teknik lisede bilişim okuyorum, son sınıftayım. Bir fikri uzun uzun planlamak yerine kısa sürede çalışan bir ilk sürüm çıkarıyor, kullananların dediklerine göre düzeltiyorum.</p>
+          <div class="principles-grid" id="principlesGrid"></div>
         </div>
-
-        <div class="principles-grid" id="principlesGrid"></div>
-
         <div class="origin-note">
           <img src="img/ikon.png" alt="" width="64" height="64">
           <p data-i18n="originNote">Baran yağmur, Kaplan kaplan demek. Raintiger Studio’nun adı da buradan geliyor.</p>
@@ -327,9 +326,9 @@
   <!-- Toast -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="portre.js?v=2"></script>
-  <script src="data.js?v=2"></script>
-  <script src="kaptoriX.js?v=2"></script>
-  <script src="app.js?v=2"></script>
+  <script src="portre.js?v=3"></script>
+  <script src="data.js?v=3"></script>
+  <script src="kaptoriX.js?v=3"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>

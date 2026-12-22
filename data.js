@@ -82,6 +82,7 @@ window.PORTFOLIO_DATA = {
       ariaPresets: 'Örnek sorular',
       ariaKxInput: 'KAPTORIX sorusu',
       ariaCloseModal: 'Kapat',
+      altFoto: 'Baran, deniz kenarında',
       ariaPortre: 'Yağmur altında kaplan kapüşonlu piksel Baran, elinde breadboard'
     },
     en: {
@@ -158,6 +159,7 @@ window.PORTFOLIO_DATA = {
       ariaPresets: 'Sample questions',
       ariaKxInput: 'Ask KAPTORIX',
       ariaCloseModal: 'Close',
+      altFoto: 'Baran by the sea',
       ariaPortre: 'Pixel art Baran in a tiger hood under the rain, holding a breadboard'
     }
   },

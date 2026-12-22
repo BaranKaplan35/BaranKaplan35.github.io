@@ -65,6 +65,10 @@
       if (t[key] !== undefined) el.setAttribute('placeholder', t[key]);
     });
 
+    document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+      el.setAttribute('alt', t[el.getAttribute('data-i18n-alt')] || '');
+    });
+
     document.querySelectorAll('.lang-btn').forEach((btn) => {
       btn.setAttribute('aria-pressed', btn.getAttribute('data-lang') === lang ? 'true' : 'false');
     });
