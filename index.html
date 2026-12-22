@@ -1,20 +1,21 @@
 <!doctype html>
-<html lang="tr" data-theme="light">
+<html lang="tr" data-theme="light" data-kok="" data-sayfa="ana">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Baran Kaplan: yazılım, yapay zekâ ve donanım</title>
-  <meta name="description" content="Baran Kaplan: devre kuran, içine yapay zekâ koyan ve oyun yapan bilişim öğrencisi. Projelerim, CV’m ve iletişim.">
+  <meta name="description" content="Teknik lisede bilişim okuyorum. Devre kuruyorum, içine yapay zekâ koyuyorum, oyun yapıyorum.">
   <meta name="theme-color" content="#FFFFFF">
-  <meta property="og:title" content="Baran Kaplan">
-  <meta property="og:description" content="Devre kuruyorum, içine yapay zekâ koyuyorum, oyun yapıyorum.">
+  <link rel="canonical" href="https://barankaplan35.github.io/">
+  <meta property="og:title" content="Baran Kaplan: yazılım, yapay zekâ ve donanım">
+  <meta property="og:description" content="Teknik lisede bilişim okuyorum. Devre kuruyorum, içine yapay zekâ koyuyorum, oyun yapıyorum.">
   <meta property="og:image" content="https://barankaplan35.github.io/img/og-kaplan.png">
   <meta property="og:url" content="https://barankaplan35.github.io/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="img/ikon.png">
   <link rel="apple-touch-icon" href="img/ikon.png">
-  <link rel="preload" href="font/jersey-10-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="font/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="font/jersey-10-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script>
     (function () {
       try {
@@ -29,25 +30,23 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">İçeriğe geç</a>
 
-  <!-- Top Navigation -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a class="brand" href="#giris">
+      <a class="brand" href="./">
         <img src="img/ikon.png" alt="" width="40" height="40">
         <span>Baran Kaplan</span>
       </a>
 
       <nav class="site-nav" id="siteNav" aria-label="Ana menü">
-        <a href="#projeler" data-nav="projeler" data-i18n="navProjects">Projeler</a>
-        <a href="#deneyim" data-nav="deneyim" data-i18n="navExperience">Deneyim ve CV</a>
-        <a href="#oyunlar" data-nav="oyunlar" data-i18n="navStudio">Stüdyo</a>
-        <a href="#hakkimda" data-nav="hakkimda" data-i18n="navAbout">Hakkımda</a>
-        <a href="#iletisim" data-nav="iletisim" data-i18n="navContact">İletişim</a>
+        <a href="projeler/" data-i18n="navProjects">Projeler</a>
+        <a href="hakkimda/" data-i18n="navAbout">Hakkımda</a>
+        <a href="kaptorix/" data-i18n="navKaptorix">KAPTORIX’e sor</a>
+        <a href="#iletisim" data-i18n="navContact">İletişim</a>
       </nav>
 
       <div class="header-actions">
@@ -82,14 +81,12 @@
       </div>
     </div>
 
-    <!-- Mobile Navigation Drawer -->
     <div class="mobile-drawer" id="mobileDrawer" hidden>
       <div class="container mobile-drawer-inner">
-        <a href="#projeler" data-mobile-link data-i18n="navProjects">Projeler</a>
-        <a href="#deneyim" data-mobile-link data-i18n="navExperience">Deneyim ve CV</a>
-        <a href="#oyunlar" data-mobile-link data-i18n="navStudio">Stüdyo</a>
-        <a href="#hakkimda" data-mobile-link data-i18n="navAbout">Hakkımda</a>
-        <a href="#iletisim" data-mobile-link data-i18n="navContact">İletişim</a>
+        <a href="projeler/" data-i18n="navProjects" data-mobile-link>Projeler</a>
+        <a href="hakkimda/" data-i18n="navAbout" data-mobile-link>Hakkımda</a>
+        <a href="kaptorix/" data-i18n="navKaptorix" data-mobile-link>KAPTORIX’e sor</a>
+        <a href="#iletisim" data-i18n="navContact" data-mobile-link>İletişim</a>
         <div class="mobile-drawer-footer">
           <button type="button" class="btn btn-primary btn-block" data-open-cv data-mobile-link data-i18n="heroCvBtn">CV’mi aç</button>
         </div>
@@ -98,184 +95,67 @@
   </header>
 
   <main id="main">
-    <!-- Giriş -->
     <section class="hero" id="giris">
-      <div class="container">
-        <div class="hero-layout">
-          <h1 class="hero-title"><span>Baran</span> <span>Kaplan</span></h1>
+      <div class="container hero-layout">
+        <h1 class="hero-title"><span>Baran</span> <span>Kaplan</span></h1>
 
-          <figure class="portre">
-            <canvas id="portre" role="img" aria-label="Yağmur altında kaplan kapüşonlu piksel Baran, elinde breadboard" data-i18n-aria="ariaPortre"></canvas>
-          </figure>
+        <figure class="portre">
+          <canvas id="portre" role="img" aria-label="Yağmur altında kaplan kapüşonlu piksel Baran, elinde breadboard"></canvas>
+        </figure>
 
-          <div class="hero-metin">
-            <p class="hero-role" data-i18n="heroRole">Yapay zekâ, yazılım ve gömülü sistem geliştiricisi</p>
-            <p class="hero-summary" data-i18n="heroSummary">Devre kuruyorum, içine yapay zekâ koyuyorum, oyun yapıyorum. Aliağa Robotik’te stajdayım, projelerimin çoğu orada gördüğüm gerçek sorunlardan çıkıyor.</p>
-            <p class="hero-durum" data-i18n="heroBadge">İzmir’deyim, yazılım ve yapay zekâ işlerine açığım</p>
+        <div class="hero-metin">
+          <p class="hero-role" data-i18n="heroRole">Yapay zekâ, yazılım ve gömülü sistem geliştiricisi</p>
+          <p class="hero-summary" data-i18n="heroSummary">Teknik lisede bilişim okuyorum, Aliağa Robotik’te stajdayım. Devre kuruyorum, içine yapay zekâ koyuyorum, oyun yapıyorum.</p>
 
-            <div class="hero-actions">
-              <a href="#projeler" class="btn btn-primary" data-i18n="heroProjectsBtn">Projelerimi gör</a>
-              <button type="button" class="btn btn-secondary" data-open-cv data-i18n="heroCvBtn">CV’mi aç</button>
-              <a href="#kaptoriX-panel" class="yazi-link" data-i18n="dossierAiCta">Beni KAPTORIX’e sor</a>
-            </div>
+          <div class="hero-actions">
+            <a href="projeler/" class="btn btn-primary" data-i18n="heroProjectsBtn">Projelerimi gör</a>
+            <button type="button" class="btn btn-secondary" data-open-cv data-i18n="heroCvBtn">CV’mi aç</button>
           </div>
         </div>
-
-        <dl class="dossier-facts" id="dossierFacts"></dl>
       </div>
     </section>
 
-    <!-- Selected Projects -->
-    <section class="section" id="projeler">
+    <section class="section" id="one-cikan">
       <div class="container">
         <div class="section-header section-header-row">
-          <div>
-            <h2 class="section-title" data-i18n="projectsTitle">Öne çıkan projeler</h2>
-            <p class="section-subtitle" data-i18n="projectsSubtitle">Çoğu günlük hayatta ya da stajda karşıma çıkan bir sorundan doğdu.</p>
-          </div>
-
-          <div class="filter-bar" role="tablist" aria-label="Proje filtresi" id="projectFilters"></div>
+          <h2 class="section-title" data-i18n="homeTitle">En çok emek verdiklerim</h2>
+          <a href="projeler/" class="yazi-link" data-i18n="homeAll">Bütün projeler</a>
         </div>
-
-        <div class="projects-grid" id="featuredGrid"></div>
-
-        <!-- Interactive KAPTORIX Concierge Panel -->
-        <div class="kx-spotlight" id="kaptoriX-panel">
-          <div class="kx-info">
-            <h3 class="kx-title" data-i18n="kxTitle">Merak ettiğini KAPTORIX’e sor</h3>
-            <p class="kx-desc" data-i18n="kxDesc">Kendi geliştirdiğim sesli asistanın web sürümü. Projelerimi, stajımı ve kullandığım teknolojileri biliyor.</p>
-
-            <div class="kx-presets" id="kxPresets" aria-label="Örnek sorular"></div>
-          </div>
-
-          <div class="kx-chat-shell">
-            <div class="kx-chat-header">
-              <canvas id="kxOrb" width="64" height="64" aria-hidden="true"></canvas>
-              <div class="kx-chat-meta">
-                <strong>KAPTORIX</strong>
-                <span id="kxStatus" data-i18n="kxStatusReady">Hazır</span>
-              </div>
-              <button type="button" class="kx-reset-btn" id="kxReset" data-i18n="kxReset">Temizle</button>
-            </div>
-
-            <div class="kx-messages" id="kxMessages" role="log" aria-live="polite"></div>
-
-            <form class="kx-form" id="kxForm">
-              <input
-                type="text"
-                id="kxInput"
-                class="kx-input"
-                autocomplete="off"
-                data-i18n-placeholder="kxPlaceholder"
-                placeholder="Örneğin: Stajında neler yaptı?"
-                aria-label="KAPTORIX sorusu"
-              >
-              <button type="submit" class="btn btn-primary btn-sm kx-send" id="kxSend" data-i18n="kxSend">Gönder</button>
-            </form>
-          </div>
-        </div>
+        <div class="uclu" id="homeProjects"></div>
       </div>
     </section>
 
-    <!-- Experience, Education & Skills (CV Backbone) -->
-    <section class="section" id="deneyim">
-      <div class="container">
-        <div class="section-header section-header-row">
-          <div>
-            <h2 class="section-title" data-i18n="cvTitle">Deneyim ve eğitim</h2>
-            <p class="section-subtitle" data-i18n="cvSubtitle">Aynısı tek sayfalık CV olarak da var, açıp PDF kaydedebilirsin.</p>
-          </div>
-
-          <button type="button" class="btn btn-secondary" data-open-cv data-i18n="openFullCv">CV’yi aç</button>
-        </div>
-
-        <div class="cv-grid">
-          <div class="cv-timeline-col">
-            <div class="timeline" id="timelineList"></div>
-          </div>
-
-          <div class="cv-skills-col">
-            <h3 class="sub-heading" data-i18n="skillsHeading">Kullandığım teknolojiler</h3>
-            <div class="skills-grid" id="skillsGrid"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Archive: Other Engineering Works -->
-    <section class="section" id="diger">
-      <div class="container">
-        <div class="section-header section-header-row">
-          <div>
-            <h2 class="section-title" data-i18n="archiveTitle">Diğer projeler</h2>
-            <p class="section-subtitle" data-i18n="archiveSubtitle">Bir satıra dokununca ayrıntısı açılıyor.</p>
-          </div>
-          <a href="https://github.com/BaranKaplan35" target="_blank" rel="noopener noreferrer" class="yazi-link" data-i18n="archiveGithub">GitHub profilim</a>
-        </div>
-
-        <div class="archive-list" id="archiveList"></div>
-      </div>
-    </section>
-
-    <!-- Raintiger Studio -->
     <section class="section-studio" id="oyunlar">
-      <div class="container">
-        <div class="studio-header">
-          <div class="studio-ad">
-            <img src="img/kaplan.png" alt="" width="68" height="64">
-            <div>
-              <h2 class="studio-title">Raintiger Studio</h2>
-              <p class="studio-subtitle" data-i18n="studioSubtitle">Aralık 2026’da kurduğum oyun stüdyosu. Güzel İşim bu çatı altında yayında, sırada üç mobil oyun var.</p>
-            </div>
+      <div class="container studio-kisa">
+        <div class="studio-ad">
+          <img src="img/kaplan.png" alt="" width="68" height="64">
+          <div>
+            <h2 class="studio-title">Raintiger Studio</h2>
+            <p class="studio-subtitle" data-i18n="studioSubtitle">Kurduğum oyun stüdyosu. Sırada üç mobil oyun var.</p>
+            <a href="https://raintigerstudio.com" target="_blank" rel="noopener noreferrer" class="btn btn-studio" data-i18n="studioBtn">Stüdyonun sitesi</a>
           </div>
-          <a href="https://raintigerstudio.com" target="_blank" rel="noopener noreferrer" class="btn btn-studio">raintigerstudio.com</a>
         </div>
-
         <div class="games-grid" id="gamesGrid"></div>
       </div>
     </section>
 
-    <!-- About & Working Style -->
-    <section class="section" id="hakkimda">
-      <div class="container about-layout">
-        <img class="about-foto" src="img/baran.jpg" alt="Baran, deniz kenarında" data-i18n-alt="altFoto" width="600" height="600" loading="lazy">
-        <div class="about-metin">
-          <h2 class="section-title" data-i18n="aboutTitle">Nasıl çalışıyorum</h2>
-          <p class="section-subtitle" data-i18n="aboutLead">Teknik lisede bilişim okuyorum, son sınıftayım. Bir fikri uzun uzun planlamak yerine kısa sürede çalışan bir ilk sürüm çıkarıyor, kullananların dediklerine göre düzeltiyorum.</p>
-          <div class="principles-grid" id="principlesGrid"></div>
-        </div>
-        <div class="origin-note">
-          <img src="img/ikon.png" alt="" width="64" height="64">
-          <p data-i18n="originNote">Baran yağmur, Kaplan kaplan demek. Raintiger Studio’nun adı da buradan geliyor.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="section section-contact" id="iletisim">
-      <div class="container">
-        <div class="contact-card">
-          <div>
-            <h2 class="contact-title" data-i18n="contactTitle">Bana yaz</h2>
-            <p class="contact-subtitle" data-i18n="contactSubtitle">Staj, junior yazılım ya da yapay zekâ işi, ortak proje: hepsi için mail atabilirsin.</p>
-            <a href="mailto:raintigerstudio@gmail.com" class="contact-email-link">raintigerstudio@gmail.com</a>
-          </div>
-          <div class="contact-actions">
-            <button type="button" class="btn btn-primary" data-copy-email id="copyEmailBtn"><span data-i18n="copyEmail">Adresi kopyala</span></button>
-            <a href="https://www.linkedin.com/in/baran-kaplan-b8147544a/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
-            <a href="https://github.com/BaranKaplan35" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="footer-copy" data-i18n="footerCopy">© 2026 Baran Kaplan, İzmir</p>
-      <div class="footer-links">
-        <a href="#giris" data-i18n="backToTop">Yukarı çık</a>
+  <footer class="site-footer" id="iletisim">
+    <div class="container">
+      <div class="contact-card">
+        <div>
+          <h2 class="contact-title" data-i18n="contactTitle">Bana yaz</h2>
+          <p class="contact-subtitle" data-i18n="contactSubtitle">Staj, junior yazılım ya da yapay zekâ işi, ortak proje: hepsi için mail atabilirsin.</p>
+          <a href="mailto:raintigerstudio@gmail.com" class="contact-email-link">raintigerstudio@gmail.com</a>
+        </div>
+        <div class="contact-actions">
+          <button type="button" class="btn btn-primary" data-copy-email id="copyEmailBtn"><span data-i18n="copyEmail">Adresi kopyala</span></button>
+          <a href="https://www.linkedin.com/in/baran-kaplan-b8147544a/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+          <a href="https://github.com/BaranKaplan35" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+        </div>
       </div>
+      <p class="footer-copy" data-i18n="footerCopy">© 2026 Baran Kaplan, İzmir</p>
     </div>
   </footer>
 
@@ -326,9 +206,8 @@
   <!-- Toast -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="portre.js?v=4"></script>
-  <script src="data.js?v=4"></script>
-  <script src="kaptoriX.js?v=4"></script>
-  <script src="app.js?v=4"></script>
+  <script src="data.js?v=5"></script>
+  <script src="portre.js?v=5"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

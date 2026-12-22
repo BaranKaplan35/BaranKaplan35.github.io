@@ -11,10 +11,14 @@
 
   const isGitHubPages = location.hostname === 'barankaplan35.github.io';
 
+  // Alt sayfalarda kök klasöre çıkan yol: '' ya da '../'
+  const KOK = document.documentElement.getAttribute('data-kok') || '';
+  const SAYFA = document.documentElement.getAttribute('data-sayfa') || 'ana';
+
   function resolveAsset(path) {
     if (!path) return '';
     if (/^https?:\/\//i.test(path) || path.startsWith('#')) return path;
-    return isGitHubPages ? path : D.remoteOrigin + path;
+    return isGitHubPages ? KOK + path : D.remoteOrigin + path;
   }
 
   function escapeHtml(str) {
@@ -52,7 +56,7 @@
   function applyI18n() {
     const t = D.ui[lang];
     document.documentElement.setAttribute('lang', lang);
-    document.title = t.pageTitle;
+    document.title = t.pageTitles[SAYFA] || t.pageTitles.ana;
 
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const key = el.getAttribute('data-i18n');
@@ -94,27 +98,6 @@
     if (mobileBtn) {
       const isOpen = mobileBtn.getAttribute('aria-expanded') === 'true';
       mobileBtn.setAttribute('aria-label', isOpen ? t.ariaMenuClose : t.ariaMenuOpen);
-    }
-  }
-
-  /* ------------------------------------------------------------------------
-     Executive Dossier Card
-     ------------------------------------------------------------------------ */
-  function renderDossier() {
-    const data = D.dossier[lang];
-    const factsEl = document.getElementById('dossierFacts');
-
-
-    if (factsEl) {
-      factsEl.innerHTML = data.facts
-        .map(
-          (f) => `
-          <div class="dossier-fact">
-            <dt>${escapeHtml(f.k)}</dt>
-            <dd>${escapeHtml(f.v)}</dd>
-          </div>`
-        )
-        .join('');
     }
   }
 
@@ -182,14 +165,35 @@
       </div>`;
   }
 
-  function buildStats(loc) {
-    if (!loc.stats) return '';
-    return `<dl class="rakamlar">${loc.stats
+  // Ana sayfa: en çok emek verilen üç proje, tek cümle ve tek rakamla
+  function renderHome() {
+    const grid = document.getElementById('homeProjects');
+    if (!grid) return;
+    grid.innerHTML = D.featured
+      .filter((p) => p.wide)
+      .map((p) => {
+        const loc = p[lang];
+        const s = loc.stats[0];
+        return `
+          <button type="button" class="kisa-kart" data-open-project="${p.id}">
+            ${buildProjectMedia(p)}
+            <strong>${escapeHtml(loc.title)}</strong>
+            <span class="kisa-lead">${escapeHtml(loc.kisa)}</span>
+            <span class="kisa-rakam"><b>${escapeHtml(s.v)}</b> ${escapeHtml(s.l)}</span>
+          </button>`;
+      })
+      .join('');
+    bindProjectButtons(grid);
+  }
+
+  function buildStats(stats) {
+    if (!stats) return '';
+    return `<dl class="rakamlar">${stats
       .map((x) => `<div><dt>${escapeHtml(x.l)}</dt><dd>${escapeHtml(x.v)}</dd></div>`)
       .join('')}</dl>`;
   }
 
-  // Küçük Okur: eğitim rakamları ve Gemini ile yapılan sınavın tablosu
+  // Küçük Okur'un ayrıntı penceresi: eğitim rakamları ve Gemini ile yapılan sınavın tablosu
   function buildExam(p) {
     const loc = p[lang];
     const e = loc.exam;
@@ -198,8 +202,8 @@
     return `
       <div class="sinav">
         <div>
-          <h4>${escapeHtml(loc.statsTitle)}</h4>
-          ${buildStats(loc)}
+          <h4>${escapeHtml(loc.trainingTitle)}</h4>
+          ${buildStats(loc.training)}
         </div>
         <div>
           <h4>${escapeHtml(e.title)}</h4>
@@ -236,7 +240,7 @@
         const liveBtn = !p.livePath
           ? ''
           : p.isInternalLink
-            ? `<a href="${p.livePath}" class="btn btn-primary btn-sm">${escapeHtml(loc.liveLabel)}</a>`
+            ? `<a href="${KOK + p.livePath}" class="btn btn-primary btn-sm">${escapeHtml(loc.liveLabel)}</a>`
             : `<a href="${resolveAsset(p.livePath)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${escapeHtml(loc.liveLabel)}</a>`;
         const highlights = wide && loc.highlights.length
           ? `<ul class="project-highlights">${loc.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('')}</ul>`
@@ -253,14 +257,13 @@
               <p class="project-category">${escapeHtml(loc.category)}</p>
               <p class="project-lead">${escapeHtml(loc.lead)}</p>
               <p class="project-desc">${escapeHtml(loc.desc)}</p>
-              ${highlights}${loc.exam ? '' : buildStats(loc)}
+              ${highlights}${buildStats(loc.stats)}
               <p class="project-stack">${escapeHtml(getStack(p).join(', '))}</p>
               <div class="project-actions">
                 ${liveBtn}
                 <button type="button" class="btn btn-secondary btn-sm" data-open-project="${p.id}">${escapeHtml(t.caseStudyBtn)}</button>
               </div>
             </div>
-            ${loc.exam ? buildExam(p) : ''}
           </article>`;
       })
       .join('');
@@ -355,7 +358,6 @@
             <div class="game-media">${media}</div>
             <div class="game-body">
               <h3>${escapeHtml(loc.title)}</h3>
-              <p>${escapeHtml(loc.desc)}</p>
             </div>
           </a>`;
       })
@@ -471,6 +473,7 @@
           <strong>${escapeHtml(getStack(p).join(', '))}</strong>
         </div>
       </div>
+      ${loc.exam ? buildExam(p) : buildStats(loc.stats)}
       ${caseHtml}
       ${stepsHtml}
       ${nextHtml}`;
@@ -616,32 +619,6 @@
     videos.forEach((v) => videoObserver.observe(v));
   }
 
-  function initScrollSpy() {
-    const navLinks = Array.from(document.querySelectorAll('.site-nav a[data-nav]'));
-    const sections = navLinks
-      .map((a) => ({ id: a.getAttribute('data-nav'), el: document.getElementById(a.getAttribute('data-nav')) }))
-      .filter((s) => s.el);
-
-    function update() {
-      const y = window.scrollY + 130;
-      let activeId = sections[0] ? sections[0].id : '';
-      for (const sec of sections) {
-        if (sec.el.offsetTop <= y) {
-          activeId = sec.id;
-        }
-      }
-      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
-        activeId = 'iletisim';
-      }
-      navLinks.forEach((a) => {
-        a.classList.toggle('is-active', a.getAttribute('data-nav') === activeId);
-      });
-    }
-
-    window.addEventListener('scroll', update, { passive: true });
-    update();
-  }
-
   /* ------------------------------------------------------------------------
      Events & Bootstrap
      ------------------------------------------------------------------------ */
@@ -726,8 +703,8 @@
 
   function renderAll() {
     applyI18n();
-    renderDossier();
     renderFilters();
+    renderHome();
     renderFeatured();
     renderTimelineAndSkills();
     renderArchive();
@@ -736,15 +713,29 @@
     renderCvSheet();
   }
 
+  // Eski tek sayfalık sitenin bağlantıları (#deneyim gibi) yeni sayfalara gitsin
+  function redirectOldAnchors() {
+    if (SAYFA !== 'ana') return false;
+    const yeni = {
+      '#projeler': 'projeler/',
+      '#diger': 'projeler/#diger',
+      '#hakkimda': 'hakkimda/',
+      '#deneyim': 'hakkimda/#deneyim',
+      '#kaptoriX-panel': 'kaptorix/'
+    }[location.hash];
+    if (yeni) location.replace(yeni);
+    return !!yeni;
+  }
+
   function checkDeepLink() {
     const m = location.hash.match(/^#\/p\/([a-z0-9_-]+)$/i);
     if (m) openProject(m[1].toLowerCase());
   }
 
   function init() {
+    if (redirectOldAnchors()) return;
     renderAll();
     if (window.KaptorixUI) window.KaptorixUI.init();
-    initScrollSpy();
 
     // Language toggle
     document.querySelectorAll('.lang-btn').forEach((btn) => {

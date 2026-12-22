@@ -9,21 +9,25 @@ window.PORTFOLIO_DATA = {
 
   ui: {
     tr: {
-      pageTitle: 'Baran Kaplan: yazılım, yapay zekâ ve donanım',
+      pageTitles: {
+        ana: 'Baran Kaplan: yazılım, yapay zekâ ve donanım',
+        projeler: 'Projeler, Baran Kaplan',
+        hakkimda: 'Hakkımda, Baran Kaplan',
+        kaptorix: 'KAPTORIX’e sor, Baran Kaplan'
+      },
+      navKaptorix: 'KAPTORIX’e sor',
+      homeTitle: 'En çok emek verdiklerim',
+      homeAll: 'Bütün projeler',
+      studioBtn: 'Stüdyonun sitesi',
       skip: 'İçeriğe geç',
       navProjects: 'Projeler',
-      navExperience: 'Deneyim ve CV',
-      navStudio: 'Stüdyo',
       navAbout: 'Hakkımda',
       navContact: 'İletişim',
       navCv: 'CV',
-      heroBadge: 'İzmir’deyim, yazılım ve yapay zekâ işlerine açığım',
       heroRole: 'Yapay zekâ, yazılım ve gömülü sistem geliştiricisi',
-      heroSummary: 'Devre kuruyorum, içine yapay zekâ koyuyorum, oyun yapıyorum. Aliağa Robotik’te stajdayım, projelerimin çoğu orada gördüğüm gerçek sorunlardan çıkıyor.',
+      heroSummary: 'Teknik lisede bilişim okuyorum, Aliağa Robotik’te stajdayım. Devre kuruyorum, içine yapay zekâ koyuyorum, oyun yapıyorum.',
       heroProjectsBtn: 'Projelerimi gör',
       heroCvBtn: 'CV’mi aç',
-      dossierAiCta: 'Beni KAPTORIX’e sor',
-      projectsTitle: 'Öne çıkan projeler',
       projectsSubtitle: 'Çoğu günlük hayatta ya da stajda karşıma çıkan bir sorundan doğdu.',
       filterAll: 'Tümü',
       filterAi: 'Yapay zekâ',
@@ -51,10 +55,8 @@ window.PORTFOLIO_DATA = {
       skillsHeading: 'Kullandığım teknolojiler',
       archiveTitle: 'Diğer projeler',
       archiveSubtitle: 'Bir satıra dokununca ayrıntısı açılıyor.',
-      archiveGithub: 'GitHub profilim',
       detailLabel: 'Ayrıntı',
-      studioSubtitle: 'Aralık 2026’da kurduğum oyun stüdyosu. Güzel İşim bu çatı altında yayında, sırada üç mobil oyun var.',
-      aboutTitle: 'Nasıl çalışıyorum',
+      studioSubtitle: 'Kurduğum oyun stüdyosu. Sırada üç mobil oyun var.',
       aboutLead: 'Teknik lisede bilişim okuyorum, son sınıftayım. Bir fikri uzun uzun planlamak yerine kısa sürede çalışan bir ilk sürüm çıkarıyor, kullananların dediklerine göre düzeltiyorum.',
       originNote: 'Baran yağmur, Kaplan kaplan demek. Raintiger Studio’nun adı da buradan geliyor.',
       contactTitle: 'Bana yaz',
@@ -62,7 +64,6 @@ window.PORTFOLIO_DATA = {
       copyEmail: 'Adresi kopyala',
       copiedEmail: 'Kopyalandı',
       footerCopy: '© 2026 Baran Kaplan, İzmir',
-      backToTop: 'Yukarı çık',
       modalRole: 'Rolüm',
       modalStack: 'Teknolojiler',
       modalProblem: 'Sorun',
@@ -86,21 +87,25 @@ window.PORTFOLIO_DATA = {
       ariaPortre: 'Yağmur altında kaplan kapüşonlu piksel Baran, elinde breadboard'
     },
     en: {
-      pageTitle: 'Baran Kaplan: software, AI and hardware',
+      pageTitles: {
+        ana: 'Baran Kaplan: software, AI and hardware',
+        projeler: 'Projects, Baran Kaplan',
+        hakkimda: 'About, Baran Kaplan',
+        kaptorix: 'Ask KAPTORIX, Baran Kaplan'
+      },
+      navKaptorix: 'Ask KAPTORIX',
+      homeTitle: 'What I worked on the most',
+      homeAll: 'All projects',
+      studioBtn: 'Studio website',
       skip: 'Skip to content',
       navProjects: 'Projects',
-      navExperience: 'Experience and CV',
-      navStudio: 'Studio',
       navAbout: 'About',
       navContact: 'Contact',
       navCv: 'CV',
-      heroBadge: 'Based in İzmir, Turkey, open to software and AI work',
       heroRole: 'AI, software and embedded systems developer',
-      heroSummary: 'I build circuits, put AI inside them and make games. I am an intern at Aliağa Robotik, and most of my projects come from real problems I saw there.',
+      heroSummary: 'I study IT at a technical high school and I am an intern at Aliağa Robotik. I build circuits, put AI inside them and make games.',
       heroProjectsBtn: 'See my projects',
       heroCvBtn: 'Open my CV',
-      dossierAiCta: 'Ask KAPTORIX about me',
-      projectsTitle: 'Featured projects',
       projectsSubtitle: 'Most of them started with a problem I ran into in daily life or during my internship.',
       filterAll: 'All',
       filterAi: 'AI',
@@ -128,10 +133,8 @@ window.PORTFOLIO_DATA = {
       skillsHeading: 'Technologies I use',
       archiveTitle: 'Other projects',
       archiveSubtitle: 'Select a row to see the details.',
-      archiveGithub: 'My GitHub profile',
       detailLabel: 'Details',
-      studioSubtitle: 'The game studio I founded in December 2026. Güzel İşim is already out under it, and three mobile games are next.',
-      aboutTitle: 'How I work',
+      studioSubtitle: 'The game studio I founded. Three mobile games are on the way.',
       aboutLead: 'I am in my last year of technical high school, studying IT. Instead of planning an idea for a long time, I get a first working version out quickly and improve it with what users tell me.',
       originNote: 'In Turkish, Baran means rain and Kaplan means tiger. That is where the name Raintiger Studio comes from.',
       contactTitle: 'Write to me',
@@ -139,7 +142,6 @@ window.PORTFOLIO_DATA = {
       copyEmail: 'Copy the address',
       copiedEmail: 'Copied',
       footerCopy: '© 2026 Baran Kaplan, İzmir',
-      backToTop: 'Back to top',
       modalRole: 'My role',
       modalStack: 'Technologies',
       modalProblem: 'Problem',
@@ -164,25 +166,6 @@ window.PORTFOLIO_DATA = {
     }
   },
 
-  dossier: {
-    tr: {
-      facts: [
-        { k: 'Şu an', v: 'Aliağa Robotik’te bilişim stajyeri' },
-        { k: 'Stüdyo', v: 'Raintiger Studio’nun kurucusu' },
-        { k: 'Okul', v: 'Teknik lise bilişim, 12. sınıf' },
-        { k: 'Kullanımda', v: 'Güzel İşim ve 24 bilgisayarda Ders Kütüphanesi' }
-      ]
-    },
-    en: {
-      facts: [
-        { k: 'Now', v: 'IT intern at Aliağa Robotik' },
-        { k: 'Studio', v: 'Founder of Raintiger Studio' },
-        { k: 'School', v: 'Technical high school, IT, 12th grade' },
-        { k: 'In use', v: 'Güzel İşim, and Ders Kütüphanesi on 24 computers' }
-      ]
-    }
-  },
-
   featured: [
     {
       id: 'okur',
@@ -198,16 +181,22 @@ window.PORTFOLIO_DATA = {
         category: 'Yapay zekâ modeli',
         status: 'Canlı',
         title: 'Küçük Okur',
+        kisa: 'Kendi eğittiğim, iş ilanı okuyan yapay zekâ modeli.',
         lead: 'Kendi eğittiğim yapay zekâ modeli. Türkçe iş ilanını okuyup yaş, ehliyet, deneyim gibi şartları çıkarıyor.',
         desc: 'Büyük modelin işaretlediği ilanlardan öğrenen küçük bir model. İnternetsiz, doğrudan tarayıcıda çalışıyor. Güzel İşim’deki özel sektör ilanlarını da o okuyor.',
         highlights: [],
         stats: [
+          { v: '134/150', l: 'yeni ilanı hatasız okudu, Gemini 120’sini' },
+          { v: '3.342', l: 'ilanın metnini topladım' },
+          { v: '100 KB', l: 'boyutunda, internetsiz çalışıyor' }
+        ],
+        training: [
           { v: '3.342', l: 'ilanın metnini topladım' },
           { v: '2.611', l: 'ilanı Gemini işaretledi, model bunlardan öğrendi' },
           { v: '400', l: 'ilandaki tutarsız işaretler düzeltildi' },
           { v: '100 KB', l: 'modelin boyutu' }
         ],
-        statsTitle: 'Nasıl eğittim',
+        trainingTitle: 'Nasıl eğittim',
         exam: {
           title: 'Gemini ile aynı sınav',
           total: 150,
@@ -241,16 +230,22 @@ window.PORTFOLIO_DATA = {
         category: 'AI model',
         status: 'Live',
         title: 'Küçük Okur',
+        kisa: 'An AI model I trained myself that reads job ads.',
         lead: 'An AI model I trained myself. It reads Turkish job ads and pulls out requirements such as age, licence and experience.',
         desc: 'A small model that learned from ads labelled by a large one. It runs offline, directly in the browser, and reads the private-sector ads in Güzel İşim.',
         highlights: [],
         stats: [
+          { v: '134/150', l: 'new ads read without an error, Gemini read 120' },
+          { v: '3,342', l: 'ads collected' },
+          { v: '100 KB', l: 'in size, works offline' }
+        ],
+        training: [
           { v: '3,342', l: 'ads collected' },
           { v: '2,611', l: 'ads labelled by Gemini, the model learned from these' },
           { v: '400', l: 'ads with inconsistent labels corrected' },
           { v: '100 KB', l: 'size of the model' }
         ],
-        statsTitle: 'How I trained it',
+        trainingTitle: 'How I trained it',
         exam: {
           title: 'The same test as Gemini',
           total: 150,
@@ -296,6 +291,7 @@ window.PORTFOLIO_DATA = {
         status: 'Kurumda kullanılıyor',
         title: 'Ders Kütüphanesi',
         mediaAlt: 'Piksel çizim: Ders Kütüphanesi’nin kullanıldığı 24 bilgisayar',
+        kisa: 'Kurumun derslerini internetsiz açan uygulama.',
         lead: 'Aliağa Robotik’te 24 bilgisayarda aktif kullanılan, internetsiz çalışan ders uygulaması.',
         desc: 'İnternet kesilince ders de duruyordu. Bütün dersleri tek uygulamada topladım ve her bilgisayara kurdum. Güncellemesi tek tıkla yapılıyor, tabletler için de ayrı sürümü var.',
         highlights: [],
@@ -324,6 +320,7 @@ window.PORTFOLIO_DATA = {
         status: 'In use',
         title: 'Ders Kütüphanesi',
         mediaAlt: 'Pixel drawing of the 24 computers that use Ders Kütüphanesi',
+        kisa: 'An app that opens the lessons without internet.',
         lead: 'A lesson app that works offline, in active use on 24 computers at Aliağa Robotik.',
         desc: 'When the internet went down, the lesson stopped too. I put all the lessons into one app and installed it on every computer. Updating takes one click, and there is a separate version for tablets.',
         highlights: [],
@@ -362,6 +359,7 @@ window.PORTFOLIO_DATA = {
         category: 'Android uygulaması',
         status: 'Yayında',
         title: 'Güzel İşim',
+        kisa: 'Sana uygun iş ilanlarını bulan Android uygulaması.',
         lead: 'Sana uygun iş ilanlarını bulan ve neden uygun olduğunu söyleyen ücretsiz uygulama.',
         desc: 'ilan.gov.tr ve İŞKUR ilanlarını her gün tarayıp şartlarını çıkarıyor. KPSS puanını, yaşını, eğitimini, ehliyetini ve ilçeni telefonun içinde karşılaştırıyor, bilgilerin sunucuya gitmiyor.',
         highlights: [],
@@ -389,6 +387,7 @@ window.PORTFOLIO_DATA = {
         category: 'Android app',
         status: 'Published',
         title: 'Güzel İşim',
+        kisa: 'An Android app that finds the job ads that fit you.',
         lead: 'A free app that finds the job ads that fit you and tells you why.',
         desc: 'Scrapes ilan.gov.tr and İŞKUR every day. It compares your KPSS score, education, age, district and licence on the phone itself, so your details never go to a server.',
         highlights: [],
@@ -475,7 +474,7 @@ window.PORTFOLIO_DATA = {
       mediaType: 'image',
       mediaSrc: 'img/kaptorix-kart.jpg',
       modalMediaSrc: 'img/kaptorix-kart.jpg',
-      livePath: '#kaptoriX-panel',
+      livePath: 'kaptorix/',
       isInternalLink: true,
       stack: ['Python', 'Gemini Live API', 'PWA', 'Telegram', 'Tailscale'],
       tr: {
@@ -485,7 +484,7 @@ window.PORTFOLIO_DATA = {
         lead: 'Bilgisayarımı ve evdeki akıllı prizi sesle yöneten asistanım.',
         desc: 'Açık kaynak bir asistanı alıp baştan kendime göre kurdum. 32 aracı var: takvime bakıyor, ekrandakini okuyor, prizi açıp kapatıyor. Dışarıdayken telefon uygulamasından ve Telegram’dan ulaşıyorum.',
         highlights: ['32 aracı var', 'Gemini Live ile sesli konuşuyor', 'Dışarıdan Telegram ile ulaşılıyor'],
-        liveLabel: 'Aşağıda dene',
+        liveLabel: 'Soru sor',
         role: 'Tek başıma; açık kaynak tabanı baştan sona yeniden tasarladım',
         problemTitle: 'Günlük bilgisayar ve ortam işlemlerini tek tek elle yapmak bölünme yaratıyor.',
         problem:
@@ -507,7 +506,7 @@ window.PORTFOLIO_DATA = {
         lead: 'My assistant, which runs my computer and a smart plug at home by voice.',
         desc: 'I took an open-source assistant and rebuilt it for myself. It has 32 tools: it checks the calendar, reads the screen and switches the plug. When I am out, I reach it from a phone app and Telegram.',
         highlights: ['Has 32 tools', 'Speaks through Gemini Live', 'Reachable through Telegram'],
-        liveLabel: 'Try it below',
+        liveLabel: 'Ask it',
         role: 'Solo developer; rebuilt architecture and UI end-to-end',
         problemTitle: 'Context-switching across daily desktop and device tasks slows flow.',
         problem:
@@ -562,7 +561,7 @@ window.PORTFOLIO_DATA = {
         lead: 'A 3D neighbourhood where eight AI residents live by their own decisions.',
         desc: 'Each resident tracks hunger, energy, money, memory, and relationships. They work, play chess on a custom-built engine, roll real dice in backgammon, and spread mutating neighborhood gossip.',
         highlights: ['8 residents, no script', 'Chess engine written for this project', '3D with Three.js'],
-        liveLabel: 'Enter the neighbourhood',
+        liveLabel: 'Visit',
         role: 'Solo developer (with Claude assistance)',
         problemTitle: 'Most AI demos stop at a plain chat input box.',
         problem:

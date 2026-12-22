@@ -424,14 +424,22 @@
         if (parsed.clean) bubble.textContent = parsed.clean;
         scrollMessages();
       };
+      // Cevap bazen yarıda kesiliyor: cümle bitmemişse bir kez daha iste
+      const isCut = (raw) => !/[.!?…”"’')]$/.test(parseTags(raw).clean);
       try {
         rawReply = await streamFromWorker(promptText, onPartial);
+        if (isCut(rawReply)) throw new Error('cut');
       } catch (firstErr) {
         // One short retry; the next question always tries the live assistant again.
         state = 'thinking';
         bubble.textContent = '…';
         await new Promise((r) => setTimeout(r, 1800));
         rawReply = await streamFromWorker(promptText, onPartial);
+        if (isCut(rawReply)) {
+          const full = parseTags(rawReply).clean.match(/^[\s\S]*[.!?…]/);
+          if (!full) throw new Error('cut');
+          rawReply = full[0];
+        }
       }
       offlineMode = false;
     } catch (err) {

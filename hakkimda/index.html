@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="tr" data-theme="light" data-kok="../" data-sayfa="hakkimda">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hakkımda, Baran Kaplan</title>
+  <meta name="description" content="Nasıl çalıştığım, deneyimim, eğitimim ve kullandığım teknolojiler.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="canonical" href="https://barankaplan35.github.io/hakkimda/">
+  <meta property="og:title" content="Hakkımda, Baran Kaplan">
+  <meta property="og:description" content="Nasıl çalıştığım, deneyimim, eğitimim ve kullandığım teknolojiler.">
+  <meta property="og:image" content="https://barankaplan35.github.io/img/og-kaplan.png">
+  <meta property="og:url" content="https://barankaplan35.github.io/hakkimda/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../img/ikon.png">
+  <link rel="apple-touch-icon" href="../img/ikon.png">
+  <link rel="preload" href="../font/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../font/jersey-10-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('bk_theme');
+        if (savedTheme === 'dark' || savedTheme === 'light') {
+          document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+        var savedLang = localStorage.getItem('bk_lang');
+        if (savedLang === 'en' || savedLang === 'tr') {
+          document.documentElement.setAttribute('lang', savedLang);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../styles.css?v=5">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">İçeriğe geç</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="../">
+        <img src="../img/ikon.png" alt="" width="40" height="40">
+        <span>Baran Kaplan</span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Ana menü">
+        <a href="../projeler/" data-i18n="navProjects">Projeler</a>
+        <a href="../hakkimda/" data-i18n="navAbout" aria-current="page">Hakkımda</a>
+        <a href="../kaptorix/" data-i18n="navKaptorix">KAPTORIX’e sor</a>
+        <a href="#iletisim" data-i18n="navContact">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Dil seçimi">
+          <button type="button" class="lang-btn" data-lang="tr" aria-pressed="true">TR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Temayı değiştir" title="Temayı değiştir">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="btn btn-sm btn-primary header-cv-btn" data-open-cv><span data-i18n="navCv">CV</span></button>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Menüyü aç">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="../projeler/" data-i18n="navProjects" data-mobile-link>Projeler</a>
+        <a href="../hakkimda/" data-i18n="navAbout" aria-current="page" data-mobile-link>Hakkımda</a>
+        <a href="../kaptorix/" data-i18n="navKaptorix" data-mobile-link>KAPTORIX’e sor</a>
+        <a href="#iletisim" data-i18n="navContact" data-mobile-link>İletişim</a>
+        <div class="mobile-drawer-footer">
+          <button type="button" class="btn btn-primary btn-block" data-open-cv data-mobile-link data-i18n="heroCvBtn">CV’mi aç</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="sayfa" id="hakkimda">
+      <div class="container about-layout">
+        <img class="about-foto" src="../img/baran.jpg" alt="Baran, deniz kenarında" data-i18n-alt="altFoto" width="600" height="600">
+        <div class="about-metin">
+          <h1 class="sayfa-title" data-i18n="navAbout">Hakkımda</h1>
+          <p class="section-subtitle" data-i18n="aboutLead">Teknik lisede bilişim okuyorum, son sınıftayım. Bir fikri uzun uzun planlamak yerine kısa sürede çalışan bir ilk sürüm çıkarıyor, kullananların dediklerine göre düzeltiyorum.</p>
+          <div class="principles-grid" id="principlesGrid"></div>
+        </div>
+        <div class="origin-note">
+          <img src="../img/ikon.png" alt="" width="64" height="64">
+          <p data-i18n="originNote">Baran yağmur, Kaplan kaplan demek. Raintiger Studio’nun adı da buradan geliyor.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="deneyim">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <h2 class="section-title" data-i18n="cvTitle">Deneyim ve eğitim</h2>
+            <p class="section-subtitle" data-i18n="cvSubtitle">Aynısı tek sayfalık CV olarak da var, açıp PDF kaydedebilirsin.</p>
+          </div>
+          <button type="button" class="btn btn-secondary" data-open-cv data-i18n="openFullCv">CV’yi aç</button>
+        </div>
+        <div class="cv-grid">
+          <div class="timeline" id="timelineList"></div>
+          <div>
+            <h3 class="sub-heading" data-i18n="skillsHeading">Kullandığım teknolojiler</h3>
+            <div class="skills-grid" id="skillsGrid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="iletisim">
+    <div class="container">
+      <div class="contact-card">
+        <div>
+          <h2 class="contact-title" data-i18n="contactTitle">Bana yaz</h2>
+          <p class="contact-subtitle" data-i18n="contactSubtitle">Staj, junior yazılım ya da yapay zekâ işi, ortak proje: hepsi için mail atabilirsin.</p>
+          <a href="mailto:raintigerstudio@gmail.com" class="contact-email-link">raintigerstudio@gmail.com</a>
+        </div>
+        <div class="contact-actions">
+          <button type="button" class="btn btn-primary" data-copy-email id="copyEmailBtn"><span data-i18n="copyEmail">Adresi kopyala</span></button>
+          <a href="https://www.linkedin.com/in/baran-kaplan-b8147544a/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+          <a href="https://github.com/BaranKaplan35" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+        </div>
+      </div>
+      <p class="footer-copy" data-i18n="footerCopy">© 2026 Baran Kaplan, İzmir</p>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <dialog class="modal case-modal" id="projectModal" aria-labelledby="pmTitle">
+    <div class="modal-surface">
+      <header class="modal-header">
+        <div class="modal-header-title">
+          <h3 id="pmTitle"></h3>
+          <div class="modal-badges" id="pmBadges"></div>
+        </div>
+        <button type="button" class="modal-close" id="pmClose" aria-label="Kapat">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </header>
+
+      <div class="modal-body" id="pmBody"></div>
+
+      <footer class="modal-footer" id="pmFooter"></footer>
+    </div>
+  </dialog>
+
+  <!-- Printable A4 Executive CV Modal -->
+  <dialog class="modal cv-modal" id="cvModal" aria-labelledby="cvModalTitle">
+    <div class="modal-surface cv-modal-surface">
+      <header class="modal-header cv-toolbar">
+        <div class="modal-header-title">
+          <h3 id="cvModalTitle" data-i18n="cvModalTitle">CV</h3>
+        </div>
+        <div class="cv-toolbar-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="printCvBtn"><span data-i18n="printPdfBtn">PDF kaydet</span>
+          </button>
+          <button type="button" class="modal-close" id="cvClose" aria-label="Kapat">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="cv-modal-scroll">
+        <article class="cv-sheet" id="cvSheet"></article>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Dedicated Print Mirror (visible only in @media print) -->
+  <div class="print-root" id="printRoot" aria-hidden="true"></div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="../data.js?v=5"></script>
+  <script src="../app.js?v=5"></script>
+</body>
+</html>
