@@ -1,119 +1,844 @@
-/* Baran Kaplan — ürün sitesi davranışı */
-(function(){
-const S=window.SITE,P=S.projects,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const wait=ms=>new Promise(r=>setTimeout(r,ms)),byId=Object.fromEntries(P.map(p=>[p.id,p]));
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const href=p=>p.link==='arena'?S.arena:p.link==='mahkeme'?S.mahkeme:p.link||'';
-const TAG={guzelisim:'İş ilanlarını eğitimine, puanına ve ilçene göre süzen Android uygulaması.',kaptorix:'Bilgisayarımı sesle yöneten kişisel asistan.',arena:'Sekiz yapay zekâ komşunun kendi hayatını yaşadığı 3D mahalle.',mahkeme:'Davanı yaz; savcı, avukat ve hâkim ajanlar tartışsın.',agentoffice:'Yapay zekâ ajanlarının 3D bir ofiste birlikte çalıştığı uygulama.',devre:'Devredeki yanlış kabloyu kendisi bulan akıllı breadboard.',nabiz:'Arduino ve ESP32 projelerine internetsiz telefon kumandası.',ders:'77 dersi internetsiz çalışan tek bir uygulamada topladım.',emanet:'Kayıp ve bulunan eşyaları yapay zekâyla eşleştiren platform.',lab:'Fotoğraftan elektronik parçayı tanıyan asistan.',yarisma:'Yarışma projelerini ve öğrenci hesaplarını tek ekranda toplar.',ag:'Bilekten savrulan hareketle ekranda ağ atan sistem.',izinde:'10 Kasım için yapılan iki oyun: 3D galeri ve gece yolculuğu.',saksi:'Bitkinin durumunu sensörlerle izleyen sistem.',kelebek:'ESP32 ile kanat çırparak uçan biyonik kelebek.'};
-const COL={guzelisim:'#1b3a6b',kaptorix:'#0a84ff',arena:'#ff8a00',mahkeme:'#b8860b',agentoffice:'#8b5cf6',devre:'#12a150',nabiz:'#e11d48',ders:'#0891b2',emanet:'#d97706',lab:'#4f46e5',yarisma:'#ea580c',ag:'#dc2626',izinde:'#92400e',saksi:'#16a34a',kelebek:'#f59e0b'};
-const CATN={ai:'Yapay zekâ',hw:'Donanım',sw:'Yazılım',game:'Oyun'};
-const IMG={guzelisim:'guzel-isim/img/kart.jpg',arena:'img/arena-kahve.jpg',mahkeme:'img/mahkeme-itiraz.jpg',kaptorix:'img/kaptorix-chat.jpg',devre:'img/devre.jpg'};
-const I=d=>'<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+d+'</svg>';
-const ICO={guzelisim:I('<rect x="3" y="8" width="18" height="12.5" rx="3"/><path d="M9 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M8.8 12.6v.01M15.2 12.6v.01M8.6 15.6q3.4 2.6 6.8 0"/>'),kaptorix:I('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>'),arena:I('<path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/>'),mahkeme:I('<path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0zM8 21h8"/>'),agentoffice:I('<circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20a5 5 0 0 1 10 0M11 20a5 5 0 0 1 10 0"/>'),
- devre:I('<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9zM9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/>'),nabiz:I('<path d="M3 12h4l3-8 4 16 3-8h4"/>'),ders:I('<path d="M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM8 7h7M8 11h5"/>'),emanet:I('<path d="M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/>'),lab:I('<path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"/><circle cx="12" cy="12" r="3.5"/>'),
- yarisma:I('<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/>'),ag:I('<path d="M4 20L20 4M4 20l6-14M4 20l14-6M9 11c2 0 4 2 4 4M12 7c3 1 5 3 5 5"/>'),izinde:I('<path d="M3 17l3 3h12l3-3zM12 3v14M12 4l6 9h-6"/>'),saksi:I('<path d="M7 14h10l-1.5 7h-7zM12 14V8M12 8c0-3 2-5 5-5 0 3-2 5-5 5zM12 10c0-2-2-4-4-4 0 2 2 4 4 4z"/>'),kelebek:I('<path d="M12 7v13M12 8c-2-4-8-5-8-1 0 3 3 5 8 5M12 8c2-4 8-5 8-1 0 3-3 5-8 5M12 12c-3 0-6 2-5 5 1 2 4 0 5-3M12 12c3 0 6 2 5 5-1 2-4 0-5-3"/>')};
-const ARROW='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-const UP='<i><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></i>';
-const CHK='<svg width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#e7f7ee"/><path d="M7 12.5l3.2 3L17 9" fill="none" stroke="#12a150" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+/* ==========================================================================
+   Baran Kaplan — Portfolio & Interactive CV Controller
+   ========================================================================== */
 
-/* bağlantılar */
-['#heroArena','#ctaArena'].forEach(s=>$(s).href=S.arena);$('#ctaMahkeme').href=S.mahkeme||S.arena;
+(function () {
+  const D = window.PORTFOLIO_DATA;
+  let lang = document.documentElement.getAttribute('lang') === 'en' ? 'en' : 'tr';
+  let activeFilter = 'all';
+  let videoObserver = null;
+  let toastTimer = null;
 
-/* menü */
-const hd=$('#hd');addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>10),{passive:true});
-$('#burger').onclick=()=>$('#mnav').classList.add('open');$('#mclose').onclick=()=>$('#mnav').classList.remove('open');$$('#mnav a').forEach(a=>a.addEventListener('click',()=>$('#mnav').classList.remove('open')));
+  const isGitHubPages = location.hostname === 'barankaplan35.github.io';
 
-/* teknoloji şeridi */
-const TECH=['Arduino UNO','ESP32','ESP32-CAM','Python','JavaScript','C++','Three.js','Gemini Live API','Claude','MPU6050','Web Serial','Godot','Render','Android'];
-$('#mq').innerHTML=[...TECH,...TECH].map(t=>'<span>'+esc(t)+'</span>').join('');
+  function resolveAsset(path) {
+    if (!path) return '';
+    if (/^https?:\/\//i.test(path) || path.startsWith('#')) return path;
+    return isGitHubPages ? path : D.remoteOrigin + path;
+  }
 
-/* öne çıkanlar */
-const SL=[
- {id:'arena',img:'img/arena-kahve.jpg',vid:'vid/arena-web.mp4',cap:'Gerçek kayıt: uygulamanın kendisinden, kurgusuz görüntüler',q:'Sekiz yapay zekâ komşu acıkıyor, çalışıyor, borç alıp veriyor ve dedikodu yayıyor. Kimse senaryo yazmıyor; her olay komşuların ihtiyaçlarından ve ilişkilerinden doğuyor.',rows:[['8','yapay zekâ komşu, her biri kendi kararında'],['2','gerçek kurallı oyun: satranç ve tavla'],['7','kendiliğinden çıkan mahalle olayı']]},
- {id:'guzelisim',img:'guzel-isim/img/og.jpg',cap:'Gerçek ekran: Güzel İşim tanıtım sitesindeki canlı deneme',q:'Kız arkadaşım iş ararken ücretli ilan uygulamalarıyla uğraşmasın diye yaptım. İlanları resmi sitelerden okuyor, kişinin şartlarını tek tek kontrol ediyor ve her ilanın neden uygun olduğunu yazıyor.',rows:[['3.000+','açık ilan, günde 4 kez taranıyor'],['3','kaynak: ilan.gov.tr, İŞKUR, TYP'],['0 TL','ücret; reklam ve üyelik yok']]},
- {id:'kaptorix',img:'img/kaptorix-chat.jpg',cap:'Gerçek ekran: KAPTORIX\'in web sürümü',q:'Açık kaynak bir asistanı adından arayüzüne kadar baştan kurdum. Takvimi okuyor, ekranı analiz ediyor, akıllı prizdeki lambayı yakıyor; telefondan ve Telegram\'dan da ulaşılabiliyor.',rows:[['32','araç: takvim, hatırlatıcı, ekran analizi ve fazlası'],['16','eylem modülü'],['3','erişim yolu: bilgisayar, telefon, Telegram']]},
- {id:'devre',img:'img/devre.jpg',cap:'3D görselleştirme: Arduino UNO ve breadboard',q:'Bir öğrencinin devresi çalışmayınca kabloları tek tek kontrol etmek yerine, breadboard hatanın nerede olduğunu kendisi söylüyor.',rows:[['UNO','her kursta bulunan kartla çalışıyor'],['0','dış referans: doğru devreyi kendisi anlıyor'],['+1','Nabız ile birleşik prototip yolda']]},
- {id:'mahkeme',img:'img/mahkeme-itiraz.jpg',vid:'vid/mahkeme-web.mp4',cap:'Gerçek kayıt: dava açılışından karara kadar',q:'Ziyaretçi kendi davasını yazıyor. Savcı suçluyor, avukat savunuyor, tanık konuşuyor; ziyaretçi "İtiraz!" diyerek araya girebiliyor ve hâkim gerekçeli kararını açıklıyor.',rows:[['6','rol, her biri ayrı bir yapay zekâ ajanı'],['3','itiraz hakkı'],['1','gerekçeli ve damgalı karar']]}];
-$('#slides').innerHTML=SL.map(s=>{const p=byId[s.id],h=href(p);return '<article class="sl"><div><div class="img">'+(s.vid?'<video src="'+s.vid+'" poster="'+s.img+'" muted loop playsinline preload="metadata" aria-label="'+esc(p.name)+' tanıtım videosu"></video>':'<img src="'+s.img+'" alt="'+esc(p.name)+' ekranı">')+'</div><div class="cap">'+esc(s.cap)+'</div></div><div><span class="chip" style="background:color-mix(in srgb,'+COL[s.id]+' 12%,#fff);color:'+COL[s.id]+'">'+esc(p.kind)+'</span><h3>'+esc(p.name)+'</h3><p class="q">'+esc(s.q)+'</p><div class="rows">'+s.rows.map(r=>'<div>'+UP+'<b>'+esc(r[0])+'</b><span>'+esc(r[1])+'</span></div>').join('')+'</div><div class="btns"><button class="btn p" data-p="'+s.id+'">Detaylı incele '+ARROW+'</button>'+(h?'<a class="lnk" href="'+esc(h)+'" target="_blank" rel="noopener">'+(h.includes('github')?'GitHub':'Canlı dene')+' ↗</a>':'')+'</div></div></article>'}).join('');
-const fitRows=()=>$$('.rows').forEach(r=>{const bs=[...r.querySelectorAll('b')];bs.forEach(b=>b.style.minWidth='');const w=Math.max(...bs.map(b=>b.getBoundingClientRect().width));if(w>0)bs.forEach(b=>b.style.minWidth=Math.ceil(w)+'px')});(document.fonts?document.fonts.ready:Promise.resolve()).then(fitRows);addEventListener('resize',fitRows);
-let ci=0,ct=null,carVis=false;new IntersectionObserver(es=>{carVis=es[0].isIntersecting;$$('#slides video').forEach(v=>{if(carVis&&v.closest('.sl')===$$('#slides .sl')[ci])v.play().catch(()=>{});else v.pause()})},{threshold:.25}).observe($('#car'));$('#cdots').innerHTML=SL.map((s,i)=>'<button aria-label="'+esc(byId[s.id].name)+'"></button>').join('');
-function go(i){ci=(i+SL.length)%SL.length;$$('#slides video').forEach((v,k)=>{const on=v.closest('.sl')===$$('#slides .sl')[ci];if(on&&carVis)v.play().catch(()=>{});else v.pause()});$('#slides').style.transform='translateX(-'+ci*100+'%)';$$('#cdots button').forEach((b,k)=>b.classList.toggle('on',k===ci));clearTimeout(ct);if(!RM)ct=setTimeout(()=>go(ci+1),8000)}
-$('#cprev').onclick=()=>go(ci-1);$('#cnext').onclick=()=>go(ci+1);$$('#cdots button').forEach((b,k)=>b.onclick=()=>go(k));
-let sx=null;$('#slides').addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});$('#slides').addEventListener('touchend',e=>{if(sx==null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)go(ci+(d<0?1:-1));sx=null});
-$('#car').addEventListener('mouseenter',()=>clearTimeout(ct));$('#car').addEventListener('mouseleave',()=>go(ci));go(0);
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
 
-/* avantajlar */
-const FT=[['devre','Gerçek sorunlardan doğuyor','Devre Doktoru, kabloları tek tek kontrol etmekten bıktığımız bir derste doğdu.',I('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>')],
- ['nabiz','Donanım ve yazılım bir arada','Arduino, ESP32 ve sensörleri; web, mobil ve masaüstü arayüzlerle birleştiriyorum.',I('<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>')],
- ['arena','Yapay zekâ ajanları','Mahalle Arena\'da sekiz, Mahkeme\'de altı ajan birbiriyle konuşup karar veriyor.',I('<path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.5-.8z"/>')],
- ['ders','Sahada kullanılıyor','Ders Kütüphanesi kurumdaki bütün bilgisayarlarda kurulu ve her gün derste açılıyor.',I('<path d="M20 6L9 17l-5-5"/>')]];
-$('#feats').innerHTML=FT.map((f,i)=>'<div class="ft rv" style="--d:'+i*90+'ms"><span class="ic">'+f[3]+'</span><h3>'+f[1]+'</h3><p>'+f[2]+'</p><button class="lnk" data-p="'+f[0]+'" style="background:none;border:0;padding:0">Keşfet '+ARROW+'</button></div>').join('');
+  function statusClass(type) {
+    if (type === 'live') return 'badge-live';
+    if (type === 'wip') return 'badge-wip';
+    return 'badge-active';
+  }
 
-/* ürün satırları */
-const frame=(src,url,alt)=>'<div class="frame"><div class="bar"><i></i><i></i><i></i><span>'+esc(url)+'</span></div><img src="'+src+'" alt="'+esc(alt)+'"></div>';
-$('#prows').innerHTML=
- '<div class="pr"><div class="tx rv"><span class="chip">Ders Kütüphanesi</span><h3><b>77 ders</b>, internete hiç ihtiyaç duymadan</h3><p>Kurumun derslerini internetsiz çalışan tek bir uygulamada topladım. Önce bir sunucu denedim; yavaş kalınca her bilgisayara yerel kopya ve tek tıkla güncelleme yöntemine geçtim.</p><ul class="checks"><li>'+CHK+'Kurumdaki bütün bilgisayarlarda kurulu</li><li>'+CHK+'LEGO ve bilişim dersleri ayrı uygulamalar</li><li>'+CHK+'Tabletler için tek dosyalık APK sürümleri</li></ul><button class="lnk" data-p="ders" style="background:none;border:0;padding:0;margin-top:22px">Detaylı incele '+ARROW+'</button></div><div class="vis rv" style="--d:120ms"><div class="big"><div><b>77</b><span>ders</span></div><div><b>~40 GB</b><span>içerik</span></div><div><b>0</b><span>internet bağlantısı</span></div><div class="w"><em>Windows uygulaması</em><em>Android APK</em><em>Tek tıkla güncelleme</em><em>LEGO ve bilişim ayrı</em></div></div></div></div>'+
- '<div class="pr rev"><div class="tx rv"><span class="chip">KAPTORIX</span><h3>Bilgisayarımı <b>sesle</b> yöneten asistan</h3><p>Gemini Live ile sesimi gerçek zamanlı anlıyor, isteğe göre doğru aracı seçip işi kendisi yapıyor. Bu sitenin sağ altındaki asistan da onun web sürümü.</p><ul class="checks"><li>'+CHK+'32 araç ve 16 eylem modülü</li><li>'+CHK+'Telefon uygulaması ve Telegram köprüsü</li><li>'+CHK+'Kendi tasarladığım 3B atom arayüzü</li></ul><button class="lnk" data-p="kaptorix" style="background:none;border:0;padding:0;margin-top:22px">Detaylı incele '+ARROW+'</button></div><div class="vis rv" style="--d:120ms">'+frame('img/kaptorix.jpg','KAPTORIX · web sürümü','KAPTORIX web arayüzü')+'</div></div>'+
- '<div class="pr"><div class="tx rv"><span class="chip">Mahalle Arena</span><h3>Kimsenin <b>senaryo yazmadığı</b> bir mahalle</h3><p>Her komşunun açlığı, enerjisi, parası, mesleği, hafızası ve ilişkileri var. Kahvehanede gerçek kurallarla satranç, gerçek zarla tavla oynanıyor.</p><ul class="checks"><li>'+CHK+'Kendi yazdığım satranç motoru</li><li>'+CHK+'Kulaktan kulağa değişen dedikodular</li><li>'+CHK+'İstenirse sohbetleri yapay zekâ yazıyor</li></ul><button class="lnk" data-p="arena" style="background:none;border:0;padding:0;margin-top:22px">Detaylı incele '+ARROW+'</button></div><div class="vis rv" style="--d:120ms">'+frame('img/arena-full.jpg','Mahalle Arena','Mahalle Arena tam ekran görüntüsü')+'</div></div>';
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      el.hidden = true;
+    }, 2600);
+  }
 
-/* katalog */
-const ORDER=['guzelisim','arena','mahkeme','kaptorix','devre','nabiz','agentoffice','ders','emanet','lab','yarisma','ag','izinde','saksi','kelebek'];let filt='all';
-function tabs(){const T=[['all','Tümü']].concat(Object.entries(CATN));$('#tabs').innerHTML=T.map(([k,l])=>'<button role="tab" aria-selected="'+(k===filt)+'" class="'+(k===filt?'on':'')+'" data-f="'+k+'">'+l+'</button>').join('')}
-const card=(id,i=0)=>{const p=byId[id],h=href(p);return '<article class="card" style="--c:'+COL[id]+';animation-delay:'+i*40+'ms">'+(IMG[id]?'<a class="th" href="#/p/'+id+'"><img src="'+IMG[id]+'" alt="'+esc(p.name)+'"></a>':'<a class="th ico" href="#/p/'+id+'"><span>'+ICO[id]+'</span></a>')+'<div class="bd"><div class="ct"><span class="chip">'+CATN[p.cat]+'</span><small>'+esc(p.status)+'</small></div><h3><a href="#/p/'+id+'">'+esc(p.name)+'</a></h3><p>'+esc(TAG[id])+'</p><div class="ac"><a class="lnk" href="#/p/'+id+'">Detaylar '+ARROW+'</a>'+(h?'<a class="lnk" href="'+esc(h)+'" target="_blank" rel="noopener">'+(h.includes('github')?'GitHub':'Canlı')+' ↗</a>':'')+'</div></div></article>'};
-function grid(){$('#grid').innerHTML=ORDER.filter(id=>filt==='all'||byId[id].cat===filt).map((id,i)=>card(id,i)).join('')}
-$('#tabs').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;filt=b.dataset.f;tabs();grid()});tabs();grid();
+  /* ------------------------------------------------------------------------
+     Static I18N Bindings
+     ------------------------------------------------------------------------ */
+  function getStack(item) {
+    return lang === 'en' && item.stackEn ? item.stackEn : item.stack;
+  }
 
-/* yolculuk ve SSS */
-$('#tl').innerHTML=S.timeline.map((e,i)=>'<li class="rv'+(i===S.timeline.length-1?' now':'')+'" style="--d:'+(i%4)*80+'ms"><time>'+esc(e[0])+'</time><h3>'+esc(e[1])+'</h3><p>'+esc(e[2])+'</p></li>').join('');
-const FAQ=[['Neler yapıyorsun?','Arduino ve ESP32 ile çalışan cihazlar, bunları yöneten web ve masaüstü uygulamaları, bir de yapay zekâ ajanlarının birbiriyle konuştuğu simülasyonlar geliştiriyorum.'],
- ['Projelerin gerçekten kullanılıyor mu?','Evet. Ders Kütüphanesi kurumdaki bütün bilgisayarlarda kurulu, KAPTORIX\'i kendi bilgisayarımda her gün kullanıyorum. Mahalle Arena ve Mahkeme Simülatörü ise tarayıcıdan herkesin deneyebileceği şekilde yayında.'],
- ['Hangi teknolojileri kullanıyorsun?','Donanımda Arduino UNO, ESP32, ESP32-CAM ve MPU6050; yazılımda Python, JavaScript, C++ ve Three.js; yapay zekâda Gemini Live, Claude ve çoklu ajan sistemleri.'],
- ['Stajını nerede yapıyorsun?','Aliağa Robotik\'te. Projelerimin çoğu oradaki derslerde karşılaştığım gerçek sorunlardan doğdu.'],
- ['Kodlarına nereden ulaşabilirim?','GitHub hesabım github.com/BaranKaplan35. AgentOffice orada açık kaynak olarak duruyor.'],
- ['Sağ alttaki asistan ne?','O KAPTORIX, benim kendi sesli asistanımın web sürümü. Projelerim hakkında ne sorarsan sitedeki bilgilere dayanarak cevaplıyor.']];
-$('#faq').innerHTML=FAQ.map((f,i)=>'<details class="rv"'+(i===0?' open':'')+'><summary>'+esc(f[0])+'<i>+</i></summary><div class="a">'+esc(f[1])+'</div></details>').join('');
+  function applyI18n() {
+    const t = D.ui[lang];
+    document.documentElement.setAttribute('lang', lang);
+    document.title = t.pageTitle;
 
-/* görünme ve sayaç */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);e.target.querySelectorAll('[data-count]').forEach(n=>{const to=+n.dataset.count;if(RM||document.hidden){n.textContent=to;return}const t0=performance.now(),f=t=>{const k=Math.min(1,(t-t0)/1600);n.textContent=Math.round(to*(1-Math.pow(1-k,4)));if(k<1)requestAnimationFrame(f)};n.textContent='0';requestAnimationFrame(f);setTimeout(()=>{n.textContent=to},2200)})}),{threshold:.15});
-const reveal=el=>RM?el.classList.add('in'):io.observe(el);$$('.rv').forEach(reveal);
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+      const key = el.getAttribute('data-i18n');
+      if (t[key] === undefined) return;
+      if (key === 'originNote') {
+        el.innerHTML = t[key];
+      } else {
+        el.textContent = t[key];
+      }
+    });
 
-/* detay sayfasına geçiş */
-document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b&&!b.closest('#kx')){e.preventDefault();location.hash='#/p/'+b.dataset.p}});
-/* KAPTORIX balonu */
-const o1=window.ORB($('#kxBtnOrb')),o2=window.ORB($('#kxOrb'));const setS=s=>{o1.set(s);o2.set(s)};
-let ai=null,offline=true;if(window.claude&&window.claude.use)window.claude.use('sample').then(s=>{if(s){ai=s;offline=false;$('#kxm').textContent='KAPTORIX, Baran\'ın kendi asistanı · yapay zekâ açık'}}).catch(()=>{});
-const STACK='Donanımda Arduino UNO, ESP32, ESP32-CAM ve MPU6050; yazılımda Python, JavaScript, C++ ve Three.js; yapay zekâda Gemini Live, Claude ve çoklu ajan sistemleri.';
-const AL={kaptorix:['kaptorix','jarvis','asistan','sesli'],arena:['arena','mahalle','komşu','simülasyon'],mahkeme:['mahkeme','dava','duruşma'],agentoffice:['agentoffice','agent office','ofis'],devre:['devre','breadboard','doktor'],nabiz:['nabız','nabiz','kumanda'],ders:['ders','kütüphane','lms'],emanet:['emanet','kayıp','eşya'],lab:['lab asist','parça tan'],yarisma:['yarışma','yarisma'],ag:['ağ atıcı','örümcek','eldiven'],izinde:['izinde','gizli rota','10 kasım','oyun'],saksi:['saksı','saksi','bitki'],kelebek:['kelebek']};
-const has=(t,ws)=>ws.some(w=>t.includes(w));
-function local(q){const t=q.toLocaleLowerCase('tr'),hit=Object.entries(AL).filter(([id,ws])=>has(t,ws)).map(([id])=>id);
- if(hit.length&&!has(t,['en iyi','öne çıkan','en dikkat']))return{text:byId[hit[0]].desc,cards:hit.slice(0,2),sor:['Bunu nasıl yaptı?','Başka hangi projeleri var?']};
- if(has(t,['merhaba','selam']))return{text:'Merhaba! Ben KAPTORIX, Baran\'ın asistanıyım. Projelerini, kullandığı teknolojileri ya da stajını sorabilirsin.',cards:[],sor:['Baran kimdir?','Öne çıkan projeleri neler?']};
- if(has(t,['kim','hakkında','tanı']))return{text:'Baran Kaplan bilişim öğrencisi, stajını Aliağa Robotik\'te yapıyor. Donanımı yazılımla buluşturan projeler geliştiriyor; çoğu masada yaşadığı gerçek bir sorundan doğuyor.',cards:['kaptorix','devre'],sor:['Öne çıkan projeleri neler?','Hangi teknolojileri kullanıyor?']};
- if(has(t,['en iyi','öne çıkan','en dikkat','etkileyici']))return{text:'Öne çıkanlar: öğrencinin devre hatasını kendisi bulan Devre Doktoru, bilgisayarı sesle yöneten KAPTORIX ve sekiz yapay zekâ komşunun yaşadığı Mahalle Arena.',cards:['devre','kaptorix','arena'],sor:['Devre Doktoru nasıl çalışıyor?','Mahalle Arena ne?']};
- if(has(t,['teknoloji','dil','kullan','yazılım']))return{text:STACK,cards:[],sor:['Donanım projeleri neler?','Yapay zekâ projeleri neler?']};
- if(has(t,['staj','aliağa','robotik']))return{text:'Stajını Aliağa Robotik\'te yapıyor. Orada 77 dersi internetsiz çalışan bir uygulamada toplayıp bütün bilgisayarlara kurdu, Yarışma Merkezi\'ni ve Devre Doktoru\'nu geliştirdi.',cards:['ders','devre'],sor:['Ders Kütüphanesi nasıl çalışıyor?','Hangi teknolojileri kullanıyor?']};
- if(has(t,['donanım','arduino','esp','elektronik']))return{text:'Donanım tarafında Devre Doktoru, Nabız ve Ağ Atıcı öne çıkıyor; hepsi Arduino ya da ESP32 üzerinde çalışıyor.',cards:['devre','nabiz','ag'],sor:['Nabız ne yapıyor?','Ağ Atıcı nasıl çalışıyor?']};
- if(has(t,['yapay zek','ajan']))return{text:'Yapay zekâ tarafında Mahalle Arena, Mahkeme Simülatörü ve AgentOffice var; üçünde de birden fazla ajan birbiriyle konuşup karar veriyor.',cards:['arena','mahkeme','agentoffice'],sor:['Mahkeme nasıl çalışıyor?','Mahalle Arena ne?']};
- if(has(t,['github','kod','ulaş']))return{text:'Kodlarına GitHub\'dan ulaşabilirsin: github.com/BaranKaplan35.',cards:['agentoffice'],sor:['Baran kimdir?','Öne çıkan projeleri neler?']};
- return{text:'Bunu tam çıkaramadım. Baran\'ın projelerini, kullandığı teknolojileri ya da stajını sorabilirsin.',cards:[],sor:['Baran kimdir?','Öne çıkan projeleri neler?']}}
-const FACTS=P.map(p=>'- '+p.id+' | '+p.name+' | '+p.kind+' | durum: '+p.status+' | '+p.desc+(p.role?' | rolü: '+p.role:'')).join('\n');const HIST=[];
-const prompt=q=>'Sen KAPTORIX\'sin: Baran Kaplan\'ın kendi geliştirdiği sesli asistan. Şu an Baran\'ın web sitesinin köşesindeki sohbet kutusunda ziyaretçilere onu anlatıyorsun.\nBildiklerin (yalnızca bunları kullan, uydurma):\n- Bilişim öğrencisi, stajını Aliağa Robotik\'te yapıyor.\n- Teknolojiler: '+STACK+'\n- Yolculuk: '+S.timeline.map(e=>e[0]+': '+e[1]).join('; ')+'\n- GitHub: github.com/BaranKaplan35\n- Projeler:\n'+FACTS+'\nKurallar: Türkçe, sıcak ve profesyonel; Baran\'dan üçüncü şahıs olarak bahset; 2-3 cümle, en fazla 55 kelime; bilmediğini söyle; kişisel bilgi verme; markdown ve emoji kullanma.\nEn sona ayrı satırlarda ekle:\n[[KART: ilgili proje kimlikleri, virgülle, en fazla 2]]\n[[SOR: 2 kısa takip sorusu, | ile]]\n\nKonuşma:\n'+HIST.slice(-6).map(h=>(h[0]==='u'?'Ziyaretçi: ':'KAPTORIX: ')+h[1]).join('\n')+'\nZiyaretçi: '+q;
-const vis=t=>{const i=t.indexOf('[[');return(i<0?t:t.slice(0,i)).replace(/\*/g,'').trim()};
-const parse=t=>({text:vis(t),cards:((t.match(/\[\[KART:([^\]]*)\]\]/)||[])[1]||'').split(',').map(x=>x.trim()).filter(x=>byId[x]).slice(0,2),sor:((t.match(/\[\[SOR:([^\]]*)\]\]/)||[])[1]||'').split('|').map(x=>x.trim()).filter(Boolean).slice(0,2)});
-const kl=$('#kxl');let busy=false;
-function add(cls){const d=document.createElement('div');d.className='m '+cls;kl.append(d);kl.scrollTop=kl.scrollHeight;return d}
-async function ask(q){q=String(q||'').trim();if(!q||busy)return;busy=true;$('#kxq').value='';kl.querySelectorAll('.kq').forEach(x=>x.remove());add('u').textContent=q;HIST.push(['u',q]);
- const a=add('a');a.innerHTML='<div class="typing"></div>';const tx=a.firstChild;setS('thinking');let r=null;
- if(ai&&!offline){try{let got=false;const res=await Promise.race([ai(prompt(q),{modelTier:'quick',cache:false,onText:({text})=>{if(!got){got=true;setS('speaking')}tx.textContent=vis(text);kl.scrollTop=kl.scrollHeight}}),wait(30000).then(()=>{throw{code:'timeout'}})]);r=parse(res.text||'');if(!r.text)r=null}catch(e){if(e&&(e.code==='not_granted'||e.code==='rate_limited'))offline=true}}
- if(!r){r=local(q);await wait(450);setS('speaking');let s='';for(const w of r.text.split(' ')){s+=(s?' ':'')+w;tx.textContent=s;kl.scrollTop=kl.scrollHeight;await wait(26)}}
- tx.textContent=r.text;HIST.push(['a',r.text]);
- if(r.cards.length)a.insertAdjacentHTML('beforeend','<div class="kc">'+r.cards.map(id=>'<button data-k="'+id+'" style="--c:'+COL[id]+'"><b>'+esc(byId[id].name)+'</b><span>'+esc(TAG[id])+'</span></button>').join('')+'</div>');
- const f=document.createElement('div');f.className='kq';f.innerHTML=(r.sor.length?r.sor:['Baran kimdir?']).map(s=>'<button>'+esc(s)+'</button>').join('');kl.append(f);kl.scrollTop=kl.scrollHeight;
- setTimeout(()=>setS('idle'),700);busy=false}
-$('#kxf').addEventListener('submit',e=>{e.preventDefault();ask($('#kxq').value)});
-kl.addEventListener('click',e=>{const q=e.target.closest('.kq button');if(q){ask(q.textContent);return}const k=e.target.closest('[data-k]');if(k){location.hash='#/p/'+k.dataset.k}});
-let greeted=false;function openKx(){$('#kx').classList.add('open');if(!greeted){greeted=true;const a=add('a');a.textContent='Merhaba, ben KAPTORIX. Baran\'ın projeleri hakkında ne merak ediyorsan sorabilirsin.';const f=document.createElement('div');f.className='kq';f.innerHTML=['Baran kimdir?','Öne çıkan projeleri neler?','Stajında neler yaptı?'].map(s=>'<button>'+s+'</button>').join('');kl.append(f)}setTimeout(()=>$('#kxq').focus(),300)}
-window.BK={esc,byId,href,TAG,COL,CATN,ICO,ARROW,CHK,UP,card,reveal};
-$('#kxb').onclick=()=>$('#kx').classList.contains('open')?$('#kx').classList.remove('open'):openKx();$('#kxX').onclick=()=>$('#kx').classList.remove('open');$('#ctaKx').onclick=openKx;
+    document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+      const key = el.getAttribute('data-i18n-placeholder');
+      if (t[key] !== undefined) el.setAttribute('placeholder', t[key]);
+    });
+
+    document.querySelectorAll('.lang-btn').forEach((btn) => {
+      btn.setAttribute('aria-pressed', btn.getAttribute('data-lang') === lang ? 'true' : 'false');
+    });
+
+    const ariaMap = [
+      ['#siteNav', t.ariaMainNav],
+      ['.lang-switch', t.ariaLang],
+      ['#themeToggle', t.ariaTheme],
+      ['.dossier-card', t.ariaDossier],
+      ['#projectFilters', t.ariaFilters],
+      ['#kxPresets', t.ariaPresets],
+      ['#kxInput', t.ariaKxInput],
+      ['#pmClose', t.ariaCloseModal],
+      ['#cvClose', t.ariaCloseModal]
+    ];
+    ariaMap.forEach(([sel, val]) => {
+      const el = document.querySelector(sel);
+      if (el && val) el.setAttribute('aria-label', val);
+    });
+    const themeToggle = document.getElementById('themeToggle');
+    if (themeToggle) themeToggle.setAttribute('title', t.ariaTheme);
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    if (mobileBtn) {
+      const isOpen = mobileBtn.getAttribute('aria-expanded') === 'true';
+      mobileBtn.setAttribute('aria-label', isOpen ? t.ariaMenuClose : t.ariaMenuOpen);
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     Executive Dossier Card
+     ------------------------------------------------------------------------ */
+  function renderDossier() {
+    const data = D.dossier[lang];
+    const factsEl = document.getElementById('dossierFacts');
+    const metricsEl = document.getElementById('dossierMetrics');
+
+    if (factsEl) {
+      factsEl.innerHTML = data.facts
+        .map(
+          (f) => `
+          <div class="dossier-fact">
+            <dt>${escapeHtml(f.k)}</dt>
+            <dd>${escapeHtml(f.v)}</dd>
+          </div>`
+        )
+        .join('');
+    }
+
+    if (metricsEl) {
+      metricsEl.innerHTML = data.metrics
+        .map(
+          (m) => `
+          <div class="metric-box">
+            <div class="metric-val">${escapeHtml(m.v)}</div>
+            <div class="metric-lbl">${escapeHtml(m.l)}</div>
+          </div>`
+        )
+        .join('');
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     Project Filters & Featured Projects Grid
+     ------------------------------------------------------------------------ */
+  function renderFilters() {
+    const bar = document.getElementById('projectFilters');
+    if (!bar) return;
+    const t = D.ui[lang];
+    const items = [
+      { id: 'all', label: `${t.filterAll} (${D.featured.length})` },
+      { id: 'ai', label: t.filterAi },
+      { id: 'product', label: t.filterProduct },
+      { id: 'hw', label: t.filterHw }
+    ];
+
+    bar.innerHTML = items
+      .map(
+        (it) => `
+        <button type="button" role="tab" class="filter-tab${activeFilter === it.id ? ' is-active' : ''}" aria-selected="${activeFilter === it.id}" data-filter="${it.id}">
+          ${escapeHtml(it.label)}
+        </button>`
+      )
+      .join('');
+
+    bar.querySelectorAll('.filter-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeFilter = btn.getAttribute('data-filter');
+        renderFilters();
+        renderFeatured();
+      });
+    });
+  }
+
+  function buildProjectMedia(p) {
+    const loc = p[lang];
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (p.mediaType === 'phones') {
+      return `
+        <div class="project-media project-media-phones">
+          ${p.phoneImages
+            .map(
+              (src) => `
+              <div class="phone-frame">
+                <img src="${resolveAsset(src)}" alt="${escapeHtml(loc.title)}" loading="lazy">
+              </div>`
+            )
+            .join('')}
+        </div>`;
+    }
+
+    if (p.mediaType === 'kx-visual') {
+      const quote =
+        lang === 'en'
+          ? '“Check my calendar and turn on the desk lamp.”'
+          : '“Takvimime bak ve masa lambasını yak.”';
+      const tools =
+        lang === 'en'
+          ? ['Gemini Live', 'Calendar', 'Screen Vision', 'Smart Plug', 'Telegram', 'Tailscale']
+          : ['Gemini Live', 'Takvim', 'Ekran Analizi', 'Akıllı Priz', 'Telegram', 'Tailscale'];
+      return `
+        <div class="project-media project-media-kx">
+          <div class="kx-card-top">
+            <span class="kx-card-pill"><span class="status-dot"></span>KAPTORIX CORE</span>
+            <span>32 TOOLS · ACTIVE</span>
+          </div>
+          <div class="kx-card-center">
+            <svg class="kx-atom-svg" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <ellipse cx="50" cy="50" rx="40" ry="15" stroke="rgba(242,244,248,0.28)" stroke-width="1.6" transform="rotate(25 50 50)"/>
+              <ellipse cx="50" cy="50" rx="40" ry="15" stroke="rgba(242,244,248,0.28)" stroke-width="1.6" transform="rotate(-35 50 50)"/>
+              <ellipse cx="50" cy="50" rx="40" ry="15" stroke="rgba(230,111,53,0.55)" stroke-width="1.6" transform="rotate(85 50 50)"/>
+              <circle cx="50" cy="50" r="8" fill="#E66F35"/>
+              <circle cx="50" cy="50" r="4" fill="#FFFFFF"/>
+              <circle cx="84" cy="66" r="3.5" fill="#3CD08C"/>
+              <circle cx="24" cy="30" r="3.2" fill="#F0B45A"/>
+            </svg>
+            <div class="kx-card-wave">
+              <div class="kx-card-quote">${quote}</div>
+              <div class="kx-card-tools">
+                ${tools.map((tool) => `<span>${tool}</span>`).join('')}
+              </div>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    if (p.mediaType === 'video' && !reduced) {
+      return `
+        <div class="project-media">
+          <video class="auto-video" src="${resolveAsset(p.videoSrc)}" poster="${resolveAsset(p.posterSrc)}" muted loop playsinline preload="none" aria-label="${escapeHtml(loc.title)}"></video>
+        </div>`;
+    }
+
+    const imgSrc = p.mediaType === 'video' ? p.posterSrc : p.mediaSrc;
+    return `
+      <div class="project-media">
+        <img src="${resolveAsset(imgSrc)}" alt="${escapeHtml(loc.title)}" loading="lazy">
+      </div>`;
+  }
+
+  function renderFeatured() {
+    const grid = document.getElementById('featuredGrid');
+    if (!grid) return;
+    const t = D.ui[lang];
+
+    const list =
+      activeFilter === 'all'
+        ? D.featured
+        : D.featured.filter((p) => p.cat === activeFilter);
+
+    grid.innerHTML = list
+      .map((p) => {
+        const loc = p[lang];
+        const liveBtn = p.livePath
+          ? p.isInternalLink
+            ? `<a href="${p.livePath}" class="btn btn-primary btn-sm">${escapeHtml(loc.liveLabel)}</a>`
+            : `<a href="${resolveAsset(p.livePath)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                <span>${escapeHtml(loc.liveLabel)}</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>`
+          : '';
+
+        return `
+          <article class="project-card">
+            ${buildProjectMedia(p)}
+            <div class="project-content">
+              <div class="project-meta-row">
+                <span class="project-category">${escapeHtml(loc.category)}</span>
+                <span class="badge-status ${statusClass(p.statusType)}">${escapeHtml(loc.status)}</span>
+              </div>
+              <h3 class="project-title">${escapeHtml(loc.title)}</h3>
+              <p class="project-lead">${escapeHtml(loc.lead)}</p>
+              <p class="project-desc">${escapeHtml(loc.desc)}</p>
+              <div class="project-highlights">
+                ${loc.highlights.map((h) => `<span class="highlight-chip">${escapeHtml(h)}</span>`).join('')}
+              </div>
+              <div class="project-stack">
+                ${getStack(p).slice(0, 5).map((s) => `<span class="tech-tag">${escapeHtml(s)}</span>`).join('')}
+              </div>
+              <div class="project-actions">
+                ${liveBtn}
+                <button type="button" class="btn btn-secondary btn-sm" data-open-project="${p.id}">
+                  ${escapeHtml(t.caseStudyBtn)}
+                </button>
+              </div>
+            </div>
+          </article>`;
+      })
+      .join('');
+
+    bindProjectButtons(grid);
+    observeAutoVideos();
+  }
+
+  /* ------------------------------------------------------------------------
+     Timeline & Skills (CV Section)
+     ------------------------------------------------------------------------ */
+  function renderTimelineAndSkills() {
+    const timelineEl = document.getElementById('timelineList');
+    const skillsEl = document.getElementById('skillsGrid');
+
+    if (timelineEl) {
+      timelineEl.innerHTML = D.timeline[lang]
+        .map(
+          (item) => `
+          <article class="timeline-item">
+            <div class="timeline-top">
+              <strong class="timeline-org">${escapeHtml(item.org)}</strong>
+              <span class="timeline-period">${escapeHtml(item.period)}</span>
+            </div>
+            <div class="timeline-role">${escapeHtml(item.role)}</div>
+            <ul class="timeline-points">
+              ${item.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join('')}
+            </ul>
+          </article>`
+        )
+        .join('');
+    }
+
+    if (skillsEl) {
+      skillsEl.innerHTML = D.skills[lang]
+        .map(
+          (grp) => `
+          <div class="skill-group">
+            <h4 class="skill-group-title">${escapeHtml(grp.group)}</h4>
+            <div class="skill-chips">
+              ${grp.items.map((it) => `<span class="skill-chip">${escapeHtml(it)}</span>`).join('')}
+            </div>
+          </div>`
+        )
+        .join('');
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     Archive List
+     ------------------------------------------------------------------------ */
+  function renderArchive() {
+    const listEl = document.getElementById('archiveList');
+    if (!listEl) return;
+    const t = D.ui[lang];
+
+    listEl.innerHTML = D.archive
+      .map((item) => {
+        const loc = item[lang];
+        return `
+          <button type="button" class="archive-row" data-open-project="${item.id}">
+            <div class="archive-name">
+              <strong>${escapeHtml(loc.title)}</strong>
+              <span class="archive-kind">${escapeHtml(loc.kind)}</span>
+            </div>
+            <div class="archive-summary">${escapeHtml(loc.summary)}</div>
+            <div class="archive-right">
+              <span class="badge-status ${statusClass(item.statusType)}">${escapeHtml(loc.status)}</span>
+              <span class="archive-detail-cta">
+                ${escapeHtml(t.detailLabel)}
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </div>
+          </button>`;
+      })
+      .join('');
+
+    bindProjectButtons(listEl);
+  }
+
+  /* ------------------------------------------------------------------------
+     Raintiger Studio Games
+     ------------------------------------------------------------------------ */
+  function renderGames() {
+    const grid = document.getElementById('gamesGrid');
+    if (!grid) return;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    grid.innerHTML = D.games
+      .map((g) => {
+        const loc = g[lang];
+        const media =
+          g.mediaType === 'video' && !reduced
+            ? `<video class="auto-video" src="${resolveAsset(g.src)}" poster="${resolveAsset(g.poster)}" muted loop playsinline preload="none" aria-label="${escapeHtml(loc.title)}"></video>`
+            : `<img src="${resolveAsset(g.mediaType === 'video' ? g.poster : g.src)}" alt="${escapeHtml(loc.title)}" loading="lazy">`;
+
+        return `
+          <a href="${g.url}" target="_blank" rel="noopener noreferrer" class="game-card">
+            <div class="game-media">${media}</div>
+            <div class="game-body">
+              <div class="game-head">
+                <h3>${escapeHtml(loc.title)}</h3>
+                <svg class="game-ext" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </div>
+              <p>${escapeHtml(loc.desc)}</p>
+            </div>
+          </a>`;
+      })
+      .join('');
+
+    observeAutoVideos();
+  }
+
+  /* ------------------------------------------------------------------------
+     About Principles
+     ------------------------------------------------------------------------ */
+  function renderPrinciples() {
+    const grid = document.getElementById('principlesGrid');
+    if (!grid) return;
+    grid.innerHTML = D.principles[lang]
+      .map(
+        (p) => `
+        <article class="principle-card">
+          <div class="principle-num">${escapeHtml(p.num)}</div>
+          <h3>${escapeHtml(p.title)}</h3>
+          <p>${escapeHtml(p.body)}</p>
+        </article>`
+      )
+      .join('');
+  }
+
+  /* ------------------------------------------------------------------------
+     Case Study Modal
+     ------------------------------------------------------------------------ */
+  function openProject(id) {
+    const all = [...D.featured, ...D.archive];
+    const p = all.find((x) => x.id === id);
+    if (!p) return;
+
+    const modal = document.getElementById('projectModal');
+    const badgesEl = document.getElementById('pmBadges');
+    const titleEl = document.getElementById('pmTitle');
+    const bodyEl = document.getElementById('pmBody');
+    const footerEl = document.getElementById('pmFooter');
+    const t = D.ui[lang];
+    const loc = p[lang];
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    badgesEl.innerHTML = `
+      <span class="project-category">${escapeHtml(loc.category || loc.kind)}</span>
+      <span class="badge-status ${statusClass(p.statusType)}">${escapeHtml(loc.status)}</span>`;
+    titleEl.textContent = loc.title;
+
+    let mediaHtml = '';
+    if (p.mediaType === 'video' && p.videoSrc && !reduced) {
+      mediaHtml = `
+        <div class="pm-media">
+          <video src="${resolveAsset(p.videoSrc)}" poster="${resolveAsset(p.posterSrc)}" autoplay muted loop playsinline controls></video>
+        </div>`;
+    } else if (p.modalMediaSrc) {
+      mediaHtml = `
+        <div class="pm-media">
+          <img src="${resolveAsset(p.modalMediaSrc)}" alt="${escapeHtml(loc.title)}">
+        </div>`;
+    } else if (p.posterSrc) {
+      mediaHtml = `
+        <div class="pm-media">
+          <img src="${resolveAsset(p.posterSrc)}" alt="${escapeHtml(loc.title)}">
+        </div>`;
+    }
+
+    const caseHtml =
+      loc.problem || loc.solution
+        ? `<div class="pm-case-grid">
+            ${
+              loc.problem
+                ? `<div class="pm-case-box">
+                    <h4>${escapeHtml(t.modalProblem)}</h4>
+                    ${loc.problemTitle ? `<div class="pm-case-sub">${escapeHtml(loc.problemTitle)}</div>` : ''}
+                    <p>${escapeHtml(loc.problem)}</p>
+                  </div>`
+                : ''
+            }
+            ${
+              loc.solution
+                ? `<div class="pm-case-box">
+                    <h4>${escapeHtml(t.modalSolution)}</h4>
+                    ${loc.solutionTitle ? `<div class="pm-case-sub">${escapeHtml(loc.solutionTitle)}</div>` : ''}
+                    <p>${escapeHtml(loc.solution)}</p>
+                  </div>`
+                : ''
+            }
+          </div>`
+        : '';
+
+    const stepsHtml =
+      loc.steps && loc.steps.length
+        ? `<div class="pm-steps">
+            ${loc.steps
+              .map(
+                (st, idx) => `
+                <div class="pm-step">
+                  <span class="pm-step-num">${escapeHtml(t.stepPrefix)} 0${idx + 1}</span>
+                  <strong>${escapeHtml(st[0])}</strong>
+                  <p>${escapeHtml(st[1])}</p>
+                </div>`
+              )
+              .join('')}
+          </div>`
+        : '';
+
+    const nextHtml = loc.next
+      ? `<div class="pm-next"><strong>${escapeHtml(t.modalNext)}:</strong> ${escapeHtml(loc.next)}</div>`
+      : '';
+
+    bodyEl.innerHTML = `
+      ${mediaHtml}
+      <p class="pm-lead">${escapeHtml(loc.lead || loc.summary)}</p>
+      <div class="pm-meta-grid">
+        <div class="pm-meta-item">
+          <span>${escapeHtml(t.modalRole)}</span>
+          <strong>${escapeHtml(loc.role || 'Baran Kaplan')}</strong>
+        </div>
+        <div class="pm-meta-item">
+          <span>${escapeHtml(t.modalStack)}</span>
+          <strong>${escapeHtml(getStack(p).join(', '))}</strong>
+        </div>
+      </div>
+      ${caseHtml}
+      ${stepsHtml}
+      ${nextHtml}`;
+
+    const actions = [];
+    if (p.livePath && !p.isInternalLink) {
+      actions.push(`
+        <a href="${resolveAsset(p.livePath)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          <span>${escapeHtml(loc.liveLabel || t.detailLabel)}</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+        </a>`);
+    }
+    if (p.repoUrl) {
+      actions.push(`
+        <a href="${p.repoUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          <span>${escapeHtml(t.modalOpenRepo)}</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+        </a>`);
+    }
+
+    footerEl.innerHTML = `
+      <div class="modal-footer-actions">${actions.join('')}</div>
+      <button type="button" class="btn btn-secondary btn-sm" id="pmCloseBottom">${escapeHtml(t.modalClose)}</button>`;
+
+    const closeBottom = footerEl.querySelector('#pmCloseBottom');
+    if (closeBottom) closeBottom.addEventListener('click', () => modal.close());
+
+    if (!modal.open) modal.showModal();
+    bodyEl.scrollTop = 0;
+  }
+
+  /* ------------------------------------------------------------------------
+     Printable A4 Executive CV Sheet
+     ------------------------------------------------------------------------ */
+  function buildCvSheetHtml() {
+    const meta = D.cvMeta[lang];
+    const tl = D.timeline[lang];
+    const skills = D.skills[lang];
+    const keyProjects = D.featured.slice(0, 6);
+
+    return `
+      <div class="cv-sheet-head">
+        <div>
+          <h1>Baran Kaplan</h1>
+          <div class="cv-sheet-role">${escapeHtml(meta.role)}</div>
+        </div>
+        <div class="cv-sheet-contacts">
+          <span>${escapeHtml(meta.location)}</span>
+          <span>raintigerstudio@gmail.com</span>
+          <span>barankaplan35.github.io</span>
+          <span>github.com/BaranKaplan35</span>
+          <span>linkedin.com/in/baran-kaplan-b8147544a</span>
+        </div>
+      </div>
+
+      <section class="cv-sheet-sec">
+        <h2>${escapeHtml(meta.summaryTitle)}</h2>
+        <p class="cv-sheet-summary">${escapeHtml(meta.summary)}</p>
+      </section>
+
+      <section class="cv-sheet-sec">
+        <h2>${escapeHtml(meta.expTitle)}</h2>
+        ${tl
+          .map(
+            (e) => `
+            <div class="cv-sheet-entry">
+              <div class="cv-sheet-row">
+                <strong>${escapeHtml(e.org)}</strong>
+                <span>${escapeHtml(e.period)}</span>
+              </div>
+              <div class="cv-sheet-sub">${escapeHtml(e.role)}</div>
+              <ul>
+                ${e.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join('')}
+              </ul>
+            </div>`
+          )
+          .join('')}
+      </section>
+
+      <section class="cv-sheet-sec">
+        <h2>${escapeHtml(meta.projTitle)}</h2>
+        <div class="cv-sheet-projects">
+          ${keyProjects
+            .map((p) => {
+              const loc = p[lang];
+              return `
+                <div class="cv-sheet-proj">
+                  <strong>${escapeHtml(loc.title)} · ${escapeHtml(loc.category)}</strong>
+                  <p>${escapeHtml(loc.lead)} (${escapeHtml(getStack(p).slice(0, 4).join(', '))})</p>
+                </div>`;
+            })
+            .join('')}
+        </div>
+      </section>
+
+      <section class="cv-sheet-sec">
+        <h2>${escapeHtml(meta.skillsTitle)}</h2>
+        <div class="cv-sheet-skills">
+          ${skills
+            .map(
+              (grp) =>
+                `<div><strong>${escapeHtml(grp.group)}:</strong> ${escapeHtml(grp.items.join(', '))}</div>`
+            )
+            .join('')}
+        </div>
+      </section>`;
+  }
+
+  function renderCvSheet() {
+    const html = buildCvSheetHtml();
+    const sheet = document.getElementById('cvSheet');
+    const printRoot = document.getElementById('printRoot');
+    if (sheet) sheet.innerHTML = html;
+    if (printRoot) printRoot.innerHTML = `<article class="cv-sheet">${html}</article>`;
+  }
+
+  function openCvModal() {
+    renderCvSheet();
+    const modal = document.getElementById('cvModal');
+    if (modal && !modal.open) modal.showModal();
+  }
+
+  /* ------------------------------------------------------------------------
+     Auto-play Video Observer & Accurate Scroll-Spy
+     ------------------------------------------------------------------------ */
+  function observeAutoVideos() {
+    if (videoObserver) videoObserver.disconnect();
+    const videos = document.querySelectorAll('video.auto-video');
+    if (!videos.length || !('IntersectionObserver' in window)) return;
+
+    videoObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          const v = entry.target;
+          if (entry.isIntersecting) {
+            v.play().catch(() => {});
+          } else {
+            v.pause();
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+
+    videos.forEach((v) => videoObserver.observe(v));
+  }
+
+  function initScrollSpy() {
+    const navLinks = Array.from(document.querySelectorAll('.site-nav a[data-nav]'));
+    const sections = navLinks
+      .map((a) => ({ id: a.getAttribute('data-nav'), el: document.getElementById(a.getAttribute('data-nav')) }))
+      .filter((s) => s.el);
+
+    function update() {
+      const y = window.scrollY + 130;
+      let activeId = sections[0] ? sections[0].id : '';
+      for (const sec of sections) {
+        if (sec.el.offsetTop <= y) {
+          activeId = sec.id;
+        }
+      }
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
+        activeId = 'iletisim';
+      }
+      navLinks.forEach((a) => {
+        a.classList.toggle('is-active', a.getAttribute('data-nav') === activeId);
+      });
+    }
+
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  }
+
+  /* ------------------------------------------------------------------------
+     Events & Bootstrap
+     ------------------------------------------------------------------------ */
+  function bindProjectButtons(root) {
+    root.querySelectorAll('[data-open-project]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        openProject(btn.getAttribute('data-open-project'));
+      });
+    });
+  }
+
+  function copyEmail() {
+    const email = D.email;
+    const t = D.ui[lang];
+    const done = () => {
+      showToast(t.toastCopied);
+      const btn = document.getElementById('copyEmailBtn');
+      if (btn) {
+        const span = btn.querySelector('span');
+        if (span) {
+          span.textContent = t.copiedEmail;
+          setTimeout(() => {
+            span.textContent = D.ui[lang].copyEmail;
+          }, 2200);
+        }
+      }
+    };
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(done).catch(() => {
+        fallbackCopy(email);
+        done();
+      });
+    } else {
+      fallbackCopy(email);
+      done();
+    }
+  }
+
+  function fallbackCopy(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand('copy');
+    } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  function setLanguage(nextLang) {
+    if (nextLang !== 'tr' && nextLang !== 'en') return;
+    lang = nextLang;
+    try {
+      localStorage.setItem('bk_lang', lang);
+    } catch (e) {}
+    renderAll();
+    if (window.KaptorixUI) window.KaptorixUI.onLanguageChange();
+  }
+
+  function toggleTheme() {
+    const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+    const next = current === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) metaTheme.setAttribute('content', next === 'dark' ? '#0E1014' : '#FAF9F6');
+    try {
+      localStorage.setItem('bk_theme', next);
+    } catch (e) {}
+  }
+
+  function setupModalDismiss(dialogEl, closeBtnId) {
+    if (!dialogEl) return;
+    const closeBtn = document.getElementById(closeBtnId);
+    if (closeBtn) closeBtn.addEventListener('click', () => dialogEl.close());
+    dialogEl.addEventListener('click', (e) => {
+      if (e.target === dialogEl) dialogEl.close();
+    });
+  }
+
+  function renderAll() {
+    applyI18n();
+    renderDossier();
+    renderFilters();
+    renderFeatured();
+    renderTimelineAndSkills();
+    renderArchive();
+    renderGames();
+    renderPrinciples();
+    renderCvSheet();
+  }
+
+  function checkDeepLink() {
+    const m = location.hash.match(/^#\/p\/([a-z0-9_-]+)$/i);
+    if (m) openProject(m[1].toLowerCase());
+  }
+
+  function init() {
+    renderAll();
+    if (window.KaptorixUI) window.KaptorixUI.init();
+    initScrollSpy();
+
+    // Language toggle
+    document.querySelectorAll('.lang-btn').forEach((btn) => {
+      btn.addEventListener('click', () => setLanguage(btn.getAttribute('data-lang')));
+    });
+
+    // Theme toggle
+    const themeBtn = document.getElementById('themeToggle');
+    if (themeBtn) themeBtn.addEventListener('click', toggleTheme);
+
+    // CV modal triggers
+    document.querySelectorAll('[data-open-cv]').forEach((btn) => {
+      btn.addEventListener('click', openCvModal);
+    });
+
+    const printBtn = document.getElementById('printCvBtn');
+    if (printBtn) {
+      printBtn.addEventListener('click', () => {
+        renderCvSheet();
+        window.print();
+      });
+    }
+
+    // Copy email triggers
+    document.querySelectorAll('[data-copy-email]').forEach((btn) => {
+      btn.addEventListener('click', copyEmail);
+    });
+
+    // Mobile drawer
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const drawer = document.getElementById('mobileDrawer');
+    if (mobileBtn && drawer) {
+      mobileBtn.addEventListener('click', () => {
+        const nextOpen = drawer.hidden;
+        drawer.hidden = !nextOpen;
+        mobileBtn.setAttribute('aria-expanded', String(nextOpen));
+        mobileBtn.setAttribute('aria-label', nextOpen ? D.ui[lang].ariaMenuClose : D.ui[lang].ariaMenuOpen);
+      });
+      drawer.querySelectorAll('[data-mobile-link]').forEach((el) => {
+        el.addEventListener('click', () => {
+          drawer.hidden = true;
+          mobileBtn.setAttribute('aria-expanded', 'false');
+          mobileBtn.setAttribute('aria-label', D.ui[lang].ariaMenuOpen);
+        });
+      });
+    }
+
+    // Modal dismiss handlers
+    setupModalDismiss(document.getElementById('projectModal'), 'pmClose');
+    setupModalDismiss(document.getElementById('cvModal'), 'cvClose');
+
+    window.addEventListener('hashchange', checkDeepLink);
+    checkDeepLink();
+  }
+
+  window.BKApp = { openProject, openCvModal, setLanguage };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
 })();
