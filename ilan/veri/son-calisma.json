@@ -1,15 +1,20 @@
 {
- "basla": "2026-12-22T09:27:50.290Z",
+ "basla": "2026-12-22T12:43:10.483Z",
  "listelenen": 153,
- "yeni": 5,
- "okunan": 5,
- "hatalar": [],
+ "yeni": 2,
+ "okunan": 2,
+ "hatalar": [
+  {
+   "kaynak": "iskur-kamu",
+   "hata": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx\", waiting until \"domcontentloaded\"\n"
+  }
+ ],
  "iskurKamu": {
-  "listelenen": 15,
+  "listelenen": 0,
   "okunan": 0
  },
  "typ": 0,
  "osym": 12,
- "bitir": "2026-12-22T09:38:17.772Z",
+ "bitir": "2026-12-22T12:47:24.815Z",
  "toplam": 81
 }
