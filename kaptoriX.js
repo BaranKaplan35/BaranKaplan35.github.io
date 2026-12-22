@@ -8,7 +8,8 @@
 
   let state = 'idle'; // idle | thinking | speaking
   let history = [];
-  let offlineMode = location.hostname !== 'barankaplan35.github.io';
+  const liveHost = location.hostname === 'barankaplan35.github.io';
+  let offlineMode = !liveHost;
   let busy = false;
   let rafId = null;
 
@@ -90,45 +91,87 @@
      ------------------------------------------------------------------------ */
   function buildPrompt(question, lang) {
     const D = window.PORTFOLIO_DATA;
+    const en = lang === 'en';
     const allProjects = [...D.featured, ...D.archive]
       .map((p) => {
         const loc = p[lang];
-        const stackList = lang === 'en' && p.stackEn ? p.stackEn : p.stack;
-        return `${p.id}: ${loc.title} (${loc.category || loc.kind}) - ${loc.lead || loc.summary} [Stack: ${stackList.join(', ')}]`;
+        const stackList = en && p.stackEn ? p.stackEn : p.stack;
+        return [
+          `- ${p.id} | ${loc.title} | ${loc.category || loc.kind}`,
+          `${en ? 'status' : 'durum'}: ${loc.status}`,
+          loc.desc || loc.summary,
+          loc.solution,
+          `${en ? 'role' : 'rolü'}: ${loc.role}`,
+          `${en ? 'stack' : 'teknoloji'}: ${stackList.join(', ')}`
+        ]
+          .filter(Boolean)
+          .join(' | ');
       })
       .join('\n');
 
+    const games = D.games.map((g) => `${g[lang].title}: ${g[lang].desc}`).join('\n');
+
+    // The last entry is the question itself, it is added separately below.
     const recent = history
+      .slice(0, -1)
       .slice(-6)
-      .map((h) => `${h.role === 'user' ? 'User' : 'KAPTORIX'}: ${h.text}`)
+      .map((h) => `${h.role === 'user' ? (en ? 'Visitor' : 'Ziyaretçi') : 'KAPTORIX'}: ${h.text}`)
       .join('\n');
 
-    if (lang === 'en') {
+    if (en) {
       return [
-        'You are KAPTORIX, Baran Kaplan’s professional portfolio assistant.',
-        'Answer in clear, concise, business-friendly English in 3rd person (max 60 words, 2–3 sentences, no markdown, no emojis).',
-        'Profile: Grade 12 Technical High School IT student in İzmir, IT Intern at Aliağa Robotik (built 77-lesson offline platform deployed on all PCs, developing Yarışma Merkezi, designed Devre Doktoru), Founder of Raintiger Studio (Dec 2026; published Güzel İşim Android app, building 3 Android games). Seeking a software/AI engineering team upon graduation.',
+        'You are KAPTORIX, the assistant Baran Kaplan built himself. You are chatting with a visitor on his website.',
+        'What you know (use only this, never invent anything):\n' +
+          '- Baran is a 12th-grade IT student at a technical high school in İzmir and an intern at Aliağa Robotik.\n' +
+          '- At the internship he packed 77 lessons into an app that works without internet and installed it on every PC, is building Yarışma Merkezi, and started Devre Doktoru there.\n' +
+          '- He founded the game studio Raintiger Studio in December 2026. His Android app Güzel İşim is out and he is making three games.\n' +
+          '- After school he wants to work in a good software or AI team.\n' +
+          '- His standout, technically strongest work: Küçük Okur (a model he trained himself), Güzel İşim which uses it, Devre Doktoru in hardware, and KAPTORIX.\n' +
+          '- Contact: raintigerstudio@gmail.com, GitHub: github.com/BaranKaplan35',
+        'Games:\n' + games,
         'Projects:\n' + allProjects,
-        recent ? 'Conversation:\n' + recent : '',
-        'User question: ' + question,
-        'At the end of your reply, optionally add:',
-        '[[KART: up to 2 relevant project ids separated by comma]]',
-        '[[SOR: 2 short follow-up questions separated by |]]'
+        'Rules:\n' +
+          '- Answer what was actually written. If it is a greeting or small talk, reply briefly and warmly in one or two sentences and ask what they would like to know. Do not introduce Baran unless asked.\n' +
+          '- Talk naturally and warmly, like a person. No advertising language, no big adjectives, no praise.\n' +
+          '- Refer to Baran in the third person. 1 to 3 sentences, 55 words at most.\n' +
+          '- For questions about his projects, skills, internship or fit for a job (strongest, best, differences, which one), pick from the facts above and answer clearly.\n' +
+          '- Never state or guess personal things that are not written above: Baran’s tastes, favourite team, family, age, feelings, what he struggled with, release dates, prices. If asked, plainly say you do not know and that Baran can be asked by email.\n' +
+          '- If the topic is unrelated, answer kindly in one sentence and return to what you can help with.\n' +
+          '- Do not repeat sentences you already used in the conversation. No markdown, no emojis.',
+        recent ? 'Conversation so far:\n' + recent : '',
+        'Visitor: ' + question,
+        'After the answer, on separate lines, add these. Leave out KART when no project is relevant:\n' +
+          '[[KART: up to 2 relevant project ids, comma separated]]\n' +
+          '[[SOR: 2 short follow-up questions the visitor could ask, separated by |]]'
       ]
         .filter(Boolean)
         .join('\n\n');
     }
 
     return [
-      'Sen KAPTORIX’sin, Baran Kaplan’ın profesyonel portföy asistanısın.',
-      'İş insanlarına ve teknik yöneticilere uygun, net, profesyonel Türkçe ile 3. tekil şahıs konuş (en fazla 60 kelime, 2-3 cümle, markdown ve emoji kullanma).',
-      'Profil: İzmir’de Teknik Lise Bilişim 12. sınıf öğrencisi, Aliağa Robotik bilişim stajyeri (77 derslik çevrimdışı Ders Kütüphanesi kurumdaki tüm PC’lerde kurulu, Yarışma Merkezi geliştiriliyor, Devre Doktoru burada doğdu), Raintiger Studio kurucusu (Aralık 2026; Güzel İşim Android yayında, 3 oyun geliştiriliyor). Okul bitince iyi bir ekipte çalışmak istiyor.',
-      'Projeler:\n' + allProjects,
-      recent ? 'Önceki konuşma:\n' + recent : '',
-      'Kullanıcı sorusu: ' + question,
-      'Yanıtının sonuna uygunsa şu etiketleri ekle:',
-      '[[KART: en fazla 2 ilgili proje id’si, virgülle]]',
-      '[[SOR: | ile ayrılmış 2 kısa takip sorusu]]'
+      'Sen KAPTORIX’sin, Baran Kaplan’ın kendi geliştirdiği asistan. Şu an onun web sitesinde bir ziyaretçiyle sohbet ediyorsun.',
+      'Bildiklerin (yalnızca bunları kullan, uydurma):\n' +
+        '- Baran, İzmir’de teknik lisede bilişim okuyor, 12. sınıf. Stajını Aliağa Robotik’te yapıyor.\n' +
+        '- Stajda 77 dersi internetsiz çalışan bir uygulamada toplayıp bütün bilgisayarlara kurdu, Yarışma Merkezi’ni geliştiriyor, Devre Doktoru fikri de orada doğdu.\n' +
+        '- Aralık 2026’da Raintiger Studio adında bir oyun stüdyosu kurdu. Android uygulaması Güzel İşim yayında, üç oyun geliştiriyor.\n' +
+        '- Okul bitince iyi bir yazılım ya da yapay zekâ ekibinde çalışmak istiyor.\n' +
+        '- Öne çıkan, teknik olarak en güçlü işleri: Küçük Okur (kendi eğittiği model), onu kullanan Güzel İşim, donanımda Devre Doktoru, bir de KAPTORIX.\n' +
+        '- İletişim: raintigerstudio@gmail.com, GitHub: github.com/BaranKaplan35',
+      'Oyunları:\n' + games,
+      'Projeleri:\n' + allProjects,
+      'Kurallar:\n' +
+        '- Yazılana cevap ver. Selam ya da hâl hatır sorusuysa bir iki cümleyle kısa ve sıcak karşılık ver (selama “Selam” ya da “Merhaba” de), neyi merak ettiğini sor. Sorulmadıkça Baran’ı tanıtma.\n' +
+        '- Doğal ve sıcak konuş, bir insan gibi. Reklam dili, büyük sıfatlar ve övgü kullanma.\n' +
+        '- Baran’dan üçüncü şahıs olarak bahset. 1-3 cümle, en fazla 55 kelime.\n' +
+        '- Projeleri, becerileri, stajı ve işe uygunluğu sorulursa (en güçlüsü, en iyisi, farkı, hangisi) yukarıdaki bilgilerden seçip net cevap ver.\n' +
+        '- Yukarıda yazmayan kişisel bir şeyi söyleme ve tahmin yürütme: Baran’ın zevkleri, takımı, ailesi, yaşı, hisleri, nerede zorlandığı, çıkış tarihleri, fiyatlar. Bunlar sorulursa açıkça “bunu bilmiyorum” de, istersen Baran’a e-postayla sorulabileceğini ekle.\n' +
+        '- Konu alakasızsa bir cümleyle nazikçe karşılık verip yardımcı olabileceğin konuya dön.\n' +
+        '- Sohbette daha önce kurduğun cümleleri tekrarlama. Markdown ve emoji kullanma.',
+      recent ? 'Şimdiye kadarki konuşma:\n' + recent : '',
+      'Ziyaretçi: ' + question,
+      'Cevabın bitince ayrı satırlarda şunları ekle. İlgili proje yoksa KART satırını yazma:\n' +
+        '[[KART: ilgili proje kimlikleri, virgülle, en fazla 2]]\n' +
+        '[[SOR: ziyaretçinin sorabileceği 2 kısa takip sorusu, | ile ayrılmış]]'
     ]
       .filter(Boolean)
       .join('\n\n');
@@ -181,6 +224,12 @@
     const s = q.toLowerCase();
     const isEn = lang === 'en';
 
+    if (/^\s*(selam|slm|merhaba|mrb|hey|hi\b|hello|günaydın|iyi (günler|akşamlar)|naber|nasılsın)/.test(s)) {
+      return isEn
+        ? 'Hello! I am KAPTORIX, the assistant Baran built. What would you like to know? [[SOR: What is his strongest project? | What did he do during his internship?]]'
+        : 'Merhaba! Ben KAPTORIX, Baran’ın geliştirdiği asistan. Neyi merak ediyorsun? [[SOR: En güçlü projesi hangisi? | Stajda ne yaptı?]]';
+    }
+
     if (s.includes('staj') || s.includes('aliağa') || s.includes('aliaga') || s.includes('intern') || s.includes('robotik')) {
       return isEn
         ? 'At Aliağa Robotik, Baran packaged 77 lessons (~40 GB) into an offline desktop and tablet app now installed on every institutional PC. He is also building the Yarışma Merkezi portal and designed Devre Doktoru from lab debugging bottlenecks. [[KART: ders, devre]] [[SOR: How does Devre Doktoru work? | What technologies does he use?]]'
@@ -217,9 +266,15 @@
         : 'Baran’a doğrudan raintigerstudio@gmail.com adresinden, LinkedIn veya GitHub üzerinden ulaşabilirsiniz. Ayrıca üst menüdeki CV / PDF butonundan tek sayfalık A4 özgeçmişini hemen indirebilirsiniz. [[SOR: En güçlü teknik projesi hangisi? | Stajında neler yaptı?]]';
     }
 
+    if (/en güçlü|en iyi|öne çıkan|projeleri|kimdir|kim bu|hakkında|strongest|best|projects|who is|about/.test(s)) {
+      return isEn
+        ? 'Baran is a 12th-grade IT student in İzmir and an intern at Aliağa Robotik. His standout projects are Küçük Okur, a model he trained himself, Güzel İşim, the Android app that uses it, and Devre Doktoru on the hardware side. [[KART: okur, guzelisim]] [[SOR: What did he do during his internship? | What technologies does he use?]]'
+        : 'Baran, İzmir’de bilişim okuyan bir 12. sınıf öğrencisi, stajını Aliağa Robotik’te yapıyor. Öne çıkan işleri kendi eğittiği model Küçük Okur, onu kullanan Android uygulaması Güzel İşim ve donanımda Devre Doktoru. [[KART: okur, guzelisim]] [[SOR: Stajda ne yaptı? | Hangi teknolojileri kullanıyor?]]';
+    }
+
     return isEn
-      ? 'Baran Kaplan is a Grade 12 IT student in İzmir, IT Intern at Aliağa Robotik, and Founder of Raintiger Studio. His standout engineering work includes Küçük Okur (100 KB offline NLP model), Güzel İşim (live Android app), Devre Doktoru (Arduino smart breadboard), and KAPTORIX. [[KART: okur, guzelisim]] [[SOR: What did he accomplish at Aliağa Robotik? | What technologies is he strongest in?]]'
-      : 'Baran Kaplan; İzmir’de Teknik Lise Bilişim 12. sınıf öğrencisi, Aliağa Robotik stajyeri ve Raintiger Studio’nun kurucusu. En güçlü teknik işleri arasında 100 KB çevrimdışı NLP modeli Küçük Okur, yayındaki Android uygulaması Güzel İşim, Devre Doktoru ve KAPTORIX yer alıyor. [[KART: okur, guzelisim]] [[SOR: Aliağa Robotik stajında neler yaptı? | Hangi teknolojilerde en yetkin?]]';
+      ? 'I could not reach the live assistant just now, so I cannot answer that one. Please try again in a moment, or ask about his projects, internship or tech stack. [[SOR: What is his strongest project? | What technologies does he use?]]'
+      : 'Şu an canlı bağlantıyı kuramadım, bu soruya cevap veremiyorum. Birazdan tekrar deneyebilir ya da projelerini, stajını ve kullandığı teknolojileri sorabilirsin. [[SOR: Stajda ne yaptı? | Hangi teknolojileri kullanıyor?]]';
   }
 
   /* ------------------------------------------------------------------------
@@ -362,18 +417,26 @@
     let rawReply = '';
 
     try {
-      if (offlineMode) throw new Error('offline');
+      if (!liveHost) throw new Error('offline');
       const promptText = buildPrompt(q, lang);
-      rawReply = await streamFromWorker(promptText, (partial) => {
+      const onPartial = (partial) => {
         state = 'speaking';
         const parsed = parseTags(partial);
         if (parsed.clean) bubble.textContent = parsed.clean;
         scrollMessages();
-      });
-    } catch (err) {
-      if (err && (err.status === 429 || err.status === 503)) {
-        offlineMode = true;
+      };
+      try {
+        rawReply = await streamFromWorker(promptText, onPartial);
+      } catch (firstErr) {
+        // One short retry; the next question always tries the live assistant again.
+        state = 'thinking';
+        bubble.textContent = '…';
+        await new Promise((r) => setTimeout(r, 1800));
+        rawReply = await streamFromWorker(promptText, onPartial);
       }
+      offlineMode = false;
+    } catch (err) {
+      offlineMode = true;
       state = 'speaking';
       rawReply = localAnswer(q, lang);
       const parsedLocal = parseTags(rawReply);
