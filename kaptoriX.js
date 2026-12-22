@@ -1,7 +1,4 @@
-/* ==========================================================================
-   KAPTORIX Live Web Concierge + Minimalist Canvas Orbital Core
-   Connects to Baran's live Cloudflare Worker with bilingual offline fallback.
-   ========================================================================== */
+/* KAPTORIX: sitedeki sohbet. Canlı cevaplar Cloudflare Worker üzerinden gelir, bağlantı yoksa kısa yerel cevaplar kullanılır. */
 
 (function () {
   const ENDPOINT = 'https://baran-ai.barankaplan1233.workers.dev';
@@ -133,6 +130,7 @@
         'Rules:\n' +
           '- Answer what was actually written. If it is a greeting or small talk, reply briefly and warmly in one or two sentences and ask what they would like to know. Do not introduce Baran unless asked.\n' +
           '- Talk naturally and warmly, like a person. No advertising language, no big adjectives, no praise.\n' +
+          '- The KAPTORIX project is you, say “I” when you talk about it (“I have 32 tools”).\n' +
           '- Refer to Baran in the third person. 1 to 3 sentences, 55 words at most.\n' +
           '- For questions about his projects, skills, internship or fit for a job (strongest, best, differences, which one), pick from the facts above and answer clearly.\n' +
           '- Never state or guess personal things that are not written above: Baran’s tastes, favourite team, family, age, feelings, what he struggled with, release dates, prices. If asked, plainly say you do not know and that Baran can be asked by email.\n' +
@@ -162,6 +160,7 @@
       'Kurallar:\n' +
         '- Yazılana cevap ver. Selam ya da hâl hatır sorusuysa bir iki cümleyle kısa ve sıcak karşılık ver (selama “Selam” ya da “Merhaba” de), neyi merak ettiğini sor. Sorulmadıkça Baran’ı tanıtma.\n' +
         '- Doğal ve sıcak konuş, bir insan gibi. Reklam dili, büyük sıfatlar ve övgü kullanma.\n' +
+        '- KAPTORIX projesi sensin, ondan bahsederken “ben” de (“32 aracım var” gibi).\n' +
         '- Baran’dan üçüncü şahıs olarak bahset. 1-3 cümle, en fazla 55 kelime.\n' +
         '- Projeleri, becerileri, stajı ve işe uygunluğu sorulursa (en güçlüsü, en iyisi, farkı, hangisi) yukarıdaki bilgilerden seçip net cevap ver.\n' +
         '- Yukarıda yazmayan kişisel bir şeyi söyleme ve tahmin yürütme: Baran’ın zevkleri, takımı, ailesi, yaşı, hisleri, nerede zorlandığı, çıkış tarihleri, fiyatlar. Bunlar sorulursa açıkça “bunu bilmiyorum” de, istersen Baran’a e-postayla sorulabileceğini ekle.\n' +
@@ -238,8 +237,8 @@
 
     if (s.includes('okur') || s.includes('güzel') || s.includes('guzel') || s.includes('android') || s.includes('nlp') || s.includes('model')) {
       return isEn
-        ? 'Küçük Okur is a 100 KB offline Turkish NLP model distilled from Gemini that achieves 89% accuracy on 150 unseen job ads (versus Gemini’s 80%) at 0.3 ms per ad. It directly powers Güzel İşim, Baran’s live privacy-first Android job-matching app. [[KART: okur, guzelisim]] [[SOR: What did he build at his internship? | Tell me about KAPTORIX]]'
-        : 'Küçük Okur, Gemini’den damıtılan 100 KB’lık çevrimdışı Türkçe NLP modeli; hiç görmediği 150 ilanda %89 doğrulukla Gemini’yi (%80) geçti ve ilan başına 0,3 ms’de çalışıyor. Yayındaki Android uygulaması Güzel İşim’in eşleştirme motoru bu modelle çalışıyor. [[KART: okur, guzelisim]] [[SOR: Stajında neler başardı? | KAPTORIX nasıl çalışıyor?]]';
+        ? 'Küçük Okur is a 100 KB model Baran trained himself. It reads a job ad and pulls out the requirements, offline. The Android app Güzel İşim uses it to find the ads that fit you, on the phone itself. [[KART: okur, guzelisim]] [[SOR: How was Küçük Okur trained? | What did he do at his internship?]]'
+        : 'Küçük Okur, Baran’ın kendi eğittiği 100 KB’lık bir model. İş ilanını okuyup şartlarını internetsiz çıkarıyor. Android uygulaması Güzel İşim de bununla sana uygun ilanları telefonun içinde buluyor. [[KART: okur, guzelisim]] [[SOR: Küçük Okur nasıl eğitildi? | Stajında neler yaptı?]]';
     }
 
     if (s.includes('teknoloji') || s.includes('dil') || s.includes('stack') || s.includes('skill') || s.includes('yetkin')) {

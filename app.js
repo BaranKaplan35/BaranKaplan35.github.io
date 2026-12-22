@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Baran Kaplan — Portfolio & Interactive CV Controller
+   Baran Kaplan: portföy ve CV davranışı
    ========================================================================== */
 
 (function () {
@@ -57,11 +57,7 @@
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const key = el.getAttribute('data-i18n');
       if (t[key] === undefined) return;
-      if (key === 'originNote') {
-        el.innerHTML = t[key];
-      } else {
-        el.textContent = t[key];
-      }
+      el.textContent = t[key];
     });
 
     document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
@@ -77,7 +73,7 @@
       ['#siteNav', t.ariaMainNav],
       ['.lang-switch', t.ariaLang],
       ['#themeToggle', t.ariaTheme],
-      ['.dossier-card', t.ariaDossier],
+      ['#portre', t.ariaPortre],
       ['#projectFilters', t.ariaFilters],
       ['#kxPresets', t.ariaPresets],
       ['#kxInput', t.ariaKxInput],
@@ -103,7 +99,7 @@
   function renderDossier() {
     const data = D.dossier[lang];
     const factsEl = document.getElementById('dossierFacts');
-    const metricsEl = document.getElementById('dossierMetrics');
+
 
     if (factsEl) {
       factsEl.innerHTML = data.facts
@@ -112,18 +108,6 @@
           <div class="dossier-fact">
             <dt>${escapeHtml(f.k)}</dt>
             <dd>${escapeHtml(f.v)}</dd>
-          </div>`
-        )
-        .join('');
-    }
-
-    if (metricsEl) {
-      metricsEl.innerHTML = data.metrics
-        .map(
-          (m) => `
-          <div class="metric-box">
-            <div class="metric-val">${escapeHtml(m.v)}</div>
-            <div class="metric-lbl">${escapeHtml(m.l)}</div>
           </div>`
         )
         .join('');
@@ -180,41 +164,6 @@
         </div>`;
     }
 
-    if (p.mediaType === 'kx-visual') {
-      const quote =
-        lang === 'en'
-          ? '“Check my calendar and turn on the desk lamp.”'
-          : '“Takvimime bak ve masa lambasını yak.”';
-      const tools =
-        lang === 'en'
-          ? ['Gemini Live', 'Calendar', 'Screen Vision', 'Smart Plug', 'Telegram', 'Tailscale']
-          : ['Gemini Live', 'Takvim', 'Ekran Analizi', 'Akıllı Priz', 'Telegram', 'Tailscale'];
-      return `
-        <div class="project-media project-media-kx">
-          <div class="kx-card-top">
-            <span class="kx-card-pill"><span class="status-dot"></span>KAPTORIX CORE</span>
-            <span>32 TOOLS · ACTIVE</span>
-          </div>
-          <div class="kx-card-center">
-            <svg class="kx-atom-svg" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-              <ellipse cx="50" cy="50" rx="40" ry="15" stroke="rgba(242,244,248,0.28)" stroke-width="1.6" transform="rotate(25 50 50)"/>
-              <ellipse cx="50" cy="50" rx="40" ry="15" stroke="rgba(242,244,248,0.28)" stroke-width="1.6" transform="rotate(-35 50 50)"/>
-              <ellipse cx="50" cy="50" rx="40" ry="15" stroke="rgba(230,111,53,0.55)" stroke-width="1.6" transform="rotate(85 50 50)"/>
-              <circle cx="50" cy="50" r="8" fill="#E66F35"/>
-              <circle cx="50" cy="50" r="4" fill="#FFFFFF"/>
-              <circle cx="84" cy="66" r="3.5" fill="#3CD08C"/>
-              <circle cx="24" cy="30" r="3.2" fill="#F0B45A"/>
-            </svg>
-            <div class="kx-card-wave">
-              <div class="kx-card-quote">${quote}</div>
-              <div class="kx-card-tools">
-                ${tools.map((tool) => `<span>${tool}</span>`).join('')}
-              </div>
-            </div>
-          </div>
-        </div>`;
-    }
-
     if (p.mediaType === 'video' && !reduced) {
       return `
         <div class="project-media">
@@ -239,40 +188,38 @@
         ? D.featured
         : D.featured.filter((p) => p.cat === activeFilter);
 
+    // Tüm liste: ilk iki proje geniş. Süzülmüş listede tek kalan kart boşluk bırakmasın.
+    const wideCount = activeFilter === 'all' ? 2 : list.length % 2;
+
     grid.innerHTML = list
-      .map((p) => {
+      .map((p, i) => {
         const loc = p[lang];
-        const liveBtn = p.livePath
-          ? p.isInternalLink
+        const wide = i < wideCount;
+        const liveBtn = !p.livePath
+          ? ''
+          : p.isInternalLink
             ? `<a href="${p.livePath}" class="btn btn-primary btn-sm">${escapeHtml(loc.liveLabel)}</a>`
-            : `<a href="${resolveAsset(p.livePath)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-                <span>${escapeHtml(loc.liveLabel)}</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
-              </a>`
+            : `<a href="${resolveAsset(p.livePath)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${escapeHtml(loc.liveLabel)}</a>`;
+        const highlights = wide
+          ? `<ul class="project-highlights">${loc.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('')}</ul>`
           : '';
 
         return `
-          <article class="project-card">
+          <article class="project-card${wide ? ' genis' : ''}">
             ${buildProjectMedia(p)}
             <div class="project-content">
-              <div class="project-meta-row">
-                <span class="project-category">${escapeHtml(loc.category)}</span>
+              <div class="project-head">
+                <h3 class="project-title">${escapeHtml(loc.title)}</h3>
                 <span class="badge-status ${statusClass(p.statusType)}">${escapeHtml(loc.status)}</span>
               </div>
-              <h3 class="project-title">${escapeHtml(loc.title)}</h3>
+              <p class="project-category">${escapeHtml(loc.category)}</p>
               <p class="project-lead">${escapeHtml(loc.lead)}</p>
               <p class="project-desc">${escapeHtml(loc.desc)}</p>
-              <div class="project-highlights">
-                ${loc.highlights.map((h) => `<span class="highlight-chip">${escapeHtml(h)}</span>`).join('')}
-              </div>
-              <div class="project-stack">
-                ${getStack(p).slice(0, 5).map((s) => `<span class="tech-tag">${escapeHtml(s)}</span>`).join('')}
-              </div>
+              ${highlights}
+              <p class="project-stack">${escapeHtml(getStack(p).join(', '))}</p>
               <div class="project-actions">
                 ${liveBtn}
-                <button type="button" class="btn btn-secondary btn-sm" data-open-project="${p.id}">
-                  ${escapeHtml(t.caseStudyBtn)}
-                </button>
+                <button type="button" class="btn btn-secondary btn-sm" data-open-project="${p.id}">${escapeHtml(t.caseStudyBtn)}</button>
               </div>
             </div>
           </article>`;
@@ -295,14 +242,14 @@
         .map(
           (item) => `
           <article class="timeline-item">
-            <div class="timeline-top">
+            <span class="timeline-period">${escapeHtml(item.period)}</span>
+            <div>
               <strong class="timeline-org">${escapeHtml(item.org)}</strong>
-              <span class="timeline-period">${escapeHtml(item.period)}</span>
+              <div class="timeline-role">${escapeHtml(item.role)}</div>
+              <ul class="timeline-points">
+                ${item.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join('')}
+              </ul>
             </div>
-            <div class="timeline-role">${escapeHtml(item.role)}</div>
-            <ul class="timeline-points">
-              ${item.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join('')}
-            </ul>
           </article>`
         )
         .join('');
@@ -314,9 +261,7 @@
           (grp) => `
           <div class="skill-group">
             <h4 class="skill-group-title">${escapeHtml(grp.group)}</h4>
-            <div class="skill-chips">
-              ${grp.items.map((it) => `<span class="skill-chip">${escapeHtml(it)}</span>`).join('')}
-            </div>
+            <p class="skill-list">${escapeHtml(grp.items.join(', '))}</p>
           </div>`
         )
         .join('');
@@ -341,13 +286,8 @@
               <span class="archive-kind">${escapeHtml(loc.kind)}</span>
             </div>
             <div class="archive-summary">${escapeHtml(loc.summary)}</div>
-            <div class="archive-right">
-              <span class="badge-status ${statusClass(item.statusType)}">${escapeHtml(loc.status)}</span>
-              <span class="archive-detail-cta">
-                ${escapeHtml(t.detailLabel)}
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-              </span>
-            </div>
+            <span class="badge-status ${statusClass(item.statusType)}">${escapeHtml(loc.status)}</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
           </button>`;
       })
       .join('');
@@ -375,10 +315,7 @@
           <a href="${g.url}" target="_blank" rel="noopener noreferrer" class="game-card">
             <div class="game-media">${media}</div>
             <div class="game-body">
-              <div class="game-head">
-                <h3>${escapeHtml(loc.title)}</h3>
-                <svg class="game-ext" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
-              </div>
+              <h3>${escapeHtml(loc.title)}</h3>
               <p>${escapeHtml(loc.desc)}</p>
             </div>
           </a>`;
@@ -398,7 +335,6 @@
       .map(
         (p) => `
         <article class="principle-card">
-          <div class="principle-num">${escapeHtml(p.num)}</div>
           <h3>${escapeHtml(p.title)}</h3>
           <p>${escapeHtml(p.body)}</p>
         </article>`
@@ -472,18 +408,11 @@
 
     const stepsHtml =
       loc.steps && loc.steps.length
-        ? `<div class="pm-steps">
+        ? `<ol class="pm-steps">
             ${loc.steps
-              .map(
-                (st, idx) => `
-                <div class="pm-step">
-                  <span class="pm-step-num">${escapeHtml(t.stepPrefix)} 0${idx + 1}</span>
-                  <strong>${escapeHtml(st[0])}</strong>
-                  <p>${escapeHtml(st[1])}</p>
-                </div>`
-              )
+              .map((st) => `<li><strong>${escapeHtml(st[0])}</strong><p>${escapeHtml(st[1])}</p></li>`)
               .join('')}
-          </div>`
+          </ol>`
         : '';
 
     const nextHtml = loc.next
@@ -511,15 +440,13 @@
     if (p.livePath && !p.isInternalLink) {
       actions.push(`
         <a href="${resolveAsset(p.livePath)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-          <span>${escapeHtml(loc.liveLabel || t.detailLabel)}</span>
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          ${escapeHtml(loc.liveLabel || t.detailLabel)}
         </a>`);
     }
     if (p.repoUrl) {
       actions.push(`
         <a href="${p.repoUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-          <span>${escapeHtml(t.modalOpenRepo)}</span>
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          ${escapeHtml(t.modalOpenRepo)}
         </a>`);
     }
 
@@ -590,7 +517,7 @@
               const loc = p[lang];
               return `
                 <div class="cv-sheet-proj">
-                  <strong>${escapeHtml(loc.title)} · ${escapeHtml(loc.category)}</strong>
+                  <strong>${escapeHtml(loc.title)}, ${escapeHtml(/^(Android|AI)/.test(loc.category) ? loc.category : loc.category.charAt(0).toLocaleLowerCase(lang) + loc.category.slice(1))}</strong>
                   <p>${escapeHtml(loc.lead)} (${escapeHtml(getStack(p).slice(0, 4).join(', '))})</p>
                 </div>`;
             })
@@ -743,7 +670,7 @@
     const next = current === 'dark' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', next);
     const metaTheme = document.querySelector('meta[name="theme-color"]');
-    if (metaTheme) metaTheme.setAttribute('content', next === 'dark' ? '#0E1014' : '#FAF9F6');
+    if (metaTheme) metaTheme.setAttribute('content', next === 'dark' ? '#10171A' : '#FFFFFF');
     try {
       localStorage.setItem('bk_theme', next);
     } catch (e) {}

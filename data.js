@@ -1,7 +1,4 @@
-/* ==========================================================================
-   Baran Kaplan — Bilingual Portfolio & Executive CV Dataset (TR / EN)
-   100% grounded in Baran's real projects, metrics, experience, and links.
-   ========================================================================== */
+/* Baran Kaplan: portföy ve CV verisi (TR / EN) */
 
 window.PORTFOLIO_DATA = {
   remoteOrigin: 'https://barankaplan35.github.io/',
@@ -12,244 +9,174 @@ window.PORTFOLIO_DATA = {
 
   ui: {
     tr: {
-      pageTitle: 'Baran Kaplan — Yapay Zekâ, Yazılım ve Gömülü Sistem Geliştiricisi',
+      pageTitle: 'Baran Kaplan: yazılım, yapay zekâ ve donanım',
       skip: 'İçeriğe geç',
-      brandSub: 'AI · Yazılım · Donanım',
       navProjects: 'Projeler',
-      navExperience: 'Deneyim & CV',
+      navExperience: 'Deneyim ve CV',
       navStudio: 'Stüdyo',
       navAbout: 'Hakkımda',
       navContact: 'İletişim',
-      navCv: 'CV / PDF',
-      heroBadge: 'Yazılım & AI Pozisyonlarına Açık · İzmir',
-      heroRole: 'Yapay Zekâ, Yazılım ve Gömülü Sistem Geliştiricisi',
-      heroSummary:
-        'Gerçek problemleri çalışan ürünlere dönüştürüyorum: 100 KB’lık çevrimdışı yapay zekâ modellerinden yayındaki Android uygulamalarına ve akıllı elektronik devrelere kadar uçtan uca sistemler kuruyorum. Aliağa Robotik’te bilişim stajyeri, Raintiger Studio’nun kurucusuyum.',
-      heroProjectsBtn: 'Projeleri İncele',
-      heroCvBtn: 'Özgeçmiş (PDF)',
-      heroContactBtn: 'İletişime Geç',
-      dossierEyebrow: 'YÖNETİCİ ÖZETİ',
-      dossierAiCta: 'KAPTORIX asistanına beni sor',
-      projectsEyebrow: 'SEÇİLİ ÇALIŞMALAR',
-      projectsTitle: 'Öne Çıkan Projeler',
-      projectsSubtitle:
-        'Gerçek bir ihtiyaçtan ya da staj sahasında gözlemlenen bir problemden doğan, canlı ve çalışan ürünler.',
+      navCv: 'CV',
+      heroBadge: 'İzmir’deyim, yazılım ve yapay zekâ işlerine açığım',
+      heroRole: 'Yapay zekâ, yazılım ve gömülü sistem geliştiricisi',
+      heroSummary: 'Devre kuruyorum, içine yapay zekâ koyuyorum, oyun yapıyorum. Aliağa Robotik’te stajdayım, projelerimin çoğu orada gördüğüm gerçek sorunlardan çıkıyor.',
+      heroProjectsBtn: 'Projelerimi gör',
+      heroCvBtn: 'CV’mi aç',
+      dossierAiCta: 'Beni KAPTORIX’e sor',
+      projectsTitle: 'Öne çıkan projeler',
+      projectsSubtitle: 'Çoğu günlük hayatta ya da stajda karşıma çıkan bir sorundan doğdu.',
       filterAll: 'Tümü',
-      filterAi: 'Yapay Zekâ',
-      filterProduct: 'Mobil & Web',
+      filterAi: 'Yapay zekâ',
+      filterProduct: 'Mobil ve web',
       filterHw: 'Donanım',
-      caseStudyBtn: 'Vaka Analizi',
-      kxPowered: 'Canlı Asistan',
-      kxTitle: 'Projelerim veya deneyimim hakkında anında soru sorun',
-      kxDesc:
-        'Kendi geliştirdiğim sesli masaüstü asistanım KAPTORIX’in web sürümü. Hangi projede ne kullandığımı, staj çalışmalarımı ya da teknik yaklaşımımı saniyeler içinde özetleyebilir.',
-      kxStatusReady: 'Sorunuzu yanıtlamaya hazır',
-      kxStatusThinking: 'Yanıt hazırlanıyor...',
-      kxStatusOffline: 'Yerel bilgi tabanı aktif',
+      caseStudyBtn: 'Nasıl yaptım',
+      kxTitle: 'Merak ettiğini KAPTORIX’e sor',
+      kxDesc: 'Kendi geliştirdiğim sesli asistanın web sürümü. Projelerimi, stajımı ve kullandığım teknolojileri biliyor.',
+      kxStatusReady: 'Hazır',
+      kxStatusThinking: 'Yazıyor…',
+      kxStatusOffline: 'Şu an bağlantı yok',
       kxReset: 'Temizle',
-      kxPlaceholder: 'Örn: Aliağa Robotik stajında neler yaptı?',
+      kxPlaceholder: 'Örneğin: Stajında neler yaptı?',
       kxSend: 'Gönder',
-      kxGreeting:
-        'Merhaba, ben KAPTORIX. Baran’ın projelerini, Aliağa Robotik stajını, teknik yetkinliklerini veya kullandığı teknolojileri sorabilirsiniz.',
+      kxGreeting: 'Merhaba, ben KAPTORIX. Baran’ın projelerini, stajını ya da kullandığı teknolojileri sorabilirsin.',
       kxPresets: [
-        'Baran’ın en güçlü teknik projesi hangisi?',
-        'Aliağa Robotik stajında neler başardı?',
+        'En güçlü projesi hangisi?',
+        'Stajında neler yaptı?',
         'Küçük Okur ve Güzel İşim nasıl çalışıyor?',
-        'Hangi teknolojilerde en yetkin?'
+        'Hangi teknolojileri iyi biliyor?'
       ],
-      cvEyebrow: 'ÖZGEÇMİŞ & YETKİNLİKLER',
-      cvTitle: 'Deneyim, Eğitim ve Teknik Yığın',
-      cvSubtitle:
-        'İşe alım süreçleri için özetlenmiş deneyim çizelgesi, eğitim bilgileri ve aktif olarak ürün geliştirdiğim teknolojiler.',
-      openFullCv: 'Tam Özgeçmişi Aç / PDF',
-      timelineHeading: 'Deneyim & Eğitim',
-      skillsHeading: 'Teknik Yetkinlikler',
-      cvCardTitle: 'Tek Sayfalık A4 Özgeçmiş',
-      cvCardDesc: 'Yazdırılabilir ve PDF olarak kaydedilebilir sade yönetici özeti formatında.',
-      cvCardBtn: 'Önizle & İndir',
-      archiveEyebrow: 'MÜHENDİSLİK ARŞİVİ',
-      archiveTitle: 'Diğer Projeler & Prototipler',
-      archiveSubtitle:
-        'Kurum içi yazılımlar, donanım deneyleri, açık kaynak araçlar ve yarışma prototipleri. Her satıra tıklayarak teknik özetini inceleyebilirsiniz.',
-      archiveGithub: 'Tüm kodlar GitHub’da',
-      detailLabel: 'Detay',
-      studioEyebrow: 'BAĞIMSIZ GİRİŞİM',
-      studioSubtitle:
-        'Aralık 2026’da kurduğum bağımsız ürün ve oyun stüdyosu. Yayındaki Android uygulamam Güzel İşim’in çatısı altında üç mobil oyun geliştiriyorum.',
-      studioSiteBtn: 'raintigerstudio.com',
-      aboutEyebrow: 'YAKLAŞIMIM',
-      aboutTitle: 'Nasıl Çalışıyorum?',
-      aboutLead:
-        'Teknik lise bilişim son sınıf öğrencisiyim. Fikir aşamasında kalmaktan ziyade kısa sürede çalışan bir ilk sürüm çıkarıp gerçek kullanıcı geri bildirimiyle olgunlaştırmayı tercih ediyorum.',
-      originNote:
-        '<strong>Kısa bir kişisel not:</strong> Baran <em>yağmur</em>, Kaplan ise <em>kaplan</em> demek — bağımsız stüdyom <strong>Raintiger Studio</strong>’nun adı buradan geliyor.',
-      contactEyebrow: 'İLETİŞİM',
-      contactTitle: 'Birlikte çalışalım',
-      contactSubtitle:
-        'Staj, junior yazılım / yapay zekâ pozisyonları veya ortak ürün projeleri için doğrudan e-posta gönderebilir ya da LinkedIn üzerinden ulaşabilirsiniz.',
-      contactEmailLabel: 'Doğrudan E-posta',
-      copyEmail: 'Adresi Kopyala',
+      cvTitle: 'Deneyim ve eğitim',
+      cvSubtitle: 'Aynısı tek sayfalık CV olarak da var, açıp PDF kaydedebilirsin.',
+      openFullCv: 'CV’yi aç',
+      skillsHeading: 'Kullandığım teknolojiler',
+      archiveTitle: 'Diğer projeler',
+      archiveSubtitle: 'Bir satıra dokununca ayrıntısı açılıyor.',
+      archiveGithub: 'GitHub profilim',
+      detailLabel: 'Ayrıntı',
+      studioSubtitle: 'Aralık 2026’da kurduğum oyun stüdyosu. Güzel İşim bu çatı altında yayında, sırada üç mobil oyun var.',
+      aboutTitle: 'Nasıl çalışıyorum',
+      aboutLead: 'Teknik lisede bilişim okuyorum, son sınıftayım. Bir fikri uzun uzun planlamak yerine kısa sürede çalışan bir ilk sürüm çıkarıyor, kullananların dediklerine göre düzeltiyorum.',
+      originNote: 'Baran yağmur, Kaplan kaplan demek. Raintiger Studio’nun adı da buradan geliyor.',
+      contactTitle: 'Bana yaz',
+      contactSubtitle: 'Staj, junior yazılım ya da yapay zekâ işi, ortak proje: hepsi için mail atabilirsin.',
+      copyEmail: 'Adresi kopyala',
       copiedEmail: 'Kopyalandı',
-      sendEmail: 'E-posta Gönder',
-      footerCopy: '© 2026 Baran Kaplan · İzmir, Türkiye',
-      backToTop: 'Yukarı dön ↑',
-      modalRole: 'Rol & Katkı',
-      modalStack: 'Teknoloji Yığını',
-      modalProblem: 'Problem',
-      modalSolution: 'Çözüm & Mimari',
-      modalNext: 'Sıradaki Adım',
+      footerCopy: '© 2026 Baran Kaplan, İzmir',
+      backToTop: 'Yukarı çık',
+      modalRole: 'Rolüm',
+      modalStack: 'Teknolojiler',
+      modalProblem: 'Sorun',
+      modalSolution: 'Çözüm',
+      modalNext: 'Sırada ne var',
       modalClose: 'Kapat',
-      modalOpenRepo: 'GitHub Kodunu Aç',
-      cvModalTitle: 'Özgeçmiş (A4 Yazdırılabilir Format)',
-      printPdfBtn: 'PDF Olarak İndir / Yazdır',
-      toastCopied: 'E-posta adresi panoya kopyalandı: raintigerstudio@gmail.com',
-      stepPrefix: 'Adım',
-      tryAssistant: 'Asistanı Dene ↓',
+      modalOpenRepo: 'GitHub’da aç',
+      cvModalTitle: 'CV',
+      printPdfBtn: 'PDF kaydet',
+      toastCopied: 'E-posta adresi kopyalandı',
       ariaMainNav: 'Ana menü',
       ariaLang: 'Dil seçimi',
       ariaTheme: 'Temayı değiştir',
       ariaMenuOpen: 'Menüyü aç',
       ariaMenuClose: 'Menüyü kapat',
-      ariaDossier: 'Özet Profil',
       ariaFilters: 'Proje filtresi',
       ariaPresets: 'Örnek sorular',
       ariaKxInput: 'KAPTORIX sorusu',
-      ariaCloseModal: 'Kapat'
+      ariaCloseModal: 'Kapat',
+      ariaPortre: 'Yağmur altında kaplan kapüşonlu piksel Baran, elinde breadboard'
     },
     en: {
-      pageTitle: 'Baran Kaplan — AI, Software & Embedded Systems Developer',
+      pageTitle: 'Baran Kaplan: software, AI and hardware',
       skip: 'Skip to content',
-      brandSub: 'AI · Software · Hardware',
       navProjects: 'Projects',
-      navExperience: 'Experience & CV',
+      navExperience: 'Experience and CV',
       navStudio: 'Studio',
       navAbout: 'About',
       navContact: 'Contact',
-      navCv: 'CV / PDF',
-      heroBadge: 'Open to Software & AI Roles · İzmir, Turkey',
-      heroRole: 'AI, Software & Embedded Systems Developer',
-      heroSummary:
-        'I turn real-world problems into working products — shipping end-to-end systems ranging from a 100 KB offline NLP model and a live Android job-matching app to smart Arduino hardware. Currently an IT Intern at Aliağa Robotik and Founder of Raintiger Studio.',
-      heroProjectsBtn: 'View Projects',
-      heroCvBtn: 'Resume (PDF)',
-      heroContactBtn: 'Get in Touch',
-      dossierEyebrow: 'EXECUTIVE SNAPSHOT',
-      dossierAiCta: 'Ask KAPTORIX assistant about me',
-      projectsEyebrow: 'SELECTED WORK',
-      projectsTitle: 'Featured Projects',
-      projectsSubtitle:
-        'Production-tested systems and live prototypes built from personal needs and real lab problems observed during my internship.',
+      navCv: 'CV',
+      heroBadge: 'Based in İzmir, Turkey, open to software and AI work',
+      heroRole: 'AI, software and embedded systems developer',
+      heroSummary: 'I build circuits, put AI inside them and make games. I am an intern at Aliağa Robotik, and most of my projects come from real problems I saw there.',
+      heroProjectsBtn: 'See my projects',
+      heroCvBtn: 'Open my CV',
+      dossierAiCta: 'Ask KAPTORIX about me',
+      projectsTitle: 'Featured projects',
+      projectsSubtitle: 'Most of them started with a problem I ran into in daily life or during my internship.',
       filterAll: 'All',
-      filterAi: 'AI & ML',
-      filterProduct: 'Mobile & Web',
+      filterAi: 'AI',
+      filterProduct: 'Mobile and web',
       filterHw: 'Hardware',
-      caseStudyBtn: 'Case Study',
-      kxPowered: 'Live Assistant',
-      kxTitle: 'Ask anything about my projects or experience',
-      kxDesc:
-        'Web edition of KAPTORIX, my voice-controlled desktop assistant. Ask about my technical stack, Aliağa Robotik internship impact, or architecture decisions for an instant brief.',
-      kxStatusReady: 'Ready for your question',
-      kxStatusThinking: 'Thinking...',
-      kxStatusOffline: 'Local knowledge base active',
+      caseStudyBtn: 'How I built it',
+      kxTitle: 'Ask KAPTORIX what you want to know',
+      kxDesc: 'The web version of the voice assistant I built. It knows my projects, my internship and the technologies I use.',
+      kxStatusReady: 'Ready',
+      kxStatusThinking: 'Typing…',
+      kxStatusOffline: 'No connection right now',
       kxReset: 'Clear',
-      kxPlaceholder: 'e.g. What did Baran build during his internship?',
+      kxPlaceholder: 'For example: What did he do at his internship?',
       kxSend: 'Send',
-      kxGreeting:
-        'Hi, I am KAPTORIX. Feel free to ask about Baran’s featured projects, internship impact at Aliağa Robotik, or technical stack.',
+      kxGreeting: 'Hi, I am KAPTORIX. You can ask about Baran’s projects, his internship or the technologies he uses.',
       kxPresets: [
-        'What is Baran’s strongest technical project?',
-        'What did he accomplish at Aliağa Robotik?',
-        'How do Küçük Okur and Güzel İşim work together?',
-        'What technologies is he most proficient in?'
+        'What is his strongest project?',
+        'What did he do at his internship?',
+        'How do Küçük Okur and Güzel İşim work?',
+        'Which technologies does he know well?'
       ],
-      cvEyebrow: 'RESUME & COMPETENCIES',
-      cvTitle: 'Experience, Education & Tech Stack',
-      cvSubtitle:
-        'A recruiter-ready overview of my engineering experience, technical education, and active toolset.',
-      openFullCv: 'Open Full CV / PDF',
-      timelineHeading: 'Experience & Education',
-      skillsHeading: 'Technical Competencies',
-      cvCardTitle: 'One-Page A4 Resume',
-      cvCardDesc: 'Clean, print-ready executive format that saves directly to PDF.',
-      cvCardBtn: 'Preview & Save',
-      archiveEyebrow: 'ENGINEERING ARCHIVE',
-      archiveTitle: 'Other Projects & Prototypes',
-      archiveSubtitle:
-        'Internal institutional software, hardware experiments, open-source tools, and competition prototypes. Click any row for technical details.',
-      archiveGithub: 'Browse all code on GitHub',
+      cvTitle: 'Experience and education',
+      cvSubtitle: 'The same content is available as a one-page CV you can save as a PDF.',
+      openFullCv: 'Open the CV',
+      skillsHeading: 'Technologies I use',
+      archiveTitle: 'Other projects',
+      archiveSubtitle: 'Select a row to see the details.',
+      archiveGithub: 'My GitHub profile',
       detailLabel: 'Details',
-      studioEyebrow: 'INDEPENDENT VENTURE',
-      studioSubtitle:
-        'Independent software and game studio founded in December 2026. Home to my live Android app Güzel İşim alongside three Android games in active development.',
-      studioSiteBtn: 'raintigerstudio.com',
-      aboutEyebrow: 'APPROACH',
-      aboutTitle: 'How I Work',
-      aboutLead:
-        'I am a 12th-grade Technical High School IT student. Rather than stopping at concepts, I ship a working v1 quickly and iterate against real-world constraints and user feedback.',
-      originNote:
-        '<strong>A brief personal note:</strong> In Turkish, <em>Baran</em> means rain and <em>Kaplan</em> means tiger — that is where my independent studio <strong>Raintiger Studio</strong> gets its name.',
-      contactEyebrow: 'CONTACT',
-      contactTitle: 'Let’s work together',
-      contactSubtitle:
-        'Reach out directly by email or LinkedIn for junior software/AI roles, internships, or product collaborations.',
-      contactEmailLabel: 'Direct Email',
-      copyEmail: 'Copy Email',
+      studioSubtitle: 'The game studio I founded in December 2026. Güzel İşim is already out under it, and three mobile games are next.',
+      aboutTitle: 'How I work',
+      aboutLead: 'I am in my last year of technical high school, studying IT. Instead of planning an idea for a long time, I get a first working version out quickly and improve it with what users tell me.',
+      originNote: 'In Turkish, Baran means rain and Kaplan means tiger. That is where the name Raintiger Studio comes from.',
+      contactTitle: 'Write to me',
+      contactSubtitle: 'An internship, a junior software or AI job, a project together: email is the fastest way for all of them.',
+      copyEmail: 'Copy the address',
       copiedEmail: 'Copied',
-      sendEmail: 'Send Email',
-      footerCopy: '© 2026 Baran Kaplan · İzmir, Turkey',
-      backToTop: 'Back to top ↑',
-      modalRole: 'Role & Ownership',
-      modalStack: 'Tech Stack',
+      footerCopy: '© 2026 Baran Kaplan, İzmir',
+      backToTop: 'Back to top',
+      modalRole: 'My role',
+      modalStack: 'Technologies',
       modalProblem: 'Problem',
-      modalSolution: 'Solution & Architecture',
-      modalNext: 'Next Milestone',
+      modalSolution: 'Solution',
+      modalNext: 'What is next',
       modalClose: 'Close',
-      modalOpenRepo: 'View GitHub Repo',
-      cvModalTitle: 'Curriculum Vitae (Printable A4)',
-      printPdfBtn: 'Save as PDF / Print',
-      toastCopied: 'Email copied to clipboard: raintigerstudio@gmail.com',
-      stepPrefix: 'Step',
-      tryAssistant: 'Try Assistant ↓',
+      modalOpenRepo: 'Open on GitHub',
+      cvModalTitle: 'CV',
+      printPdfBtn: 'Save as PDF',
+      toastCopied: 'Email address copied',
       ariaMainNav: 'Main navigation',
       ariaLang: 'Language selection',
       ariaTheme: 'Toggle theme',
       ariaMenuOpen: 'Open menu',
       ariaMenuClose: 'Close menu',
-      ariaDossier: 'Executive Snapshot',
       ariaFilters: 'Project filters',
       ariaPresets: 'Sample questions',
       ariaKxInput: 'Ask KAPTORIX',
-      ariaCloseModal: 'Close'
+      ariaCloseModal: 'Close',
+      ariaPortre: 'Pixel art Baran in a tiger hood under the rain, holding a breadboard'
     }
   },
 
   dossier: {
     tr: {
       facts: [
-        { k: 'Mevcut Rol', v: 'Bilişim Stajyeri · Aliağa Robotik' },
-        { k: 'Girişim', v: 'Kurucu · Raintiger Studio' },
-        { k: 'Eğitim', v: 'Teknik Lise, Bilişim (12. Sınıf)' },
-        { k: 'Yayında Ürün', v: 'Güzel İşim (Android) · Küçük Okur' }
-      ],
-      metrics: [
-        { v: '100 KB', l: 'Gemini’yi geçen çevrimdışı NLP modeli (%89 vs %80)' },
-        { v: '0,3 ms', l: 'Tarayıcı içinde tek iş ilanı analiz süresi' },
-        { v: '77 Ders', l: 'Kurumdaki tüm PC’lere kurulu çevrimdışı platform' },
-        { v: '32 Araç', l: 'Sesli & Telegram destekli kişisel AI asistanı' }
+        { k: 'Şu an', v: 'Aliağa Robotik’te bilişim stajyeri' },
+        { k: 'Stüdyo', v: 'Raintiger Studio’nun kurucusu' },
+        { k: 'Okul', v: 'Teknik lise bilişim, 12. sınıf' },
+        { k: 'Yayında', v: 'Güzel İşim (Android) ve Küçük Okur' }
       ]
     },
     en: {
       facts: [
-        { k: 'Current Role', v: 'IT Intern · Aliağa Robotik' },
-        { k: 'Venture', v: 'Founder · Raintiger Studio' },
-        { k: 'Education', v: 'Technical High School, IT (Grade 12)' },
-        { k: 'Shipped', v: 'Güzel İşim (Android) · Küçük Okur' }
-      ],
-      metrics: [
-        { v: '100 KB', l: 'Offline NLP model outperforming Gemini (89% vs 80%)' },
-        { v: '0.3 ms', l: 'In-browser per-listing inference latency' },
-        { v: '77 Lessons', l: 'Offline learning platform deployed across all lab PCs' },
-        { v: '32 Tools', l: 'Voice & Telegram desktop AI assistant (KAPTORIX)' }
+        { k: 'Now', v: 'IT intern at Aliağa Robotik' },
+        { k: 'Studio', v: 'Founder of Raintiger Studio' },
+        { k: 'School', v: 'Technical high school, IT, 12th grade' },
+        { k: 'Published', v: 'Güzel İşim (Android) and Küçük Okur' }
       ]
     }
   },
@@ -265,42 +192,42 @@ window.PORTFOLIO_DATA = {
       livePath: 'okur/',
       stack: ['Python', 'scikit-learn', 'JavaScript', 'Gemini', 'GitHub Actions'],
       tr: {
-        category: 'Yapay Zekâ Modeli',
+        category: 'Yapay zekâ modeli',
         status: 'Canlı',
         title: 'Küçük Okur',
-        lead: 'Türkçe iş ilanlarını Gemini’den daha düşük hata oranıyla ayrıştıran 100 KB’lık model.',
-        desc: '3.342 ilan toplayıp 2.611’ini Gemini’ye işaretleten model damıtma hattı kurdum. Eğittiğim kompakt model internetsiz, doğrudan tarayıcı içinde çalışıyor ve Güzel İşim’in eşleştirme motorunu besliyor.',
-        highlights: ['%89 Doğruluk (Gemini %80)', '0,3 ms / ilan', '100 KB · Çevrimdışı'],
-        liveLabel: 'Canlı Dene',
+        lead: 'Türkçe iş ilanını okuyup yaş, ehliyet, deneyim gibi şartları çıkaran 100 KB’lık model.',
+        desc: '3.342 ilan topladım, 2.611’ini Gemini’ye işaretlettim ve onlarla kendi küçük modelimi eğittim. İnternetsiz, doğrudan tarayıcıda çalışıyor. Güzel İşim’deki özel sektör ilanlarını da o okuyor.',
+        highlights: ['150 test ilanının 134’ü hatasız, Gemini’de 120', 'Bir ilanı 0,3 milisaniyede okuyor', '100 KB, internetsiz çalışıyor'],
+        liveLabel: 'Canlı dene',
         role: 'Tek başıma (Claude desteğiyle)',
         problemTitle: 'Büyük dil modeli her ilan için hem yavaş hem maliyetli.',
         problem:
           'Güzel İşim günde binlerce ilan topluyor. Her ilanı Gemini’ye okutmak hız ve günlük kota sınırına takılıyor; elle yazılan kural setleri ise ilan şartlarının çoğunu kaçırıyordu.',
-        solutionTitle: 'Büyük model öğretti, 100 KB’lık model daha tutarlı öğrendi.',
+        solutionTitle: 'Büyük model öğretti, küçük model öğrendi.',
         solution:
-          '3.342 ilanın tam metnini toplayıp 2.611’ini Gemini’ye etiketlettim. Tutarsız etiketleri temizleyip küçük bir scikit-learn/JS modeline damıttım. Hiç görmedikleri 150 ilanda 19 hataya karşı Gemini 32 hata yaptı.',
+          '3.342 ilanın tam metnini toplayıp 2.611’ini Gemini’ye etiketlettim. Tutarsız etiketleri temizleyip küçük bir scikit-learn/JS modeline damıttım. Hiç görmedikleri 150 ilanın 134’ünü hatasız okudu, Gemini 120’sini. Cevap anahtarını yazılı bir kılavuza göre Claude hazırladı, bir insan tek tek denetlemedi.',
         steps: [
-          ['Veri Toplama', 'İŞKUR’daki açık ilanların tam metinlerini otomatik topla.'],
-          ['Model Damıtma', 'Gemini etiketleriyle 11 kritere göre hafif NLP modelini eğit.'],
-          ['Tarayıcıda Çıkarım', 'Modeli dondur, 150 görünmemiş ilanda sına ve 0,3 ms hızla çalıştır.']
+          ['Veri toplama', 'İŞKUR’daki açık ilanların metinlerini otomatik topladım.'],
+          ['Eğitim', 'Gemini’nin etiketleriyle 11 şartı öğrenen küçük bir model eğittim.'],
+          ['Tarayıcıda çalıştırma', 'Modeli dondurup görmediği 150 ilanda sınadım. Bir ilanı 0,3 milisaniyede okuyor.']
         ],
         next: 'Farklı şehirlerden ilanlarla genelleme testi yapmak ve modeli açık kaynak yayınlamak.'
       },
       en: {
-        category: 'AI / NLP Model',
+        category: 'AI model',
         status: 'Live',
         title: 'Küçük Okur',
-        lead: 'A 100 KB offline Turkish job-ad parser that outperforms Gemini on structured extraction.',
-        desc: 'Built a distillation pipeline across 3,342 scraped job listings (2,611 labeled by Gemini). The resulting 100 KB model runs fully offline inside the browser and powers Güzel İşim.',
-        highlights: ['89% Accuracy (vs 80% Gemini)', '0.3 ms / listing', '100 KB · Offline'],
-        liveLabel: 'Try Live',
+        lead: 'A 100 KB model that reads Turkish job ads and pulls out requirements such as age, licence and experience.',
+        desc: 'I collected 3,342 job ads, had Gemini label 2,611 of them and trained my own small model on the result. It runs offline, directly in the browser, and reads the private-sector ads in Güzel İşim.',
+        highlights: ['134 of 150 test ads read without an error, 120 for Gemini', 'Reads one ad in 0.3 milliseconds', '100 KB, works offline'],
+        liveLabel: 'Try it live',
         role: 'Solo developer (with Claude assistance)',
-        problemTitle: 'Frontier LLMs are too slow and quota-limited per listing.',
+        problemTitle: 'A large model is too slow and too limited for every single ad.',
         problem:
           'Güzel İşim scrapes thousands of listings. Sending every ad to Gemini hit latency and daily quota bottlenecks, while hand-coded regex rules missed critical eligibility criteria.',
-        solutionTitle: 'Distilled from Gemini, refined for higher consistency.',
+        solutionTitle: 'The large model taught, the small one learned.',
         solution:
-          'Collected 3,342 job descriptions, labeled 2,611 with Gemini, cleaned noisy labels, and trained a compact 11-field extractor. On 150 unseen test ads it made 19 errors versus Gemini’s 32.',
+          'Collected 3,342 job descriptions, labeled 2,611 with Gemini, cleaned noisy labels, and trained a compact 11-field extractor. It read 134 of 150 unseen ads without an error, Gemini 120. The answer key was prepared by Claude from a written guide and was not checked one by one by a person.',
         steps: [
           ['Collect', 'Scrape full texts of public İŞKUR job postings.'],
           ['Distill', 'Train a lightweight classifier on cleaned Gemini labels.'],
@@ -319,40 +246,40 @@ window.PORTFOLIO_DATA = {
       livePath: 'guzel-isim/',
       stack: ['Android (Java)', 'Node.js', 'Playwright', 'GitHub Actions', 'Cloudflare Workers', 'Küçük Okur'],
       tr: {
-        category: 'Android Uygulaması',
+        category: 'Android uygulaması',
         status: 'Yayında',
         title: 'Güzel İşim',
-        lead: 'Kişisel veriyi sunucuya göndermeden kişiye uygun iş ilanlarını açıklayarak bulan ücretsiz uygulama.',
-        desc: 'ilan.gov.tr ve İŞKUR ilanlarını günde 4 kez tarayıp şartlarını çıkarıyor. Android cihaz üzerinde KPSS, yaş, eğitim, ehliyet ve ilçe kriterlerini kontrol edip neden uygun olduğunu gerekçesiyle gösteriyor.',
-        highlights: ['Günde 4× Otomatik Tarama', 'Cihaz İçi Gizlilik', 'Anlık Bildirim'],
-        liveLabel: 'Uygulamayı Gör',
+        lead: 'Sana uygun iş ilanlarını bulan ve neden uygun olduğunu söyleyen ücretsiz uygulama.',
+        desc: 'ilan.gov.tr ve İŞKUR ilanlarını günde 4 kez tarayıp şartlarını çıkarıyor. KPSS puanını, yaşını, eğitimini, ehliyetini ve ilçeni telefonun içinde karşılaştırıyor, bilgilerin sunucuya gitmiyor.',
+        highlights: ['İlanları günde 4 kez tarıyor', 'Bilgilerin telefonda kalıyor', 'Uygun ilan çıkınca bildirim gönderiyor'],
+        liveLabel: 'Uygulamayı gör',
         role: 'Tek başıma (Claude desteğiyle)',
         problemTitle: 'Mevcut uygulamalar ilanları yığıyor, uygunluğu kullanıcıya bırakıyor.',
         problem:
           'KPSS ve iş arama sürecindeki uygulamaların çoğu reklamlı veya ücretliydi; üstelik kullanıcının hangi ilana gerçekten başvurabileceğini tek tek kontrol etmesini gerektiriyordu.',
-        solutionTitle: 'Otomatik veri hattı + telefonda gizlilik odaklı eşleştirme.',
+        solutionTitle: 'İlanları sunucu topluyor, eşleştirmeyi telefon yapıyor.',
         solution:
           'Playwright ve GitHub Actions ile günde 4 kez resmi kaynakları tarayan bir toplayıcı yazdım. Kamu ilanlarını Gemini, özel sektörü Küçük Okur ayrıştırıyor. Eşleştirme tamamen telefonda yapıldığı için kişisel bilgiler sunucuya gitmiyor.',
         steps: [
           ['Tarama', 'Toplayıcı günde 4 kez ilan.gov.tr ve İŞKUR şartlarını çıkarır.'],
-          ['Yerel Eşleştirme', 'Android uygulaması puan, yaş, eğitim ve ilçeyi cihazda doğrular.'],
-          ['Bildirim & Takip', 'Uygun yeni ilan çıktığında bildirim gönderir ve gerekçeyi gösterir.']
+          ['Eşleştirme', 'Android uygulaması puan, yaş, eğitim ve ilçeyi cihazda doğrular.'],
+          ['Bildirim', 'Uygun yeni ilan çıktığında bildirim gönderir ve gerekçeyi gösterir.']
         ],
         next: 'Özel sektör kapsamını daha fazla ile genişletmek ve Google Play Store yayını.'
       },
       en: {
-        category: 'Android Application',
-        status: 'Shipped',
+        category: 'Android app',
+        status: 'Published',
         title: 'Güzel İşim',
-        lead: 'Free privacy-first Android app that explains exactly why each public or private job matches you.',
-        desc: 'Scrapes ilan.gov.tr and İŞKUR four times daily. Performs all eligibility checks (KPSS score, education, age, district, license) locally on-device without sending personal data to any server.',
-        highlights: ['4× Daily Scraper', 'On-Device Privacy', 'Push Alerts'],
-        liveLabel: 'View App',
+        lead: 'A free app that finds the job ads that fit you and tells you why.',
+        desc: 'Scrapes ilan.gov.tr and İŞKUR four times daily. It compares your KPSS score, education, age, district and licence on the phone itself, so your details never go to a server.',
+        highlights: ['Scans the ads four times a day', 'Your details stay on the phone', 'Sends a notification when a fitting ad appears'],
+        liveLabel: 'See the app',
         role: 'Solo developer (with Claude assistance)',
         problemTitle: 'Job apps dump raw listings without checking eligibility.',
         problem:
           'Existing apps were cluttered with ads or paywalls and forced candidates to read dense official PDFs to figure out whether they even qualified.',
-        solutionTitle: 'Automated ingestion pipeline + on-device matching engine.',
+        solutionTitle: 'The server collects the ads, the phone does the matching.',
         solution:
           'Built a Node.js + Playwright scraper on GitHub Actions running 4× daily. Gemini parses public-sector rules while Küçük Okur parses private listings; the Java Android client evaluates matches locally and alerts users.',
         steps: [
@@ -371,21 +298,21 @@ window.PORTFOLIO_DATA = {
       mediaSrc: 'img/devre.jpg',
       modalMediaSrc: 'img/devre.jpg',
       livePath: null,
-      stack: ['Arduino UNO', 'C++', 'Gömülü Donanım', 'Breadboard'],
-      stackEn: ['Arduino UNO', 'C++', 'Embedded Hardware', 'Breadboard'],
+      stack: ['Arduino UNO', 'C++', 'breadboard'],
+      stackEn: ['Arduino UNO', 'C++', 'breadboard'],
       tr: {
-        category: 'Akıllı Donanım',
+        category: 'Donanım',
         status: 'Geliştiriliyor',
         title: 'Devre Doktoru',
-        lead: 'Dışarıdan şema istemeden öğrencinin devresindeki hatayı kendisi bulan akıllı breadboard.',
-        desc: 'Aliağa Robotik laboratuvarındaki gerçek bir tıkanıklıktan doğdu: devresi çalışmayan öğrencinin tüm kablolarını tek tek kontrol etmek yerine breadboard noktalarını tarayıp hatalı pini veya direnci tespit ediyor.',
-        highlights: ['Arduino UNO Tabanlı', 'Şemasız Teşhis', 'TÜBİTAK / TEKNOFEST Hedefi'],
+        lead: 'Şema istemeden, öğrencinin devresindeki hatayı kendisi bulan breadboard.',
+        desc: 'Aliağa Robotik’te doğdu. Bir öğrencinin devresi çalışmayınca bütün kablolara tek tek bakmak gerekiyordu. Bu kart breadboard noktalarını tarayıp yanlış pini ya da direnci buluyor.',
+        highlights: ['Arduino UNO ile çalışıyor', 'Devrenin şemasını istemiyor', 'Hedef: TÜBİTAK ve TEKNOFEST'],
         liveLabel: null,
         role: 'Tek başıma: fikir, donanım tasarımı ve C++ yazılımı',
         problemTitle: 'Sınıfta devre çalışmayınca hata ayıklama tüm dersi kilitliyor.',
         problem:
           'Öğrencilerin kurduğu devre çalışmadığında kablolar, dirençler ve pin bağlantıları eğitmen tarafından tek tek kontrol ediliyor; bu hem zaman kaybettiriyor hem öğrencinin hatadan öğrenmesini zorlaştırıyor.',
-        solutionTitle: 'Her kursta bulunan Arduino UNO ile otonom devre taraması.',
+        solutionTitle: 'Her kursta bulunan Arduino UNO devreyi kendisi tarıyor.',
         solution:
           'Erişilebilir olması için ESP32 yerine her atölyede bulunan Arduino UNO’yu seçtim. Sistem breadboard üzerindeki düğüm noktalarını sırayla tarıyor, devrenin yapısını çıkarıp hatalı bağlantıyı doğrudan bildiriyor.',
         steps: [
@@ -396,18 +323,18 @@ window.PORTFOLIO_DATA = {
         next: 'Nabız teşhis aracıyla birleşik prototipi tamamlayıp TÜBİTAK ve TEKNOFEST başvurusu yapmak.'
       },
       en: {
-        category: 'Smart Hardware',
-        status: 'In Progress',
+        category: 'Hardware',
+        status: 'In progress',
         title: 'Devre Doktoru',
-        lead: 'A smart breadboard that diagnoses student circuit wiring faults without an external schematic.',
-        desc: 'Born from a real classroom bottleneck at Aliağa Robotik: instead of manually tracing every jumper wire, the Arduino UNO scans breadboard nodes and pinpoints the exact miswired component or pin.',
-        highlights: ['Arduino UNO Powered', 'Schematic-Free', 'Competition Track'],
+        lead: 'A breadboard that finds the mistake in a student’s circuit by itself, without a schematic.',
+        desc: 'It started at Aliağa Robotik. When a student’s circuit failed, every wire had to be checked by hand. This board scans the breadboard points and finds the wrong pin or resistor.',
+        highlights: ['Runs on an Arduino UNO', 'Needs no schematic', 'Aimed at TÜBİTAK and TEKNOFEST'],
         liveLabel: null,
         role: 'Solo creator: concept, hardware & C++ firmware',
         problemTitle: 'Manual circuit debugging stalls entire robotics classes.',
         problem:
           'When a student’s breadboard fails to power up, instructors spend minutes checking every resistor and jumper wire individually, slowing both class pace and student learning.',
-        solutionTitle: 'Autonomous node scanning on standard classroom hardware.',
+        solutionTitle: 'An Arduino UNO, found in every course, scans the circuit.',
         solution:
           'Engineered around Arduino UNO so any school lab can adopt it affordably. The firmware probes nodes sequentially, infers the intended circuit topology, and reports the faulty wire, pin, or resistor.',
         steps: [
@@ -422,24 +349,25 @@ window.PORTFOLIO_DATA = {
       id: 'kaptorix',
       cat: 'ai',
       statusType: 'active',
-      mediaType: 'kx-visual',
-      modalMediaSrc: null,
+      mediaType: 'image',
+      mediaSrc: 'img/kaptorix-kart.jpg',
+      modalMediaSrc: 'img/kaptorix-kart.jpg',
       livePath: '#kaptoriX-panel',
       isInternalLink: true,
       stack: ['Python', 'Gemini Live API', 'PWA', 'Telegram', 'Tailscale'],
       tr: {
-        category: 'Yapay Zekâ Asistanı',
-        status: 'Aktif Kullanımda',
+        category: 'Sesli asistan',
+        status: 'Her gün kullanıyorum',
         title: 'KAPTORIX',
-        lead: '32 araçlı, sesli komutla bilgisayar ve akıllı ev yöneten kişisel yapay zekâ asistanı.',
-        desc: 'Açık kaynak bir çekirdeği mimarisinden arayüzüne kadar baştan inşa ettim. Gerçek zamanlı sesli komutla takvim yönetiyor, ekranı analiz ediyor, akıllı prizi kontrol ediyor; ev dışından PWA ve Telegram üzerinden erişilebiliyor.',
-        highlights: ['32 Otonom Araç', 'Gemini Live Ses', 'Telegram + Tailscale'],
-        liveLabel: 'Aşağıda Dene ↓',
+        lead: 'Bilgisayarımı ve evdeki akıllı prizi sesle yöneten asistanım.',
+        desc: 'Açık kaynak bir asistanı alıp baştan kendime göre kurdum. 32 aracı var: takvime bakıyor, ekrandakini okuyor, prizi açıp kapatıyor. Dışarıdayken telefon uygulamasından ve Telegram’dan ulaşıyorum.',
+        highlights: ['32 aracı var', 'Gemini Live ile sesli konuşuyor', 'Dışarıdan Telegram ile ulaşılıyor'],
+        liveLabel: 'Aşağıda dene',
         role: 'Tek başıma; açık kaynak tabanı baştan sona yeniden tasarladım',
         problemTitle: 'Günlük bilgisayar ve ortam işlemlerini tek tek elle yapmak bölünme yaratıyor.',
         problem:
           'Takvim kontrolü, hatırlatıcı kurma, ekran içeriği analizi ve akıllı priz kontrolü gibi sık tekrarlanan işleri tek bir doğal sesli arayüzde birleştirmek istedim.',
-        solutionTitle: 'Gerçek zamanlı ses + 32 araçlık akıllı yönlendirme katmanı.',
+        solutionTitle: 'Söyleneni anlıyor, 32 araçtan doğru olanı seçiyor.',
         solution:
           'Python ve Gemini Live API üzerine kurulu sistem, konuşmayı gerçek zamanlı işleyip 32 araçtan doğru olanı otomatik seçiyor. Tkinter/Pillow arayüzü, mobil PWA ve Tailscale + Telegram köprüsüyle her yerden çalışıyor.',
         steps: [
@@ -450,18 +378,18 @@ window.PORTFOLIO_DATA = {
         next: 'Tablet için hologram görünümlü, el hareketleriyle kontrol edilen Android arayüzü.'
       },
       en: {
-        category: 'AI Voice Assistant',
-        status: 'Active Daily',
+        category: 'Voice assistant',
+        status: 'I use it every day',
         title: 'KAPTORIX',
-        lead: 'Personal voice-driven desktop & smart-home AI assistant orchestrating 32 autonomous tools.',
-        desc: 'Rebuilt from an open-source foundation into a custom architecture with a 3D orbital UI. Handles calendar, reminders, screen vision analysis, and smart plugs — accessible remotely via PWA, Telegram, and Tailscale.',
-        highlights: ['32 Autonomous Tools', 'Gemini Live Voice', 'Telegram + Tailscale'],
-        liveLabel: 'Try Below ↓',
+        lead: 'My assistant, which runs my computer and a smart plug at home by voice.',
+        desc: 'I took an open-source assistant and rebuilt it for myself. It has 32 tools: it checks the calendar, reads the screen and switches the plug. When I am out, I reach it from a phone app and Telegram.',
+        highlights: ['Has 32 tools', 'Speaks through Gemini Live', 'Reachable through Telegram'],
+        liveLabel: 'Try it below',
         role: 'Solo developer; rebuilt architecture and UI end-to-end',
         problemTitle: 'Context-switching across daily desktop and device tasks slows flow.',
         problem:
           'Wanted a single natural voice interface capable of checking calendars, analyzing what is on screen, managing system controls, and toggling smart hardware seamlessly.',
-        solutionTitle: 'Real-time voice pipeline backed by 32 selectable tools.',
+        solutionTitle: 'It understands the request and picks the right one of 32 tools.',
         solution:
           'Built on Python and Gemini Live API for low-latency voice interaction, routing commands across 32 local and IoT tools. Extended with a mobile PWA, Telegram bot, and Tailscale mesh access.',
         steps: [
@@ -480,16 +408,16 @@ window.PORTFOLIO_DATA = {
       videoSrc: 'vid/arena-web.mp4',
       posterSrc: 'img/arena-kahve.jpg',
       livePath: 'arena/',
-      stack: ['JavaScript', 'Three.js', 'Çoklu Ajan', 'Özel Satranç Motoru', 'Gemini'],
-      stackEn: ['JavaScript', 'Three.js', 'Multi-Agent', 'Custom Chess Engine', 'Gemini'],
+      stack: ['JavaScript', 'Three.js', 'çoklu ajan', 'Gemini'],
+      stackEn: ['JavaScript', 'Three.js', 'multi-agent', 'Gemini'],
       tr: {
-        category: '3D Ajan Simülasyonu',
+        category: '3D simülasyon',
         status: 'Canlı',
         title: 'Mahalle Arena',
-        lead: 'Senaryosuz yaşayan 8 otonom yapay zekâ komşunun 3D mahalle simülasyonu.',
-        desc: 'Her ajanın açlık, enerji, para, hafıza ve sosyal ilişki modeli var. Kendi kararlarını verip çalışıyor, kahvehanede özel satranç motoruyla satranç ve gerçek zarla tavla oynuyor, kulaktan kulağa değişen dedikodular yayıyorlar.',
-        highlights: ['8 Otonom Ajan', 'Özel Satranç Motoru', '3D Three.js'],
-        liveLabel: 'Mahalleye Gir',
+        lead: 'Sekiz yapay zekâ komşunun kendi kararlarıyla yaşadığı 3D mahalle.',
+        desc: 'Her komşunun açlığı, enerjisi, parası, hafızası ve arkadaşlıkları var. Çalışıyor, kahvehanede satranç ve tavla oynuyor, kulaktan kulağa değişen dedikodular yayıyorlar. Satranç motorunu da bu proje için yazdım.',
+        highlights: ['8 komşu, senaryo yok', 'Satranç motoru bu proje için yazıldı', 'Three.js ile 3D'],
+        liveLabel: 'Mahalleye gir',
         role: 'Tek başıma (Claude desteğiyle)',
         problemTitle: 'Yapay zekâ demoları çoğunlukla statik sohbet kutularıyla sınırlı kalıyor.',
         problem:
@@ -505,13 +433,13 @@ window.PORTFOLIO_DATA = {
         next: 'Uzun süreli hafıza kalıcılığı ve ziyaretçilerin kendi karakterlerini mahalleye ekleyebilmesi.'
       },
       en: {
-        category: '3D Multi-Agent Sim',
+        category: '3D simulation',
         status: 'Live',
         title: 'Mahalle Arena',
-        lead: 'An unscripted 3D neighborhood where 8 autonomous AI residents live, trade, and socialize.',
+        lead: 'A 3D neighbourhood where eight AI residents live by their own decisions.',
         desc: 'Each resident tracks hunger, energy, money, memory, and relationships. They work, play chess on a custom-built engine, roll real dice in backgammon, and spread mutating neighborhood gossip.',
-        highlights: ['8 Autonomous Agents', 'Custom Chess Engine', 'Three.js 3D'],
-        liveLabel: 'Enter Simulation',
+        highlights: ['8 residents, no script', 'Chess engine written for this project', '3D with Three.js'],
+        liveLabel: 'Enter the neighbourhood',
         role: 'Solo developer (with Claude assistance)',
         problemTitle: 'Most AI demos stop at a plain chat input box.',
         problem:
@@ -535,16 +463,16 @@ window.PORTFOLIO_DATA = {
       videoSrc: 'vid/mahkeme-web.mp4',
       posterSrc: 'img/mahkeme-itiraz.jpg',
       livePath: 'mahkeme/',
-      stack: ['JavaScript', 'Çoklu Ajan Orkestrasyonu', 'Gemini'],
-      stackEn: ['JavaScript', 'Multi-Agent Orchestration', 'Gemini'],
+      stack: ['JavaScript', 'çoklu ajan', 'Gemini'],
+      stackEn: ['JavaScript', 'multi-agent', 'Gemini'],
       tr: {
-        category: 'Çoklu Ajan Uygulaması',
+        category: 'Web uygulaması',
         status: 'Canlı',
         title: 'Mahkeme Simülatörü',
-        lead: 'Kendi davanı yaz; savcı, avukat, tanık ve hâkim ajanları canlı duruşma yapsın.',
-        desc: 'Rol izolasyonu uygulanan çoklu ajan akışı: her ajan yalnızca kendi rolünü ve duruşma tutanağını biliyor. Kullanıcı duruşma sırasında itirazla araya girebiliyor ve ciddi ya da mizahi ton seçebiliyor.',
-        highlights: ['4 İzole Ajan Rolü', 'Canlı İtiraz Modu', 'Ton Seçimi'],
-        liveLabel: 'Dava Aç',
+        lead: 'Davanı yazıyorsun, savcıyı, avukatı, tanığı ve hâkimi yapay zekâ oynuyor.',
+        desc: 'Her biri ayrı bir yapay zekâ ve sadece kendi rolüyle duruşma tutanağını biliyor. Duruşma sırasında itiraz edip araya girebiliyor, ciddi ya da komik ton seçebiliyorsun.',
+        highlights: ['Dört ayrı rol', 'Duruşmada itiraz edebiliyorsun', 'Ciddi ya da komik ton'],
+        liveLabel: 'Dava aç',
         role: 'Tek başıma (Claude desteğiyle)',
         problemTitle: 'Çoklu ajan tartışmalarında rollerin birbirine karışmasını engellemek zor.',
         problem:
@@ -560,13 +488,13 @@ window.PORTFOLIO_DATA = {
         next: 'Jüri oylama modu ve ziyaretçinin avukatlardan birini doğrudan oynayabilmesi.'
       },
       en: {
-        category: 'Multi-Agent App',
+        category: 'Web app',
         status: 'Live',
         title: 'Mahkeme Simülatörü',
-        lead: 'Submit any case and watch isolated prosecutor, lawyer, witness, and judge AI agents hold trial.',
-        desc: 'Role-isolated multi-agent orchestration where each participant only knows its own brief and courtroom transcript. Visitors can interject with live objections and toggle serious or comedic tones.',
-        highlights: ['4 Isolated Roles', 'Live Objections', 'Tone Control'],
-        liveLabel: 'Start a Trial',
+        lead: 'You write the case, AI plays the prosecutor, the lawyer, the witness and the judge.',
+        desc: 'Each one is a separate AI that only knows its own role and the court transcript. You can object during the trial and choose a serious or a funny tone.',
+        highlights: ['Four separate roles', 'You can object during the trial', 'Serious or funny tone'],
+        liveLabel: 'Start a trial',
         role: 'Solo developer (with Claude assistance)',
         problemTitle: 'Keeping multi-agent personas distinct during live debates is tricky.',
         problem:
@@ -591,7 +519,7 @@ window.PORTFOLIO_DATA = {
       stack: ['ESP32', 'Arduino UNO', 'JavaScript', 'Web Serial'],
       tr: {
         title: 'Nabız',
-        kind: 'Donanım Kumandası & Teşhis',
+        kind: 'Kumanda ve arıza teşhisi',
         status: 'Çalışıyor',
         summary: 'Arduino ve ESP32 projelerine internetsiz telefon kumandası kurar; Kart Röntgeni ve Pin Doktoru ile bağlantı arızalarını teşhis eder.',
         role: 'Tek başıma',
@@ -601,7 +529,7 @@ window.PORTFOLIO_DATA = {
       },
       en: {
         title: 'Nabız',
-        kind: 'Hardware Controller & Diagnostics',
+        kind: 'Controller and fault finding',
         status: 'Working',
         summary: 'Offline mobile controller and diagnostics suite (Pin Doctor, Board X-Ray) for Arduino UNO and ESP32 circuits.',
         role: 'Solo developer',
@@ -616,8 +544,8 @@ window.PORTFOLIO_DATA = {
       stack: ['HTML', 'JavaScript', 'Windows App', 'Android APK'],
       tr: {
         title: 'Ders Kütüphanesi',
-        kind: 'Çevrimdışı Eğitim Platformu',
-        status: 'Kurumda Kullanımda',
+        kind: 'Çevrimdışı ders uygulaması',
+        status: 'Kurumda kullanılıyor',
         summary: 'Aliağa Robotik’in 40 GB’lık 77 dersini internetsiz çalışan tek uygulamada topladım; kurumdaki tüm bilgisayarlarda aktif kurulu.',
         role: 'Aliağa Robotik için, tek başıma',
         problem: 'Ders içerikleri çevrimiçi bir platforma bağımlıydı; internet kesildiğinde veya servis kapandığında ders akışı duruyordu.',
@@ -626,8 +554,8 @@ window.PORTFOLIO_DATA = {
       },
       en: {
         title: 'Ders Kütüphanesi',
-        kind: 'Offline Education Platform',
-        status: 'In Production',
+        kind: 'Offline lesson app',
+        status: 'In use',
         summary: 'Packaged ~40 GB across 77 lessons into an offline desktop & Android APK suite deployed on every PC at Aliağa Robotik.',
         role: 'Solo developer for Aliağa Robotik',
         problem: 'Curriculum materials depended on an online portal; any network drop halted robotics classes.',
@@ -639,12 +567,12 @@ window.PORTFOLIO_DATA = {
       id: 'agentoffice',
       statusType: 'live',
       repoUrl: 'https://github.com/BaranKaplan35/agent-office',
-      stack: ['JavaScript', 'Three.js', 'Çoklu Ajan', 'Çoklu Model'],
-      stackEn: ['JavaScript', 'Three.js', 'Multi-Agent', 'Multi-Model'],
+      stack: ['JavaScript', 'Three.js', 'çoklu ajan', 'çoklu model'],
+      stackEn: ['JavaScript', 'Three.js', 'multi-agent', 'multi-model'],
       tr: {
         title: 'AgentOffice',
-        kind: 'Açık Kaynak 3D Ajan Ofisi',
-        status: 'Açık Kaynak',
+        kind: 'Açık kaynak 3D ofis',
+        status: 'Açık kaynak',
         summary: 'Farklı yapay zekâ modellerinin low-poly 3D bir ofiste kendi masalarında birlikte çalıştığı açık kaynak uygulama.',
         role: 'Tek başıma (Claude Code ile)',
         problem: 'Çoklu ajan iş akışları düz terminal loglarında izlendiğinde görsel takip ve sunum açısından zayıf kalıyordu.',
@@ -653,8 +581,8 @@ window.PORTFOLIO_DATA = {
       },
       en: {
         title: 'AgentOffice',
-        kind: 'Open-Source 3D Agent Workspace',
-        status: 'Open Source',
+        kind: 'Open-source 3D office',
+        status: 'Open source',
         summary: 'Open-source low-poly 3D office in Three.js where AI agents powered by different model providers collaborate at desks.',
         role: 'Solo developer (with Claude Code)',
         problem: 'Multi-agent workflows are hard to observe and demo when confined to flat text logs.',
@@ -665,11 +593,11 @@ window.PORTFOLIO_DATA = {
     {
       id: 'emanet',
       statusType: 'live',
-      stack: ['Web', 'Yapay Zekâ Eşleştirme', 'Render'],
-      stackEn: ['Web', 'AI Matching', 'Render'],
+      stack: ['Web', 'yapay zekâ eşleştirme', 'Render'],
+      stackEn: ['Web', 'AI matching', 'Render'],
       tr: {
         title: 'Emanet',
-        kind: 'AI Kayıp Eşya Platformu',
+        kind: 'Kayıp eşya sitesi',
         status: 'Canlı',
         summary: 'Kaybolan ve bulunan eşyaları yapay zekâyla akıllı eşleştiren, kullanıcı hesaplı, mesajlaşmalı ve admin panelli web platformu.',
         role: 'Tek başıma',
@@ -679,7 +607,7 @@ window.PORTFOLIO_DATA = {
       },
       en: {
         title: 'Emanet',
-        kind: 'AI Lost & Found Platform',
+        kind: 'Lost and found site',
         status: 'Live',
         summary: 'Full-stack lost-and-found web app featuring AI item matching, user accounts, in-app messaging, and an admin panel.',
         role: 'Solo developer',
@@ -691,11 +619,11 @@ window.PORTFOLIO_DATA = {
     {
       id: 'lab',
       statusType: 'live',
-      stack: ['Web', 'Görüntü Tanıma', 'Render'],
-      stackEn: ['Web', 'Computer Vision', 'Render'],
+      stack: ['Web', 'görüntü tanıma', 'Render'],
+      stackEn: ['Web', 'computer vision', 'Render'],
       tr: {
         title: 'Lab Asistanı',
-        kind: 'Elektronik Görüntü Tanıma',
+        kind: 'Elektronik parça tanıma',
         status: 'Canlı',
         summary: 'Fotoğrafı çekilen elektronik bileşeni tanıyan ve kurulan devreyi kontrol eden web tabanlı laboratuvar asistanı.',
         role: 'Tek başıma',
@@ -705,7 +633,7 @@ window.PORTFOLIO_DATA = {
       },
       en: {
         title: 'Lab Asistanı',
-        kind: 'Electronics Vision Assistant',
+        kind: 'Electronic part recognition',
         status: 'Live',
         summary: 'Web app that identifies electronic components and checks assembled circuits from a smartphone photo.',
         role: 'Solo developer',
@@ -717,11 +645,11 @@ window.PORTFOLIO_DATA = {
     {
       id: 'yarisma',
       statusType: 'wip',
-      stack: ['Web', 'Kimlik Doğrulama', 'Veritabanı', 'QR Sergi Modu'],
-      stackEn: ['Web', 'Authentication', 'Database', 'QR Exhibition Mode'],
+      stack: ['Web', 'kimlik doğrulama', 'veritabanı', 'QR sergi modu'],
+      stackEn: ['Web', 'authentication', 'database', 'QR exhibition mode'],
       tr: {
         title: 'Yarışma Merkezi',
-        kind: 'Kurum Yönetim Portalı',
+        kind: 'Kurum içi takip uygulaması',
         status: 'Geliştiriliyor',
         summary: 'Aliağa Robotik’in yarışma projelerini, öğrenci hesaplarını, veli takip linklerini ve TV Sergi Modunu tek ekranda topluyor.',
         role: 'Tek başıma, Aliağa Robotik için',
@@ -731,8 +659,8 @@ window.PORTFOLIO_DATA = {
       },
       en: {
         title: 'Yarışma Merkezi',
-        kind: 'Institutional Portal',
-        status: 'In Progress',
+        kind: 'Internal tracking app',
+        status: 'In progress',
         summary: 'Central portal for Aliağa Robotik tracking competition projects, student accounts, parent links, and TV exhibition mode.',
         role: 'Solo developer for Aliağa Robotik',
         problem: 'Competition project progress and student coding accounts were scattered across spreadsheets.',
@@ -743,11 +671,11 @@ window.PORTFOLIO_DATA = {
     {
       id: 'ag',
       statusType: 'wip',
-      stack: ['ESP32', 'MPU6050', 'Bilgisayarlı Görü', 'Donanım'],
-      stackEn: ['ESP32', 'MPU6050', 'Computer Vision', 'Hardware'],
+      stack: ['ESP32', 'MPU6050', 'bilgisayarlı görü', 'donanım'],
+      stackEn: ['ESP32', 'MPU6050', 'computer vision', 'hardware'],
       tr: {
         title: 'Ağ Atıcı',
-        kind: 'Hareket & Jest Algılama',
+        kind: 'Hareket algılama',
         status: 'Geliştiriliyor',
         summary: 'Bilekteki ESP32 + MPU6050 savurma hareketini, kamera ise parmak işaretini eşzamanlı algılayıp ekranda interaktif ağ atıyor.',
         role: 'Bir arkadaşımla birlikte',
@@ -757,8 +685,8 @@ window.PORTFOLIO_DATA = {
       },
       en: {
         title: 'Ağ Atıcı',
-        kind: 'Motion & Gesture Hardware',
-        status: 'In Progress',
+        kind: 'Motion sensing',
+        status: 'In progress',
         summary: 'Combines wrist-mounted ESP32 + MPU6050 motion sensing with camera hand-gesture recognition for an interactive exhibition experience.',
         role: 'Built with a teammate',
         problem: 'Exhibition visitors needed a hands-free trigger that responds strictly to the Spider-Man wrist gesture without false positives.',
@@ -769,11 +697,11 @@ window.PORTFOLIO_DATA = {
     {
       id: 'izinde',
       statusType: 'active',
-      stack: ['JavaScript', '3D Sahneler', '2D Oyun Motoru'],
-      stackEn: ['JavaScript', '3D Scenes', '2D Game Engine'],
+      stack: ['JavaScript', '3D sahneler', '2D oyun motoru'],
+      stackEn: ['JavaScript', '3D scenes', '2D game engine'],
       tr: {
         title: 'İZİNDE ve Gizli Rota',
-        kind: '10 Kasım İnteraktif Oyunları',
+        kind: '10 Kasım oyunları',
         status: 'Tamamlandı',
         summary: '10 Kasım için geliştirilen iki web oyunu: tanık gözünden 3D hatıra galerisi (İZİNDE) ve gece denizinde 2D Bandırma Vapuru (Gizli Rota).',
         role: 'Tek başıma (Claude desteğiyle)',
@@ -783,7 +711,7 @@ window.PORTFOLIO_DATA = {
       },
       en: {
         title: 'İZİNDE & Gizli Rota',
-        kind: 'Nov 10 Commemorative Games',
+        kind: '10 November games',
         status: 'Completed',
         summary: 'Two interactive tribute games: a first-person 3D memorial gallery (İZİNDE) and a nocturnal 2D Bandırma ship stealth voyage (Gizli Rota).',
         role: 'Solo developer (with Claude assistance)',
@@ -795,11 +723,11 @@ window.PORTFOLIO_DATA = {
     {
       id: 'saksi',
       statusType: 'active',
-      stack: ['Arduino UNO', 'Sensörler'],
-      stackEn: ['Arduino UNO', 'Sensors'],
+      stack: ['Arduino UNO', 'sensörler'],
+      stackEn: ['Arduino UNO', 'sensors'],
       tr: {
         title: 'Akıllı Saksı',
-        kind: 'IoT Sensör Sistemi',
+        kind: 'Sensör projesi',
         status: 'Tamamlandı',
         summary: 'Bitkinin nem ve ortam durumunu sensörlerle anlık izleyen Arduino UNO tabanlı takip sistemi.',
         role: 'Tek başıma',
@@ -809,7 +737,7 @@ window.PORTFOLIO_DATA = {
       },
       en: {
         title: 'Akıllı Saksı',
-        kind: 'IoT Sensor System',
+        kind: 'Sensor project',
         status: 'Completed',
         summary: 'Arduino UNO sensor system monitoring plant soil moisture and environmental conditions.',
         role: 'Solo developer',
@@ -821,11 +749,11 @@ window.PORTFOLIO_DATA = {
     {
       id: 'kelebek',
       statusType: 'wip',
-      stack: ['ESP32', 'Mekanik Tasarım'],
-      stackEn: ['ESP32', 'Mechanical Design'],
+      stack: ['ESP32', 'mekanik tasarım'],
+      stackEn: ['ESP32', 'mechanical design'],
       tr: {
         title: 'Biyonik Kelebek',
-        kind: 'Uçan Robot Ar-Ge',
+        kind: 'Uçan robot araştırması',
         status: 'Araştırma',
         summary: 'Kurum yarışmaları için ESP32 ile kanat çırparak uçacak hafif biyonik kelebek robot araştırması.',
         role: 'Aliağa Robotik için',
@@ -835,7 +763,7 @@ window.PORTFOLIO_DATA = {
       },
       en: {
         title: 'Biyonik Kelebek',
-        kind: 'Flapping-Wing Robot R&D',
+        kind: 'Flying robot research',
         status: 'Research',
         summary: 'Feasibility research on an ESP32-powered flapping-wing bionic butterfly robot for robotics competitions.',
         role: 'For Aliağa Robotik',
@@ -896,56 +824,56 @@ window.PORTFOLIO_DATA = {
     tr: [
       {
         org: 'Raintiger Studio',
-        role: 'Kurucu & Geliştirici',
-        period: 'Aralık 2026 – Günümüz',
+        role: 'Kurucu ve geliştirici',
+        period: 'Aralık 2026 – bugün',
         points: [
-          'Bağımsız yazılım ve mobil oyun girişimini kurdu; ücretsiz Android iş eşleştirme uygulaması Güzel İşim’i bu çatı altında yayınladı.',
+          'Bağımsız oyun stüdyosunu kurdu, ücretsiz iş ilanı uygulaması Güzel İşim’i bu çatı altında yayınladı.',
           'Godot ve GDScript ile üç Android oyunu (Çınar Apartmanı, Buzul Dalışı, Gevrek ve Çay Büfe) geliştiriyor.'
         ]
       },
       {
         org: 'Aliağa Robotik',
-        role: 'Bilişim Stajyeri',
-        period: '2026 – Günümüz',
+        role: 'Bilişim stajyeri',
+        period: '2026 – bugün',
         points: [
           'Yaklaşık 40 GB’lık 77 dersi internetsiz çalışan tek bir uygulamada toplayıp kurumdaki tüm bilgisayarlara kurdu; tabletler için tek dosya APK sürümleri üretti.',
           'Öğretmen, öğrenci ve veli takibi ile TV Sergi Modu sunan Yarışma Merkezi portalını geliştiriyor.',
-          'Atölyede gözlemlediği devre arızalarından yola çıkarak Arduino UNO tabanlı akıllı breadboard Devre Doktoru’nu tasarladı.'
+          'Atölyede gözlemlediği devre arızalarından yola çıkarak Arduino UNO tabanlı Devre Doktoru’nu tasarladı.'
         ]
       },
       {
-        org: 'Teknik Lise — Bilişim Teknolojileri',
-        role: '12. Sınıf Öğrencisi · İzmir',
-        period: 'Devam Ediyor',
+        org: 'Teknik lise, bilişim teknolojileri',
+        role: '12. sınıf öğrencisi, İzmir',
+        period: 'Devam ediyor',
         points: [
-          'Yazılım geliştirme, web teknolojileri, gömülü sistemler ve yapay zekâ odaklı teknik eğitim.',
-          'HTML ve CSS Sertifikası sahibi.'
+          'Yazılım, web, gömülü sistemler ve yapay zekâ üzerine teknik eğitim.',
+          'HTML ve CSS sertifikası var.'
         ]
       }
     ],
     en: [
       {
         org: 'Raintiger Studio',
-        role: 'Founder & Developer',
-        period: 'Dec 2026 – Present',
+        role: 'Founder and developer',
+        period: 'December 2026 – now',
         points: [
-          'Founded an independent software & mobile game studio; shipped Güzel İşim (free privacy-first Android job-matching app) under this umbrella.',
+          'Founded an independent game studio and published the free job app Güzel İşim under it.',
           'Developing three Android titles (Çınar Apartmanı, Buzul Dalışı, Gevrek ve Çay Büfe) with Godot and GDScript.'
         ]
       },
       {
         org: 'Aliağa Robotik',
-        role: 'IT Intern',
-        period: '2026 – Present',
+        role: 'IT intern',
+        period: '2026 – now',
         points: [
-          'Engineered and deployed an offline Ders Kütüphanesi (~40 GB, 77 lessons) across all institutional PCs plus single-file Android tablet APKs.',
+          'Put about 40 GB of lessons, 77 in total, into one app that works offline and installed it on every PC. Built single-file APKs for the tablets.',
           'Developing the Yarışma Merkezi web portal for project tracking, parent links, and QR-powered TV Exhibition Mode.',
-          'Designed Devre Doktoru (Arduino UNO smart breadboard) directly from recurring student circuit-debugging bottlenecks.'
+          'Designed Devre Doktoru, based on an Arduino UNO, after seeing the same circuit faults again and again in class.'
         ]
       },
       {
-        org: 'Technical High School — Information Technologies',
-        role: '12th Grade Student · İzmir',
+        org: 'Technical high school, information technologies',
+        role: '12th grade student, İzmir',
         period: 'Ongoing',
         points: [
           'Hands-on technical curriculum focused on software development, web technologies, embedded electronics, and applied AI.',
@@ -958,37 +886,37 @@ window.PORTFOLIO_DATA = {
   skills: {
     tr: [
       {
-        group: 'Programlama Dilleri',
-        items: ['Python', 'JavaScript', 'C++', 'Java', 'HTML & CSS', 'GDScript']
+        group: 'Diller',
+        items: ['Python', 'JavaScript', 'C++', 'Java', 'HTML ve CSS', 'GDScript']
       },
       {
-        group: 'Yapay Zekâ & Veri',
-        items: ['scikit-learn', 'Model Damıtma', 'Gemini Live API', 'Çoklu Ajan Sistemleri', 'Görüntü Tanıma', 'Claude']
+        group: 'Yapay zekâ',
+        items: ['scikit-learn', 'model damıtma', 'Gemini Live API', 'çoklu ajan sistemleri', 'görüntü tanıma', 'Claude']
       },
       {
-        group: 'Donanım & Gömülü Sistemler',
-        items: ['Arduino UNO', 'ESP32', 'ESP32-CAM', 'MPU6050', 'Web Serial', 'Breadboard Prototipleme']
+        group: 'Donanım',
+        items: ['Arduino UNO', 'ESP32', 'ESP32-CAM', 'MPU6050', 'Web Serial', 'breadboard']
       },
       {
-        group: 'Platformlar & Araçlar',
+        group: 'Platform ve araçlar',
         items: ['Android (Java)', 'Playwright', 'GitHub Actions', 'Cloudflare Workers', 'Three.js', 'Godot', 'Tailscale']
       }
     ],
     en: [
       {
         group: 'Languages',
-        items: ['Python', 'JavaScript', 'C++', 'Java', 'HTML & CSS', 'GDScript']
+        items: ['Python', 'JavaScript', 'C++', 'Java', 'HTML and CSS', 'GDScript']
       },
       {
-        group: 'AI & Machine Learning',
-        items: ['scikit-learn', 'Model Distillation', 'Gemini Live API', 'Multi-Agent Systems', 'Computer Vision', 'Claude']
+        group: 'AI',
+        items: ['scikit-learn', 'model distillation', 'Gemini Live API', 'multi-agent systems', 'computer vision', 'Claude']
       },
       {
-        group: 'Hardware & Embedded',
-        items: ['Arduino UNO', 'ESP32', 'ESP32-CAM', 'MPU6050', 'Web Serial', 'Circuit Prototyping']
+        group: 'Hardware',
+        items: ['Arduino UNO', 'ESP32', 'ESP32-CAM', 'MPU6050', 'Web Serial', 'breadboard']
       },
       {
-        group: 'Platforms & Tooling',
+        group: 'Platforms and tools',
         items: ['Android (Java)', 'Playwright', 'GitHub Actions', 'Cloudflare Workers', 'Three.js', 'Godot', 'Tailscale']
       }
     ]
@@ -997,60 +925,54 @@ window.PORTFOLIO_DATA = {
   principles: {
     tr: [
       {
-        num: '01',
-        title: 'Fikirden Çalışan Ürüne',
-        body: 'Bir problem gördüğümde konuşmakla kalmıyor, kısa sürede çalışan bir ilk sürüm çıkarıyorum. Küçük Okur, Güzel İşim ve KAPTORIX böyle doğdu.'
+        title: 'Önce çalışan bir sürüm',
+        body: 'Bir sorun gördüğümde kısa sürede çalışan bir ilk sürüm çıkarıyorum. Küçük Okur, Güzel İşim ve KAPTORIX böyle başladı.'
       },
       {
-        num: '02',
-        title: 'Sahadaki Gerçek Sorunlar',
-        body: 'Aliağa Robotik stajında derslerin internete takıldığını görünce 77 dersi çevrimdışı hale getirdim; kablo hataları dersleri durdurunca Devre Doktoru’nu tasarladım.'
+        title: 'Sorunu yerinde görüyorum',
+        body: 'Stajda derslerin internete takıldığını görünce 77 dersi çevrimdışı hâle getirdim. Kablo hataları dersi durdurunca Devre Doktoru’nu tasarladım.'
       },
       {
-        num: '03',
-        title: 'Ekip & Profesyonel Hedef',
-        body: 'Okul bitince güçlü bir mühendislik kültürü olan bir ekipte, gerçek kullanıcıya dokunan ürünler geliştirebileceğim bir ofiste çalışmak istiyorum.'
+        title: 'İyi bir ekip arıyorum',
+        body: 'Okul bitince gerçek kullanıcıya dokunan ürünler yapan bir ekipte, bir ofiste çalışmak istiyorum.'
       }
     ],
     en: [
       {
-        num: '01',
-        title: 'Bias Toward Working Software',
-        body: 'When I spot a real problem, I move straight to a working v1. Küçük Okur, Güzel İşim, and KAPTORIX all started as practical solutions to everyday friction.'
+        title: 'A working version first',
+        body: 'When I see a problem, I get a first working version out quickly. Küçük Okur, Güzel İşim and KAPTORIX all started this way.'
       },
       {
-        num: '02',
-        title: 'Grounded in Field Problems',
-        body: 'At Aliağa Robotik, offline outages led me to build a 77-lesson local platform, and repetitive circuit debugging inspired Devre Doktoru.'
+        title: 'I look at the problem up close',
+        body: 'When I saw lessons stop because of the internet, I made 77 of them work offline. When wiring mistakes stopped the class, I designed Devre Doktoru.'
       },
       {
-        num: '03',
-        title: 'Ready for a Product Team',
-        body: 'Upon graduation, I am eager to join a strong engineering team in an office environment where I can ship reliable software and keep raising my bar.'
+        title: 'I am looking for a good team',
+        body: 'After school I want to work in an office with a team that makes products for real users.'
       }
     ]
   },
 
   cvMeta: {
     tr: {
-      role: 'Yapay Zekâ, Yazılım ve Gömülü Sistem Geliştiricisi',
+      role: 'Yapay zekâ, yazılım ve gömülü sistem geliştiricisi',
       location: 'İzmir, Türkiye',
-      summaryTitle: 'PROFİL ÖZETİ',
+      summaryTitle: 'Profil',
       summary:
-        'Gerçek saha problemlerini uçtan uca çalışan ürünlere dönüştüren Bilişim Teknolojileri 12. sınıf öğrencisi, Aliağa Robotik stajyeri ve Raintiger Studio kurucusu. 100 KB’lık çevrimdışı NLP modeli (Küçük Okur), gizlilik odaklı Android uygulaması (Güzel İşim), kurum geneli çevrimdışı eğitim platformu (77 ders) ve Arduino/ESP32 donanım prototipleri geliştirdi. Mezuniyet sonrası güçlü bir yazılım/yapay zekâ ekibinde görev almayı hedefliyor.',
-      expTitle: 'DENEYİM & EĞİTİM',
-      projTitle: 'ÖNE ÇIKAN PROJELER',
-      skillsTitle: 'TEKNİK YETKİNLİKLER'
+        'Teknik lisede bilişim okuyan 12. sınıf öğrencisi, Aliağa Robotik’te stajyer ve Raintiger Studio’nun kurucusu. İş ilanlarını okuyan 100 KB’lık kendi modelini (Küçük Okur) eğitti, bu modeli kullanan Android uygulaması Güzel İşim’i yayınladı, kurumun 77 dersini internetsiz çalışan bir uygulamada topladı. Arduino ve ESP32 ile donanım prototipleri geliştiriyor. Mezun olunca bir yazılım ya da yapay zekâ ekibinde çalışmak istiyor.',
+      expTitle: 'Deneyim ve eğitim',
+      projTitle: 'Projeler',
+      skillsTitle: 'Teknolojiler'
     },
     en: {
-      role: 'AI, Software & Embedded Systems Developer',
+      role: 'AI, software and embedded systems developer',
       location: 'İzmir, Turkey',
-      summaryTitle: 'EXECUTIVE SUMMARY',
+      summaryTitle: 'Profile',
       summary:
-        'Hands-on Grade 12 Information Technologies student, IT Intern at Aliağa Robotik, and Founder of Raintiger Studio who ships end-to-end systems from problem discovery to production. Built a 100 KB offline NLP model outperforming Gemini (89% vs 80%), a live privacy-first Android app (Güzel İşim), an institution-wide offline 77-lesson platform, and Arduino/ESP32 hardware prototypes. Seeking a junior software/AI engineering role upon graduation.',
-      expTitle: 'EXPERIENCE & EDUCATION',
-      projTitle: 'KEY PROJECTS',
-      skillsTitle: 'TECHNICAL SKILLS'
+        '12th grade IT student at a technical high school, intern at Aliağa Robotik and founder of Raintiger Studio. Trained his own 100 KB model that reads job ads (Küçük Okur), published the Android app that uses it (Güzel İşim) and put 77 lessons into an app that works offline. Builds hardware prototypes with Arduino and ESP32. Wants to join a software or AI team after graduation.',
+      expTitle: 'Experience and education',
+      projTitle: 'Projects',
+      skillsTitle: 'Technologies'
     }
   }
 };
