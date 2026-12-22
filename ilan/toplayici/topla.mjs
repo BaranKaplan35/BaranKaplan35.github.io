@@ -172,6 +172,8 @@ async function ozelTopla(page, { il, maxSayfa, maxDetay }) {
     }
     if (satir.length) {
       const t = today();
+      const koru = iskur.korunacak(eski.ilanlar, satir, t);
+      if (koru.length) { sonuc.push(...koru); st.korunan = koru.length; }
       const ilanlar = sonuc.filter(i => !i.sonBasvuru || i.sonBasvuru >= t).sort((a, b) => (b.eklendi || '').localeCompare(a.eklendi || '') || (a.sonBasvuru || '9').localeCompare(b.sonBasvuru || '9'));
       for (const i of ilanlar) {
         const metin = i.sayfa && govde(i.sayfa); delete i.sayfa;
@@ -255,7 +257,8 @@ async function main() {
     const satir = await iskur.listele(page, { kamu: true });
     log.iskurKamu.listelenen = satir.length;
     const gorulen = new Set(satir.map(r => 'iskur-' + r.no));
-    for (const [id, i] of known) if (i.kaynak === 'İŞKUR' && !gorulen.has(id)) known.delete(id); // kapanan ilanlar
+    const koru = new Set(iskur.korunacak([...known.values()].filter(i => i.kaynak === 'İŞKUR' && i.tur !== 'typ'), satir, today()).map(i => i.id));
+    for (const [id, i] of known) if (i.kaynak === 'İŞKUR' && !gorulen.has(id) && !koru.has(id)) known.delete(id); // kapanan ilanlar
     for (const r of satir) {
       const id = 'iskur-' + r.no;
       if (known.has(id)) continue;

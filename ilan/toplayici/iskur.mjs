@@ -25,10 +25,35 @@ export function deneyimMetni(d) {
   return [y ? y + ' yıl' : '', a ? a + ' ay' : ''].filter(Boolean).join(' ');
 }
 
+// İŞKUR'un sitesi bazen saatlerce "The service is unavailable" (503) veriyor ya da hiç açılmıyor.
+// Hemen pes etme: aralarda bekleyerek birkaç kez daha dene (toplam en fazla ~20 dakika).
+const BEKLE = (process.env.ISKUR_BEKLE || '60,180,360,540').split(',').map(s => +s * 1000);
+export async function ac(page, url, secici) {
+  for (let i = 0; ; i++) {
+    try {
+      const r = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+      if (r && r.status() >= 500) throw new Error('İŞKUR sitesi kapalı (HTTP ' + r.status() + ')');
+      await page.waitForSelector(secici, { timeout: 30000 });
+      return i;
+    } catch (e) {
+      if (i >= BEKLE.length) throw e;
+      console.log(`İŞKUR açılmadı (${String(e).slice(0, 80)}), ${BEKLE[i] / 1000} sn sonra ${i + 2}. deneme`);
+      await wait(BEKLE[i]);
+    }
+  }
+}
+
+/** Liste, öncekinin yarısından kısa geldiyse site büyük ihtimalle yarıda kesildi:
+ *  listede görünmeyen eski ilanları silme, süresi dolmamış olanları geri ver. */
+export function korunacak(eskiler, satir, bugun) {
+  if (eskiler.length < 30 || satir.length >= eskiler.length * 0.5) return [];
+  const gorulen = new Set(satir.map(r => 'iskur-' + r.no));
+  return eskiler.filter(i => !gorulen.has(i.id) && (!i.sonBasvuru || i.sonBasvuru >= bugun));
+}
+
 /** Arama sayfasında işyeri türü ve il seçip tüm sayfaları gezer. */
 export async function listele(page, { kamu, il = null, maxSayfa = 120 }) {
-  await page.goto(ARA, { waitUntil: 'domcontentloaded', timeout: 60000 });
-  await page.waitForSelector('#ctl04_ctlIl', { timeout: 30000 });
+  await ac(page, ARA, '#ctl04_ctlIl');
   const radio = kamu ? '#ctl04_kamuRadio' : '#ctl04_ozelSektorRadio';
   if (!(await page.isChecked(radio))) {
     await page.click(radio);
@@ -145,8 +170,7 @@ export function ayniMi(iskur, ilan) {
 
 /** TYP (Toplum Yararına Program) başvuruları. Tablo başlıklarına göre okunur (sütun sırası değişse de bozulmaz). */
 export async function typ(page, il = null) {
-  await page.goto('https://esube.iskur.gov.tr/Typ/TypArama.aspx', { waitUntil: 'domcontentloaded', timeout: 60000 });
-  await page.waitForSelector('#ctl05_ctlAraIl', { timeout: 30000 });
+  await ac(page, 'https://esube.iskur.gov.tr/Typ/TypArama.aspx', '#ctl05_ctlAraIl');
   if (il) { await page.selectOption('#ctl05_ctlAraIl', { label: il.toLocaleUpperCase('tr-TR') }); await wait(1500); }
   await Promise.all([
     page.waitForNavigation({ timeout: 60000 }).catch(() => {}),
