@@ -1,12 +1,12 @@
 {
- "basla": "2026-12-21T21:40:20.989Z",
+ "basla": "2026-12-22T09:24:43.250Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
  "hatalar": [
   {
    "kaynak": "iskur-ozel-Ankara",
-   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx\nCall log:\n  - navigating to \"https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx\", waiting until \"domcontentloaded\"\n"
+   "hata": "TimeoutError: page.waitForSelector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#ctl04_ctlIl') to be visible\n"
   }
  ],
  "iskurOzel": {
@@ -15,5 +15,5 @@
    "okunan": 0
   }
  },
- "bitir": "2026-12-21T21:40:22.451Z"
+ "bitir": "2026-12-22T09:25:16.800Z"
 }
