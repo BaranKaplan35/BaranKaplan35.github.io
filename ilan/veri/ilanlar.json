@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T21:45:12.522Z",
+ "guncelleme": "2026-12-22T09:38:17.697Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -498,46 +498,6 @@
    "ozet": "Sivas Bilim ve Teknoloji Üniversitesi Rektörlüğü, 657 sayılı Kanunun 4/B maddesi kapsamında KPSS (P94) puan sıralamasına göre 2 erkek Teknisyen alacaktır. Başvurular Kariyer Kapısı üzerinden online yapılacaktır.",
    "v": 2,
    "eklendi": "2026-12-09"
-  },
-  {
-   "id": "iskur-00009941874",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009941874&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009941874",
-   "kurum": "YUNAK BELEDİYE BAŞKANLIĞI",
-   "baslik": "Yunak Belediye Başkanlığı · Elektronik Haberleşme (Telekomünikasyon) Teknikeri",
-   "il": "Konya",
-   "ilce": "Yunak",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Elektronik Haberleşme (Telekomünikasyon) Teknikeri",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "ilce",
-   "ozelGrup": null,
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-22",
-   "ozet": "Yunak Belediye Başkanlığı, Yunak için 1 Elektronik Haberleşme (Telekomünikasyon) Teknikeri alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-18"
   },
   {
    "id": "2301151",
@@ -1099,91 +1059,6 @@
    "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YegEB1k63H2O4Q%2bNaWBtfA%3d%3d&isyeriTuru=Kamu"
   },
   {
-   "id": "iskur-00009942540",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=uGHJsRr1aDg%2bcDSAcWwnEQ%3d%3d&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009942540",
-   "kurum": "İZMİR DSİ 2.BÖLGE MÜDÜRLÜĞÜ",
-   "baslik": "İzmir Dsi 2.bölge Müdürlüğü · Büro İşçisi",
-   "il": "İzmir",
-   "ilce": "Bornova",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Büro İşçisi",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": "engelli",
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-25",
-   "ozet": "İzmir Dsi 2.bölge Müdürlüğü, Bornova için 1 Büro İşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
-    "17) Ataması Yapılacak Olan Aday Doğrudan Noter Kurasıyla Belirlenecektir. (sınava Tabi Tutulmaksızın) Noter Kura Çekimi İle Açık İş Sayısı K"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-21"
-  },
-  {
-   "id": "iskur-00009942580",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=boxFDAhGCYw8UmTMFXFEbA%3d%3d&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009942580",
-   "kurum": "KAYSERİ KARAYOLLARI6.BÖLGE MÜDÜRLÜĞÜ",
-   "baslik": "Kayseri Karayolları6.bölge Müdürlüğü · Beden İşçisi (Genel)",
-   "il": "Kayseri",
-   "ilce": "Melikgazi",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Beden İşçisi (Genel)",
-     "sayi": 1,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": null,
-     "cinsiyet": "erkek"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": "engelli",
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-25",
-   "ozet": "Kayseri Karayolları6.bölge Müdürlüğü, Melikgazi için 1 Beden İşçisi (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Sadece \"Engelli\" belgesi olanlar başvurabilir"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-21"
-  },
-  {
    "id": "2304234",
    "url": "https://www.ilan.gov.tr/ilan/2304234/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim-ve-orman-bakanligi-turkiye-su-enstitusu-baskanligi-sozlesmeli-personel-alim-ilani",
    "kurum": "TÜRKİYE SU ENSTİTÜSÜ",
@@ -1600,6 +1475,67 @@
    "ozet": "Diyanet İşleri Başkanlığı, merkez teşkilatında istihdam edilmek üzere KPSS P3 puanı ile 3 muhasebeci alacaktır. Başvurular sinav.diyanet.gov.tr adresi üzerinden yapılacaktır.",
    "v": 2,
    "eklendi": "2026-12-17"
+  },
+  {
+   "id": "2333795",
+   "url": "https://www.ilan.gov.tr/ilan/2333795/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-8-939-surekli-isci-alacak",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "SAĞLIK BAKANLIĞI",
+   "ilanNo": "DPB845696",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-22",
+   "baslik": "Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "isci",
+   "kadroSayisi": 8939,
+   "kadrolar": [
+    {
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 7209,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "ilkokul",
+     "bolum": "En az 5 yıllık ilkokul mezunu olmak",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Güvenlik Görevlisi (Silahsız)",
+     "sayi": 874,
+     "ogrenimMin": "ortaokul",
+     "ogrenimMax": "lisans",
+     "bolum": "İlköğretim, ortaokul, ortaöğretim, önlisans veya lisans mezunu olmak",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 856,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": "Sağlık Hizmetleri Alanı - Hemşire Yardımcılığı, Ebe Yardımcılığı, Sağlık Bakım Teknisyenliği dalı",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": 40,
+   "ikamet": "il",
+   "basvuruYolu": "İŞKUR",
+   "basvuruBaslangic": "2026-12-22",
+   "sonBasvuru": "2026-12-28",
+   "iptal": false,
+   "ekSartlar": [
+    "18 yaşını tamamlamış olmak",
+    "Güvenlik görevlisi için silahsız özel güvenlik kimlik kartına sahip olmak",
+    "Emeklilik, yaşlılık veya malullük aylığı almamak",
+    "Sağlık Bakanlığı merkez ve taşra teşkilatında sürekli işçi kadrosunda görev yapıyor olmamak"
+   ],
+   "ozet": "Sağlık Bakanlığı taşra teşkilatında istihdam edilmek üzere ilkokul, lise ve üzeri mezuniyetlerden toplam 8.939 sürekli işçi alacaktır. Başvurular İŞKUR üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-22",
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=s4Of5P%2f4usGWlWpx9qy6gQ%3d%3d&isyeriTuru=Kamu"
   },
   {
    "id": "2307838",
@@ -2933,6 +2869,95 @@
    "ozet": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı bünyesinde istihdam edilmek üzere 6 Müfettiş Yardımcısı alınacaktır. Başvurular lisans mezuniyet şartı ve KPSSP48 puanı ile Kariyer Kapısı üzerinden yapılacaktır.",
    "v": 2,
    "eklendi": "2026-12-18"
+  },
+  {
+   "id": "2333787",
+   "url": "https://www.ilan.gov.tr/ilan/2333787/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0vakiflar%C2%A0genel%C2%A0mudurlugu-mufettis-yardimciligi-giris-sinavi-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "VAKIFLAR GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "DPB845695",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-22",
+   "baslik": "Vakıflar Genel Müdürlüğü Müfettiş Yardımcılığı İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 8,
+   "kadrolar": [
+    {
+     "unvan": "Müfettiş Yardımcısı",
+     "sayi": 8,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "hukuk, siyasal bilgiler, iktisat, işletme, İİBF",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP48"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-28",
+   "sonBasvuru": "2027-01-15",
+   "iptal": false,
+   "ekSartlar": [
+    "2025 veya 2026 KPSS P48 puan türünden en az 80 puan almış olmak",
+    "Son 5 yıl içinde YDS/e-YDS'den Almanca, Arapça, Fransızca veya İngilizce dillerinden en az 50 puan almış olmak",
+    "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak"
+   ],
+   "ozet": "Vakıflar Genel Müdürlüğü, en az dört yıllık lisans mezunu adaylar arasından 8 Müfettiş Yardımcısı alımı için Kariyer Kapısı üzerinden başvuru kabul etmektedir.",
+   "v": 2,
+   "eklendi": "2026-12-22"
+  },
+  {
+   "id": "2333779",
+   "url": "https://www.ilan.gov.tr/ilan/2333779/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0vakiflar%C2%A0genel%C2%A0mudurlugunden-mufettis-yardimciligi-giris-sinavi-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "VAKIFLAR GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "DPB845694",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-22",
+   "baslik": "Vakıflar Genel Müdürlüğü Müfettiş Yardımcılığı Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 8,
+   "kadrolar": [
+    {
+     "unvan": "Müfettiş Yardımcısı",
+     "sayi": 8,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "hukuk, siyasal bilgiler, iktisat, işletme, iktisadî ve idarî bilimler fakülteleri veya denkliği kabul edilen yükseköğretim kurumları",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP48"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": 35,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-28",
+   "sonBasvuru": "2027-01-15",
+   "iptal": false,
+   "ekSartlar": [
+    "Son beş yıl içinde YDS/e-YDS'den (Almanca, Arapça, Fransızca veya İngilizce) en az 50 puan almış olmak",
+    "01.01.1992 ve daha sonra doğanlar başvurabilecektir"
+   ],
+   "ozet": "Vakıflar Genel Müdürlüğü tarafından 8 Müfettiş Yardımcısı alınacaktır. Başvurular lisans mezunu adaylar arasından KPSS P48 ve YDS şartıyla Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-22"
   },
   {
    "id": "2312483",
