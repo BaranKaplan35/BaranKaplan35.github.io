@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T20:05:39.067Z",
+ "guncelleme": "2026-12-22T22:27:46.938Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -274,7 +274,7 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1007
+   "adet": 969
   },
   {
    "il": "Manisa",
@@ -294,7 +294,7 @@
   {
    "il": "Bursa",
    "dosya": "ozel-bursa.json",
-   "adet": 1175
+   "adet": 1121
   },
   {
    "il": "Kocaeli",
@@ -303,202 +303,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "2316219",
-   "url": "https://www.ilan.gov.tr/ilan/2316219/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-t-c-istanbul-universitesi-cerrahpasa-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA REKTÖRLÜĞÜ",
-   "ilanNo": "DPB845643",
-   "sehir": "İSTANBUL",
-   "yayim": "2026-12-05",
-   "baslik": "İstanbul Üniversitesi-Cerrahpaşa Sözleşmeli Personel Alım İlanı",
-   "il": "İstanbul",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 59,
-   "kadrolar": [
-    {
-     "unvan": "Destek Personeli (Hasta Bakımı ve Temizliği)",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": "Ortaöğretim kurumlarının hasta ve yaşlı hizmetleri alanı ve dalları",
-     "cinsiyet": "erkek"
-    },
-    {
-     "unvan": "Teknisyen (Makine Bakım Onarım Teknisyeni)",
-     "sayi": 2,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": "Meslek Liselerinin Makine Teknolojisi alanı Makine Bakım Onarım dalı",
-     "cinsiyet": "erkek"
-    },
-    {
-     "unvan": "Hemşire",
-     "sayi": 56,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Hemşirelik Bölümü",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P94",
-     "P3"
-    ],
-    "tabanPuan": 50
-   },
-   "yasUst": 35,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-05",
-   "sonBasvuru": "2026-12-22",
-   "iptal": false,
-   "ekSartlar": [
-    "Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak",
-    "Destek personeli ve teknisyen erkek adaylar için askerliği yapmış olmak",
-    "Adayların Kariyer Kapısı başvurusu sonrası 'Aday Başvuru Bilgileri' belgesini şahsen teslim etmesi gerekmektedir",
-    "Vardiyalı çalışma düzenine uyum göstermek"
-   ],
-   "ozet": "İstanbul Üniversitesi-Cerrahpaşa Rektörlüğü bünyesinde istihdam edilmek üzere 59 sözleşmeli personel (hemşire, teknisyen, destek personeli) alınacaktır. Başvurular Kariyer Kapısı üzerinden elektronik olarak yapılmakla birlikte çıktısının şahsen teslim edilmesi gerekmektedir.",
-   "v": 2,
-   "eklendi": "2026-12-08"
-  },
-  {
-   "id": "2317721",
-   "url": "https://www.ilan.gov.tr/ilan/2317721/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-alanya%C2%A0alaaddin%C2%A0keykubat%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilanNo": "DPB845644",
-   "sehir": "ANTALYA",
-   "yayim": "2026-12-08",
-   "baslik": "Alanya Alaaddin Keykubat Üniversitesi 4/B Sözleşmeli Personel Alım İlanı",
-   "il": "Antalya",
-   "ilce": "Alanya",
-   "tur": "sozlesmeli",
-   "kadroSayisi": 18,
-   "kadrolar": [
-    {
-     "unvan": "Psikolog",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Psikoloji",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Mühendis",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Makine Mühendisliği ve İlgili Bölümler",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Tekniker",
-     "sayi": 1,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": "Biyomedikal Cihaz Teknolojisi",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Sağlık Teknikeri",
-     "sayi": 9,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": "Ağız ve Diş Sağlığı, Laboratuvar, İlk ve Acil Yardım",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Büro Personeli",
-     "sayi": 6,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "İİBF ve Siyasal Bilgiler İlgili Bölümleri",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Destek Personeli (Temizlik)",
-     "sayi": 5,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": "Ortaöğretim (Lise) Mezunu",
-     "cinsiyet": "kadin"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P3",
-     "P93",
-     "P94"
-    ],
-    "tabanPuan": 60
-   },
-   "yasUst": 35,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-08",
-   "sonBasvuru": "2026-12-22",
-   "iptal": false,
-   "ekSartlar": [
-    "35 yaş sınırı (bazı kadrolar için)",
-    "Örgün öğretimde kayıtlı olmama şartı",
-    "Her aday yalnızca bir pozisyona başvurabilir"
-   ],
-   "ozet": "Alanya Alaaddin Keykubat Üniversitesi çeşitli unvanlarda 18 sözleşmeli personel alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-12-09"
-  },
-  {
-   "id": "2317757",
-   "url": "https://www.ilan.gov.tr/ilan/2317757/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sivas-bilim-ve-teknoloji-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilanNo": "DPB845645",
-   "sehir": "SİVAS",
-   "yayim": "2026-12-08",
-   "baslik": "Sivas Bilim ve Teknoloji Üniversitesi Sözleşmeli Personel Alımı",
-   "il": "Sivas",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 2,
-   "kadrolar": [
-    {
-     "unvan": "Teknisyen",
-     "sayi": 2,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": "Makine Teknolojisi veya Makine ve Tasarım Teknolojisi",
-     "cinsiyet": "erkek"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P94"
-    ],
-    "tabanPuan": 60
-   },
-   "yasUst": 35,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-08",
-   "sonBasvuru": "2026-12-22",
-   "iptal": false,
-   "ekSartlar": [
-    "Bir yükseköğretim kurumunda ön lisans veya lisans örgün eğitiminde kaydı olmamak",
-    "Vardiyalı çalışma sistemine uygun olmak",
-    "Belirli pozisyonlar için en az 2 yıl mesleki deneyim şartı",
-    "Askerlik hizmetini yapmış, muaf veya tecilli olmak"
-   ],
-   "ozet": "Sivas Bilim ve Teknoloji Üniversitesi Rektörlüğü, 657 sayılı Kanunun 4/B maddesi kapsamında KPSS (P94) puan sıralamasına göre 2 erkek Teknisyen alacaktır. Başvurular Kariyer Kapısı üzerinden online yapılacaktır.",
-   "v": 2,
-   "eklendi": "2026-12-09"
-  },
   {
    "id": "2301151",
    "url": "https://www.ilan.gov.tr/ilan/2301151/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-kultur-ve-turizm-uzman-yardimciligi-yarisma-sinav-ilani",
@@ -1059,6 +863,97 @@
    "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YegEB1k63H2O4Q%2bNaWBtfA%3d%3d&isyeriTuru=Kamu"
   },
   {
+   "id": "iskur-00009942540",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=uGHJsRr1aDg%2bcDSAcWwnEQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009942540",
+   "kurum": "İZMİR DSİ 2.BÖLGE MÜDÜRLÜĞÜ",
+   "baslik": "İzmir Dsi 2.bölge Müdürlüğü · Büro İşçisi",
+   "il": "İzmir",
+   "ilce": "Bornova",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Büro İşçisi",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-25",
+   "ozet": "İzmir Dsi 2.bölge Müdürlüğü, Bornova için 1 Büro İşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "17) Ataması Yapılacak Olan Aday Doğrudan Noter Kurasıyla Belirlenecektir. (sınava Tabi Tutulmaksızın) Noter Kura Çekimi İle Açık İş Sayısı K"
+   ],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-23"
+  },
+  {
+   "id": "iskur-00009942580",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=boxFDAhGCYw8UmTMFXFEbA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009942580",
+   "kurum": "KAYSERİ KARAYOLLARI6.BÖLGE MÜDÜRLÜĞÜ",
+   "baslik": "Kayseri Karayolları6.bölge Müdürlüğü · Beden İşçisi (Genel)",
+   "il": "Kayseri",
+   "ilce": "Melikgazi",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-25",
+   "ozet": "Kayseri Karayolları6.bölge Müdürlüğü, Melikgazi için 1 Beden İşçisi (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir"
+   ],
+   "nitelik": null,
+   "ucret": {
+    "yazi": "Günlük 2.665 TL",
+    "enAz": 2665,
+    "enCok": 2665,
+    "donem": "gun"
+   },
+   "v": 2,
+   "eklendi": "2026-12-23"
+  },
+  {
    "id": "2304234",
    "url": "https://www.ilan.gov.tr/ilan/2304234/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim-ve-orman-bakanligi-turkiye-su-enstitusu-baskanligi-sozlesmeli-personel-alim-ilani",
    "kurum": "TÜRKİYE SU ENSTİTÜSÜ",
@@ -1535,7 +1430,47 @@
    "ozet": "Sağlık Bakanlığı taşra teşkilatında istihdam edilmek üzere ilkokul, lise ve üzeri mezuniyetlerden toplam 8.939 sürekli işçi alacaktır. Başvurular İŞKUR üzerinden yapılacaktır.",
    "v": 2,
    "eklendi": "2026-12-22",
-   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=s4Of5P%2f4usGWlWpx9qy6gQ%3d%3d&isyeriTuru=Kamu"
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ui1xfOWAxIqhJ52zqzD6RQ%3d%3d&isyeriTuru=Kamu"
+  },
+  {
+   "id": "iskur-00009944735",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Em4AlyXtVq2Zyub%2bb1tlIw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009944735",
+   "kurum": "MERSİN YENİŞEHİR BELEDİYE BAŞKANLIĞI",
+   "baslik": "Mersin Yenişehir Belediye Başkanlığı · Beden İşçisi (Genel)",
+   "il": "Mersin",
+   "ilce": "Yenişehir",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 70,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 70,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-28",
+   "ozet": "Mersin Yenişehir Belediye Başkanlığı, Yenişehir için 70 Beden İşçisi (Genel) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 2,
+   "eklendi": "2026-12-23"
   },
   {
    "id": "2307838",

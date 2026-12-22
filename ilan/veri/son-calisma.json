@@ -1,20 +1,24 @@
 {
- "basla": "2026-12-22T20:02:29.758Z",
- "listelenen": 153,
+ "basla": "2026-12-22T21:36:46.101Z",
+ "listelenen": 145,
  "yeni": 2,
  "okunan": 2,
  "hatalar": [
   {
-   "kaynak": "iskur-kamu",
-   "hata": "TimeoutError: page.waitForSelector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#ctl04_ctlIl') to be visible\n"
+   "id": "iskur-00009940984",
+   "hata": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ym50GDSRDHw%2fPLSDwTnXAw%3d%3d&isyeriTuru=Kamu\", waiting u"
+  },
+  {
+   "id": "iskur-00009938808",
+   "hata": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=SgG6A%2fbU%2fRyufDmq1JzCcg%3d%3d&isyeriTuru=Kamu\", waiting"
   }
  ],
  "iskurKamu": {
-  "listelenen": 0,
-  "okunan": 0
+  "listelenen": 160,
+  "okunan": 3
  },
  "typ": 0,
- "osym": "robots.txt izin vermiyor",
- "bitir": "2026-12-22T20:05:39.136Z",
+ "osym": 12,
+ "bitir": "2026-12-22T22:27:47.041Z",
  "toplam": 81
 }
