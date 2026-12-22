@@ -170,7 +170,7 @@ window.PORTFOLIO_DATA = {
         { k: 'Şu an', v: 'Aliağa Robotik’te bilişim stajyeri' },
         { k: 'Stüdyo', v: 'Raintiger Studio’nun kurucusu' },
         { k: 'Okul', v: 'Teknik lise bilişim, 12. sınıf' },
-        { k: 'Yayında', v: 'Güzel İşim (Android) ve Küçük Okur' }
+        { k: 'Kullanımda', v: 'Güzel İşim ve 24 bilgisayarda Ders Kütüphanesi' }
       ]
     },
     en: {
@@ -178,7 +178,7 @@ window.PORTFOLIO_DATA = {
         { k: 'Now', v: 'IT intern at Aliağa Robotik' },
         { k: 'Studio', v: 'Founder of Raintiger Studio' },
         { k: 'School', v: 'Technical high school, IT, 12th grade' },
-        { k: 'Published', v: 'Güzel İşim (Android) and Küçük Okur' }
+        { k: 'In use', v: 'Güzel İşim, and Ders Kütüphanesi on 24 computers' }
       ]
     }
   },
@@ -187,6 +187,7 @@ window.PORTFOLIO_DATA = {
     {
       id: 'okur',
       cat: 'ai',
+      wide: true,
       statusType: 'live',
       mediaType: 'image',
       mediaSrc: 'img/okur.jpg',
@@ -197,9 +198,30 @@ window.PORTFOLIO_DATA = {
         category: 'Yapay zekâ modeli',
         status: 'Canlı',
         title: 'Küçük Okur',
-        lead: 'Türkçe iş ilanını okuyup yaş, ehliyet, deneyim gibi şartları çıkaran 100 KB’lık model.',
-        desc: '3.342 ilan topladım, 2.611’ini Gemini’ye işaretlettim ve onlarla kendi küçük modelimi eğittim. İnternetsiz, doğrudan tarayıcıda çalışıyor. Güzel İşim’deki özel sektör ilanlarını da o okuyor.',
-        highlights: ['150 test ilanının 134’ü hatasız, Gemini’de 120', 'Bir ilanı 0,3 milisaniyede okuyor', '100 KB, internetsiz çalışıyor'],
+        lead: 'Kendi eğittiğim yapay zekâ modeli. Türkçe iş ilanını okuyup yaş, ehliyet, deneyim gibi şartları çıkarıyor.',
+        desc: 'Büyük modelin işaretlediği ilanlardan öğrenen küçük bir model. İnternetsiz, doğrudan tarayıcıda çalışıyor. Güzel İşim’deki özel sektör ilanlarını da o okuyor.',
+        highlights: [],
+        stats: [
+          { v: '3.342', l: 'ilanın metnini topladım' },
+          { v: '2.611', l: 'ilanı Gemini işaretledi, model bunlardan öğrendi' },
+          { v: '400', l: 'ilandaki tutarsız işaretler düzeltildi' },
+          { v: '100 KB', l: 'modelin boyutu' }
+        ],
+        statsTitle: 'Nasıl eğittim',
+        exam: {
+          title: 'Gemini ile aynı sınav',
+          total: 150,
+          names: ['Küçük Okur', 'Gemini'],
+          barLabel: '150 yeni ilandan hatasız okuduğu',
+          bars: [134, 120],
+          rows: [
+            ['Toplam hata', '19', '32'],
+            ['Bir ilanı okuma süresi', '0,3 ms', '590 ms'],
+            ['İnternet', 'Gerekmiyor', 'Gerekiyor']
+          ],
+          note: 'Gemini’nin süresine internet de dahil. Cevap anahtarını yapay zekâ hazırladı, tek tek elle denetlenmedi.',
+          link: 'Bütün sonuçlar'
+        },
         liveLabel: 'Canlı dene',
         role: 'Tek başıma (Claude desteğiyle)',
         problemTitle: 'Büyük dil modeli her ilan için hem yavaş hem maliyetli.',
@@ -219,9 +241,30 @@ window.PORTFOLIO_DATA = {
         category: 'AI model',
         status: 'Live',
         title: 'Küçük Okur',
-        lead: 'A 100 KB model that reads Turkish job ads and pulls out requirements such as age, licence and experience.',
-        desc: 'I collected 3,342 job ads, had Gemini label 2,611 of them and trained my own small model on the result. It runs offline, directly in the browser, and reads the private-sector ads in Güzel İşim.',
-        highlights: ['134 of 150 test ads read without an error, 120 for Gemini', 'Reads one ad in 0.3 milliseconds', '100 KB, works offline'],
+        lead: 'An AI model I trained myself. It reads Turkish job ads and pulls out requirements such as age, licence and experience.',
+        desc: 'A small model that learned from ads labelled by a large one. It runs offline, directly in the browser, and reads the private-sector ads in Güzel İşim.',
+        highlights: [],
+        stats: [
+          { v: '3,342', l: 'ads collected' },
+          { v: '2,611', l: 'ads labelled by Gemini, the model learned from these' },
+          { v: '400', l: 'ads with inconsistent labels corrected' },
+          { v: '100 KB', l: 'size of the model' }
+        ],
+        statsTitle: 'How I trained it',
+        exam: {
+          title: 'The same test as Gemini',
+          total: 150,
+          names: ['Küçük Okur', 'Gemini'],
+          barLabel: 'Read without an error, out of 150 new ads',
+          bars: [134, 120],
+          rows: [
+            ['Total errors', '19', '32'],
+            ['Time to read one ad', '0.3 ms', '590 ms'],
+            ['Internet', 'Not needed', 'Needed']
+          ],
+          note: 'Gemini’s time includes the network. The answer key was prepared by an AI and not checked one by one by hand.',
+          link: 'All results'
+        },
         liveLabel: 'Try it live',
         role: 'Solo developer (with Claude assistance)',
         problemTitle: 'A large model is too slow and too limited for every single ad.',
@@ -239,8 +282,76 @@ window.PORTFOLIO_DATA = {
       }
     },
     {
+      id: 'ders',
+      cat: 'product',
+      wide: true,
+      statusType: 'live',
+      mediaType: 'image',
+      mediaSrc: 'img/dersler-24.png',
+      modalMediaSrc: 'img/dersler-24.png',
+      livePath: null,
+      stack: ['JavaScript', 'HTML', 'Windows', 'Android'],
+      tr: {
+        category: 'Windows ve tablet uygulaması',
+        status: 'Kurumda kullanılıyor',
+        title: 'Ders Kütüphanesi',
+        mediaAlt: 'Piksel çizim: Ders Kütüphanesi’nin kullanıldığı 24 bilgisayar',
+        lead: 'Aliağa Robotik’te 24 bilgisayarda aktif kullanılan, internetsiz çalışan ders uygulaması.',
+        desc: 'İnternet kesilince ders de duruyordu. Bütün dersleri tek uygulamada topladım ve her bilgisayara kurdum. Güncellemesi tek tıkla yapılıyor, tabletler için de ayrı sürümü var.',
+        highlights: [],
+        stats: [
+          { v: '24', l: 'bilgisayarda aktif kullanılıyor' },
+          { v: '77', l: 'ders tek uygulamada' },
+          { v: '40 GB', l: 'içerik, internetsiz açılıyor' }
+        ],
+        liveLabel: null,
+        role: 'Aliağa Robotik için, tek başıma',
+        problemTitle: 'İnternet kesilince ders duruyordu.',
+        problem:
+          'Ders içerikleri internetteki bir platforma bağlıydı. Bağlantı kesildiğinde ya da servis kapandığında sınıf bekliyordu.',
+        solutionTitle: 'Her bilgisayar kendi kopyasıyla çalışıyor.',
+        solution:
+          'Yaklaşık 40 GB içeriği tek bir uygulamada topladım. Artık 24 bilgisayarın hepsinde kurulu ve açılması için internet gerekmiyor.',
+        steps: [
+          ['Önce sunucu denedim', 'Dersleri kurumdaki tek bir bilgisayardan dağıttım. Yavaş açılıyor ve donuyordu.'],
+          ['Yerel kopyaya geçtim', 'Her bilgisayara dersleri kendi içinde kurdum, güncellemeyi tek tıka indirdim.'],
+          ['Tabletler için ayrı sürüm yaptım', 'Dersleri içine gömülü tek dosyalık Android uygulaması hazırladım.']
+        ],
+        next: 'Bilişim derslerinin tablet sürümünü tamamlamak.'
+      },
+      en: {
+        category: 'Windows and tablet app',
+        status: 'In use',
+        title: 'Ders Kütüphanesi',
+        mediaAlt: 'Pixel drawing of the 24 computers that use Ders Kütüphanesi',
+        lead: 'A lesson app that works offline, in active use on 24 computers at Aliağa Robotik.',
+        desc: 'When the internet went down, the lesson stopped too. I put all the lessons into one app and installed it on every computer. Updating takes one click, and there is a separate version for tablets.',
+        highlights: [],
+        stats: [
+          { v: '24', l: 'computers use it' },
+          { v: '77', l: 'lessons in one app' },
+          { v: '40 GB', l: 'of content, opens offline' }
+        ],
+        liveLabel: null,
+        role: 'On my own, for Aliağa Robotik',
+        problemTitle: 'No internet meant no lesson.',
+        problem:
+          'The lessons depended on an online platform. When the connection dropped or the service went down, the class had to wait.',
+        solutionTitle: 'Every computer runs its own copy.',
+        solution:
+          'I put about 40 GB of content into a single app. It is now installed on all 24 computers and needs no internet to open.',
+        steps: [
+          ['I tried a server first', 'I served the lessons from one computer in the building. It was slow and kept freezing.'],
+          ['I moved to local copies', 'I installed the lessons on each computer and brought updating down to one click.'],
+          ['I made a tablet version', 'I built a single-file Android app with the lessons inside.']
+        ],
+        next: 'Finish the tablet version of the IT lessons.'
+      }
+    },
+    {
       id: 'guzelisim',
       cat: 'product',
+      wide: true,
       statusType: 'live',
       mediaType: 'phones',
       phoneImages: ['guzel-isim/img/liste.jpg', 'guzel-isim/img/detay.jpg'],
@@ -252,8 +363,13 @@ window.PORTFOLIO_DATA = {
         status: 'Yayında',
         title: 'Güzel İşim',
         lead: 'Sana uygun iş ilanlarını bulan ve neden uygun olduğunu söyleyen ücretsiz uygulama.',
-        desc: 'ilan.gov.tr ve İŞKUR ilanlarını günde 4 kez tarayıp şartlarını çıkarıyor. KPSS puanını, yaşını, eğitimini, ehliyetini ve ilçeni telefonun içinde karşılaştırıyor, bilgilerin sunucuya gitmiyor.',
-        highlights: ['İlanları günde 4 kez tarıyor', 'Bilgilerin telefonda kalıyor', 'Uygun ilan çıkınca bildirim gönderiyor'],
+        desc: 'ilan.gov.tr ve İŞKUR ilanlarını her gün tarayıp şartlarını çıkarıyor. KPSS puanını, yaşını, eğitimini, ehliyetini ve ilçeni telefonun içinde karşılaştırıyor, bilgilerin sunucuya gitmiyor.',
+        highlights: [],
+        stats: [
+          { v: '7.000+', l: 'özel sektör ilanı, kamu ilanları ayrıca' },
+          { v: '6', l: 'ilin özel sektör ilanlarına bakıyor' },
+          { v: '0 TL', l: 'tamamen ücretsiz' }
+        ],
         liveLabel: 'Uygulamayı gör',
         role: 'Tek başıma (Claude desteğiyle)',
         problemTitle: 'Mevcut uygulamalar ilanları yığıyor, uygunluğu kullanıcıya bırakıyor.',
@@ -261,9 +377,9 @@ window.PORTFOLIO_DATA = {
           'KPSS ve iş arama sürecindeki uygulamaların çoğu reklamlı veya ücretliydi; üstelik kullanıcının hangi ilana gerçekten başvurabileceğini tek tek kontrol etmesini gerektiriyordu.',
         solutionTitle: 'İlanları sunucu topluyor, eşleştirmeyi telefon yapıyor.',
         solution:
-          'Playwright ve GitHub Actions ile günde 4 kez resmi kaynakları tarayan bir toplayıcı yazdım. Kamu ilanlarını Gemini, özel sektörü Küçük Okur ayrıştırıyor. Eşleştirme tamamen telefonda yapıldığı için kişisel bilgiler sunucuya gitmiyor.',
+          'Playwright ve GitHub Actions ile resmi kaynakları her gün tarayan bir toplayıcı yazdım. Kamu ilanlarını Gemini, özel sektörü Küçük Okur ayrıştırıyor. Eşleştirme tamamen telefonda yapıldığı için kişisel bilgiler sunucuya gitmiyor.',
         steps: [
-          ['Tarama', 'Toplayıcı günde 4 kez ilan.gov.tr ve İŞKUR şartlarını çıkarır.'],
+          ['Tarama', 'Toplayıcı her gün ilan.gov.tr ve İŞKUR şartlarını çıkarır.'],
           ['Eşleştirme', 'Android uygulaması puan, yaş, eğitim ve ilçeyi cihazda doğrular.'],
           ['Bildirim', 'Uygun yeni ilan çıktığında bildirim gönderir ve gerekçeyi gösterir.']
         ],
@@ -274,8 +390,13 @@ window.PORTFOLIO_DATA = {
         status: 'Published',
         title: 'Güzel İşim',
         lead: 'A free app that finds the job ads that fit you and tells you why.',
-        desc: 'Scrapes ilan.gov.tr and İŞKUR four times daily. It compares your KPSS score, education, age, district and licence on the phone itself, so your details never go to a server.',
-        highlights: ['Scans the ads four times a day', 'Your details stay on the phone', 'Sends a notification when a fitting ad appears'],
+        desc: 'Scrapes ilan.gov.tr and İŞKUR every day. It compares your KPSS score, education, age, district and licence on the phone itself, so your details never go to a server.',
+        highlights: [],
+        stats: [
+          { v: '7,000+', l: 'private-sector ads, public ones on top' },
+          { v: '6', l: 'provinces covered for private-sector ads' },
+          { v: '0 TL', l: 'completely free' }
+        ],
         liveLabel: 'See the app',
         role: 'Solo developer (with Claude assistance)',
         problemTitle: 'Job apps dump raw listings without checking eligibility.',
@@ -283,9 +404,9 @@ window.PORTFOLIO_DATA = {
           'Existing apps were cluttered with ads or paywalls and forced candidates to read dense official PDFs to figure out whether they even qualified.',
         solutionTitle: 'The server collects the ads, the phone does the matching.',
         solution:
-          'Built a Node.js + Playwright scraper on GitHub Actions running 4× daily. Gemini parses public-sector rules while Küçük Okur parses private listings; the Java Android client evaluates matches locally and alerts users.',
+          'Built a Node.js + Playwright scraper on GitHub Actions that runs every day. Gemini parses public-sector rules while Küçük Okur parses private listings; the Java Android client evaluates matches locally and alerts users.',
         steps: [
-          ['Ingest', 'Automated pipeline fetches and structures official listings 4×/day.'],
+          ['Ingest', 'Automated pipeline fetches and structures official listings every day.'],
           ['Match Locally', 'Android WorkManager + JS Sandbox scores eligibility on-device.'],
           ['Notify', 'Sends push alerts with clear explanations of matched criteria.']
         ],
@@ -538,31 +659,6 @@ window.PORTFOLIO_DATA = {
         problem: 'Students building UNO/breadboard circuits lacked a simple offline way to control hardware from phones or diagnose power/wiring faults.',
         solution: 'Connects over Web Serial to spin up a live dashboard plus diagnostics (Board X-Ray, Pin Doctor, class mode). Successfully diagnosed ESP32-CAM brownout issues in real lab tests.',
         next: 'Integrate with Devre Doktoru into a unified classroom prototype.'
-      }
-    },
-    {
-      id: 'ders',
-      statusType: 'live',
-      stack: ['HTML', 'JavaScript', 'Windows App', 'Android APK'],
-      tr: {
-        title: 'Ders Kütüphanesi',
-        kind: 'Çevrimdışı ders uygulaması',
-        status: 'Kurumda kullanılıyor',
-        summary: 'Aliağa Robotik’in 40 GB’lık 77 dersini internetsiz çalışan tek uygulamada topladım; kurumdaki tüm bilgisayarlarda aktif kurulu.',
-        role: 'Aliağa Robotik için, tek başıma',
-        problem: 'Ders içerikleri çevrimiçi bir platforma bağımlıydı; internet kesildiğinde veya servis kapandığında ders akışı duruyordu.',
-        solution: 'Yaklaşık 40 GB içeriği tek sayfalık yerel bir uygulamaya taşıdım. Kurum içi sunucu yavaş kalınca her bilgisayara yerel kopya + tek tıkla güncelleme mimarisine geçtim; tabletler için tek dosyalık APK ürettim.',
-        next: 'Bilişim derslerinin tablet sürümünü tek dosya APK olarak tamamlamak.'
-      },
-      en: {
-        title: 'Ders Kütüphanesi',
-        kind: 'Offline lesson app',
-        status: 'In use',
-        summary: 'Packaged ~40 GB across 77 lessons into an offline desktop & Android APK suite deployed on every PC at Aliağa Robotik.',
-        role: 'Solo developer for Aliağa Robotik',
-        problem: 'Curriculum materials depended on an online portal; any network drop halted robotics classes.',
-        solution: 'Consolidated 40 GB of coursework into a fast offline web-packaged app. Replaced an initially slow LAN server with local copies plus one-click sync, plus standalone Android APKs for tablets.',
-        next: 'Finalize single-file tablet APK build for IT curriculum modules.'
       }
     },
     {
@@ -838,7 +934,7 @@ window.PORTFOLIO_DATA = {
         role: 'Bilişim stajyeri',
         period: '2026 – bugün',
         points: [
-          'Yaklaşık 40 GB’lık 77 dersi internetsiz çalışan tek bir uygulamada toplayıp kurumdaki tüm bilgisayarlara kurdu; tabletler için tek dosya APK sürümleri üretti.',
+          'Yaklaşık 40 GB’lık 77 dersi internetsiz çalışan tek uygulamada topladı. Uygulama kurumda 24 bilgisayarda aktif kullanılıyor.',
           'Öğretmen, öğrenci ve veli takibi ile TV Sergi Modu sunan Yarışma Merkezi portalını geliştiriyor.',
           'Atölyede gözlemlediği devre arızalarından yola çıkarak Arduino UNO tabanlı Devre Doktoru’nu tasarladı.'
         ]
@@ -868,7 +964,7 @@ window.PORTFOLIO_DATA = {
         role: 'IT intern',
         period: '2026 – now',
         points: [
-          'Put about 40 GB of lessons, 77 in total, into one app that works offline and installed it on every PC. Built single-file APKs for the tablets.',
+          'Put about 40 GB of lessons, 77 in total, into one app that works offline. It is in active use on 24 computers there.',
           'Developing the Yarışma Merkezi web portal for project tracking, parent links, and QR-powered TV Exhibition Mode.',
           'Designed Devre Doktoru, based on an Arduino UNO, after seeing the same circuit faults again and again in class.'
         ]
@@ -932,7 +1028,7 @@ window.PORTFOLIO_DATA = {
       },
       {
         title: 'Sorunu yerinde görüyorum',
-        body: 'Stajda derslerin internete takıldığını görünce 77 dersi çevrimdışı hâle getirdim. Kablo hataları dersi durdurunca Devre Doktoru’nu tasarladım.'
+        body: 'Stajda derslerin internete takıldığını görünce 77 dersi internetsiz çalışan bir uygulamaya çevirdim, şimdi 24 bilgisayarda kullanılıyor. Kablo hataları dersi durdurunca Devre Doktoru’nu tasarladım.'
       },
       {
         title: 'İyi bir ekip arıyorum',
@@ -946,7 +1042,7 @@ window.PORTFOLIO_DATA = {
       },
       {
         title: 'I look at the problem up close',
-        body: 'When I saw lessons stop because of the internet, I made 77 of them work offline. When wiring mistakes stopped the class, I designed Devre Doktoru.'
+        body: 'When I saw lessons stop because of the internet, I turned 77 of them into an offline app that now runs on 24 computers. When wiring mistakes stopped the class, I designed Devre Doktoru.'
       },
       {
         title: 'I am looking for a good team',
@@ -961,7 +1057,7 @@ window.PORTFOLIO_DATA = {
       location: 'İzmir, Türkiye',
       summaryTitle: 'Profil',
       summary:
-        'Teknik lisede bilişim okuyan 12. sınıf öğrencisi, Aliağa Robotik’te stajyer ve Raintiger Studio’nun kurucusu. İş ilanlarını okuyan 100 KB’lık kendi modelini (Küçük Okur) eğitti, bu modeli kullanan Android uygulaması Güzel İşim’i yayınladı, kurumun 77 dersini internetsiz çalışan bir uygulamada topladı. Arduino ve ESP32 ile donanım prototipleri geliştiriyor. Mezun olunca bir yazılım ya da yapay zekâ ekibinde çalışmak istiyor.',
+        'Teknik lisede bilişim okuyan 12. sınıf öğrencisi, Aliağa Robotik’te stajyer ve Raintiger Studio’nun kurucusu. İş ilanlarını okuyan 100 KB’lık kendi modelini (Küçük Okur) eğitti, bu modeli kullanan Android uygulaması Güzel İşim’i yayınladı, kurumun 77 dersini internetsiz çalışan, 24 bilgisayarda kullanılan bir uygulamada topladı. Arduino ve ESP32 ile donanım prototipleri geliştiriyor. Mezun olunca bir yazılım ya da yapay zekâ ekibinde çalışmak istiyor.',
       expTitle: 'Deneyim ve eğitim',
       projTitle: 'Projeler',
       skillsTitle: 'Teknolojiler'
@@ -971,7 +1067,7 @@ window.PORTFOLIO_DATA = {
       location: 'İzmir, Turkey',
       summaryTitle: 'Profile',
       summary:
-        '12th grade IT student at a technical high school, intern at Aliağa Robotik and founder of Raintiger Studio. Trained his own 100 KB model that reads job ads (Küçük Okur), published the Android app that uses it (Güzel İşim) and put 77 lessons into an app that works offline. Builds hardware prototypes with Arduino and ESP32. Wants to join a software or AI team after graduation.',
+        '12th grade IT student at a technical high school, intern at Aliağa Robotik and founder of Raintiger Studio. Trained his own 100 KB model that reads job ads (Küçük Okur), published the Android app that uses it (Güzel İşim) and put 77 lessons into an offline app used on 24 computers. Builds hardware prototypes with Arduino and ESP32. Wants to join a software or AI team after graduation.',
       expTitle: 'Experience and education',
       projTitle: 'Projects',
       skillsTitle: 'Technologies'

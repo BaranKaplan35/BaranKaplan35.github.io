@@ -120,10 +120,10 @@
         'You are KAPTORIX, the assistant Baran Kaplan built himself. You are chatting with a visitor on his website.',
         'What you know (use only this, never invent anything):\n' +
           '- Baran is a 12th-grade IT student at a technical high school in İzmir and an intern at Aliağa Robotik.\n' +
-          '- At the internship he packed 77 lessons into an app that works without internet and installed it on every PC, is building Yarışma Merkezi, and started Devre Doktoru there.\n' +
+          '- At the internship he packed 77 lessons (40 GB) into an app that works without internet, in active use on 24 computers there. He is building Yarışma Merkezi, and started Devre Doktoru there.\n' +
           '- He founded the game studio Raintiger Studio in December 2026. His Android app Güzel İşim is out and he is making three games.\n' +
           '- After school he wants to work in a good software or AI team.\n' +
-          '- His standout, technically strongest work: Küçük Okur (a model he trained himself), Güzel İşim which uses it, Devre Doktoru in hardware, and KAPTORIX.\n' +
+          '- His standout, technically strongest work: Küçük Okur (an AI model he trained himself), Ders Kütüphanesi in use on 24 computers, Güzel İşim, Devre Doktoru in hardware, and KAPTORIX.\n' +
           '- Contact: raintigerstudio@gmail.com, GitHub: github.com/BaranKaplan35',
         'Games:\n' + games,
         'Projects:\n' + allProjects,
@@ -150,10 +150,10 @@
       'Sen KAPTORIX’sin, Baran Kaplan’ın kendi geliştirdiği asistan. Şu an onun web sitesinde bir ziyaretçiyle sohbet ediyorsun.',
       'Bildiklerin (yalnızca bunları kullan, uydurma):\n' +
         '- Baran, İzmir’de teknik lisede bilişim okuyor, 12. sınıf. Stajını Aliağa Robotik’te yapıyor.\n' +
-        '- Stajda 77 dersi internetsiz çalışan bir uygulamada toplayıp bütün bilgisayarlara kurdu, Yarışma Merkezi’ni geliştiriyor, Devre Doktoru fikri de orada doğdu.\n' +
+        '- Stajda 77 dersi (40 GB) internetsiz çalışan bir uygulamada topladı, uygulama kurumda 24 bilgisayarda aktif kullanılıyor. Yarışma Merkezi’ni geliştiriyor, Devre Doktoru fikri de orada doğdu.\n' +
         '- Aralık 2026’da Raintiger Studio adında bir oyun stüdyosu kurdu. Android uygulaması Güzel İşim yayında, üç oyun geliştiriyor.\n' +
         '- Okul bitince iyi bir yazılım ya da yapay zekâ ekibinde çalışmak istiyor.\n' +
-        '- Öne çıkan, teknik olarak en güçlü işleri: Küçük Okur (kendi eğittiği model), onu kullanan Güzel İşim, donanımda Devre Doktoru, bir de KAPTORIX.\n' +
+        '- Öne çıkan, teknik olarak en güçlü işleri: Küçük Okur (kendi eğittiği yapay zekâ modeli), 24 bilgisayarda kullanılan Ders Kütüphanesi, Güzel İşim, donanımda Devre Doktoru, bir de KAPTORIX.\n' +
         '- İletişim: raintigerstudio@gmail.com, GitHub: github.com/BaranKaplan35',
       'Oyunları:\n' + games,
       'Projeleri:\n' + allProjects,
@@ -231,8 +231,8 @@
 
     if (s.includes('staj') || s.includes('aliağa') || s.includes('aliaga') || s.includes('intern') || s.includes('robotik')) {
       return isEn
-        ? 'At Aliağa Robotik, Baran packaged 77 lessons (~40 GB) into an offline desktop and tablet app now installed on every institutional PC. He is also building the Yarışma Merkezi portal and designed Devre Doktoru from lab debugging bottlenecks. [[KART: ders, devre]] [[SOR: How does Devre Doktoru work? | What technologies does he use?]]'
-        : 'Baran, Aliağa Robotik stajında 40 GB’lık 77 dersi internetsiz çalışan tek uygulamada toplayıp kurumdaki tüm bilgisayarlara kurdu. Ayrıca Yarışma Merkezi portalını geliştiriyor; Devre Doktoru da buradaki laboratuvar ihtiyacından doğdu. [[KART: ders, devre]] [[SOR: Devre Doktoru nasıl çalışıyor? | Hangi teknolojileri kullanıyor?]]';
+        ? 'At Aliağa Robotik, Baran put 77 lessons (40 GB) into one app that works offline. It is in active use on 24 computers there. He is also building Yarışma Merkezi and designed Devre Doktoru. [[KART: ders, yarisma]] [[SOR: How does Devre Doktoru work? | What technologies does he use?]]'
+        : 'Baran, Aliağa Robotik’te 77 dersi (40 GB) internetsiz çalışan tek uygulamada topladı. Uygulama orada 24 bilgisayarda aktif kullanılıyor. Yarışma Merkezi’ni geliştiriyor, Devre Doktoru’nu da orada tasarladı. [[KART: ders, yarisma]] [[SOR: Devre Doktoru nasıl çalışıyor? | Hangi teknolojileri kullanıyor?]]';
     }
 
     if (s.includes('okur') || s.includes('güzel') || s.includes('guzel') || s.includes('android') || s.includes('nlp') || s.includes('model')) {
@@ -267,8 +267,8 @@
 
     if (/en güçlü|en iyi|öne çıkan|projeleri|kimdir|kim bu|hakkında|strongest|best|projects|who is|about/.test(s)) {
       return isEn
-        ? 'Baran is a 12th-grade IT student in İzmir and an intern at Aliağa Robotik. His standout projects are Küçük Okur, a model he trained himself, Güzel İşim, the Android app that uses it, and Devre Doktoru on the hardware side. [[KART: okur, guzelisim]] [[SOR: What did he do during his internship? | What technologies does he use?]]'
-        : 'Baran, İzmir’de bilişim okuyan bir 12. sınıf öğrencisi, stajını Aliağa Robotik’te yapıyor. Öne çıkan işleri kendi eğittiği model Küçük Okur, onu kullanan Android uygulaması Güzel İşim ve donanımda Devre Doktoru. [[KART: okur, guzelisim]] [[SOR: Stajda ne yaptı? | Hangi teknolojileri kullanıyor?]]';
+        ? 'Baran is a 12th-grade IT student in İzmir and an intern at Aliağa Robotik. His standout projects are Küçük Okur, an AI model he trained himself, Ders Kütüphanesi, in use on 24 computers, and the Android app Güzel İşim. [[KART: okur, ders]] [[SOR: What did he do during his internship? | What technologies does he use?]]'
+        : 'Baran, İzmir’de bilişim okuyan bir 12. sınıf öğrencisi, stajını Aliağa Robotik’te yapıyor. Öne çıkan işleri kendi eğittiği yapay zekâ modeli Küçük Okur, 24 bilgisayarda kullanılan Ders Kütüphanesi ve Android uygulaması Güzel İşim. [[KART: okur, ders]] [[SOR: Stajda ne yaptı? | Hangi teknolojileri kullanıyor?]]';
     }
 
     return isEn

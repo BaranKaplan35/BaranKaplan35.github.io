@@ -178,7 +178,40 @@
     const imgSrc = p.mediaType === 'video' ? p.posterSrc : p.mediaSrc;
     return `
       <div class="project-media">
-        <img src="${resolveAsset(imgSrc)}" alt="${escapeHtml(loc.title)}" loading="lazy">
+        <img src="${resolveAsset(imgSrc)}" alt="${escapeHtml(loc.mediaAlt || loc.title)}" loading="lazy"${/\.png$/.test(imgSrc) ? ' class="piksel"' : ''}>
+      </div>`;
+  }
+
+  function buildStats(loc) {
+    if (!loc.stats) return '';
+    return `<dl class="rakamlar">${loc.stats
+      .map((x) => `<div><dt>${escapeHtml(x.l)}</dt><dd>${escapeHtml(x.v)}</dd></div>`)
+      .join('')}</dl>`;
+  }
+
+  // Küçük Okur: eğitim rakamları ve Gemini ile yapılan sınavın tablosu
+  function buildExam(p) {
+    const loc = p[lang];
+    const e = loc.exam;
+    const bar = (n, cls) =>
+      `<td><b>${n}</b><i class="cubuk ${cls}" style="--oran:${((n / e.total) * 100).toFixed(1)}%"></i></td>`;
+    return `
+      <div class="sinav">
+        <div>
+          <h4>${escapeHtml(loc.statsTitle)}</h4>
+          ${buildStats(loc)}
+        </div>
+        <div>
+          <h4>${escapeHtml(e.title)}</h4>
+          <table>
+            <thead><tr><td></td><th scope="col"><i class="renk biz"></i>${escapeHtml(e.names[0])}</th><th scope="col"><i class="renk"></i>${escapeHtml(e.names[1])}</th></tr></thead>
+            <tbody>
+              <tr class="ana"><th scope="row">${escapeHtml(e.barLabel)}</th>${bar(e.bars[0], 'biz')}${bar(e.bars[1], '')}</tr>
+              ${e.rows.map((r) => `<tr><th scope="row">${escapeHtml(r[0])}</th><td>${escapeHtml(r[1])}</td><td>${escapeHtml(r[2])}</td></tr>`).join('')}
+            </tbody>
+          </table>
+          <p class="sinav-not">${escapeHtml(e.note)} <a href="${resolveAsset(p.livePath)}" target="_blank" rel="noopener noreferrer">${escapeHtml(e.link)}</a></p>
+        </div>
       </div>`;
   }
 
@@ -192,19 +225,20 @@
         ? D.featured
         : D.featured.filter((p) => p.cat === activeFilter);
 
-    // Tüm liste: ilk iki proje geniş. Süzülmüş listede tek kalan kart boşluk bırakmasın.
-    const wideCount = activeFilter === 'all' ? 2 : list.length % 2;
+    // En çok emek verilenler geniş. Kalanlar tek sayıda kalırsa ilki de genişler, yanında boşluk olmaz.
+    const small = list.filter((p) => !p.wide);
+    const isWide = (p) => p.wide || (small.length % 2 === 1 && p === small[0]);
 
     grid.innerHTML = list
-      .map((p, i) => {
+      .map((p) => {
         const loc = p[lang];
-        const wide = i < wideCount;
+        const wide = isWide(p);
         const liveBtn = !p.livePath
           ? ''
           : p.isInternalLink
             ? `<a href="${p.livePath}" class="btn btn-primary btn-sm">${escapeHtml(loc.liveLabel)}</a>`
             : `<a href="${resolveAsset(p.livePath)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${escapeHtml(loc.liveLabel)}</a>`;
-        const highlights = wide
+        const highlights = wide && loc.highlights.length
           ? `<ul class="project-highlights">${loc.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('')}</ul>`
           : '';
 
@@ -219,13 +253,14 @@
               <p class="project-category">${escapeHtml(loc.category)}</p>
               <p class="project-lead">${escapeHtml(loc.lead)}</p>
               <p class="project-desc">${escapeHtml(loc.desc)}</p>
-              ${highlights}
+              ${highlights}${loc.exam ? '' : buildStats(loc)}
               <p class="project-stack">${escapeHtml(getStack(p).join(', '))}</p>
               <div class="project-actions">
                 ${liveBtn}
                 <button type="button" class="btn btn-secondary btn-sm" data-open-project="${p.id}">${escapeHtml(t.caseStudyBtn)}</button>
               </div>
             </div>
+            ${loc.exam ? buildExam(p) : ''}
           </article>`;
       })
       .join('');
@@ -521,7 +556,7 @@
               const loc = p[lang];
               return `
                 <div class="cv-sheet-proj">
-                  <strong>${escapeHtml(loc.title)}, ${escapeHtml(/^(Android|AI)/.test(loc.category) ? loc.category : loc.category.charAt(0).toLocaleLowerCase(lang) + loc.category.slice(1))}</strong>
+                  <strong>${escapeHtml(loc.title)}, ${escapeHtml(/^(Android|AI|Windows)/.test(loc.category) ? loc.category : loc.category.charAt(0).toLocaleLowerCase(lang) + loc.category.slice(1))}</strong>
                   <p>${escapeHtml(loc.lead)} (${escapeHtml(getStack(p).slice(0, 4).join(', '))})</p>
                 </div>`;
             })
