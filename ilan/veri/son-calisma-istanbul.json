@@ -1,19 +1,18 @@
 {
- "basla": "2026-12-22T20:56:55.590Z",
+ "basla": "2026-12-23T12:21:02.461Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
- "hatalar": [
-  {
-   "kaynak": "iskur-ozel-İstanbul",
-   "hata": "Error: İŞKUR listesi boş geldi: The service is unavailable."
-  }
- ],
+ "hatalar": [],
  "iskurOzel": {
   "İstanbul": {
-   "listelenen": 0,
-   "okunan": 0
+   "listelenen": 2025,
+   "okunan": 167,
+   "tazelenen": 200,
+   "tamMetin": 966,
+   "toplam": 2013,
+   "eksik": 0
   }
  },
- "bitir": "2026-12-22T21:00:22.066Z"
+ "bitir": "2026-12-23T12:38:19.084Z"
 }
