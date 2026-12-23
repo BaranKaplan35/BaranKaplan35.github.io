@@ -8,7 +8,7 @@
     { k: 'sozlesmeli', ad: 'Kamu sözleşmeli', acik: '4/B sözleşmeli personel alımları', hazir: true },
     { k: 'isci', ad: 'Kamu işçi', acik: 'İŞKUR üzerinden kura ile alınan sürekli işçiler', hazir: true },
     { k: 'ozel', ad: 'Özel sektör', acik: 'İŞKUR\'daki yakınındaki özel sektör ilanları', hazir: true },
-    { k: 'kpss', ad: 'KPSS tercih hatırlatması', acik: 'Tarihleri otomatik okuyamıyorum; ÖSYM sayfasına kısayol koyarım', hazir: true },
+    { k: 'kpss', ad: 'KPSS duyuruları', acik: 'ÖSYM\'nin tercih, sınav ve sonuç duyuruları listenin başında', hazir: true },
     { k: 'typ', ad: 'TYP (Toplum Yararına Program)', acik: 'Okul, belediye gibi yerlerde geçici işler', hazir: true },
   ];
   const OZEL_DURUM = [['engelli', 'Engelli belgem var', 'Engelli belgesi var'], ['eski hükümlü', 'Eski hükümlüyüm', 'Eski hükümlü'], ['tmy', 'TMY kapsamındayım', 'TMY kapsamında']];
@@ -190,6 +190,43 @@
   }
   const ic = (ad, sinif = '') => `<svg class="i ${sinif}" aria-hidden="true"><use href="#i-${ad}"/></svg>`;
   const LOGO = `<svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="114" fill="#1b3a6b"/><path d="M196 192v-24a36 36 0 0 1 36-36h48a36 36 0 0 1 36 36v24" fill="none" stroke="#fff" stroke-width="30"/><rect x="104" y="186" width="304" height="206" rx="46" fill="#fff"/><circle cx="202" cy="262" r="18" fill="#1b3a6b"/><circle cx="310" cy="262" r="18" fill="#1b3a6b"/><path d="M194 310q62 56 124 0" fill="none" stroke="#1b3a6b" stroke-width="28" stroke-linecap="round"/></svg>`;
+  // ---------- Kurulumda canlı sayı ----------
+  // Seçilen ilin özel ilanları kurulum sürerken arkadan iner: son adımda düğmede "158 ilanı göster" yazar,
+  // kurulum bitince liste beklemeden açılır. Bilgisayarda sayı soldaki tanıtımda da görünür.
+  let on = { il: '', veri: null }, saySure;
+  async function onIndir(il) {
+    if (low(on.il) === low(il) || !(veri.ozelIller || []).length) return;
+    const istek = on = { il, veri: null }, d = veri.ozelIller.find(x => low(x.il) === low(il));
+    if (!d) { on.veri = { il, ilanlar: [] }; return; }
+    try { istek.veri = low(ozel.il) === low(il) && (ozel.ilanlar || []).length ? ozel : await agdan('veri/' + d.dosya); } catch { istek.il = ''; }
+    if (on === istek) canliSay();
+  }
+  const binlik = n => n.toLocaleString('tr-TR');
+  function canliSay() {
+    clearTimeout(saySure);
+    saySure = setTimeout(() => {
+      if (!taslak) return;
+      const kutu = $('#tSayi'), gorunur = !!(kutu && kutu.offsetParent), ona = !!yeniKisi || !ben();
+      let l = null;
+      if (adim >= 2 && String(taslak.ilce || '').trim() && on.veri && low(on.il) === low(taslak.il) && (adim === 3 || gorunur)) {
+        const p = { ...VARSAYILAN, ...taslak, puan: +taslak.puan || null, yas: +taslak.yas || null };
+        l = G.sonuclar(veri, on.veri, p, '').filter(x => x.s.durum !== 'degil' && A.herhangi(x.i, p.isler));
+      }
+      if (gorunur) {
+        const iller = (veri.ozelIller || []).map(x => x.il), toplam = (veri.ilanlar || []).length + (veri.ozelIller || []).reduce((t, x) => t + (x.adet || 0), 0);
+        const tam = l ? l.filter(x => x.s.durum === 'uygun').length : 0, kontrol = l ? l.length - tam : 0;
+        kutu.innerHTML = l ? `<b>${binlik(tam)}</b><span>ilan şu an ${ona ? 'ona' : 'sana'} uyuyor.${kontrol ? ` ${binlik(kontrol)} ilanda bir şartı da ${ona ? 'sizin' : 'senin'} kontrol etmen${ona ? 'iz' : ''} gerekiyor.` : ''}</span>`
+          : toplam ? `<b>${binlik(toplam)}</b><span>açık ilan. Kamu ilanları tüm Türkiye'den${iller.length ? `, özel sektör ${esc(iller.slice(0, -1).join(', '))}${iller.length > 1 ? ' ve ' : ''}${esc(iller[iller.length - 1])} illerinden` : ''}.</span>` : '';
+      }
+      if (adim === 3 && l) $('#ileri').textContent = l.length ? `${binlik(l.length)} ilanı göster` : 'İlanları göster';
+    }, 120);
+  }
+  const tanitim = () => `<aside class="tanitim"><div class="t-marka">${LOGO}<b>Güzel İşim</b></div>
+      <div class="t-orta"><p class="t-baslik">Kamu ve özel iş ilanlarından sana uyanları ayırır.</p>
+        <ul><li>${ic('tik')}<span>Okul, yaş, cinsiyet, ehliyet ve adres şartına her ilanda senin yerine bakar.</span></li>
+          <li>${ic('tik')}<span>Kamu ilanları, İŞKUR'daki özel sektör ilanları ve ÖSYM duyuruları günde dört kez yenilenir.</span></li>
+          <li>${ic('tik')}<span>Üyelik yok. Yazdıkların bu cihazda kalır.</span></li></ul></div>
+      <div class="t-sayi" id="tSayi">${$('#tSayi') ? $('#tSayi').innerHTML : ''}</div></aside>`;
   function opt(ad, deger, secili) { return `<button class="opt${secili ? ' on' : ''}" aria-pressed="${!!secili}" data-v="${esc(deger)}">${esc(ad)}</button>`; }
   function kurulumCiz() {
     const s = taslak, o = !!yeniKisi || !ben(), K = (sen, oo) => o ? oo : sen; // o: yakını için dolduruluyor
@@ -197,7 +234,7 @@
     const ilceListe = G.ilceler(s.il);
     const yakin = s.ilce ? G.yakinlar(s.il, s.ilce) : [];
     const sayfalar = [
-      [K('Seni tanıyalım', yeniKisi ? 'Kimin için arıyorsun?' : aktifKisi()?.ad + ' hakkında'), K('İlanların şartlarını bu bilgilerle kontrol edeceğim. Bilgilerin sadece bu cihazda saklanır.', 'Onun bilgileriyle ayrı bir liste hazırlayacağım. Bilgiler sadece bu cihazda saklanır.'), () => `
+      [K('Seni tanıyalım', yeniKisi ? 'Kimin için arıyorsun?' : aktifKisi()?.ad + ' hakkında'), K('Kamu ve özel sektör ilanlarının şartlarına bu bilgilerle bakıp sana uyanları göstereceğim. Üyelik yok, bilgilerin sadece bu cihazda saklanır.', 'Onun bilgileriyle ayrı bir liste hazırlayacağım. Bilgiler sadece bu cihazda saklanır.'), () => `
         ${yeniKisi ? `<div class="alan"><label for="k-ad">Adı ya da yakınlığı</label><input id="k-ad" type="text" maxlength="20" value="${esc(yeniKisi.ad)}" placeholder="Örneğin Annem"><div class="secenek" style="margin-top:8px">${['Annem', 'Babam', 'Eşim', 'Kardeşim', 'Arkadaşım'].map(a => `<button class="opt${yeniKisi.ad === a ? ' on' : ''}" data-ad="${a}">${a}</button>`).join('')}</div></div>` : ''}
         <div class="alan"><span class="etiket">${K('Bitirdiğin en son okul', 'Bitirdiği en son okul')}</span><div class="secenek" data-k="egitim">${E.SEV_AD.map((a, i) => opt(a, i, s.egitim == i)).join('')}</div></div>
         ${s.egitim >= 3 ? `<div class="alan"><label for="k-bolum">${K('Bölümün', 'Bölümü')}</label><input id="k-bolum" type="text" data-k="bolum" value="${esc(s.bolum || '')}" placeholder="Örneğin bilgisayar programcılığı"><small>Ön lisans ve lisans ilanlarının çoğu belirli bölüm ister; bölüm yazarsan buna göre kontrol ederim.</small></div>` : ''}
@@ -222,7 +259,7 @@
     ];
     const [baslik, aciklama, govde] = sayfalar[adim];
     document.body.dataset.sekme = 'kurulum';
-    $('#app').innerHTML = `<div class="wrap kur"><div class="bar">${adim ? `<button class="geri" id="geri" aria-label="Geri">${ic('geri')}</button>` : LOGO}<div><h1>${yeniKisi ? 'Yakının için ara' : 'Güzel İşim'}</h1></div></div>
+    $('#app').innerHTML = `${tanitim()}<div class="wrap kur${yeniKisi ? ' yakin' : ''}"><div class="bar">${adim ? `<button class="geri" id="geri" aria-label="Geri">${ic('geri')}</button>` : LOGO}<div><h1>${yeniKisi ? 'Yakının için ara' : 'Güzel İşim'}</h1></div></div>
       ${bekleyen && !adim ? `<div class="ilan-notu">${ic('liste')}<span>Bilgilerini girince ilan yeniden açılacak ve sana uyup uymadığı yazacak.</span></div>` : ''}
       <div class="adim">Adım ${adim + 1} / ${sayfalar.length}</div><div class="ilerleme"><i style="width:${(adim + 1) / sayfalar.length * 100}%"></i></div>
       <h2>${baslik}</h2><p class="aciklama">${aciklama}</p>${govde()}
@@ -242,7 +279,10 @@
     $$('input[data-k],select[data-k]').forEach(i => i.addEventListener('input', () => {
       s[i.dataset.k] = i.value;
       if (i.dataset.k === 'il') { s.ilce = ''; kurulumCiz(); $('#k-il').focus({ preventScroll: true }); }
+      else if (i.dataset.k === 'ilce') canliSay();
     }));
+    if (adim >= 2) onIndir(s.il);
+    canliSay();
     $('#ileri').onclick = ileri;
     $$('.kur input').forEach(i => i.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); i.id === 'isEkle' ? isEkle() : ileri(); } }));
     function isEkle() { const v = $('#isEkle').value.trim(); if (v && !s.isler.includes(v)) s.isler.push(v); kurulumCiz(); }
@@ -259,6 +299,8 @@
       profil = { ...s, puan: s.puan ? +s.puan : null, yas: s.yas ? +s.yas : null, ilce: String(s.ilce).trim() };
       if (yeniKisi) { const k = { id: 'k' + Date.now(), ad: yeniKisi.ad.trim(), profil, basvuru: {}, gizli: {}, bilinen: [] }; kisiler.push(k); aktif = k.id; basvuru = {}; gizli = {}; F = bosFiltre(); yeniKisi = null; }
       profilYaz(); taslak = null; sekme = 'uygun'; ufiltre = 'hepsi'; secili = null; const n = adim; adim = 0;
+      if (on.veri && low(on.il) === low(profil.il) && (on.veri.ilanlar || []).length) ozel = on.veri;   // zaten indi, liste beklemesin
+      on = { il: '', veri: null };
       if (ilDegisti) yukle();
       ciz(); window.scrollTo(0, 0);
       // Kurulum adımlarını geçmişten sil ki geri tuşu eski adımlara dönmesin
@@ -526,10 +568,10 @@
   function duyuruKartlari() {
     if (!(veri.ilanlar || []).length) return '';
     const tip = { tercih: 'Tercih dönemi', sonuc: 'Sonuçlar açıklandı', sinav: 'Sınav başvurusu' };
-    // ÖSYM sitesi otomatik okumaya izin vermiyor: yeni duyuru yoksa kullanıcıyı açıkça ÖSYM'ye yönlendir
     const kapali = store.get('kapaliDuyuru', []), hepsi = G.duyurular(veri, profil), taze = hepsi.filter(d => !kapali.includes(d.id)).slice(0, 2);
-    if (!hepsi.length) return profil.puan && profil.kategoriler.includes('kpss') ? `<a class="kart duyuru" href="https://www.osym.gov.tr/" target="_blank" rel="noopener"><div class="ust"><div class="ad"><h3>KPSS tercihini ÖSYM'den takip et</h3><div class="kurum">Tercih dönemlerini otomatik takip edemiyorum, buradan bildirim gelmez.</div></div>${ic('dis')}</div></a>` : '';
-    return taze.map(d => `<div class="kart duyuru"><div class="ust"><div class="ad"><h3><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.baslik)}</a></h3></div><button class="kaydet" data-duyurukapat="${esc(d.id)}" aria-label="Bu duyuruyu kapat">${ic('carpi')}</button></div><div class="meta"><span class="rozet">${tip[d.tip] || 'Duyuru'}</span><span>ÖSYM${d.yayim ? ', ' + esc(E.tarih(d.yayim)) : ''}</span></div></div>`).join('');
+    if (!hepsi.length) return profil.puan && profil.kategoriler.includes('kpss') ? `<a class="kart duyuru" href="https://www.osym.gov.tr/" target="_blank" rel="noopener"><div class="ust"><div class="ad"><h3>Şu an yeni KPSS duyurusu yok</h3><div class="kurum">Tercih dönemi duyurulunca burada görünür. Kesin tarihler ÖSYM'nin sitesinde.</div></div>${ic('dis')}</div></a>` : '';
+    const alt = { tercih: 'Tarihler, kadrolar ve kılavuz ÖSYM\'nin sayfasında.', sonuc: 'Sonucuna ÖSYM\'nin sayfasından bakabilirsin.', sinav: 'Kılavuz ve başvuru tarihleri ÖSYM\'nin sayfasında.' };
+    return taze.map(d => `<div class="kart duyuru"><div class="ust"><div class="ad"><h3><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(G.duyuruAdi(d))}</a></h3><div class="kurum">${alt[d.tip] || ''}</div></div><button class="kaydet" data-duyurukapat="${esc(d.id)}" aria-label="Bu duyuruyu kapat">${ic('carpi')}</button></div><div class="meta"><span class="rozet">${tip[d.tip] || 'Duyuru'}</span><span>ÖSYM${d.yayim ? ', ' + esc(E.tarih(d.yayim)) : ''}</span></div></div>`).join('');
   }
   // Şartları açıkça tutan ilanlar önce: cinsiyet/yaş açıkça uyan, kendi ilçesinde, il içinde
   const onPuan = ({ i, s }) => s.nedenler.filter(n => n.k === 'ok').length + (s.ilceAyni ? 2 : 0) + (s.yakin ? 1 : 0)

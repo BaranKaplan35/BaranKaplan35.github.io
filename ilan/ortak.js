@@ -78,14 +78,24 @@
     if (!(profil.kategoriler || []).includes('kpss')) return [];
     const sev = ['lise', 'lise', 'lise', 'onlisans', 'lisans', 'lisans'][profil.egitim] || 'lise';
     const gun = d => d ? (Date.now() - new Date(d + 'T12:00:00')) / 864e5 : 999;
-    return ((veri && veri.duyurular) || []).filter(d => {
+    const uygun = ((veri && veri.duyurular) || []).filter(d => {
       if (d.seviye === 'engelli' && !(profil.ozelDurum || []).includes('engelli')) return false;
       if (d.tip === 'tercih') return gun(d.yayim) <= 60;
       if (d.tip === 'sonuc') return gun(d.yayim) <= 20;
       if (d.tip === 'sinav') return gun(d.yayim) <= 45 && (!d.seviye || d.seviye === sev || d.seviye === 'engelli');
       return false;
     });
+    // ÖSYM aynı dönem için birkaç sayfa açıyor (kılavuz, tercihlerin alınması...): dönem başına bir duyuru yeter, işlemin yapıldığı sayfa öncelikli
+    const secilen = new Map();
+    for (const d of uygun) {
+      const a = donem(d) ? d.tip + donem(d) : d.id, islem = /alınması/i.test(d.baslik);
+      if (!secilen.has(a) || (islem && !/alınması/i.test(secilen.get(a).baslik))) secilen.set(a, d);
+    }
+    return [...secilen.values()];
   }
+  const donem = d => (String(d.baslik).match(/KPSS[- ]?(\d{4}\/\d+)/i) || [])[1] || '';
+  // "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin..." yerine kısa ad
+  const duyuruAdi = d => !donem(d) ? d.baslik : d.tip === 'tercih' ? `KPSS-${donem(d)} tercihleri` : d.tip === 'sonuc' ? `KPSS-${donem(d)} yerleştirme sonuçları` : d.baslik;
   // Bildirim için: tam uygun ve aranan işlere uyan ilanlar
   const uygunlar = (veri, ozel, p) => sonuclar(veri, ozel, p).filter(x => x.s.durum === 'uygun' && A.herhangi(x.i, p.isler));
   // Kaydedilen ilanın bitmesine 2 gün ya da daha az kaldıysa hatırlat
@@ -100,8 +110,8 @@
     return hatirlatmalar(profil.takip).concat(uygunlar(veri, ozel, profil)
       .map(x => ({ id: x.i.id, baslik: x.i.baslik, yer: x.i.ilce || x.i.il || '' })))
       .concat(yakinIlanlari(veri, ozel, profil.yakinlar))
-      .concat(duyurular(veri, profil).map(d => ({ id: d.id, baslik: 'ÖSYM: ' + d.baslik, yer: '' })));
+      .concat(duyurular(veri, profil).map(d => ({ id: d.id, baslik: 'ÖSYM: ' + duyuruAdi(d), yer: '' })));
   }
-  g.GuzelIsim = { ilceler, sonuclar, uygunlar, bildirimListesi, yakinlar, duyurular, kamuYerTutar };
+  g.GuzelIsim = { ilceler, sonuclar, uygunlar, bildirimListesi, yakinlar, duyurular, duyuruAdi, kamuYerTutar };
   g.Radar = g.GuzelIsim; // telefonunda eski uygulama kalanlar için; herkes yenisine geçince silinebilir
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -16,6 +16,19 @@ async function izinVar(yol) {
   } catch { return false; }
 }
 
+// Kimlik adresin tamamından üretilir. Eskiden yalnızca son 40 harfi alınıyordu; "KPSS-2026/1 tercih" ile "KPSS-2026/2 tercih"
+// aynı kimliğe düşüyor, ilkini kapatan ya da ilkinin bildirimini alan kişi ikincisini hiç görmüyordu.
+export function kimlik(url) {
+  const yol = new URL(url).pathname.replace(/^\/+|\/+$/g, '');
+  let h = 2166136261; for (const c of yol) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0;
+  return 'osym-' + yol.slice(0, 24) + '-' + h.toString(36);
+}
+/** Liste yeniden eskiye sıralı: tarihi yazmayan duyuruya kendinden sonraki ilk duyurunun tarihi verilir. */
+export function tarihTamamla(l) {
+  l.forEach((d, k) => { if (!d.yayim) { const s = l.slice(k + 1).find(x => x.yayim); if (s) d.yayim = s.yayim; } });
+  return l;
+}
+
 export async function kpssDuyurular(page) {
   if (!(await izinVar('/'))) return { atlandi: 'robots.txt izin vermiyor', duyurular: [] };
   await page.goto(ANA, { waitUntil: 'domcontentloaded', timeout: 60000 });
@@ -26,7 +39,7 @@ export async function kpssDuyurular(page) {
   if (tum) { try { await page.goto(tum.h, { waitUntil: 'domcontentloaded', timeout: 60000 }); await page.waitForTimeout(2000); linkler = linkler.concat(await topla()); } catch {} }
   const gorulen = new Set();
   return {
-    duyurular: linkler
+    duyurular: tarihTamamla(linkler
       .filter(l => /KPSS/i.test(l.t) && /tercih|yerleştirme|kılavuz|kadro|başvuru/i.test(l.t) && l.t.length < 200)
       .filter(l => !gorulen.has(l.h) && gorulen.add(l.h))
       .filter(l => { const y = (l.t.match(/20(\d\d)/) || [])[0]; return !y || +y >= new Date().getFullYear() - (new Date().getMonth() < 2 ? 1 : 0); })
@@ -38,13 +51,13 @@ export async function kpssDuyurular(page) {
         const tip = /tercih|yerleştirme yapmak/i.test(l.t) ? 'tercih' : /sonuç/i.test(l.t) ? 'sonuc' : /kılavuz|başvuru/i.test(l.t) ? 'sinav' : 'diger';
         const seviye = /ortaöğretim/i.test(l.t) ? 'lise' : /ön lisans/i.test(l.t) ? 'onlisans' : /lisans/i.test(l.t) ? 'lisans' : /ekpss|engelli/i.test(l.t) ? 'engelli' : null;
         return {
-          id: 'osym-' + l.h.replace(/\W+/g, '').slice(-40), url: l.h, kaynak: 'ÖSYM', tur: 'kpss', sektor: 'kamu', duyuru: true,
+          id: kimlik(l.h), url: l.h, kaynak: 'ÖSYM', tur: 'kpss', sektor: 'kamu', duyuru: true,
           baslik: l.t.replace(/\d{1,2}\.\d{1,2}\.\d{4}/, '').replace(/^\d{1,2}\s+\S+\s+\d{4}\s*/, '').trim(), kurum: 'ÖSYM', il: null, tip, seviye,
           yayim: m ? `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}` : null,
           ozet: tip === 'tercih' ? 'Merkezi yerleştirme tercih dönemi: P94 (lise), P93 (ön lisans), P3 (lisans) kadroları. Tercih tarihlerini kaçırma.'
             : tip === 'sonuc' ? 'Merkezi yerleştirme sonuçları açıklandı.' : 'Sınav başvuru kılavuzu ve tarihleri.',
           kadrolar: [], kpss: { gerekli: true, puanTurleri: [], tabanPuan: null }, ekSartlar: [],
         };
-      }),
+      })),
   };
 }
