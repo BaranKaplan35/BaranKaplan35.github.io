@@ -1,16 +1,16 @@
 {
- "basla": "2026-12-23T20:35:22.789Z",
+ "basla": "2026-12-23T20:59:41.240Z",
  "listelenen": 151,
- "yeni": 71,
- "okunan": 71,
+ "yeni": 3,
+ "okunan": 3,
  "hatalar": [],
- "toplam": 81,
- "osym": 12,
+ "toplam": 76,
+ "osym": 0,
  "iskurKamu": {
-  "listelenen": 160,
-  "okunan": 2,
-  "eslesen": 157
+  "listelenen": 75,
+  "okunan": 0,
+  "eslesen": 74
  },
  "typ": 0,
- "bitir": "2026-12-23T20:56:28.552Z"
+ "bitir": "2026-12-23T21:37:21.433Z"
 }
