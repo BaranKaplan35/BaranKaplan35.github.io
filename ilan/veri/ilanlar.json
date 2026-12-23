@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T21:37:21.433Z",
+ "guncelleme": "2026-12-23T21:45:01.390Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -274,7 +274,7 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1007
+   "adet": 986
   },
   {
    "il": "Manisa",
@@ -284,7 +284,7 @@
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 2613
+   "adet": 2578
   },
   {
    "il": "Ankara",
@@ -3193,6 +3193,71 @@
    "ozet": "Gündoğmuş Belediye Başkanlığı, 4 lisans mezunu memur (mühendis, mimar, muhasebeci, memur) alımı yapacaktır. Başvurular e-posta veya şahsen/posta yoluyla kurumun belirlediği adreslere yapılacaktır.",
    "v": 3,
    "eklendi": "2026-11-28"
+  },
+  {
+   "id": "2332293",
+   "url": "https://www.ilan.gov.tr/ilan/2332293/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0devlet%C2%A0tiyatrolari%C2%A0genel%C2%A0mudurlugunden-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "DPB845690",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-21",
+   "baslik": "Devlet Tiyatroları Genel Müdürlüğü 4/B Sözleşmeli Personel Alım İlanı",
+   "il": "Türkiye geneli",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Koruma ve Güvenlik Görevlisi",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Özel Güvenlik ve Koruma",
+     "cinsiyet": "kadin"
+    },
+    {
+     "unvan": "Destek Personeli (Temizlik Görevlisi)",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": "Lise ve dengi okul",
+     "cinsiyet": "erkek"
+    },
+    {
+     "unvan": "Destek Personeli (Şoför)",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": "Lise ve dengi okul",
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP93",
+     "KPSSP94"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": 35,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-21",
+   "sonBasvuru": "2027-01-05",
+   "iptal": false,
+   "ekSartlar": [
+    "Özel güvenlik kimlik kartı ve boy-kilo şartı",
+    "D sınıfı sürücü belgesi, SRC 2 ve SRC 4 ile psikoteknik belgesi",
+    "Hijyen belgesi",
+    "En az 1 veya 2 yıl ilgili alanda SGK onaylı hizmet belgesi",
+    "Örgün eğitime kayıtlı öğrenci olmamak"
+   ],
+   "ozet": "Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğü, merkez ve taşra teşkilatına 3 sözleşmeli personel (koruma ve güvenlik görevlisi, temizlik görevlisi ve şoför) alacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-24"
   },
   {
    "id": "2335309",
