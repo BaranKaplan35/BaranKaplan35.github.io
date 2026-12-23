@@ -1,18 +1,24 @@
 {
- "basla": "2026-12-23T12:38:55.697Z",
+ "basla": "2026-12-23T16:34:36.733Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
- "hatalar": [],
+ "hatalar": [
+  {
+   "id": "iskur-00009946471",
+   "hata": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=TCIrVOQOov3%2bxm%2"
+  }
+ ],
  "iskurOzel": {
   "Kocaeli": {
-   "listelenen": 851,
-   "okunan": 52,
-   "tazelenen": 200,
-   "tamMetin": 252,
-   "toplam": 849,
-   "eksik": 0
+   "listelenen": 853,
+   "okunan": 3,
+   "tazelenen": 219,
+   "metin": 213,
+   "tamMetin": 243,
+   "toplam": 852,
+   "eksik": 3
   }
  },
- "bitir": "2026-12-23T12:48:57.264Z"
+ "bitir": "2026-12-23T18:09:47.758Z"
 }
