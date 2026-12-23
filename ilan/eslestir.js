@@ -27,8 +27,16 @@
   // Serbest yazılmış özel sektör metnindeki şartlar. Kesin bilgi değil; ilanı elemez, "kontrol et"e düşürür.
   const ISTEGE_BAGLI = /tercih|artı|avantaj|faydalı|varsa|olabilir|gerekmez|şart değil|aranmaz|aranmamaktadır|önemli değil|olması durumunda|bulunması durumunda/;
   // Küçük Okur'un (kendi modelimiz) ilan metninden çıkardığı şartlar: i.sart. Bunlar da ilanı elemez.
+  const BELGE_AD = { src: 'SRC belgesi', psiko: 'psikoteknik belgesi', myk: 'MYK belgesi', mykv: 'MYK belgesi ya da bölüm mezuniyeti', ustalik: 'ustalık belgesi', ustalikv: 'ustalık belgesi ya da bölüm mezuniyeti',
+    operator: 'operatörlük belgesi', guvenlik: 'özel güvenlik kimlik kartı', hijyen: 'hijyen belgesi', ing: 'İngilizce' };
+  // "SRC ve psikoteknik belgesi", "SRC belgesi ve İngilizce" (aynı biten adlar bir kez yazılır)
+  const belgeYaz = l => { const ad = l.map(b => BELGE_AD[b]).filter(Boolean), son = ad.pop(); if (!ad.length) return cap(son || ''); return cap(`${ad.map(a => / belgesi$/.test(a) && / belgesi$/.test(son) ? a.replace(/ belgesi$/, '') : a).join(', ')} ve ${son}`); };
+  const belgemVar = (p, b) => (p.belgeler || []).includes(b.replace(/v$/, ''));
   function modelSartlari(i, p) {
     const s = i.sart, n = [], kontrol = t => n.push({ t, k: 'q' });
+    const eksikBelge = (s.belge || []).filter(b => !belgemVar(p, b)), tamBelge = (s.belge || []).filter(b => belgemVar(p, b));
+    if (eksikBelge.length) kontrol(belgeYaz(eksikBelge) + ' isteniyor');
+    if (tamBelge.length) n.push({ t: belgeYaz(tamBelge) + ' isteniyor, sende var', k: 'ok' });
     if (s.yas) {
       const [a, b] = s.yas, yazi = a && b ? `${a}-${b} yaş arası` : b ? `en fazla ${b} yaş` : `en az ${a} yaş`;
       if (!p.yas || (a && p.yas < a) || (b && p.yas > b)) kontrol(`İlanda ${yazi} geçiyor${p.yas ? `, sen ${p.yas}` : ''}`);
@@ -175,8 +183,12 @@
 
     // Ek şartlar: tecrübe, yabancı dil, sertifika, askerlik gibi şartlar ilanı "kontrol et"e düşürür;
     // adli sicil, sağlık raporu gibi herkesten istenen belgeler gösterilmez.
+    const elinde = s => [['src', /\bsrc\b/i], ['psiko', /psikotekn/i], ['guvenlik', /güvenlik.{0,20}(kimlik|kart|sertifika)/i], ['hijyen', /hijyen.{0,12}(belge|sertifika)/i], ['myk', /\bmyk\b|mesleki yeterlilik/i], ['ustalik', /ustalık|kalfalık/i]]
+      .filter(([, re]) => re.test(s));
     (i.ekSartlar || []).slice(0, 6).forEach(s => {
       if (/adli sicil|sağlık rapor|fotoğraf|nüfus|ikametgah|657 sayılı|48\. madde|genel şart|ilgi beyan|başvuru(lar)? (elden|posta)|e-posta|kurye|dilekçe/i.test(s)) return;
+      const b = elinde(s);
+      if (b.length && b.every(([k]) => belgemVar(p, k)) && !/yıl|deneyim|tecrübe/i.test(s)) { n.push({ t: s + ', sende var', k: 'ok' }); return; }
       const ehl = /sürücü belge|ehliyet/i.test(s);
       if (ehl && p.ehliyet === 'yok') { n.unshift({ t: 'Ehliyet isteniyor: ' + s, k: 'x' }); kotu = true; return; }
       if (/tecrübe|deneyim/i.test(s)) { n.push({ t: s, k: 'q' }); supheli = true; return; }
@@ -196,5 +208,5 @@
   const cap = s => s ? s[0].toLocaleUpperCase('tr-TR') + s.slice(1) : s;
   // İlanın hangi kategoriye girdiği (profilde açılıp kapatılabilir)
   const kategori = i => i.sektor === 'ozel' ? 'ozel' : i.tur === 'typ' ? 'typ' : i.tur === 'kpss' ? 'kpss' : i.tur === 'isci' ? 'isci' : i.tur === 'memur' ? 'memur' : i.tur === 'sozlesmeli' ? 'sozlesmeli' : 'diger';
-  g.Eslestir = { eslestir, gun, tarih, bulunma, SEV_AD, kategori, etiketler, ETIKET_AD };
+  g.Eslestir = { eslestir, gun, tarih, bulunma, SEV_AD, kategori, etiketler, ETIKET_AD, belgeYaz };
 })(window);

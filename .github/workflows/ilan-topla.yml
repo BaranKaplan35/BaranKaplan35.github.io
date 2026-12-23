@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       metin:
-        description: 'Model için ilanların tam metnini de ver (evet yazılırsa metin-* dallarına konur)'
+        description: 'Metni saklanmamış eski ilanlardan daha çoğunu aç (evet)'
         required: false
         default: ''
   push:
@@ -21,6 +21,10 @@ permissions:
 concurrency:
   group: ilan-topla
   cancel-in-progress: false
+
+# Küçük Okur'un yeni sürümü eğitilirken '1': saklanan tam metinler metin-* dallarına da konur (geçici)
+env:
+  METIN_DALI: '1'
 
 jobs:
   kamu:   # kısa sürüyor ve son günleri daha kritik: önce bu
@@ -75,13 +79,26 @@ jobs:
         run: |
           npm install --no-audit --no-fund
           npx playwright install --with-deps chromium
+      # Daha önce açılmış ilanların tam metni: model ya da kural değişince İŞKUR sayfaları yeniden açılmasın
+      - name: Saklanan tam metinleri getir
+        uses: actions/cache/restore@v4
+        with:
+          path: ilan/metin
+          key: metin-${{ strategy.job-index }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: metin-${{ strategy.job-index }}-
+      - name: Saklanan metin yoksa daldan al
+        run: |
+          ls ilan/metin/*.json >/dev/null 2>&1 && exit 0
+          git fetch -q --depth 1 origin "metin-${{ strategy.job-index }}" 2>/dev/null || exit 0
+          mkdir -p ilan/metin
+          for f in $(git ls-tree --name-only FETCH_HEAD); do git show "FETCH_HEAD:$f" > "ilan/metin/$f"; done
+          ls -la ilan/metin
       - name: İlanları topla
         working-directory: ilan/toplayici
         env:
           MOD: ${{ matrix.il && 'ozel' || 'kamu' }}
           IL: ${{ matrix.il }}
-          # Commit mesajında [metin] varsa ya da elle istenirse: daha çok eski ilan açılır, tam metinler model için ayrılır
-          METIN: '1'   # Küçük Okur'un 3. sürümü eğitilene kadar açık (geçici)
+          # Commit mesajında [metin] varsa ya da elle istenirse metni saklanmamış eski ilanlardan daha çoğu açılır
           TAZELE: ${{ (github.event.inputs.metin == 'evet' || contains(github.event.head_commit.message, '[metin]')) && '900' || '300' }}
           SURE_DK: ${{ (github.event.inputs.metin == 'evet' || contains(github.event.head_commit.message, '[metin]')) && '95' || '50' }}
         run: node topla.mjs
@@ -91,10 +108,16 @@ jobs:
           git config user.email "BaranKaplan35@users.noreply.github.com"
           git add ilan/veri
           git diff --cached --quiet && exit 0; git commit -m "İlanlar güncellendi ${{ matrix.il || 'kamu' }}"; for i in 1 2 3 4 5 6; do git fetch -q origin main && git rebase -q -X theirs origin/main && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep $((RANDOM % 15 + 5)); done; exit 1
-      - name: Tam metinleri model için ayır (yalnızca istenince)
+      - name: Tam metinleri sakla
         if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ilan/metin
+          key: metin-${{ strategy.job-index }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Tam metinleri model eğitimi için ayır
+        if: ${{ always() && env.METIN_DALI == '1' }}
         run: |
-          [ -f ilan/metin/*.json ] || exit 0
+          ls ilan/metin/*.json >/dev/null 2>&1 || exit 0
           G=$(mktemp -d); cp ilan/metin/*.json "$G"/; cd "$G"
           git init -q -b metin
           git config user.name "ilan-botu"

@@ -4,9 +4,11 @@ import fs from 'node:fs/promises';
 import { yukle } from '../../okur/model.js';
 import { ucretBul } from './ucret.mjs';
 import { iletisimBul } from './iletisim.mjs';
+import { belgeBul } from './belge.mjs';
 
-// Tam metni okunmuş ilanın işareti. Metinden yeni bir bilgi çıkarmaya başlayınca artırılır; eski ilanlar birkaç çalışmada yeniden okunur.
-export const TAM = 2;   // 2: iletişim bilgisi eklendi
+// Tam metni okunmuş ilanın işareti. Metinden yeni bir bilgi çıkarmaya başlayınca ya da model değişince artırılır:
+// metni saklanan ilanlar hemen, saklanmayanlar birkaç çalışmada yeniden okunur.
+export const TAM = 3;   // 2: iletişim bilgisi, 3: istenen belgeler
 
 const model = yukle(JSON.parse(await fs.readFile(new URL('../../okur/model.json', import.meta.url), 'utf8')));
 // Yaş ya da cinsiyet ilanı tamamen elediği için model çok emin değilse sadece "kontrol et" denir.
@@ -44,6 +46,9 @@ export function oku(i, tamMetin) {
   if (r.askerlik) s.askerlik = 1;
   if (r.deneyim) s.deneyim = r.deneyim;
   if (r.deneyim_yil && r.deneyim !== 'gerekmez') s.yil = r.deneyim_yil;
+  const b = belgeBul(i.baslik, metin.slice(i.baslik.length + 1));
+  if (b && b.ister) s.belge = b.ister;
+  if (b && b.tercih) s.arti = b.tercih;
   i.sart = s;
   i.et = ETIKET.filter(([alan, , deger]) => r[alan] === deger).map(e => e[1]);
   const u = ucretBul(metin);

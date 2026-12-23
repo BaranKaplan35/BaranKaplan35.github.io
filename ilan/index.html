@@ -157,6 +157,7 @@ svg.i{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .et.buyuk{padding:2px 14px 0;margin-top:8px}
 .et.buyuk span{font-size:13.5px;padding:6px 10px}
 .blok p.kucuk{font-size:12.5px;color:var(--ucuncul)}
+.blok p.arti{font-size:14.5px;color:var(--metin)}
 .blok p+p.kucuk{padding-top:0;margin-top:-6px}
 /* Kimin için arandığını gösteren düğme ve kişi listesi */
 .kisi{margin-left:auto;flex:none;max-width:42%;min-height:36px;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--cizgi);background:var(--yuzey);border-radius:18px;padding:0 13px 0 10px;font-size:13.5px;font-weight:500;cursor:pointer}
@@ -420,10 +421,10 @@ try{
   Object.keys(localStorage).filter(k=>k.startsWith("radar.")).forEach(k=>{const y="guzelisim."+k.slice(6);if(localStorage.getItem(y)===null)localStorage.setItem(y,localStorage.getItem(k));localStorage.removeItem(k)});
 }catch(e){}
 </script>
-<script src="eslestir.js?v=17"></script>
+<script src="eslestir.js?v=18"></script>
 <script src="arama.js?v=9"></script>
 <script src="ortak.js?v=17"></script>
 <script src="kart.js?v=5"></script>
-<script src="uygulama.js?v=28"></script>
+<script src="uygulama.js?v=29"></script>
 </body>
 </html>

@@ -161,6 +161,9 @@ async function ozelTopla(page, { il, maxSayfa, maxDetay }) {
   let eski = { ilanlar: [] };
   try { eski = JSON.parse(await fs.readFile(dosya, 'utf8')); } catch {}
   const onceki = new Map(eski.ilanlar.map(i => [i.id, deneyimDuzelt(i)]));
+  // Açılmış ilanların tam metni GitHub'ın iş önbelleğinde saklanır (siteye konmaz). Model ya da kural gelişince ilan sayfasını yeniden açmak gerekmez.
+  const metinDosya = new URL(`../metin/${slug(il)}.json`, import.meta.url), metinler = new Map();
+  try { JSON.parse(await fs.readFile(metinDosya, 'utf8')).forEach(m => m.govde && metinler.set(m.id, m)); } catch {}
   const st = log.iskurOzel[il] = { listelenen: 0, okunan: 0 };
   try {
     const satir = await iskur.listele(page, { kamu: false, il, maxSayfa });
@@ -172,7 +175,7 @@ async function ozelTopla(page, { il, maxSayfa, maxDetay }) {
       const id = 'iskur-' + r.no;
       if (onceki.has(id) && r.link) onceki.get(id).url = r.link;   // eski numaralı adresler artık açılmıyor
       const eskisi = onceki.get(id);
-      if (eskisi && !eskisi.eksik && (eskisi.tam >= TAM || tazelenen >= TAZELE || !vakitVar())) { sonuc.push(eskisi); continue; }
+      if (eskisi && !eskisi.eksik && (eskisi.tam >= TAM || metinler.has(id) || tazelenen >= TAZELE || !vakitVar())) { sonuc.push(eskisi); continue; }
       if (eskisi && !eskisi.eksik) {   // eski ilan: Küçük Okur tam metni okusun diye bir kez daha açılır
         tazelenen++;
         try { sonuc.push({ ...(await iskur.detay(page, r, false)), eklendi: eskisi.eklendi }); st.tazelenen = (st.tazelenen || 0) + 1; }
@@ -190,20 +193,18 @@ async function ozelTopla(page, { il, maxSayfa, maxDetay }) {
       const koru = iskur.korunacak(eski.ilanlar, satir, t);
       if (koru.length) { sonuc.push(...koru); st.korunan = koru.length; }
       const ilanlar = sonuc.filter(i => !i.sonBasvuru || i.sonBasvuru >= t).sort((a, b) => (b.eklendi || '').localeCompare(a.eklendi || '') || (a.sonBasvuru || '9').localeCompare(b.sonBasvuru || '9'));
-      const metinler = [];
       for (const i of ilanlar) {
         const acildi = /Meslek Bilgileri/.test(i.sayfa || ''), metin = i.sayfa && govde(i.sayfa); delete i.sayfa;
-        if (metin) metinler.push({ id: i.id, il, baslik: i.baslik, govde: metin });
+        if (metin) metinler.set(i.id, { id: i.id, il, baslik: i.baslik, govde: metin });
+        const okunacak = metin || ((i.tam || 0) < TAM && metinler.has(i.id) ? metinler.get(i.id).govde : '');
         if (i.eksik) { i.ms = metinCumleleri(i); delete i.et; i.et = globalThis.Eslestir.etiketler(i); }
-        else if (metin || !i.tam) { oku(i, metin); if (acildi) i.tam = TAM; }   // tam metni zaten okunmuş ilanın sonucu korunur
+        else if (okunacak || !i.tam) { oku(i, okunacak); if (acildi) i.tam = TAM; }   // tam metni zaten okunmuş ilanın sonucu korunur
         sadelestir(i);
       }
-      // Yalnızca model eğitimi için elle istendiğinde: bu çalışmada açılan ilanların tam metinleri (siteye konmaz)
-      if (process.env.METIN) {
-        await fs.mkdir(new URL('../metin/', import.meta.url), { recursive: true });
-        await fs.writeFile(new URL(`../metin/${slug(il)}.json`, import.meta.url), JSON.stringify(metinler));
-        st.metin = metinler.length;
-      }
+      const saklanan = ilanlar.map(i => metinler.get(i.id)).filter(Boolean);
+      await fs.mkdir(new URL('../metin/', import.meta.url), { recursive: true });
+      await fs.writeFile(metinDosya, JSON.stringify(saklanan));
+      st.metin = saklanan.length;
       st.tamMetin = ilanlar.filter(i => i.tam).length;
       await fs.writeFile(dosya, JSON.stringify({ guncelleme: new Date().toISOString(), kaynak: 'İŞKUR', il, ilanlar }));
       st.toplam = ilanlar.length;

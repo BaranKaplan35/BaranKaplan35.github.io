@@ -12,6 +12,7 @@
     { k: 'typ', ad: 'TYP (Toplum Yararına Program)', acik: 'Okul, belediye gibi yerlerde geçici işler', hazir: true },
   ];
   const OZEL_DURUM = [['engelli', 'Engelli belgem var', 'Engelli belgesi var'], ['eski hükümlü', 'Eski hükümlüyüm', 'Eski hükümlü'], ['tmy', 'TMY kapsamındayım', 'TMY kapsamında']];
+  const BELGELER = [['src', 'SRC'], ['psiko', 'Psikoteknik'], ['myk', 'MYK'], ['ustalik', 'Ustalık / kalfalık'], ['operator', 'Operatörlük'], ['guvenlik', 'Özel güvenlik kartı'], ['hijyen', 'Hijyen'], ['ing', 'İngilizce']];
   const DURUMLAR = ['Kaydettim', 'Başvurdum', 'Sınav / mülakat', 'Kazandım', 'Olmadı'];
   const SEV_KEY = ['ilkokul', 'ortaokul', 'lise', 'onlisans', 'lisans', 'yukseklisans'];
   const store = {
@@ -19,7 +20,7 @@
     set(k, v) { try { localStorage.setItem('guzelisim.' + k, JSON.stringify(v)); } catch {} },
     sil(k) { try { localStorage.removeItem('guzelisim.' + k); } catch {} },
   };
-  const VARSAYILAN = { egitim: 2, puanTuru: 'P94', puan: '', il: 'İzmir', ilce: '', cinsiyet: '', yas: '', ehliyet: '', kategoriler: KATEGORI.map(x => x.k), ozelKapsam: 'yakin', ozelDurum: [], isler: [], bolum: '', kamuKapsam: 'il', surum: 2 };
+  const VARSAYILAN = { egitim: 2, puanTuru: 'P94', puan: '', il: 'İzmir', ilce: '', cinsiyet: '', yas: '', ehliyet: '', kategoriler: KATEGORI.map(x => x.k), ozelKapsam: 'yakin', ozelDurum: [], belgeler: [], isler: [], bolum: '', kamuKapsam: 'il', surum: 2 };
   let profil = store.get('profil', null);
   if (profil) { if (!profil.surum && profil.ozelKapsam === 'ilce') profil.ozelKapsam = 'yakin'; profil = { ...VARSAYILAN, ...profil, surum: 2 }; }
   let veri = store.get('veri', { ilanlar: [] });
@@ -47,7 +48,7 @@
   }
   // Eşleştirme metinleri "sen" diye yazılır; yakını için bakarken üçüncü kişiye çevrilir
   const dil = t => ben() ? t : t.replace(/senin puanın/g, 'puanı').replace(/seninkinin/g, 'onunkinin').replace(/seninki/g, 'onunki').replace(/, sen (\d+)/g, ', yaşı $1').replace(/sen de oradasın/g, 'o da orada').replace(/sen de (\S+)'([dt][ae])s[iı]n/g, "o da $1'$2")
-    .replace(/bölümünle uyuşuyor/g, 'bölümüyle uyuşuyor').replace(/profilinde yaşın boş/g, 'profilinde yaşı boş').replace(/ehliyetin var/g, 'ehliyeti var').replace(/tecilli olman/g, 'tecilli olması');
+    .replace(/bölümünle uyuşuyor/g, 'bölümüyle uyuşuyor').replace(/profilinde yaşın boş/g, 'profilinde yaşı boş').replace(/ehliyetin var/g, 'ehliyeti var').replace(/sende var/g, 'onda var').replace(/tecilli olman/g, 'tecilli olması');
   let ekstra = [];                                   // paylaşılan bağlantıyla gelen, listede olmayan ilanlar
   let sekme = 'uygun', ufiltre = 'hepsi';
   let taslak = null, adim = 0, yeniKisi = null;
@@ -121,7 +122,8 @@
   window.addEventListener('online', () => { if (profil && !inis.suruyor && inis.hata) yukle(); });
   // Uygulama arka planda saatlerce açık kalabiliyor: geri dönülünce veri 1 saatten eskiyse yenile
   let sonInis = Date.now();
-  document.addEventListener('visibilitychange', () => { if (!document.hidden && profil && !taslak && Date.now() - sonInis > 36e5) { sonInis = Date.now(); yukle(); } });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && uygulamaIcinde() && sekme === 'profil' && profil && !taslak) ciz();   // bildirim izni ayarlardan değişmiş olabilir
+    if (!document.hidden && profil && !taslak && Date.now() - sonInis > 36e5) { sonInis = Date.now(); yukle(); } });
 
   // ---------- Geri tuşu ve adres ----------
   // Adres: #tum, #takip, #profil sekmeler; #i=<ilan no> açık ilan. Telefonun geri tuşu açık olanı kapatır
@@ -255,6 +257,7 @@
         ${s.kategoriler.includes('ozel') ? `<div class="alan"><span class="etiket">Özel sektörde ne kadar uzağa bakılsın?</span><div class="secenek" data-k="ozelKapsam">${opt(K('Sadece ilçem', 'Sadece ilçesi'), 'ilce', s.ozelKapsam === 'ilce')}${opt(K('İlçem ve yakını', 'İlçesi ve yakını'), 'yakin', s.ozelKapsam === 'yakin')}${opt('Tüm ' + s.il, 'il', s.ozelKapsam === 'il')}</div>${yakin.length ? `<small>Yakın ilçeler: ${esc(yakin.join(', '))}</small>` : ''}</div>` : ''}
         <div class="alan"><span class="etiket">${K('Aradığın işler (isteğe bağlı)', 'Aradığı işler (isteğe bağlı)')}</span><div class="secenek" data-k="isler" data-coklu>${A.GRUPLAR.map(gr => opt(gr.ad, gr.ad, s.isler.includes(gr.ad))).join('')}${s.isler.filter(x => !A.GRUPLAR.some(gr => gr.ad === x)).map(x => opt(x, x, true)).join('')}</div>
           <div class="yanyana"><input type="text" id="isEkle" placeholder="Başka bir iş yaz" aria-label="Başka bir iş yaz"><button class="opt" id="isEkleBtn">Ekle</button></div><small>Seçersen ana sayfada yalnızca bu işler listelenir.</small></div>
+        <div class="alan"><span class="etiket">${K('Belgelerin ve dilin (varsa)', 'Belgeleri ve dili (varsa)')}</span><div class="secenek" data-k="belgeler" data-coklu>${BELGELER.map(([k, a]) => opt(a, k, s.belgeler.includes(k))).join('')}</div><small>${K('Bunları isteyen ilanlarda sana uyup uymadığını söyleyebilmem için.', 'Bunları isteyen ilanlarda ona uyup uymadığını söyleyebilmem için.')}</small></div>
         <div class="alan"><span class="etiket">Özel durum (varsa)</span><div class="secenek" data-k="ozelDurum" data-coklu>${OZEL_DURUM.map(([k, a, b]) => opt(K(a, b), k, s.ozelDurum.includes(k))).join('')}</div><small>Bazı kamu ilanları yalnızca bu gruplara açılır.</small></div>`],
     ];
     const [baslik, aciklama, govde] = sayfalar[adim];
@@ -724,17 +727,21 @@
   // ---------- Profil ----------
   const TEMALAR = [['', 'Otomatik'], ['acik', 'Açık'], ['koyu', 'Koyu']];
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.platform || '') && navigator.maxTouchPoints > 1), androidMi = /Android/i.test(navigator.userAgent);
+  // Eski uygulama sürümleri izni bildirmiyor; onlarda açık sayılır
+  const bildirimAcik = () => { try { return !window.GuzelIsimApp.bildirimAcik || window.GuzelIsimApp.bildirimAcik(); } catch { return true; } };
   function profilSayfasi() {
     const p = profil, gizliSay = Object.keys(gizli).length, baslik = t => `<h2 class="bolum-baslik">${t}</h2>`;
     const satir = (a, b) => `<div class="satir"><dt>${a}</dt><dd>${b}</dd></div>`;
     const kur = uygulamaIcinde()
-      ? `<div class="blok"><p class="ilk">Bildirimler açık. Uygulama birkaç saatte bir yeni ilanları kontrol eder ve sana uygun yeni bir ilan çıktığında bildirim gönderir. “Kaydettim” dediğin ilanın bitmesine 2 gün kala da hatırlatır.</p></div>`
+      ? bildirimAcik() ? `<div class="blok"><p class="ilk">Bildirimler açık. Uygulama birkaç saatte bir yeni ilanları kontrol eder ve sana uygun yeni bir ilan çıktığında bildirim gönderir. “Kaydettim” dediğin ilanın bitmesine 2 gün kala da hatırlatır.</p></div>`
+        : `<div class="blok"><p class="ilk">Bildirimler kapalı. Açarsan sana uygun yeni bir ilan çıktığında haber veririm, kaydettiğin ilanın bitmesine 2 gün kala da hatırlatırım.</p></div><button class="btn" id="bildirimAc">Bildirimleri aç</button>`
       : ios ? `<div class="blok"><p class="ilk">iPhone için ayrı uygulama yok ama bu sayfa uygulama gibi çalışır: Safari'de paylaş düğmesine, sonra “Ana Ekrana Ekle”ye dokun. Bildirim yalnızca Android uygulamasında var.</p></div>`
       : androidMi ? `<div class="blok"><p class="ilk">Yeni uygun ilan çıktığında bildirim almak için uygulamayı telefonuna kur. Play Store dışından indirildiği için telefon kurulumda bir kez onay ister.</p></div><a class="btn" href="indir/guzel-isim.apk" download="guzel-isim.apk">${ic('indir')}Android uygulamasını indir</a>`
       : `<div class="blok karekod"><img src="../guzel-isim/img/qr.svg" alt="Android uygulamasının karekodu" width="132" height="132"><p class="ilk">Yeni ilan çıkınca telefonuna bildirim gelsin istersen karekodu Android telefonunun kamerasıyla okut. Buradaki bilgilerin telefona geçmez, orada bir kez daha girersin.</p></div>`;
     return ust(ben() ? 'Profil' : esc(aktifKisi().ad), 'Bilgiler yalnızca bu cihazda saklanır') + `<div class="profil"><section>
         <div class="blok"><dl>${satir('Öğrenim', E.SEV_AD[p.egitim] + (p.egitim >= 3 && p.bolum ? ', ' + esc(p.bolum) : ''))}${satir('KPSS', p.puan ? `${p.puanTuru}, ${p.puan} puan` : 'Girilmedi')}${satir(D('Yaşadığın yer', 'Yaşadığı yer'), esc(p.ilce ? p.ilce + ', ' + p.il : p.il))}
           ${satir('Cinsiyet', p.cinsiyet === 'kadin' ? 'Kadın' : p.cinsiyet === 'erkek' ? 'Erkek' : 'Belirtilmedi')}${satir('Yaş', p.yas || 'Belirtilmedi')}${satir('Sürücü belgesi', p.ehliyet === 'var' ? 'Var' : p.ehliyet === 'yok' ? 'Yok' : 'Belirtilmedi')}
+          ${p.belgeler.length ? satir('Belgeler ve dil', esc(BELGELER.filter(([k]) => p.belgeler.includes(k)).map(x => x[1]).join(', '))) : ''}
           ${p.ozelDurum.length ? satir('Özel durum', esc(p.ozelDurum.join(', '))) : ''}</dl></div>
         <div class="blok"><dl>${satir('Gösterilenler', KATEGORI.filter(x => p.kategoriler.includes(x.k)).map(x => esc(x.ad)).join(', ') || 'Hiçbiri')}
           ${satir('Kamu ilanları', (p.kamuKapsam || 'il') === 'il' ? 'Sadece ' + esc(p.il) : 'Tüm Türkiye')}
@@ -759,6 +766,7 @@
   function profilBagla() {
     $('#kisiEkle').onclick = () => kisiler.length ? kisiPaneli() : kurulum(true, true);
     $('#duzenle').onclick = () => kurulum(false);
+    if ($('#bildirimAc')) $('#bildirimAc').onclick = () => window.GuzelIsimApp.bildirimAyari();
     if ($('#gizliGeri')) $('#gizliGeri').onclick = () => { const eski = gizli; gizli = {}; gizliYaz(); ciz(); toast('Gizlenen ilanlar geri geldi', { ad: 'Geri al', yap: () => { gizli = eski; gizliYaz(); ciz(); } }); };
     if ($('#kisiSil')) $('#kisiSil').onclick = e => {
       if (!e.currentTarget.dataset.emin) { e.currentTarget.dataset.emin = 1; e.currentTarget.textContent = 'Silmek için bir daha dokun'; return; }
@@ -787,6 +795,7 @@
       : `<div class="blok"><h3>${bitti ? 'Başvuru kapandı' : s.durum === 'uygun' ? D('Neden sana uygun', 'Neden ona uygun') : s.durum === 'belki' ? 'Kontrol edilecekler' : 'Neden uygun değil'}</h3>
         <ul class="neden">${s.nedenler.map(n => `<li class="${n.k}">${ic(n.k === 'ok' ? 'tik' : n.k === 'q' ? 'soru' : 'carpi')}<span>${esc(dil(n.t))}</span></li>`).join('')}</ul></div>`}
       ${metin ? `<div class="blok"><h3>${ozelMi ? 'İlan metninden' : 'İlan özeti'}</h3><p>${esc(metin)}</p>${metin.endsWith('…') ? '<p class="kucuk">Metnin başı. Tamamı resmi ilanda.</p>' : ''}</div>` : ''}
+      ${i.sart && i.sart.arti ? `<div class="blok"><h3>Olursa artı sayılır</h3><p class="kucuk arti">${esc(E.belgeYaz(i.sart.arti))}. Şart değil, tercih sebebi yazıyor.</p></div>` : ''}
       ${iletisimBlogu(i)}
       ${E.etiketler(i).length ? `<div class="blok"><h3>İlanda yazan çalışma koşulları</h3><div class="et buyuk">${E.etiketler(i).map(k => `<span>${E.ETIKET_AD[k]}</span>`).join('')}</div><p class="kucuk">İlan metninden okundu, görüşmede bir daha sor.</p></div>` : ''}
       <div class="blok"><dl>

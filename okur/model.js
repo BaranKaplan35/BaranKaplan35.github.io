@@ -38,7 +38,7 @@ function pencere(t,i){
 }
 const terci=w=>w.startsWith('terci')||w.startsWith('terih');
 /** 0 tercih değil, 1 belirsiz, 2 kesin tercih ("tercihen ...", "... tercih sebebidir") */
-function tercih(t,a,i){
+export function tercih(t,a,i){
   let v=0;
   for(let d=0;d<14;d++){const j=i-d;if(j<0)break;if(d&&terci(t[j])&&/[ea]n$/.test(t[j]))return v?1:2;if(a[j]===2)break;if(a[j]===1)v++}
   v=0;
