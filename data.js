@@ -186,26 +186,26 @@ window.PORTFOLIO_DATA = {
         desc: 'Büyük modelin işaretlediği ilanlardan öğrenen küçük bir model. İnternetsiz, doğrudan tarayıcıda çalışıyor. Güzel İşim’deki özel sektör ilanlarını da o okuyor.',
         highlights: [],
         stats: [
-          { v: '134/150', l: 'yeni ilanı hatasız okudu, Gemini 120’sini' },
+          { v: '185/210', l: 'yeni ilanı hatasız okudu, Gemini 162’sini' },
           { v: '3.342', l: 'ilanın metnini topladım' },
           { v: '100 KB', l: 'boyutunda, internetsiz çalışıyor' }
         ],
         training: [
           { v: '3.342', l: 'ilanın metnini topladım' },
           { v: '2.611', l: 'ilanı Gemini işaretledi, model bunlardan öğrendi' },
-          { v: '400', l: 'ilandaki tutarsız işaretler düzeltildi' },
+          { v: '1.008', l: 'ilan kılavuza göre gözden geçirildi' },
           { v: '100 KB', l: 'modelin boyutu' }
         ],
         trainingTitle: 'Nasıl eğittim',
         exam: {
           title: 'Gemini ile aynı sınav',
-          total: 150,
+          total: 210,
           names: ['Küçük Okur', 'Gemini'],
-          barLabel: '150 yeni ilandan hatasız okuduğu',
-          bars: [134, 120],
+          barLabel: '210 yeni ilandan hatasız okuduğu',
+          bars: [185, 162],
           rows: [
-            ['Toplam hata', '19', '32'],
-            ['Bir ilanı okuma süresi', '0,3 ms', '590 ms'],
+            ['Toplam hata', '28', '53'],
+            ['Bir ilanı okuma süresi', '0,2 ms', '320 ms'],
             ['İnternet', 'Gerekmiyor', 'Gerekiyor']
           ],
           note: 'Gemini’nin süresine internet de dahil. Cevap anahtarını yapay zekâ hazırladı, tek tek elle denetlenmedi.',
@@ -218,13 +218,13 @@ window.PORTFOLIO_DATA = {
           'Güzel İşim günde binlerce ilan topluyor. Her ilanı Gemini’ye okutmak hız ve günlük kota sınırına takılıyor; elle yazılan kural setleri ise ilan şartlarının çoğunu kaçırıyordu.',
         solutionTitle: 'Büyük model öğretti, küçük model öğrendi.',
         solution:
-          '3.342 ilanın tam metnini toplayıp 2.611’ini Gemini’ye etiketlettim. Tutarsız etiketleri temizleyip küçük bir scikit-learn/JS modeline damıttım. Hiç görmedikleri 150 ilanın 134’ünü hatasız okudu, Gemini 120’sini. Cevap anahtarını yazılı bir kılavuza göre yapay zekâ hazırladı, bir insan tek tek denetlemedi.',
+          '3.342 ilanın tam metnini toplayıp 2.611’ini Gemini’ye etiketlettim. Tutarsız etiketleri temizleyip küçük bir scikit-learn/JS modeline damıttım. Hiç görmedikleri 210 ilanın 185’ini hatasız okudu, Gemini 162’sini. Cevap anahtarını yazılı bir kılavuza göre yapay zekâ hazırladı, bir insan tek tek denetlemedi.',
         steps: [
           ['Veri toplama', 'İŞKUR’daki açık ilanların metinlerini otomatik topladım.'],
           ['Eğitim', 'Gemini’nin etiketleriyle 11 şartı öğrenen küçük bir model eğittim.'],
-          ['Tarayıcıda çalıştırma', 'Modeli dondurup görmediği 150 ilanda sınadım. Bir ilanı 0,3 milisaniyede okuyor.']
+          ['Tarayıcıda çalıştırma', 'Modeli dondurup görmediği 210 ilanda sınadım. Bir ilanı 0,2 milisaniyede okuyor.']
         ],
-        next: 'Farklı şehirlerden ilanlarla genelleme testi yapmak ve modeli açık kaynak yayınlamak.'
+        next: 'Eğitim kodunu açık kaynak yayınlamak ve sınavı daha çok şehre yaymak.'
       },
       en: {
         category: 'AI model',
@@ -235,26 +235,26 @@ window.PORTFOLIO_DATA = {
         desc: 'A small model that learned from ads labelled by a large one. It runs offline, directly in the browser, and reads the private-sector ads in Güzel İşim.',
         highlights: [],
         stats: [
-          { v: '134/150', l: 'new ads read without an error, Gemini read 120' },
+          { v: '185/210', l: 'new ads read without an error, Gemini read 162' },
           { v: '3,342', l: 'ads collected' },
           { v: '100 KB', l: 'in size, works offline' }
         ],
         training: [
           { v: '3,342', l: 'ads collected' },
           { v: '2,611', l: 'ads labelled by Gemini, the model learned from these' },
-          { v: '400', l: 'ads with inconsistent labels corrected' },
+          { v: '1,008', l: 'ads reviewed against a written guide' },
           { v: '100 KB', l: 'size of the model' }
         ],
         trainingTitle: 'How I trained it',
         exam: {
           title: 'The same test as Gemini',
-          total: 150,
+          total: 210,
           names: ['Küçük Okur', 'Gemini'],
-          barLabel: 'Read without an error, out of 150 new ads',
-          bars: [134, 120],
+          barLabel: 'Read without an error, out of 210 new ads',
+          bars: [185, 162],
           rows: [
-            ['Total errors', '19', '32'],
-            ['Time to read one ad', '0.3 ms', '590 ms'],
+            ['Total errors', '28', '53'],
+            ['Time to read one ad', '0.2 ms', '320 ms'],
             ['Internet', 'Not needed', 'Needed']
           ],
           note: 'Gemini’s time includes the network. The answer key was prepared by an AI and not checked one by one by hand.',
@@ -267,13 +267,13 @@ window.PORTFOLIO_DATA = {
           'Güzel İşim scrapes thousands of listings. Sending every ad to Gemini hit latency and daily quota bottlenecks, while hand-coded regex rules missed critical eligibility criteria.',
         solutionTitle: 'The large model taught, the small one learned.',
         solution:
-          'Collected 3,342 job descriptions, labeled 2,611 with Gemini, cleaned noisy labels, and trained a compact 11-field extractor. It read 134 of 150 unseen ads without an error, Gemini 120. The answer key was prepared by an AI from a written guide and was not checked one by one by a person.',
+          'Collected 3,342 job descriptions, labeled 2,611 with Gemini, cleaned noisy labels, and trained a compact 11-field extractor. It read 185 of 210 unseen ads without an error, Gemini 162. The answer key was prepared by an AI from a written guide and was not checked one by one by a person.',
         steps: [
           ['Collect', 'Scrape full texts of public İŞKUR job postings.'],
           ['Distill', 'Train a lightweight classifier on cleaned Gemini labels.'],
-          ['Evaluate & Ship', 'Freeze weights, benchmark on 150 unseen ads, run locally at 0.3 ms.']
+          ['Evaluate & Ship', 'Freeze weights, benchmark on 210 unseen ads, run locally at 0.2 ms.']
         ],
-        next: 'Benchmark across additional Turkish provinces and open-source the pipeline.'
+        next: 'Open-source the training pipeline and extend the test to more provinces.'
       }
     },
     {
