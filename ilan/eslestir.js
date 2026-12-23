@@ -11,6 +11,13 @@
   const gun = iso => iso ? Math.floor((new Date(iso + 'T23:59:59+03:00') - Date.now()) / 864e5) : null;
   const tarih = iso => iso ? new Date(iso + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' }) : '';
 
+  // Bulunma eki ünlü ve ünsüz uyumuyla: Foça'da, Konak'ta, Çeşme'de, Beşiktaş'ta
+  const bulunma = ad => {
+    const s = low(ad), unlu = (s.match(/[aeıioöuüâîû]/g) || ['e']).pop();
+    return `${ad}'${/[fstkçşhp]$/.test(s) ? 't' : 'd'}${/[aıouâû]/.test(unlu) ? 'a' : 'e'}`;
+  };
+  const oradasin = ad => { const b = bulunma(ad); return b + (b.endsWith('a') ? 'sın' : 'sin'); };   // Ankara'dasın, İzmir'desin
+
   // Kullanıcının bölümü ilanın istediği bölümle örtüşüyor mu (kelime kökü düzeyinde, kaba bir kontrol)
   const sade = s => (s || '').toLocaleLowerCase('tr-TR').replace(/[çğıöşü]/g, c => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' }[c]));
   const bolumUyar = (ilan, benim) => { const m = sade(ilan); return sade(benim).split(/[^a-z]+/).filter(w => w.length >= 4).some(w => m.includes(w.slice(0, 5))); };
@@ -150,20 +157,21 @@
     const ilAyni = low(i.il) === low(p.il);
     const ilceAyni = !!(i.ilce && p.ilce && low(i.ilce) === low(p.ilce));
     if (i.sektor === 'ozel') {
-      n.push(ilceAyni ? { t: `${i.ilce}'de, evine yakın`, k: 'ok' } : ilAyni ? { t: `${i.ilce || i.il}, ${i.il} içinde`, k: 'ok' } : { t: `İş yeri ${i.ilce ? i.ilce + ', ' : ''}${i.il}`, k: 'q' });
+      n.push(ilceAyni ? { t: `${bulunma(i.ilce)}, evine yakın`, k: 'ok' } : ilAyni ? { t: `${i.ilce || i.il}, ${i.il} içinde`, k: 'ok' } : { t: `İş yeri ${i.ilce ? i.ilce + ', ' : ''}${i.il}`, k: 'q' });
     } else if (i.ikamet === 'ilce') {
       if (ilceAyni) n.push({ t: `${i.ilce} ikametlilere, sen de oradasın`, k: 'ok' });
       else { n.push({ t: `Sadece ${i.ilce || i.il} ikametlileri başvurabiliyor`, k: 'x' }); kotu = true; }
     } else if (i.ikamet === 'il') {
-      if (ilAyni) n.push({ t: `${i.il} ikametlilere, sen de ${p.il}'desin`, k: 'ok' });
+      if (ilAyni) n.push({ t: `${i.il} ikametlilere, sen de ${oradasin(p.il)}`, k: 'ok' });
       else { n.push({ t: `Sadece ${i.il} ikametlileri başvurabiliyor`, k: 'x' }); kotu = true; }
-    } else if (i.ikamet === 'yok') n.push({ t: ilAyni ? `İş ${i.il}'de, ikamet şartı yok` : `İkamet şartı yok, iş yeri ${i.il || 'belirtilmemiş'}`, k: 'ok' });
+    } else if (i.ikamet === 'yok') n.push({ t: ilAyni ? `İş ${bulunma(i.il)}, ikamet şartı yok` : `İkamet şartı yok, iş yeri ${i.il || 'belirtilmemiş'}`, k: 'ok' });
     else { n.push({ t: `İkamet şartı belirsiz, iş yeri ${i.il || '?'}`, k: 'q' }); }
 
 
     // Süre
     const g = gun(i.sonBasvuru);
-    if (g != null) n.push({ t: g <= 0 ? 'Son başvuru bugün!' : `Son başvuru ${tarih(i.sonBasvuru)} (${g} gün)`, k: g <= 3 ? 'q' : 'ok' });
+    if (g != null && g < 0) { n.unshift({ t: `Başvuru süresi ${tarih(i.sonBasvuru)} tarihinde doldu`, k: 'x' }); kotu = true; }
+    else if (g != null) n.push({ t: g === 0 ? 'Son başvuru bugün!' : `Son başvuru ${tarih(i.sonBasvuru)} (${g} gün)`, k: g <= 3 ? 'q' : 'ok' });
 
     // Ek şartlar: tecrübe, yabancı dil, sertifika, askerlik gibi şartlar ilanı "kontrol et"e düşürür;
     // adli sicil, sağlık raporu gibi herkesten istenen belgeler gösterilmez.
@@ -188,5 +196,5 @@
   const cap = s => s ? s[0].toLocaleUpperCase('tr-TR') + s.slice(1) : s;
   // İlanın hangi kategoriye girdiği (profilde açılıp kapatılabilir)
   const kategori = i => i.sektor === 'ozel' ? 'ozel' : i.tur === 'typ' ? 'typ' : i.tur === 'kpss' ? 'kpss' : i.tur === 'isci' ? 'isci' : i.tur === 'memur' ? 'memur' : i.tur === 'sozlesmeli' ? 'sozlesmeli' : 'diger';
-  g.Eslestir = { eslestir, gun, tarih, SEV_AD, kategori, etiketler, ETIKET_AD };
+  g.Eslestir = { eslestir, gun, tarih, bulunma, SEV_AD, kategori, etiketler, ETIKET_AD };
 })(window);

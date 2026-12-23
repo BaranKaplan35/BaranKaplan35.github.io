@@ -34,19 +34,28 @@
     return grup ? [w, ...grup.k] : [w];
   }
 
+  // Aranacak metinler ilan başına bir kez hazırlanır; ilanın kendisine yazılmaz ki kayıtlara karışmasın
+  const hazirAra = new WeakMap(), hazirMetin = new WeakMap();
+  const bir = (m, i, f) => { let v = m.get(i); if (v === undefined) m.set(i, v = f(i)); return v; };
   const metin = i => sade([i.baslik, ...(i.kadrolar || []).map(k => k.unvan + ' ' + (k.bolum || ''))].join(' '));
 
   // Sorgudaki her kelime ilanda (kendisi ya da eş anlamlısı olarak) geçmeli.
   function eslesir(i, sorgu) {
     const q = sade(sorgu);
     if (!q) return true;
-    const m = ' ' + (i._ara || (i._ara = metin(i))) + ' ';
+    const m = ' ' + bir(hazirAra, i, metin) + ' ';
     const grup = GRUPLAR.find(gr => sade(gr.ad) === q);
     // kısa eş anlamlılar tam kelime olmalı ("kasa" kasap'ı bulmasın), uzunlar önek olarak yeter
     const tutar = e => e.length >= 5 ? m.includes(' ' + e) : m.includes(' ' + e + ' ');
     if (grup) return grup.k.some(tutar);
     const kel = q.split(' ');
     return kel.every(k => { const [ilk, ...es] = genislet(k); return m.includes(' ' + ilk) || es.some(tutar); });
+  }
+  // Aranan kelimelerin hepsi ilanın kendi metninde (özet, nitelik, şartlar) geçiyor mu?
+  function metinde(i, sorgu) {
+    const q = sade(sorgu); if (q.length < 3) return false;
+    const m = bir(hazirMetin, i, i => ' ' + sade([i.ozet, i.nitelik, ...(i.ekSartlar || []), i.kurum].filter(Boolean).join(' ')));
+    return q.split(' ').every(k => m.includes(' ' + k));
   }
   // Kayıtlı işlerden herhangi biri tutuyorsa
   const herhangi = (i, liste) => !liste || !liste.length || liste.some(s => eslesir(i, s));
@@ -64,5 +73,5 @@
     const grup = q ? GRUPLAR.filter(gr => sade(gr.ad).includes(q) || gr.k.some(k => k.startsWith(q))).slice(0, 2).map(gr => ({ t: gr.ad, grup: true })) : [];
     return [...grup, ...unvan];
   }
-  g.Arama = { eslesir, herhangi, oneriler, sade, GRUPLAR };
+  g.Arama = { eslesir, metinde, herhangi, oneriler, sade, GRUPLAR };
 })(window);
