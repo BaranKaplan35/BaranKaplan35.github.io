@@ -90,7 +90,10 @@ public class MainActivity extends ComponentActivity {
             });
         }
         setContentView(cerceve);
-        if (b != null) web.restoreState(b); else web.loadUrl(baslangic(getIntent()));
+        // Görünüm ya da ekran yoğunluğu değişince ekran yeniden kurulur: açık olan sekme ya da ilan adresiyle geri gelir.
+        // (WebView'in kendi durumunu geri yüklemek eski yakınlaştırmayı da getiriyor, yazılar ekrandan taşıyordu.)
+        String acik = b != null ? b.getString("adres") : null;
+        web.loadUrl(acik != null && acik.startsWith(SITE) ? acik : baslangic(getIntent()));
 
         if (getSharedPreferences("guzelisim", MODE_PRIVATE).contains("profil")) bildirimIzni();
         Servis.planla(this);
@@ -209,7 +212,7 @@ public class MainActivity extends ComponentActivity {
         if (i != null && i.getData() != null) { setIntent(i); web.loadUrl(baslangic(i)); }
     }
 
-    @Override protected void onSaveInstanceState(Bundle o) { super.onSaveInstanceState(o); web.saveState(o); }
+    @Override protected void onSaveInstanceState(Bundle o) { super.onSaveInstanceState(o); o.putString("adres", web.getUrl()); }
 
 
 }

@@ -46,19 +46,22 @@ def onde():
     m = re.search(r'mCurrentFocus=.*?(\S+)\}', sh('dumpsys', 'window')); return m.group(1) if m else '?'
 def ag(acik):
     for k in ('wifi', 'data'): sh('svc', k, 'enable' if acik else 'disable')
-def baslat(): return sh('am', 'start', '-W', '-n', PK + '/.MainActivity')
+def baslat():
+    c = sh('am', 'start', '-W', '-n', PK + '/.MainActivity'); yaz('  başlat:', ' '.join(c.split())[-160:]); return c
 sp.run(['adb', 'root'], capture_output=True); time.sleep(4); sp.run(['adb', 'wait-for-device'])
 sh('settings', 'put', 'global', 'hide_error_dialogs', '1'); time.sleep(45); metinler(); yaz('açılışta ekranda', metinler()[:6])
 yaz(sp.run(['adb', 'install', 'android/app/build/outputs/apk/release/app-release.apk'], capture_output=True, text=True).stdout); sh('logcat', '-c')
 yaz('1 İLK AÇILIŞ, İNTERNET YOK')
-ag(False); time.sleep(4); baslat(); time.sleep(7); cek('internetsiz-ilk'); K('bağlantı yok ekranı', var('İnternet bağlantısı yok', 5), metinler()[:6])
+ag(False); time.sleep(4); baslat(); time.sleep(7)
+if PK not in onde(): yaz('  önde değil', onde(), sh('pidof', PK)); yaz('\n'.join(l[:230] for l in sh('logcat', '-d', '-b', 'all', t=120).split('\n') if re.search(r'guzelisim|Killing|died|am_kill|am_proc|force.?stop', l) and 'nativeloader' not in l)[-6000:]); baslat(); time.sleep(6)
+cek('internetsiz-ilk'); K('bağlantı yok ekranı', var('İnternet bağlantısı yok', 5), metinler()[:6])
 bas('Tekrar dene'); time.sleep(4); K('internet yokken tekrar dene ekranı bozmaz', var('Tekrar dene', 6), metinler()[:6])
 ag(True); K('internet gelince kendiliğinden açıldı', var('Seni tanıyalım', 60), metinler()[:6]); cek('kurulum')
 K('açılışta izin penceresi çıkmıyor', PK in onde(), onde())
 geri(); time.sleep(1); K('geri: uygulamadan çıkar, bağlantı ekranına dönmez', PK not in onde() or var('Seni tanıyalım'), onde()); baslat(); time.sleep(5)
 yaz('2 KURULUM')
 bas('Lise', True); bas('Erkek', True); bas('Devam et'); K('2. adım', var('Adım 2')); geri(); K('geri tuşu 1. adıma döner', var('Adım 1')); bas('Devam et'); bas('Devam et'); K('3. adım', var('Adım 3'))
-bas('İlçe', True, True, 'Spinner'); time.sleep(1); cek('ilce'); bas('Aliağa', True); time.sleep(1); bas('Devam et'); K('4. adım', var('Adım 4')); cek('adim4'); bas('İlanları göster', kaydir_=5)
+bas('İlçe', True, True); time.sleep(1); cek('ilce'); bas('Aliağa', True); time.sleep(1); bas('Devam et'); K('4. adım', var('Adım 4')); cek('adim4'); bas('İlanları göster', kaydir_=5)
 time.sleep(5); cek('izin'); K('bildirim izni kurulumdan sonra istendi', 'permission' in onde().lower() or var('Allow'), onde()); bas('Allow', True) or bas('İzin ver'); time.sleep(2)
 K('liste geldi', var('uygun ilan', 20), metinler()[:12]); cek('liste')
 yaz('3 İLAN'); kaydir(700); cek('liste-kaydir')
@@ -88,6 +91,6 @@ if g:
     baslat(); time.sleep(8); sh('input', 'keyevent', 'HOME'); calistir(); b = sh('dumpsys', 'notification', '--noredact'); i = b.find('pkg=' + PK); K('yeni ilan bildirimi geldi', i > 0 and 'Uygun yeni bir ilan var' in b); sh('cmd', 'statusbar', 'expand-notifications'); time.sleep(3); cek('bildirim')
     bas('Uygun yeni bir ilan'); time.sleep(6); cek('bildirimden'); K('bildirime dokununca ilan açıldı', var('İlan ayrıntısı', 8), metinler()[:8])
 yaz('8 İNTERNETSİZ İKİNCİ AÇILIŞ'); sh('am', 'force-stop', PK); ag(False); time.sleep(4); baslat(); time.sleep(9); cek('internetsiz-ikinci'); K('internetsiz de kayıtlı ilanlar açılır', var('uygun ilan', 10) and not var('Tekrar dene'), metinler()[:10]); ag(True); time.sleep(5)
-L = sh('logcat', '-d', t=120); open('sonuc/logcat.txt', 'w').write('\n'.join(l for l in L.split('\n') if re.search(r'FATAL|AndroidRuntime.*(guzel|Exc|at )|WM-Worker.*(Servis|guzel)|chromium.*(CONSOLE|ERR)|cr_', l))[-50000:])
+L = sh('logcat', '-d', t=120); open('sonuc/sistem.txt', 'w').write('\n'.join(l for l in sh('logcat', '-d', '-b', 'all', t=120).split('\n') if re.search(r'Killing|died|am_kill|am_proc_died|am_crash|am_anr|ActivityTaskManager.*guzelisim|Force stopping', l))[-60000:]); open('sonuc/logcat.txt', 'w').write('\n'.join(l for l in L.split('\n') if re.search(r'FATAL|AndroidRuntime.*(guzel|Exc|at )|WM-Worker.*(Servis|guzel)|chromium.*(CONSOLE|ERR)|cr_', l))[-50000:])
 K('çökme yok', not re.search(r'FATAL EXCEPTION[\s\S]{0,300}' + re.escape(PK), L)); yaz('servis', [l[-120:] for l in L.split('\n') if 'WM-WorkerWrapper' in l and 'Servis' in l][-6:])
 yaz(f'\nGEÇEN {len(gec)}  KALAN {len(kal)}', kal)

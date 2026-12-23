@@ -53,6 +53,16 @@ public class Kopru {
     @JavascriptInterface
     public void tema(boolean koyu) { a.runOnUiThread(() -> a.tema(koyu)); }
 
+    /** Profil sayfası "bildirimler açık / kapalı" yazısını buradan bilir. */
+    @JavascriptInterface
+    public boolean bildirimAcik() { return androidx.core.app.NotificationManagerCompat.from(a).areNotificationsEnabled(); }
+
+    @JavascriptInterface
+    public void bildirimAyari() {
+        a.runOnUiThread(() -> a.startActivity(new Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS)
+                .putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, a.getPackageName())));
+    }
+
     @JavascriptInterface
     public int surum() { return BuildConfigSurum.KOD; }
 
