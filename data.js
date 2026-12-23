@@ -212,13 +212,13 @@ window.PORTFOLIO_DATA = {
           link: 'Bütün sonuçlar'
         },
         liveLabel: 'Canlı dene',
-        role: 'Tek başıma (Claude desteğiyle)',
+        role: 'Tek başıma',
         problemTitle: 'Büyük dil modeli her ilan için hem yavaş hem maliyetli.',
         problem:
           'Güzel İşim günde binlerce ilan topluyor. Her ilanı Gemini’ye okutmak hız ve günlük kota sınırına takılıyor; elle yazılan kural setleri ise ilan şartlarının çoğunu kaçırıyordu.',
         solutionTitle: 'Büyük model öğretti, küçük model öğrendi.',
         solution:
-          '3.342 ilanın tam metnini toplayıp 2.611’ini Gemini’ye etiketlettim. Tutarsız etiketleri temizleyip küçük bir scikit-learn/JS modeline damıttım. Hiç görmedikleri 150 ilanın 134’ünü hatasız okudu, Gemini 120’sini. Cevap anahtarını yazılı bir kılavuza göre Claude hazırladı, bir insan tek tek denetlemedi.',
+          '3.342 ilanın tam metnini toplayıp 2.611’ini Gemini’ye etiketlettim. Tutarsız etiketleri temizleyip küçük bir scikit-learn/JS modeline damıttım. Hiç görmedikleri 150 ilanın 134’ünü hatasız okudu, Gemini 120’sini. Cevap anahtarını yazılı bir kılavuza göre yapay zekâ hazırladı, bir insan tek tek denetlemedi.',
         steps: [
           ['Veri toplama', 'İŞKUR’daki açık ilanların metinlerini otomatik topladım.'],
           ['Eğitim', 'Gemini’nin etiketleriyle 11 şartı öğrenen küçük bir model eğittim.'],
@@ -261,13 +261,13 @@ window.PORTFOLIO_DATA = {
           link: 'All results'
         },
         liveLabel: 'Try it live',
-        role: 'Solo developer (with Claude assistance)',
+        role: 'Solo developer',
         problemTitle: 'A large model is too slow and too limited for every single ad.',
         problem:
           'Güzel İşim scrapes thousands of listings. Sending every ad to Gemini hit latency and daily quota bottlenecks, while hand-coded regex rules missed critical eligibility criteria.',
         solutionTitle: 'The large model taught, the small one learned.',
         solution:
-          'Collected 3,342 job descriptions, labeled 2,611 with Gemini, cleaned noisy labels, and trained a compact 11-field extractor. It read 134 of 150 unseen ads without an error, Gemini 120. The answer key was prepared by Claude from a written guide and was not checked one by one by a person.',
+          'Collected 3,342 job descriptions, labeled 2,611 with Gemini, cleaned noisy labels, and trained a compact 11-field extractor. It read 134 of 150 unseen ads without an error, Gemini 120. The answer key was prepared by an AI from a written guide and was not checked one by one by a person.',
         steps: [
           ['Collect', 'Scrape full texts of public İŞKUR job postings.'],
           ['Distill', 'Train a lightweight classifier on cleaned Gemini labels.'],
@@ -369,7 +369,7 @@ window.PORTFOLIO_DATA = {
           { v: '0 TL', l: 'tamamen ücretsiz' }
         ],
         liveLabel: 'Uygulamayı gör',
-        role: 'Tek başıma (Claude desteğiyle)',
+        role: 'Tek başıma',
         problemTitle: 'Mevcut uygulamalar ilanları yığıyor, uygunluğu kullanıcıya bırakıyor.',
         problem:
           'KPSS ve iş arama sürecindeki uygulamaların çoğu reklamlı veya ücretliydi; üstelik kullanıcının hangi ilana gerçekten başvurabileceğini tek tek kontrol etmesini gerektiriyordu.',
@@ -397,7 +397,7 @@ window.PORTFOLIO_DATA = {
           { v: '0 TL', l: 'completely free' }
         ],
         liveLabel: 'See the app',
-        role: 'Solo developer (with Claude assistance)',
+        role: 'Solo developer',
         problemTitle: 'Job apps dump raw listings without checking eligibility.',
         problem:
           'Existing apps were cluttered with ads or paywalls and forced candidates to read dense official PDFs to figure out whether they even qualified.',
@@ -540,7 +540,7 @@ window.PORTFOLIO_DATA = {
         desc: 'Her komşunun açlığı, enerjisi, parası, hafızası ve arkadaşlıkları var. Çalışıyor, kahvehanede satranç ve tavla oynuyor, kulaktan kulağa değişen dedikodular yayıyorlar. Satranç motorunu da bu proje için yazdım.',
         highlights: ['8 komşu, senaryo yok', 'Satranç motoru bu proje için yazıldı', 'Three.js ile 3D'],
         liveLabel: 'Mahalleye gir',
-        role: 'Tek başıma (Claude desteğiyle)',
+        role: 'Tek başıma',
         problemTitle: 'Yapay zekâ demoları çoğunlukla statik sohbet kutularıyla sınırlı kalıyor.',
         problem:
           'Ziyaretçilerin sadece yazı yazmak yerine ajanların kendi aralarında yaşadığı, beklenmedik sosyal etkileşimler ürettiği canlı bir dünya gözlemlemesini istedim.',
@@ -562,7 +562,7 @@ window.PORTFOLIO_DATA = {
         desc: 'Each resident tracks hunger, energy, money, memory, and relationships. They work, play chess on a custom-built engine, roll real dice in backgammon, and spread mutating neighborhood gossip.',
         highlights: ['8 residents, no script', 'Chess engine written for this project', '3D with Three.js'],
         liveLabel: 'Visit',
-        role: 'Solo developer (with Claude assistance)',
+        role: 'Solo developer',
         problemTitle: 'Most AI demos stop at a plain chat input box.',
         problem:
           'Wanted to build an emergent sandbox where visitors can watch autonomous agents negotiate needs, social dynamics, and board games in real time.',
@@ -595,7 +595,7 @@ window.PORTFOLIO_DATA = {
         desc: 'Her biri ayrı bir yapay zekâ ve sadece kendi rolüyle duruşma tutanağını biliyor. Duruşma sırasında itiraz edip araya girebiliyor, ciddi ya da komik ton seçebiliyorsun.',
         highlights: ['Dört ayrı rol', 'Duruşmada itiraz edebiliyorsun', 'Ciddi ya da komik ton'],
         liveLabel: 'Dava aç',
-        role: 'Tek başıma (Claude desteğiyle)',
+        role: 'Tek başıma',
         problemTitle: 'Çoklu ajan tartışmalarında rollerin birbirine karışmasını engellemek zor.',
         problem:
           'Gündelik anlaşmazlıkları gerçek bir duruşma akışında işleyen, hem eğlenceli hem de rol tabanlı ajan orkestrasyonunu gösteren etkileşimli bir ürün tasarlamak istedim.',
@@ -617,7 +617,7 @@ window.PORTFOLIO_DATA = {
         desc: 'Each one is a separate AI that only knows its own role and the court transcript. You can object during the trial and choose a serious or a funny tone.',
         highlights: ['Four separate roles', 'You can object during the trial', 'Serious or funny tone'],
         liveLabel: 'Start a trial',
-        role: 'Solo developer (with Claude assistance)',
+        role: 'Solo developer',
         problemTitle: 'Keeping multi-agent personas distinct during live debates is tricky.',
         problem:
           'Wanted an engaging interactive demo showcasing structured turn-taking and role isolation across competing AI agents.',
@@ -671,7 +671,7 @@ window.PORTFOLIO_DATA = {
         kind: 'Açık kaynak 3D ofis',
         status: 'Açık kaynak',
         summary: 'Farklı yapay zekâ modellerinin low-poly 3D bir ofiste kendi masalarında birlikte çalıştığı açık kaynak uygulama.',
-        role: 'Tek başıma (Claude Code ile)',
+        role: 'Tek başıma',
         problem: 'Çoklu ajan iş akışları düz terminal loglarında izlendiğinde görsel takip ve sunum açısından zayıf kalıyordu.',
         solution: 'Ajanları Three.js tabanlı 3D bir ofis sahnesine yerleştirip farklı yapay zekâ sağlayıcılarıyla eşzamanlı çalışabilen açık kaynak bir görselleştirme aracı geliştirdim.',
         next: 'GitHub sayfasını demo videosu ve adım adım kurulum rehberiyle zenginleştirmek.'
@@ -681,7 +681,7 @@ window.PORTFOLIO_DATA = {
         kind: 'Open-source 3D office',
         status: 'Open source',
         summary: 'Open-source low-poly 3D office in Three.js where AI agents powered by different model providers collaborate at desks.',
-        role: 'Solo developer (with Claude Code)',
+        role: 'Solo developer',
         problem: 'Multi-agent workflows are hard to observe and demo when confined to flat text logs.',
         solution: 'Built a Three.js 3D office visualization supporting multiple AI providers concurrently, published openly on GitHub.',
         next: 'Expand GitHub README with demo video and quickstart guide.'
@@ -801,7 +801,7 @@ window.PORTFOLIO_DATA = {
         kind: '10 Kasım oyunları',
         status: 'Tamamlandı',
         summary: '10 Kasım için geliştirilen iki web oyunu: tanık gözünden 3D hatıra galerisi (İZİNDE) ve gece denizinde 2D Bandırma Vapuru (Gizli Rota).',
-        role: 'Tek başıma (Claude desteğiyle)',
+        role: 'Tek başıma',
         problem: '10 Kasım anması için pasif bir sunum yerine etkileşimli ve duygusal bir deneyim oluşturmak istedim.',
         solution: 'Sahne sahne gezilen 3D belgesel galerisi ile gizlilik temalı 2D deniz yolculuğu oyununu birlikte geliştirip sundum.',
         next: 'Görsel kaliteyi yükseltip indirilebilir sürüm olarak yayınlamak.'
@@ -811,7 +811,7 @@ window.PORTFOLIO_DATA = {
         kind: '10 November games',
         status: 'Completed',
         summary: 'Two interactive tribute games: a first-person 3D memorial gallery (İZİNDE) and a nocturnal 2D Bandırma ship stealth voyage (Gizli Rota).',
-        role: 'Solo developer (with Claude assistance)',
+        role: 'Solo developer',
         problem: 'Aimed to create a memorable interactive tribute rather than a passive slideshow.',
         solution: 'Built and presented both a narrative 3D gallery and a 2D stealth navigation game together.',
         next: 'Polish visuals for a standalone downloadable release.'
@@ -988,7 +988,7 @@ window.PORTFOLIO_DATA = {
       },
       {
         group: 'Yapay zekâ',
-        items: ['scikit-learn', 'model damıtma', 'Gemini Live API', 'çoklu ajan sistemleri', 'görüntü tanıma', 'Claude']
+        items: ['scikit-learn', 'model damıtma', 'Gemini Live API', 'çoklu ajan sistemleri', 'görüntü tanıma']
       },
       {
         group: 'Donanım',
@@ -1006,7 +1006,7 @@ window.PORTFOLIO_DATA = {
       },
       {
         group: 'AI',
-        items: ['scikit-learn', 'model distillation', 'Gemini Live API', 'multi-agent systems', 'computer vision', 'Claude']
+        items: ['scikit-learn', 'model distillation', 'Gemini Live API', 'multi-agent systems', 'computer vision']
       },
       {
         group: 'Hardware',
