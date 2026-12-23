@@ -40,4 +40,4 @@ jobs:
           mkdir -p sonuc; cp android/app/build/outputs/apk/release/app-release.apk sonuc/ || true
           cd sonuc; git init -q -b s; git config user.name ilan-botu; git config user.email actions@users.noreply.github.com
           git add -A; git commit -qm "APK deneme sonucu" || exit 0
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/apk-deneme-sonuc
+          for i in 1 2 3 4 5; do git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/apk-deneme-sonuc && exit 0; sleep 12; done; exit 1
