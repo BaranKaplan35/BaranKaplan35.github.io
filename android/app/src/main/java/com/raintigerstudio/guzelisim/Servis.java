@@ -48,7 +48,7 @@ public class Servis extends Worker {
     private static final String KANAL = "ilanlar";
     private static final String[] BETIKLER = {"eslestir.js", "arama.js", "ortak.js"};
     // Eşleştirme için gerekmeyen uzun alanlar (veri küçülsün)
-    private static final String[] AT = {"ozet", "url", "nitelik", "ham", "calisma", "kurum", "basvuruYolu", "iskurUrl", "_ara", "ilanNo", "eklendi"};
+    private static final String[] AT = {"ozet", "url", "nitelik", "ham", "calisma", "kurum", "basvuruYolu", "iskurUrl", "_ara", "ilanNo", "eklendi", "ilet"};
 
     public Servis(@NonNull Context c, @NonNull WorkerParameters p) { super(c, p); }
 

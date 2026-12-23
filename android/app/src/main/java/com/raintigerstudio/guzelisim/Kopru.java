@@ -19,7 +19,10 @@ public class Kopru {
     /** Profil kaydedilince bildirim servisi aynı profille ilan süzer. Profil sadece telefonda kalır. */
     @JavascriptInterface
     public void profilKaydet(String json) {
-        a.getSharedPreferences("guzelisim", Context.MODE_PRIVATE).edit().putString("profil", json).apply();
+        android.content.SharedPreferences sp = a.getSharedPreferences("guzelisim", Context.MODE_PRIVATE);
+        boolean ilk = !sp.contains("profil");
+        sp.edit().putString("profil", json).apply();
+        if (ilk) a.runOnUiThread(a::bildirimIzni);
     }
 
     @JavascriptInterface

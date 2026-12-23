@@ -33,7 +33,7 @@ jobs:
           arch: x86_64
           profile: pixel_6
           disable-animations: true
-          script: python3 deneme.py
+          script: TEL_ILAN=iskur-00009944311 TEL_NO='0536 295 22 47' python3 deneme.py
       - name: Sonuçları kaydet
         if: always()
         run: |
