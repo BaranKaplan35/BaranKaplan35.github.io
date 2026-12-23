@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T22:27:46.938Z",
+ "guncelleme": "2026-12-23T13:20:41.855Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -274,32 +274,32 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 969
+   "adet": 1007
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 512
+   "adet": 517
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 2633
+   "adet": 2013
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1253
+   "adet": 1228
   },
   {
    "il": "Bursa",
    "dosya": "ozel-bursa.json",
-   "adet": 1121
+   "adet": 1148
   },
   {
    "il": "Kocaeli",
    "dosya": "ozel-kocaeli.json",
-   "adet": 870
+   "adet": 849
   }
  ],
  "ilanlar": [
@@ -863,97 +863,6 @@
    "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YegEB1k63H2O4Q%2bNaWBtfA%3d%3d&isyeriTuru=Kamu"
   },
   {
-   "id": "iskur-00009942540",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=uGHJsRr1aDg%2bcDSAcWwnEQ%3d%3d&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009942540",
-   "kurum": "İZMİR DSİ 2.BÖLGE MÜDÜRLÜĞÜ",
-   "baslik": "İzmir Dsi 2.bölge Müdürlüğü · Büro İşçisi",
-   "il": "İzmir",
-   "ilce": "Bornova",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Büro İşçisi",
-     "sayi": 1,
-     "ogrenimMin": "ilkokul",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": "engelli",
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-25",
-   "ozet": "İzmir Dsi 2.bölge Müdürlüğü, Bornova için 1 Büro İşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
-    "17) Ataması Yapılacak Olan Aday Doğrudan Noter Kurasıyla Belirlenecektir. (sınava Tabi Tutulmaksızın) Noter Kura Çekimi İle Açık İş Sayısı K"
-   ],
-   "nitelik": null,
-   "v": 2,
-   "eklendi": "2026-12-23"
-  },
-  {
-   "id": "iskur-00009942580",
-   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=boxFDAhGCYw8UmTMFXFEbA%3d%3d&isyeriTuru=Kamu",
-   "kaynak": "İŞKUR",
-   "ilanNo": "00009942580",
-   "kurum": "KAYSERİ KARAYOLLARI6.BÖLGE MÜDÜRLÜĞÜ",
-   "baslik": "Kayseri Karayolları6.bölge Müdürlüğü · Beden İşçisi (Genel)",
-   "il": "Kayseri",
-   "ilce": "Melikgazi",
-   "tur": "isci",
-   "sektor": "kamu",
-   "calisma": "Daimi / Tam Zamanlı",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Beden İşçisi (Genel)",
-     "sayi": 1,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": null,
-     "cinsiyet": "erkek"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasAlt": null,
-   "yasUst": null,
-   "ikamet": "il",
-   "ozelGrup": "engelli",
-   "basvuruYolu": "İŞKUR",
-   "sonBasvuru": "2026-12-25",
-   "ozet": "Kayseri Karayolları6.bölge Müdürlüğü, Melikgazi için 1 Beden İşçisi (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
-   "ekSartlar": [
-    "Sadece \"Engelli\" belgesi olanlar başvurabilir"
-   ],
-   "nitelik": null,
-   "ucret": {
-    "yazi": "Günlük 2.665 TL",
-    "enAz": 2665,
-    "enCok": 2665,
-    "donem": "gun"
-   },
-   "v": 2,
-   "eklendi": "2026-12-23"
-  },
-  {
    "id": "2304234",
    "url": "https://www.ilan.gov.tr/ilan/2304234/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim-ve-orman-bakanligi-turkiye-su-enstitusu-baskanligi-sozlesmeli-personel-alim-ilani",
    "kurum": "TÜRKİYE SU ENSTİTÜSÜ",
@@ -1430,7 +1339,7 @@
    "ozet": "Sağlık Bakanlığı taşra teşkilatında istihdam edilmek üzere ilkokul, lise ve üzeri mezuniyetlerden toplam 8.939 sürekli işçi alacaktır. Başvurular İŞKUR üzerinden yapılacaktır.",
    "v": 2,
    "eklendi": "2026-12-22",
-   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ui1xfOWAxIqhJ52zqzD6RQ%3d%3d&isyeriTuru=Kamu"
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=O%2bxjTqi16wYAAH0YrCP5mQ%3d%3d&isyeriTuru=Kamu"
   },
   {
    "id": "iskur-00009944735",
@@ -2296,6 +2205,52 @@
    "ozet": "Kültür ve Turizm Bakanlığı, KPSS 60 puan şartıyla farklı illerde istihdam edilmek üzere 3 sözleşmeli personel alacaktır.",
    "v": 2,
    "eklendi": "2026-12-21"
+  },
+  {
+   "id": "2335309",
+   "url": "https://www.ilan.gov.tr/ilan/2335309/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-balikesir-universitesi-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "YOK853872",
+   "sehir": "BALIKESİR",
+   "yayim": "2026-12-23",
+   "baslik": "Balıkesir Üniversitesi 4/B Sözleşmeli Personel Alım İlanı",
+   "il": "Balıkesir",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Koruma ve Güvenlik Görevlisi",
+     "sayi": 2,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Herhangi bir önlisans programı",
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P93"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": 34,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-23",
+   "sonBasvuru": "2027-01-06",
+   "iptal": false,
+   "ekSartlar": [
+    "Silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak",
+    "01.01.1992-01.01.2002 tarihleri arasında doğmuş olmak",
+    "Vardiyalı ve gece çalışmasına engel durumu olmamak",
+    "Herhangi bir yükseköğretim kurumunda örgün eğitime devam etmiyor olmak"
+   ],
+   "ozet": "Balıkesir Üniversitesi Rektörlüğü, hastanesinde istihdam edilmek üzere önlisans mezunu 2 erkek Koruma ve Güvenlik Görevlisi alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 2,
+   "eklendi": "2026-12-23"
   },
   {
    "id": "2307835",
