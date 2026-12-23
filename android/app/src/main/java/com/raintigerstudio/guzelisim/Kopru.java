@@ -1,6 +1,5 @@
 package com.raintigerstudio.guzelisim;
 
-import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
@@ -14,8 +13,8 @@ import java.io.FileOutputStream;
 
 /** Web uygulamasının çağırdığı köprü (window.GuzelIsimApp). */
 public class Kopru {
-    private final Activity a;
-    Kopru(Activity a) { this.a = a; }
+    private final MainActivity a;
+    Kopru(MainActivity a) { this.a = a; }
 
     /** Profil kaydedilince bildirim servisi aynı profille ilan süzer. Profil sadece telefonda kalır. */
     @JavascriptInterface
@@ -46,6 +45,10 @@ public class Kopru {
             paylas(metin);
         }
     }
+
+    /** Sayfa açık ya da koyu görünüme geçince telefonun üst ve alt çubukları da uysun. */
+    @JavascriptInterface
+    public void tema(boolean koyu) { a.runOnUiThread(() -> a.tema(koyu)); }
 
     @JavascriptInterface
     public int surum() { return BuildConfigSurum.KOD; }

@@ -6,6 +6,7 @@ import android.app.PendingIntent;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
+import android.net.Uri;
 import android.os.Build;
 
 import androidx.annotation.NonNull;
@@ -69,15 +70,24 @@ public class Servis extends Worker {
         String profil = sp.getString("profil", null);
         if (profil == null) return Result.success();
         try {
-            String t = "?t=" + (System.currentTimeMillis() / 600000);
-            JSONObject veri = new JSONObject(indir(MainActivity.SITE + "veri/ilanlar.json" + t));
             JSONObject p = new JSONObject(profil);
+            // İlanlar günde dört kez yenileniyor, kontrol sekiz kez yapılıyor: dosyalar değişmediyse hiç indirme.
+            // Günde en az bir kez yine de tam kontrol yapılır ki "bitmeden 2 gün önce" hatırlatması kaçmasın.
+            String ozet = profil.hashCode() + "|" + (System.currentTimeMillis() + 3 * 3600_000L) / 86_400_000L;
+            String ozelDosya = sp.getString("ozelDosya", "");
+            if (ozet.equals(sp.getString("sonOzet", "")) && ayni(sp, "veri/ilanlar.json") && (ozelDosya.isEmpty() || ayni(sp, "veri/" + ozelDosya)))
+                return Result.success();
+            sp.edit().remove("sonOzet").apply();
+            JSONObject veri = new JSONObject(indirVeri(sp, "veri/ilanlar.json"));
             JSONObject ozel = null;
+            ozelDosya = "";
             JSONArray iller = veri.optJSONArray("ozelIller");
             for (int i = 0; iller != null && i < iller.length(); i++) {
                 JSONObject o = iller.getJSONObject(i);
-                if (o.optString("il").toLowerCase(new Locale("tr")).equals(p.optString("il").toLowerCase(new Locale("tr"))))
-                    ozel = new JSONObject(indir(MainActivity.SITE + "veri/" + o.getString("dosya") + t));
+                if (o.optString("il").toLowerCase(new Locale("tr")).equals(p.optString("il").toLowerCase(new Locale("tr")))) {
+                    ozelDosya = o.getString("dosya");
+                    ozel = new JSONObject(indirVeri(sp, "veri/" + ozelDosya));
+                }
             }
             List<String[]> uygun = JavaScriptSandbox.isSupported() ? jsIleSuz(c, veri, ozel, profil) : null;
             if (uygun == null) return Result.success(); // motor yoksa sessiz geç (uygulama açılınca liste zaten güncel)
@@ -88,7 +98,7 @@ public class Servis extends Worker {
             Set<String> simdiki = new HashSet<>();
             for (String[] u : uygun) { simdiki.add(u[0]); if (!gorulen.contains(u[0])) yeni.add(u); }
             gorulen.addAll(simdiki);
-            sp.edit().putStringSet("gorulen", gorulen).putBoolean("ilkTamam", true).apply();
+            sp.edit().putStringSet("gorulen", gorulen).putBoolean("ilkTamam", true).putString("sonOzet", ozet).putString("ozelDosya", ozelDosya).apply();
             if (!ilk && !yeni.isEmpty()) bildir(c, yeni);
             return Result.success();
         } catch (Exception e) {
@@ -140,10 +150,31 @@ public class Servis extends Worker {
         }
     }
 
-    private static String indir(String adres) throws Exception {
+    /** Dosya son indirdiğimizden beri değişmedi mi? (gövde inmez) */
+    private static boolean ayni(SharedPreferences sp, String yol) throws Exception {
+        String e = sp.getString("etag:" + yol, "");
+        if (e.isEmpty()) return false;
+        HttpURLConnection h = (HttpURLConnection) new URL(MainActivity.SITE + yol).openConnection();
+        h.setConnectTimeout(20000);
+        h.setReadTimeout(30000);
+        h.setRequestProperty("If-None-Match", e);
+        try { return h.getResponseCode() == HttpURLConnection.HTTP_NOT_MODIFIED; } finally { h.disconnect(); }
+    }
+
+    private static String indirVeri(SharedPreferences sp, String yol) throws Exception {
+        String[] etag = new String[1];
+        String s = indir(MainActivity.SITE + yol, etag);
+        sp.edit().putString("etag:" + yol, etag[0] == null ? "" : etag[0]).apply();
+        return s;
+    }
+
+    private static String indir(String adres) throws Exception { return indir(adres, null); }
+
+    private static String indir(String adres, String[] etag) throws Exception {
         HttpURLConnection h = (HttpURLConnection) new URL(adres).openConnection();
         h.setConnectTimeout(20000);
         h.setReadTimeout(30000);
+        if (etag != null) etag[0] = h.getHeaderField("ETag");
         try (InputStream in = h.getInputStream(); ByteArrayOutputStream out = new ByteArrayOutputStream()) {
             byte[] buf = new byte[16384];
             for (int n; (n = in.read(buf)) > 0; ) out.write(buf, 0, n);
@@ -155,7 +186,12 @@ public class Servis extends Worker {
         NotificationManager nm = (NotificationManager) c.getSystemService(Context.NOTIFICATION_SERVICE);
         if (Build.VERSION.SDK_INT >= 26 && nm.getNotificationChannel(KANAL) == null)
             nm.createNotificationChannel(new NotificationChannel(KANAL, "Yeni uygun ilanlar", NotificationManager.IMPORTANCE_DEFAULT));
-        PendingIntent ac = PendingIntent.getActivity(c, 0, new Intent(c, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP),
+        // Tek ilan varsa bildirim o ilanı açar, birden çoksa listeyi. Kimlik "son:" ya da "<yakının no>:" ile başlayabilir.
+        Intent git = new Intent(c, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        String id = yeni.size() == 1 ? yeni.get(0)[0] : "";
+        if (id.startsWith("iskur-") || id.startsWith("son:iskur-") || id.matches("(son:)?\\d+"))
+            git.setAction(Intent.ACTION_VIEW).setData(Uri.parse(MainActivity.SITE + "#i=" + Uri.encode(id.replace("son:", ""))));
+        PendingIntent ac = PendingIntent.getActivity(c, 0, git,
                 PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
         // Son gün hatırlatmalarının kimliği "son:" ile başlar (ortak.js)
         int son = 0;

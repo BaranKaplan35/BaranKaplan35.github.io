@@ -1,0 +1,10 @@
+<resources>
+  <!-- Koyu görünüm: WebView sayfaya "koyu tema" bilgisini buradan (isLightTheme=false) verir -->
+  <style name="Tema" parent="android:Theme.Material.NoActionBar">
+    <item name="android:statusBarColor">#161c25</item>
+    <item name="android:navigationBarColor">#161c25</item>
+    <item name="android:windowLightStatusBar">false</item>
+    <item name="android:windowBackground">@color/zemin</item>
+    <item name="android:colorAccent">#8fb4f2</item>
+  </style>
+</resources>
