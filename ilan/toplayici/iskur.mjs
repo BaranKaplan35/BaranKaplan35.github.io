@@ -43,10 +43,12 @@ export async function ac(page, url, secici) {
   }
 }
 
-/** Liste, öncekinin yarısından kısa geldiyse site büyük ihtimalle yarıda kesildi:
- *  listede görünmeyen eski ilanları silme, süresi dolmamış olanları geri ver. */
+/** Liste yarıda kesildiyse listede görünmeyen eski ilanlar kapanmış sayılmaz: süresi dolmamış olanları geri ver.
+ *  satir.yarim 'kesin': arada boş/hata sayfası geldi. 'belki': son sayfa görülmeden bitti, %10'dan çok eksikse say.
+ *  Hiç işaret yoksa ancak yarısından kısa gelirse şüphelen. */
 export function korunacak(eskiler, satir, bugun) {
-  if (eskiler.length < 30 || satir.length >= eskiler.length * 0.5) return [];
+  const sinir = { kesin: Infinity, belki: 0.9 }[satir.yarim] || 0.5;
+  if (eskiler.length < 30 || satir.length >= eskiler.length * sinir) return [];
   const gorulen = new Set(satir.map(r => 'iskur-' + r.no));
   return eskiler.filter(i => !gorulen.has(i.id) && (!i.sonBasvuru || i.sonBasvuru >= bugun));
 }
@@ -72,6 +74,7 @@ export async function listele(page, { kamu, il = null, maxSayfa = 120 }) {
     }),
   ]);
   const hepsi = new Map();
+  let yarim = 'belki', bosDeneme = 0;   // son sayfa düzgün görülürse false olur
   for (let s = 0; s < maxSayfa; s++) {
     await page.waitForSelector('a[id*="_flag_"]', { timeout: 20000 }).catch(() => {});
     const satirlar = await page.$$eval('a[id*="_flag_"]', as => as.map(a => {
@@ -89,12 +92,22 @@ export async function listele(page, { kamu, il = null, maxSayfa = 120 }) {
     let yeni = 0;
     for (const r of satirlar) if (!hepsi.has(r.no)) { hepsi.set(r.no, r); yeni++; }
     const sonraki = await page.$('#ctl04_ctlDataPagerDetay_btnNext');
-    if (!yeni || satirlar.length < 15 || !sonraki) break;
+    if (satirlar.length && (satirlar.length < 15 || !sonraki)) { yarim = false; break; }   // gerçek son sayfa
+    if (!satirlar.length && hepsi.size && bosDeneme < 3) {   // liste ortasında boş/hata sayfası: bekle, aynı sayfayı yeniden iste
+      await wait(+(process.env.SAYFA_BEKLE || 15000) * ++bosDeneme);
+      await page.reload({ waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => {});
+      s--; continue;
+    }
+    if (!satirlar.length) { yarim = 'kesin'; break; }
+    if (!yeni) break;
+    bosDeneme = 0;
     await Promise.all([page.waitForNavigation({ timeout: 60000 }).catch(() => {}), sonraki.click({ force: true })]);
     await wait(1200);
   }
   if (!hepsi.size) throw new Error('İŞKUR listesi boş geldi: ' + (await page.evaluate(() => document.body.innerText.replace(/\s+/g, ' ').slice(0, 300))));
-  return [...hepsi.values()];
+  const liste = [...hepsi.values()];
+  liste.yarim = yarim;
+  return liste;
 }
 
 /** Liste satırını ve detay sayfasını uygulamanın ilan yapısına çevirir. */

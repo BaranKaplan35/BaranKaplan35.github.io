@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '15 5,9,13,17 * * *'   # Türkiye saatiyle 08:15, 12:15, 16:15, 20:15
   workflow_dispatch:
+    inputs:
+      metin:
+        description: 'Model için ilanların tam metnini de ver (evet yazılırsa metin-* dallarına konur)'
+        required: false
+        default: ''
   push:
     branches: [main]
     paths:
@@ -52,7 +57,7 @@ jobs:
   ozel:
     name: Özel sektör ${{ matrix.il }}
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 130
     strategy:
       fail-fast: false
       max-parallel: 2
@@ -75,6 +80,10 @@ jobs:
         env:
           MOD: ${{ matrix.il && 'ozel' || 'kamu' }}
           IL: ${{ matrix.il }}
+          # Commit mesajında [metin] varsa ya da elle istenirse: daha çok eski ilan açılır, tam metinler model için ayrılır
+          METIN: ${{ (github.event.inputs.metin == 'evet' || contains(github.event.head_commit.message, '[metin]')) && '1' || '' }}
+          TAZELE: ${{ (github.event.inputs.metin == 'evet' || contains(github.event.head_commit.message, '[metin]')) && '900' || '200' }}
+          SURE_DK: ${{ (github.event.inputs.metin == 'evet' || contains(github.event.head_commit.message, '[metin]')) && '95' || '40' }}
         run: node topla.mjs
       - name: Kaydet
         run: |
@@ -82,3 +91,13 @@ jobs:
           git config user.email "BaranKaplan35@users.noreply.github.com"
           git add ilan/veri
           git diff --cached --quiet && exit 0; git commit -m "İlanlar güncellendi ${{ matrix.il || 'kamu' }}"; for i in 1 2 3 4 5 6; do git fetch -q origin main && git rebase -q -X theirs origin/main && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep $((RANDOM % 15 + 5)); done; exit 1
+      - name: Tam metinleri model için ayır (yalnızca istenince)
+        if: always()
+        run: |
+          [ -f ilan/metin/*.json ] || exit 0
+          G=$(mktemp -d); cp ilan/metin/*.json "$G"/; cd "$G"
+          git init -q -b metin
+          git config user.name "ilan-botu"
+          git config user.email "BaranKaplan35@users.noreply.github.com"
+          git add . && git commit -qm "Tam metinler ${{ matrix.il }} $(date -u +%F)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/metin-${{ strategy.job-index }}"
