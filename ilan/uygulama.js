@@ -419,7 +419,7 @@
   function uygulamaKarti() {
     if (!yeniSurum || !uygulamaIcinde()) return '';
     let k = 0; try { k = window.GuzelIsimApp.surum(); } catch {}
-    return k < yeniSurum.kod ? `<a class="kart duyuru" href="${esc(yeniSurum.apk)}" style="margin-top:12px"><div class="ust"><div class="ad"><h3>Yeni sürüm hazır (${esc(yeniSurum.surum)})</h3><div class="kurum">${esc(yeniSurum.notlar || '')}</div></div><span class="rozet">Güncelle</span></div></a>` : '';
+    return k < yeniSurum.kod ? `<a class="kart duyuru" href="${esc(yeniSurum.apk)}" style="margin-top:12px"><div class="ust"><div class="ad"><h3>Yeni sürüm hazır (${esc(yeniSurum.surum)})</h3><div class="kurum">${k < 10 ? 'Yeni Güzel İşim uygulamasını kur, sonra bu eskisini telefondan sil.' : esc(yeniSurum.notlar || '')}</div></div><span class="rozet">Güncelle</span></div></a>` : '';
   }
   // ---------- Kişi değiştirme ----------
   function kisiPaneli() {
