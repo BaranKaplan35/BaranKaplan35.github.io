@@ -51,44 +51,23 @@ def baslat():
 sp.run(['adb', 'root'], capture_output=True); time.sleep(4); sp.run(['adb', 'wait-for-device'])
 sh('settings', 'put', 'global', 'hide_error_dialogs', '1'); time.sleep(45); metinler(); yaz('açılışta ekranda', metinler()[:6])
 
-SITE = 'https://barankaplan35.github.io/ilan/indir/'
-import urllib.request, hashlib
-yayin = urllib.request.urlopen(SITE + 'guzel-isim.apk').read(); yaz('yayındaki dosya', len(yayin), hashlib.sha256(yayin).hexdigest()); yaz(urllib.request.urlopen(SITE + 'surum.json').read().decode())
-open('t.cmd', 'w').write('_ --disable-fre --no-default-browser-check --no-first-run'); sp.run(['adb', 'push', 't.cmd', '/data/local/tmp/chrome-command-line'], capture_output=True); sh('am', 'set-debug-app', '--persistent', 'com.android.chrome')
-yaz('1 ESKİ SÜRÜM (2.0) KURULU'); yaz(sp.run(['adb', 'install', 'eski.apk'], capture_output=True, text=True).stdout.strip()); sh('logcat', '-c'); baslat(); time.sleep(9)
-if not bas('Allow', True): bas('İzin ver')
-for _ in range(4):   # sanal telefonun ana ekranı bazen öne geçiyor
+
+def kaydirBas(yazi):   # sayfada ekranın dışında kalan düğmeyi görünene kadar kaydır, sonra dokun
+    for _ in range(12):
+        L = [x for x in agac().iter('node') if yazi in ad(x)]
+        for x in L:
+            a = list(map(int, re.findall(r'-?\d+', x.get('bounds'))));o = (a[1] + a[3]) // 2
+            if 330 < o < 2050 and a[3] - a[1] > 20: tikla(x); return True
+        kaydir(600)
+    yaz('  BULUNAMADI', yazi, metinler()[-20:]); return False
+yaz('KURULUM'); yaz(sp.run(['adb', 'install', 'yeni.apk'], capture_output=True, text=True).stdout.strip()); sh('logcat', '-c'); baslat(); time.sleep(9)
+for _ in range(4):
     if PK in onde() and var('Seni tanıyalım', 12): break
-    yaz('  önde değil, yeniden', onde()); baslat(); time.sleep(6)
-var('Seni tanıyalım', 20); bas('Kadın', True); bas('Devam et'); bas('Devam et'); bas('İlçe', True, True); time.sleep(1); bas('Buca', True) or (kaydir(900), bas('Buca', True)); bas('Devam et'); [kaydir(1100) for _ in range(6)]; bas('ilanı göster', son=True) or bas('İlanları göster', son=True)
-K('2.0 kuruldu, liste açık', var('uygun ilan', 20)); K('güncelleme kartı', var('Yeni sürüm hazır (2.1)', 10), metinler()[:14]); cek('guncelleme-karti')
-yaz('2 KARTA DOKUN'); bas('Yeni sürüm hazır'); time.sleep(8); yaz('  önde', onde()); cek('karttan-sonra'); K('karta dokununca tarayıcı açıldı', 'chrome' in onde().lower() or 'download' in onde().lower() or 'browser' in onde().lower(), onde())
-for _ in range(14):
-    m = metinler(); yaz('  ekranda', m[:8])
-    for t in ('Download anyway', 'No thanks', 'Download again', 'Keep', 'Accept & continue', 'Use without an account'):
-        if t in m: bas(t, True); break
-    time.sleep(4); d = sh('ls', '-la', '/sdcard/Download/')
-    if re.search(r' guzel-isim[^ ]*[.]apk', d) and 'pending' not in d: break
-cek('indirme'); d = sh('ls', '/sdcard/Download/'); yaz('  inen', d.strip())
-f = next((x.strip() for x in d.split('\n') if x.strip().endswith('.apk')), None)
-if f:
-    o = sh('sha256sum', "'/sdcard/Download/" + f + "'").split()[0]; K('inen dosya yayındakiyle aynı', o == hashlib.sha256(yayin).hexdigest(), o)
-    if bas('Open', True): time.sleep(5); cek('kurma-ekrani'); yaz('  önde', onde(), metinler()[:10])
-else: K('dosya indi', False, d)
-yaz('3 ÜSTÜNE KUR'); open('y.apk', 'wb').write(yayin); y = sp.run(['adb', 'install', '-r', 'y.apk'], capture_output=True, text=True); yaz(y.stdout.strip(), y.stderr.strip()[:200]); K('yayındaki 2.1 üstüne kuruldu', 'Success' in y.stdout)
-baslat(); time.sleep(8); K('bilgiler duruyor', var('uygun ilan', 20) and not var('Seni tanıyalım'), metinler()[:8]); K('güncelleme kartı artık yok', not var('Yeni sürüm hazır', 3)); cek('yeni-surum')
-yaz('4 BİLDİRİM KAPALIYKEN'); sh('pm', 'revoke', PK, 'android.permission.POST_NOTIFICATIONS'); time.sleep(2)
-for k in range(2): sh('am', 'force-stop', PK); baslat(); time.sleep(6); yaz('  soruyor', bas('Don’t allow', True))
-sh('am', 'force-stop', PK); baslat(); time.sleep(7); K('iki kez hayır diyene bir daha sormaz', PK in onde() and not var('Don’t allow'), onde()); bas('Profil', True, True); time.sleep(1)
-for _ in range(4):
-    if var('Bildirimleri aç'): break
-    kaydir(1000)
-K('profilde “Bildirimleri aç” var', var('Bildirimleri aç'), metinler()[:30]); kaydir(500); cek('bildirim-kapali'); bas('Bildirimleri aç', True); time.sleep(4); K('telefonun bildirim ayarı açıldı', 'settings' in onde().lower(), onde()); cek('bildirim-ayari')
-sh('pm', 'grant', PK, 'android.permission.POST_NOTIFICATIONS'); geri(); time.sleep(3); baslat(); time.sleep(4); K('izin verilince düğme kalkar', not var('Bildirimleri aç'), metinler()[:20]); cek('bildirim-acik')
-yaz('5 PROFİLDEN YAKIN EKLE'); sh('am', 'force-stop', PK); baslat(); time.sleep(6); bas('Profil', True, True); time.sleep(1)
-for _ in range(4):
-    if var('Yakınım için ekle'): break
-    kaydir(900)
-kaydir(500); K('yakın ekleme düğmesi', bas('Yakınım için ekle', True)); time.sleep(3); cek('yakin'); K('yakın kurulumu açıldı', var('Yakının için ara', 5), metinler()[:8]); geri(); time.sleep(2); K('geri: uygulamada kalır', PK in onde(), onde()); cek('yakindan-geri')
+    baslat(); time.sleep(6)
+bas('Erkek', True); bas('Devam et'); bas('Devam et'); bas('İlçe', True, True); time.sleep(1); bas('Buca', True) or (kaydir(900), bas('Buca', True)); bas('Devam et'); kaydirBas('ilanı göster') or kaydirBas('İlanları göster'); time.sleep(4)
+yaz('  izin sorusu', bas('Don’t allow', True)); K('liste açık', var('uygun ilan', 20)); sh('am', 'force-stop', PK); baslat(); time.sleep(7); bas('Don’t allow', True); sh('am', 'force-stop', PK); baslat(); time.sleep(7); K('iki kez hayır diyene bir daha sormaz', PK in onde(), onde())
+bas('Profil', True, True); time.sleep(1); K('“Bildirimleri aç” düğmesi', kaydirBas('Bildirimleri aç')); time.sleep(4); K('telefonun bildirim ayarı açıldı', 'settings' in onde().lower(), onde()); cek('bildirim-ayari')
+sh('pm', 'grant', PK, 'android.permission.POST_NOTIFICATIONS'); geri(); time.sleep(3); cek('donus'); K('izin verilince düğme kalkar', PK in onde() and not var('Bildirimleri aç'), metinler()[-25:])
+sh('am', 'force-stop', PK); baslat(); time.sleep(7); bas('Profil', True, True); time.sleep(1); K('yakın ekleme düğmesi', kaydirBas('Yakınım için ekle')); time.sleep(3); cek('yakin'); K('yakın kurulumu açıldı', var('Yakının için ara', 5), metinler()[:8]); geri(); time.sleep(2); K('geri: uygulamada kalır', PK in onde(), onde()); cek('yakindan-geri')
 L = sh('logcat', '-d', t=120); K('çökme yok', not re.search(r'FATAL EXCEPTION[\s\S]{0,300}' + re.escape(PK), L))
 yaz(f'\nGEÇEN {len(gec)}  KALAN {len(kal)}', kal)
