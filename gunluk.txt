@@ -1,0 +1,28 @@
+açılışta ekranda ['Wallpaper & style', 'Widgets', 'Home settings']
+KURULUM
+Performing Streamed Install
+Success
+  başlat: tigerstudio.guzelisim/.MainActivity } Status: ok LaunchState: COLD Activity: com.raintigerstudio.guzelisim/.MainActivity TotalTime: 2222 WaitTime: 2280 Complete
+  izin sorusu 1 True
+  OK   liste açık 
+  başlat: ctivity: com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity TotalTime: 2133 WaitTime: 2173 Complete
+  izin sorusu 2 True
+  başlat: ctivity: com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity TotalTime: 1369 WaitTime: 1384 Complete
+  OK   iki kez hayır diyene bir daha sormaz 
+ekran 1 profil
+  OK   “Bildirimleri aç” düğmesi 
+  OK   telefonun bildirim ayarı açıldı 
+ekran 2 bildirim-ayari
+ekran 3 donus
+  OK   izin verilince düğme kalkar 
+  başlat: tigerstudio.guzelisim/.MainActivity } Status: ok LaunchState: COLD Activity: com.raintigerstudio.guzelisim/.MainActivity TotalTime: 1076 WaitTime: 1137 Complete
+  BULUNAMADI Profil ['Güzel İşim: sana uyan iş ilanları', 'Ana menü', 'Sana uygun', 'Tüm ilanlar', 'Takip', 'Profil', 'Sana uygun', 'Son güncelleme bugün 12:24', 'Ben, kimin için arandığını değiştir', 'İlanlar', '191 uygun ilan', '318 kontrol edilecek', '43 yeni eklenen', 'Filtrele', 'Kamu ilanları', 'İzmir 5', 'Tüm Türkiye 17', 'Özel sektör', 'Buca', 'Yakını dahil', 'Tüm İzmir', 'Kamu ya da özel', 'Tümü509', 'Kamu5', 'Özel504', 'KPSS-2026/2 tercihleri', 'KPSS-2026/2 tercihleri', 'KPSS-2026/2 tercihleri', "Tarihler, kadrolar ve kılavuz ÖSYM'nin sayfasında.", 'Bu duyuruyu kapat']
+  BULUNAMADI Yakınım için ekle ['Kaydet: Kalite Kontrolcü', 'Uygun', 'Buca', '18 gün kaldı', '1 kişi', 'Lise mezununa açık (1 kişi)', "Buca'da, evine yakın", 'Genel Alan Temizleme Görevlisi/Meydancı', 'Genel Alan Temizleme Görevlisi/Meydancı', 'Genel Alan Temizleme Görevlisi/Meydancı', 'Özel sektör, daimi / tam zamanlı', 'Kaydet: Genel Alan Temizleme Görevlisi/Meydancı', 'Uygun', 'Torbalı', '19 gün kaldı', '1 kişi', 'Servis var', 'Lise mezununa açık (1 kişi)', 'Torbalı, İzmir içinde', 'Diğer ilanlar yükleniyor']
+  KALDI yakın ekleme düğmesi 
+ekran 4 yakin
+  KALDI yakın kurulumu açıldı ['Güzel İşim: sana uyan iş ilanları', 'Ana menü', 'Sana uygun', 'Tüm ilanlar', 'Takip', 'Profil', 'Sana uygun', 'Son güncelleme bugün 12:24']
+  KALDI geri: uygulamada kalır com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+ekran 5 yakindan-geri
+  OK   çökme yok 
+
+GEÇEN 6  KALAN 3 ['yakın ekleme düğmesi', 'yakın kurulumu açıldı', 'geri: uygulamada kalır']
