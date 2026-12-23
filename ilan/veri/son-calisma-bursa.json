@@ -1,19 +1,19 @@
 {
- "basla": "2026-12-23T15:55:30.475Z",
+ "basla": "2026-12-23T21:43:50.700Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
- "hatalar": [
-  {
-   "kaynak": "iskur-ozel-Bursa",
-   "hata": "Error: page.$$eval: Execution context was destroyed, most likely because of a navigation"
-  }
- ],
+ "hatalar": [],
  "iskurOzel": {
   "Bursa": {
-   "listelenen": 0,
-   "okunan": 0
+   "listelenen": 1113,
+   "okunan": 9,
+   "tazelenen": 880,
+   "metin": 886,
+   "tamMetin": 892,
+   "toplam": 1110,
+   "eksik": 0
   }
  },
- "bitir": "2026-12-23T16:34:45.410Z"
+ "bitir": "2026-12-23T22:55:50.606Z"
 }
