@@ -1,30 +1,19 @@
 {
- "basla": "2026-12-23T21:25:59.518Z",
+ "basla": "2026-12-23T23:03:38.265Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
- "hatalar": [
-  {
-   "id": "iskur-00009946668",
-   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ZqEyX3moLcl%2bcVBYcbGnWA%3d%3d&isyeriTuru=%C3%96zel"
-  },
-  {
-   "id": "iskur-00009946674",
-   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=5zV%2fllJRNRiRwbKgdHh5Vg%3d%3d&isyeriTuru=%C3%96zel"
-  }
- ],
+ "hatalar": [],
  "iskurOzel": {
   "Ankara": {
-   "listelenen": 780,
-   "okunan": 30,
-   "yarim": "kesin",
-   "tazelenen": 135,
-   "korunan": 434,
-   "metin": 1200,
-   "tamMetin": 1212,
-   "toplam": 1212,
+   "listelenen": 1235,
+   "okunan": 26,
+   "tazelenen": 10,
+   "metin": 1235,
+   "tamMetin": 1235,
+   "toplam": 1235,
    "eksik": 0
   }
  },
- "bitir": "2026-12-23T22:05:17.309Z"
+ "bitir": "2026-12-23T23:11:53.288Z"
 }
