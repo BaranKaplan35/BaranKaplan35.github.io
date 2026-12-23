@@ -28,6 +28,8 @@ export function deneyimMetni(d) {
 // İŞKUR'un sitesi bazen saatlerce "The service is unavailable" (503) veriyor ya da hiç açılmıyor.
 // Hemen pes etme: aralarda bekleyerek birkaç kez daha dene (toplam en fazla ~20 dakika).
 const BEKLE = (process.env.ISKUR_BEKLE || '60,180,360,540').split(',').map(s => +s * 1000);
+// İşin tamamının bitmesi gereken an (topla.mjs koyar). Bundan sonraya sarkacak bekleme yapılmaz, eldekiyle yetinilir.
+export const sinir = { son: Infinity };
 export async function ac(page, url, secici) {
   for (let i = 0; ; i++) {
     try {
@@ -36,7 +38,7 @@ export async function ac(page, url, secici) {
       await page.waitForSelector(secici, { timeout: 30000 });
       return i;
     } catch (e) {
-      if (i >= BEKLE.length) throw e;
+      if (i >= BEKLE.length || Date.now() + BEKLE[i] > sinir.son) throw e;
       console.log(`İŞKUR açılmadı (${String(e).slice(0, 80)}), ${BEKLE[i] / 1000} sn sonra ${i + 2}. deneme`);
       await wait(BEKLE[i]);
     }
@@ -53,8 +55,21 @@ export function korunacak(eskiler, satir, bugun) {
   return eskiler.filter(i => !gorulen.has(i.id) && (!i.sonBasvuru || i.sonBasvuru >= bugun));
 }
 
+/** Listeyi al. Site yavaşken arama formu yarıda kalabiliyor: hiç ilan gelmediyse bir süre bekleyip baştan dene. */
+export async function listele(page, ayar) {
+  for (let i = 0; ; i++) {
+    try { return await tekListele(page, ayar); }
+    catch (e) {
+      const ms = [60000, 180000][i];
+      if (!ms || Date.now() + ms > sinir.son) throw e;
+      console.log(`Liste alınamadı (${String(e).slice(0, 120)}), ${ms / 1000} sn sonra ${i + 2}. deneme`);
+      await wait(+(process.env.SAYFA_BEKLE || ms));
+    }
+  }
+}
+
 /** Arama sayfasında işyeri türü ve il seçip tüm sayfaları gezer. */
-export async function listele(page, { kamu, il = null, maxSayfa = 120 }) {
+async function tekListele(page, { kamu, il = null, maxSayfa = 120 }) {
   await ac(page, ARA, '#ctl04_ctlIl');
   const radio = kamu ? '#ctl04_kamuRadio' : '#ctl04_ozelSektorRadio';
   if (!(await page.isChecked(radio))) {
@@ -63,7 +78,7 @@ export async function listele(page, { kamu, il = null, maxSayfa = 120 }) {
     await wait(1500);
   }
   if (il) {
-    await page.selectOption('#ctl04_ctlIl', { label: il.toLocaleUpperCase('tr-TR') });
+    await page.selectOption('#ctl04_ctlIl', { label: il.toLocaleUpperCase('tr-TR') }, { force: true, timeout: 60000 });
     await wait(1500);
   }
   await Promise.all([
@@ -88,7 +103,7 @@ export async function listele(page, { kamu, il = null, maxSayfa = 120 }) {
         isveren: q('ctlIsverenDL'), tur: q('ctlIsverenTurDL'), periyot: q('ctlCalismaPeriyotDL'), sekil: q('ctlCalismaSekliDL'),
         sayi: q('Label9'), yer: q('ctlCalismaYeriDL'), son: q('ctlSonBasvuruTarihi'),
       };
-    }));
+    })).catch(() => []);   // sayfa o sırada yeniden yükleniyorsa boş say, aşağıda tekrar istenir
     let yeni = 0;
     for (const r of satirlar) if (!hepsi.has(r.no)) { hepsi.set(r.no, r); yeni++; }
     const sonraki = await page.$('#ctl04_ctlDataPagerDetay_btnNext');

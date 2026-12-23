@@ -33,6 +33,7 @@ const TAZELE = +(process.env.TAZELE || 200);   // tam metni henüz okunmamış e
 // Süre bütçesi: İŞKUR yavaşladığında iş GitHub'ın sınırına takılıp topladıklarını kaybetmesin; kalanı sonraki çalışmaya bırakılır
 const BASLANGIC = Date.now(), SURE = +(process.env.SURE_DK || 40) * 6e4;
 const vakitVar = () => Date.now() - BASLANGIC < SURE;
+iskur.sinir.son = BASLANGIC + SURE;
 // Özel sektör ilanları toplanan iller. maxSayfa: İŞKUR listesinde gezilecek sayfa (15 ilan/sayfa),
 // maxDetay: bir çalışmada açılacak yeni ilan sayısı (büyük illerde birkaç çalışmada dolar).
 const OZEL_ILLER = [
