@@ -1,19 +1,30 @@
 {
- "basla": "2026-12-23T15:54:52.090Z",
+ "basla": "2026-12-23T21:25:59.518Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
  "hatalar": [
   {
-   "kaynak": "iskur-ozel-Ankara",
-   "hata": "Error: page.$$eval: Execution context was destroyed, most likely because of a navigation"
+   "id": "iskur-00009946668",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ZqEyX3moLcl%2bcVBYcbGnWA%3d%3d&isyeriTuru=%C3%96zel"
+  },
+  {
+   "id": "iskur-00009946674",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=5zV%2fllJRNRiRwbKgdHh5Vg%3d%3d&isyeriTuru=%C3%96zel"
   }
  ],
  "iskurOzel": {
   "Ankara": {
-   "listelenen": 0,
-   "okunan": 0
+   "listelenen": 780,
+   "okunan": 30,
+   "yarim": "kesin",
+   "tazelenen": 135,
+   "korunan": 434,
+   "metin": 1200,
+   "tamMetin": 1212,
+   "toplam": 1212,
+   "eksik": 0
   }
  },
- "bitir": "2026-12-23T16:33:44.506Z"
+ "bitir": "2026-12-23T22:05:17.309Z"
 }
