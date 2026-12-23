@@ -98,8 +98,8 @@
   // "En az lise mezunu olmak" bölüm değil öğrenim şartıdır; geriye bölüm adı kalmıyorsa bölüm şartı yok say
   const bolumSarti = b => {
     b = (b || '').trim();
-    if (!b || /^(tüm|her|herhangi|fark etmez|farketmez|belirtilmemiş)/i.test(b)) return '';
-    return low(b).replace(/en az|en fazla|\d+ yıllık|dengi|ilkokul|ilköğretim|ortaokul|ortaöğretim|lise|ön ?lisans|yüksek ?lisans|lisans|doktora|mezun\S*|okul\S*|düzey\S*|olmak|olan|veya|ya da|ve|[^a-zçğıöşüâîû]/g, '').length < 3 ? '' : b;
+    if (!b || /^(tüm|her|herhangi|fark etmez|farketmez|belirtilmemiş)|herhangi (bir )?(alan|bölüm|program)|(alan|bölüm) (şartı )?(aranma|yok)/i.test(b)) return '';
+    return low(b).replace(/en az|en fazla|\d+ yıllık|dengi|ilkokul|ilköğretim|ortaokul|ortaöğretim|lise|ön ?lisans|yüksek ?lisans|lisans|doktora|mezun\S*|okul\S*|kurum\S*|düzey\S*|olmak|olan|veya|ya da|ve|[^a-zçğıöşüâîû]/g, '').length < 3 ? '' : b;
   };
   function kadroUygun(k, p) {
     // ret: 'ok' | 'q' | 'x' ve sebep
@@ -225,21 +225,38 @@
     // adli sicil, sağlık raporu gibi herkesten istenen belgeler gösterilmez.
     const elinde = s => [['src', /\bsrc\b/i], ['psiko', /psikotekn/i], ['guvenlik', /güvenlik.{0,20}(kimlik|kart|sertifika)/i], ['hijyen', /hijyen.{0,12}(belge|sertifika)/i], ['myk', /\bmyk\b|mesleki yeterlilik/i], ['ustalik', /ustalık|kalfalık/i]]
       .filter(([, re]) => re.test(s));
+    const sira = l => l.reduce((a, k) => Math.max(a, { ok: 2, q: 1, x: 0 }[k.sonuc[0]]), 0);
     (i.ekSartlar || []).slice(0, 6).forEach(s => {
-      // "Şoför için CE sınıfı ehliyet": kişi başka kadroya uyuyorsa bu şart onu ilgilendirmez
-      const ic = s.match(/^(.{3,45}?) için\s/i) || s.match(/\(([^)]{3,40}?) için\)/i);
-      if (ic && iyi.length) { const ilgili = ks.filter(k => ayniUnvan(k.unvan, ic[1])); if (ilgili.length && !ilgili.some(k => iyi.includes(k))) return; }
+      // Yalnızca bir kısmı ilgilendiren şart: "Şoförler için D sınıfı ehliyet", "B sınıfı ehliyet (erkek adaylar için)".
+      // Kişi başka bir kadroya en az o kadar uyuyorsa başkasının şartı onu elemez.
+      const kime = (s.match(/^(.{3,45}?) için\s/i) || s.match(/\(([^)]{3,40}?) için\)/i) || [])[1] || '', kisi = /^(erkek|kadın|bay|bayan)/i.test(kime);
+      if (p.cinsiyet === 'kadin' && /^(erkek|bay(?!an))/i.test(kime) || p.cinsiyet === 'erkek' && /^(kadın|bayan)/i.test(kime)) return;
+      if (kime && !kisi) {
+        const ilgili = ks.filter(k => ayniUnvan(k.unvan, kime)), diger = ks.filter(k => !ilgili.includes(k));
+        if (ilgili.length && sira(diger) && sira(diger) >= sira(ilgili)) return;
+      }
       if (/(emekli|yaşlılık|malul)\S*.{0,40}aylı|(görev yapıyor|çalışıyor|çalışmıyor) olma/i.test(s)) return;
       if (/18 yaşını (tamamla|doldur|bitir)/i.test(s) && !(p.yas && p.yas < 18)) return;
-      if (/adli sicil|sağlık rapor|fotoğraf|nüfus|ikametgah|657 sayılı|48\. madde|genel şart|ilgi beyan|başvuru(lar)? (elden|posta)|e-posta|kurye|dilekçe/i.test(s)) return;
+      if (/adli sicil|sağlık (kurulu |heyet )?rapor|fotoğraf|nüfus|ikametgah|657 sayılı|48\. madde|genel şart|ilgi beyan|başvuru(lar)? (elden|posta|elektronik|yalnız)|e-posta|elektronik posta|kurye|dilekçe|özgeçmiş|sisteme (gir|yükle)|noter kurası|arşiv araştırması|yalnızca bir (pozisyon|kadro)/i.test(s)) return;
+      // Yukarıda zaten bakılan şartların tekrarı: yaş sınırı, KPSS puanı, öğrenim düzeyi, cinsiyet
+      if (p.yas && i.yasUst && /yaşı(nı|ndan|n)|yaş aral|yaş aras|doğ(umlu|muş|an)/i.test(s)) return;
+      if (kp.gerekli && /kpss/i.test(s)) return;
+      if (/güvenlik.{0,40}(kimlik|kart)/i.test(s) && n.some(x => /güvenlik kimlik kartı gerekiyor/i.test(x.t))) return;
+      if (/mezun/i.test(s) && !bolumSarti(s)) return;
+      if (/^(sadece|yalnızca) (erkek|kadın) aday/i.test(s) && ks.some(k => k.cinsiyet && k.cinsiyet !== 'farketmez')) return;
       const b = elinde(s);
       if (b.length && b.every(([k]) => belgemVar(p, k)) && !/yıl|deneyim|tecrübe/i.test(s)) { n.push({ t: s + ', sende var', k: 'ok' }); return; }
       const ehl = /sürücü belge|ehliyet/i.test(s);
-      if (ehl && p.ehliyet === 'yok') { n.unshift({ t: 'Ehliyet isteniyor: ' + s, k: 'x' }); kotu = true; return; }
+      if (ehl && p.ehliyet === 'yok') {
+        // "Hijyen, sürücü belgesi vb." ya da yalnızca bazı kadrolardan istenen ehliyet: ehliyetsiz girilebilecek kadro varsa eleme
+        const bazisi = (kime && !kisi) || /bazı|vb\.|gibi|kadro|pozisyon/i.test(s);
+        if (bazisi && ks.some(k => k.sonuc[0] !== 'x' && !ARAC.test(k.unvan || ''))) { n.push({ t: s, k: 'q' }); supheli = true; return; }
+        n.unshift({ t: 'Ehliyet isteniyor: ' + s, k: 'x' }); kotu = true; return;
+      }
       if (/tecrübe|deneyim/i.test(s)) { n.push({ t: s, k: 'q' }); supheli = true; return; }
       if (/yds|yökdil|yabancı dil|ingilizce|almanca|fransızca/i.test(s)) { n.push({ t: s, k: 'q' }); supheli = true; return; }
-      if (/sertifika|belgesine sahip|belgesi olmak|lisansına sahip/i.test(s)) { n.push({ t: s, k: 'q' }); supheli = true; return; }
-      if (/askerlik/i.test(s)) { if (p.cinsiyet === 'erkek') { n.push({ t: s, k: 'q' }); supheli = true; } return; }
+      if (/sertifika|belgesine sahip|belgesi olmak|kartına sahip|lisansına sahip/i.test(s)) { n.push({ t: s, k: 'q' }); supheli = true; return; }
+      if (/askerlik|askerliğini/i.test(s)) { if (p.cinsiyet !== 'kadin') { n.push({ t: s, k: 'q' }); supheli = true; } return; }
       if (ehl && p.ehliyet === 'var') { n.push({ t: s + ' (süresine dikkat)', k: 'q' }); return; }
       n.push({ t: s, k: 'q' });
     });
