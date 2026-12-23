@@ -118,7 +118,14 @@
   }
   // Yeni veri geldi: telefonda ilan ayrıntısı açıksa altındaki liste kapanınca yenilenir
   let kirli = false;
-  function veriDegisti() { if (!genis() && $('#sheet').classList.contains('on')) kirli = true; else ciz(); }
+  function veriDegisti() { if (!genis() && $('#sheet').classList.contains('on')) kirli = true; else ciz(); ayrintiTazele(); }
+  // Yeni veri inince açık duran ilan da yenilensin (kaydırma yeri bozulmadan); bilgisi değişmediyse dokunma
+  let acikVeri = '', acikMisafir = false;
+  function ayrintiTazele() {
+    const sh = $('#sheet'), i = secili && sh.innerHTML && ilanVer(secili);
+    if (!i || JSON.stringify(i) === acikVeri) return;
+    const y = sh.scrollTop; ayrinti(secili, acikMisafir); sh.scrollTop = y;
+  }
   window.addEventListener('online', () => { if (profil && !inis.suruyor && inis.hata) yukle(); });
   // Uygulama arka planda saatlerce açık kalabiliyor: geri dönülünce veri 1 saatten eskiyse yenile
   let sonInis = Date.now();
@@ -800,6 +807,7 @@
 
   function ayrinti(id, misafir) {
     const i = ilanVer(id); if (!i) return false;
+    acikVeri = JSON.stringify(i); acikMisafir = !!misafir;
     const s = E.eslestir(i, profil || VARSAYILAN), b = basvuru[id];
     const iskur = i.kaynak === 'İŞKUR', ozelMi = i.sektor === 'ozel', g = E.gun(i.sonBasvuru), bitti = g != null && g < 0;
     const satir = (a, v) => v ? `<div class="satir"><dt>${a}</dt><dd>${v}</dd></div>` : '';
