@@ -18,7 +18,13 @@ def agac():
         except Exception: time.sleep(2)
     return ET.fromstring('<a/>')
 ad = lambda x: x.get('text') or x.get('content-desc') or ''
-def metinler(a=None): return [ad(x) for x in (a or agac()).iter('node') if ad(x)]
+def metinler(a=None):
+    a = a or agac(); L = [ad(x) for x in a.iter('node') if ad(x)]
+    if any("isn't responding" in m for m in L):   # sanal telefonun kendi takılması (Pixel Launcher): pencereyi kapat
+        for x in a.iter('node'):
+            if ad(x) == 'Wait': tikla(x); break
+        time.sleep(6); return [ad(x) for x in agac().iter('node') if ad(x)]
+    return L
 def var(yazi, sure=1):
     son = time.time() + sure
     while True:
@@ -42,6 +48,7 @@ def ag(acik):
     for k in ('wifi', 'data'): sh('svc', k, 'enable' if acik else 'disable')
 def baslat(): return sh('am', 'start', '-W', '-n', PK + '/.MainActivity')
 sp.run(['adb', 'root'], capture_output=True); time.sleep(4); sp.run(['adb', 'wait-for-device'])
+sh('settings', 'put', 'global', 'hide_error_dialogs', '1'); time.sleep(45); metinler(); yaz('açılışta ekranda', metinler()[:6])
 yaz(sp.run(['adb', 'install', 'android/app/build/outputs/apk/release/app-release.apk'], capture_output=True, text=True).stdout); sh('logcat', '-c')
 yaz('1 İLK AÇILIŞ, İNTERNET YOK')
 ag(False); time.sleep(4); baslat(); time.sleep(7); cek('internetsiz-ilk'); K('bağlantı yok ekranı', var('İnternet bağlantısı yok', 5), metinler()[:6])
@@ -62,7 +69,7 @@ bas('Tüm ilanlar', True); time.sleep(1); cek('tum'); bas('Profil', True); time.
 if PK not in onde(): baslat(); time.sleep(4)
 yaz('4 İLETİŞİM VE DIŞ BAĞLANTI')
 sh('am', 'start', '-a', 'android.intent.action.VIEW', '-n', PK + '/.MainActivity', '-d', "'https://barankaplan35.github.io/ilan/#i=" + os.environ['TEL_ILAN'] + "'"); time.sleep(5); K('bağlantıyla ilan açıldı', var('İlan ayrıntısı', 5)); cek('baglanti')
-if bas(os.environ['TEL_NO'], kaydir_=4): K('telefona dokununca arama ekranı', 'dialer' in onde().lower() or 'resolver' in onde().lower() or PK not in onde(), onde()); cek('arama'); geri(); geri() if PK not in onde() else None
+if bas(os.environ['TEL_NO'], son=True, kaydir_=4): time.sleep(3); K('telefona dokununca arama ekranı', 'dialer' in onde().lower(), onde()); cek('arama'); geri(); geri() if PK not in onde() else None
 if PK not in onde(): baslat(); time.sleep(3)
 geri(); K('geri: ilan kapanır', not var('İlan ayrıntısı')); cek('baglanti-geri')
 yaz('5 KOYU GÖRÜNÜM'); sh('cmd', 'uimode', 'night', 'yes'); time.sleep(9); cek('koyu'); K('koyuda sayfa açık', var('uygun ilan', 10), metinler()[:8]); sh('cmd', 'uimode', 'night', 'no'); time.sleep(8); K('açığa dönünce sayfa açık', var('uygun ilan', 10))

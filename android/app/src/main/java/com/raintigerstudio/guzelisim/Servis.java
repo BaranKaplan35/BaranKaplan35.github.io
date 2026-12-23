@@ -194,11 +194,12 @@ public class Servis extends Worker {
         PendingIntent ac = PendingIntent.getActivity(c, 0, git,
                 PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
         // Son gün hatırlatmalarının kimliği "son:" ile başlar (ortak.js)
-        int son = 0;
-        for (String[] y : yeni) if (y[0].startsWith("son:")) son++;
-        int ilan = yeni.size() - son;
-        String baslik = ilan == 0 ? (son == 1 ? "Kaydettiğin ilanın süresi bitiyor" : "Kaydettiğin " + son + " ilanın süresi bitiyor")
-                : ilan == 1 ? "Uygun yeni bir ilan var" : ilan + " yeni uygun ilan var";
+        int son = 0, duyuru = 0;
+        for (String[] y : yeni) if (y[0].startsWith("son:")) son++; else if (y[0].startsWith("osym-")) duyuru++;
+        int ilan = yeni.size() - son - duyuru;
+        String baslik = ilan == 1 ? "Uygun yeni bir ilan var" : ilan > 1 ? ilan + " yeni uygun ilan var"
+                : duyuru > 0 ? "Yeni KPSS duyurusu"
+                : son == 1 ? "Kaydettiğin ilanın süresi bitiyor" : "Kaydettiğin " + son + " ilanın süresi bitiyor";
         StringBuilder metin = new StringBuilder();
         NotificationCompat.InboxStyle kutu = new NotificationCompat.InboxStyle();
         for (int i = 0; i < Math.min(5, yeni.size()); i++) {
