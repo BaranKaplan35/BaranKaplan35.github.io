@@ -53,7 +53,7 @@
   let sekme = 'uygun', ufiltre = 'hepsi';
   let taslak = null, adim = 0, yeniKisi = null;
   let arama = '', hepsiniGoster = false;
-  const F0 = { sirala: 'onerilen', turler: [], ilceler: [], calisma: '', sure: '', etiket: [], ucret: false, yeni: false, ilet: false, sadeceUygun: false };
+  const F0 = { sirala: 'onerilen', turler: [], ilceler: [], calisma: '', sure: '', etiket: [], ucret: false, yeni: false, ilet: false, sadeceUygun: false, sadeceKontrol: false };
   const bosFiltre = () => ({ ...F0, turler: [], ilceler: [], etiket: [] });
   let F = { ...bosFiltre(), ...store.get('filtreler', {}) };
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -460,7 +460,7 @@
   // ---------- Filtreler ----------
   const SIRALA = [['onerilen', 'Önerilen'], ['yeni', 'En yeni'], ['son', 'Son başvurusu yakın'], ['kisi', 'En çok kişi alan'], ['ucret', 'Ücreti yüksek olan']];
   const SURE = [['3', '3 gün içinde bitenler'], ['7', 'Bu hafta bitenler'], ['14', '2 hafta içinde bitenler']];
-  const aktifFiltre = (f = F) => f.turler.length + f.ilceler.length + f.etiket.length + (f.calisma ? 1 : 0) + (f.sure ? 1 : 0) + (f.sadeceUygun ? 1 : 0) + (f.ucret ? 1 : 0) + (f.yeni ? 1 : 0) + (f.ilet ? 1 : 0) + (f.sirala !== 'onerilen' ? 1 : 0);
+  const aktifFiltre = (f = F) => f.turler.length + f.ilceler.length + f.etiket.length + (f.calisma ? 1 : 0) + (f.sure ? 1 : 0) + (f.sadeceUygun || f.sadeceKontrol ? 1 : 0) + (f.ucret ? 1 : 0) + (f.yeni ? 1 : 0) + (f.ilet ? 1 : 0) + (f.sirala !== 'onerilen' ? 1 : 0);
   function filtreUygula(l, f = F) {
     return l.filter(({ i, s }) => {
       if (f.turler.length && !f.turler.includes(E.kategori(i))) return false;
@@ -473,6 +473,7 @@
       if (f.yeni && !yeniMi(i)) return false;
       if (f.ilet && !i.ilet) return false;
       if (f.sadeceUygun && s.durum !== 'uygun') return false;
+      if (f.sadeceKontrol && s.durum !== 'belki') return false;
       return true;
     });
   }
@@ -498,6 +499,7 @@
     if (F.yeni) c.push(['yeni', 'Yeni eklenenler']);
     if (F.ilet) c.push(['ilet', 'İletişim yazan']);
     if (F.sadeceUygun) c.push(['uygun', 'Yalnızca uygunlar']);
+    if (F.sadeceKontrol) c.push(['kontrol', 'Kontrol edilecekler']);
     if (!c.length) return '';
     return `<div class="filtre">${c.map(([k, a]) => `<button class="chip on" data-fkaldir="${esc(k)}" aria-label="${esc(a)} filtresini kaldır">${esc(a)} ${ic('carpi')}</button>`).join('')}<button class="chip" id="filtreTemizle">Temizle</button></div>`;
   }
@@ -513,6 +515,7 @@
     else if (k === 'yeni') F.yeni = false;
     else if (k === 'ilet') F.ilet = false;
     else if (k === 'uygun') F.sadeceUygun = false;
+    else if (k === 'kontrol') F.sadeceKontrol = false;
     filtreYaz(F);
   }
   // Süzgeç seçenekleri: telefonda alttan açılan panelde (seç, sonra "N ilanı göster"), bilgisayarda solda (anında uygulanır)
@@ -548,7 +551,7 @@
     else if ('pe' in d) ac_kapa(T.etiket, d.pe);
     else if ('pu' in d) T.sure = T.sure === d.pu ? '' : d.pu;
     else if ('pc' in d) T.calisma = T.calisma === d.pc ? '' : d.pc;
-    else if ('pg' in d) T.sadeceUygun = !T.sadeceUygun;
+    else if ('pg' in d) { T.sadeceUygun = !T.sadeceUygun; T.sadeceKontrol = false; }
     else if ('pm' in d) T.ucret = !T.ucret;
     else if ('py' in d) T.yeni = !T.yeni;
     else if ('pw' in d) T.ilet = !T.ilet;
@@ -655,10 +658,12 @@
       const metinde = arama ? sirala(filtreUygula(metinSonuclari().filter(x => !uygunMu || x.s.durum !== 'degil'))).filter(x => !uygunMu || ufiltre === 'hepsi' || sektor(x) === ufiltre) : [];
       const gosterilecek = metinde.length ? [...l, { ara: l.length ? `İlan metninde “${arama}” geçenler (${metinde.length})` : `Başlığında yok, ilan metninde “${arama}” geçen ${metinde.length} ilan var` }, ...metinde] : l;
       if (uygunMu) {
-        const tam = l.filter(x => x.s.durum === 'uygun').length, yeni = l.filter(x => yeniMi(x.i)).length, say = n => bekle && !n ? '…' : n;
-        const goz = (n, ad, alan, sinif = '') => `<button class="${sinif}${alan && F[alan] ? ' on' : ''}" ${alan ? `data-ozet="${alan}" aria-pressed="${!!F[alan]}"` : 'disabled'}><b>${say(n)}</b>${ad}</button>`;
+        // Sayı, dokununca kaç ilan kalacağını söyler: "uygun" seçiliyken "kontrol edilecek" sıfıra düşmez
+        const taban = F.sadeceUygun || F.sadeceKontrol ? filtreUygula(havuz, { ...F, sadeceUygun: false, sadeceKontrol: false }).filter(x => ufiltre === 'hepsi' || sektor(x) === ufiltre) : l;
+        const tam = taban.filter(x => x.s.durum === 'uygun').length, yeni = l.filter(x => yeniMi(x.i)).length, say = n => bekle && !n ? '…' : n;
+        const goz = (n, ad, alan, sinif = '') => `<button class="${sinif}${F[alan] ? ' on' : ''}" data-ozet="${alan}" aria-pressed="${!!F[alan]}"><b>${say(n)}</b>${ad}</button>`;
         h = ust(ben() ? 'Sana uygun' : esc(aktifKisi().ad) + ' için') + uygulamaKarti()
-          + `<div class="ozet">${goz(tam, 'uygun ilan', 'sadeceUygun', 'ilk')}${goz(l.length - tam, 'kontrol edilecek', '')}${goz(yeni, 'yeni eklenen', 'yeni')}</div>`
+          + `<div class="ozet">${goz(tam, 'uygun ilan', 'sadeceUygun', 'ilk')}${goz(taban.length - tam, 'kontrol edilecek', 'sadeceKontrol')}${goz(yeni, 'yeni eklenen', 'yeni')}</div>`
           + aramaKutusu() + kamuCipleri() + mesafeCipleri() + bolumler(tumu, ufiltre)
           + liste(gosterilecek, bekle ? iskelet : inmedi ? yuklenemedi : arama
             ? bosDurum(`“${esc(arama)}” için uygun ilan bulunamadı`, 'Tüm ilanlar sekmesinde şartlarını tutmayan ilanlar da listelenir.')
@@ -698,7 +703,10 @@
     if ('duyurukapat' in d) { store.set('kapaliDuyuru', [...store.get('kapaliDuyuru', []), d.duyurukapat].slice(-30)); return ciz(); }
     if (!b.closest('#app')) return;
     if (b.closest('.yan')) { if ('yantemiz' in d) { filtreYaz(bosFiltre()); window.scrollTo(0, 0); } else { const T = JSON.parse(JSON.stringify(F)); if (filtreTikla(e, T)) { const yer = [...b.attributes].find(a => a.name.startsWith('data-p')); 'ptumilce' in d ? ciz() : (filtreYaz(T), window.scrollTo(0, 0)); const y = yer && $(`.yan [${yer.name}="${CSS.escape(yer.value)}"]`); if (y) y.focus({ preventScroll: true }); } } return; }
-    if ('ozet' in d) { F[d.ozet] = !F[d.ozet]; return filtreYaz(F); }
+    if ('ozet' in d) {   // üstteki sayılar: uygun ile kontrol edilecek aynı anda seçilemez
+      const ac = !F[d.ozet]; if (d.ozet !== 'yeni') F.sadeceUygun = F.sadeceKontrol = false;
+      F[d.ozet] = ac; return filtreYaz(F);
+    }
     if ('u' in d) { ufiltre = d.u; return ciz(); }
     if ('kamu' in d) { profil.kamuKapsam = d.kamu; profilYaz(); return ciz(); }
     if ('kapsam' in d) { profil.ozelKapsam = d.kapsam; profilYaz(); return ciz(); }
