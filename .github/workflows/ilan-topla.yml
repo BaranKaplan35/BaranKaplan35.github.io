@@ -81,7 +81,7 @@ jobs:
           MOD: ${{ matrix.il && 'ozel' || 'kamu' }}
           IL: ${{ matrix.il }}
           # Commit mesajında [metin] varsa ya da elle istenirse: daha çok eski ilan açılır, tam metinler model için ayrılır
-          METIN: ${{ (github.event.inputs.metin == 'evet' || contains(github.event.head_commit.message, '[metin]')) && '1' || '' }}
+          METIN: '1'   # Küçük Okur'un 3. sürümü eğitilene kadar açık (geçici)
           TAZELE: ${{ (github.event.inputs.metin == 'evet' || contains(github.event.head_commit.message, '[metin]')) && '900' || '300' }}
           SURE_DK: ${{ (github.event.inputs.metin == 'evet' || contains(github.event.head_commit.message, '[metin]')) && '95' || '50' }}
         run: node topla.mjs
