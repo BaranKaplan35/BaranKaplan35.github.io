@@ -35,6 +35,8 @@ export async function kpssDuyurular(page) {
   await page.waitForTimeout(2500);
   const topla = () => page.$$eval('a[href]', as => as.map(a => ({ t: a.innerText.replace(/\s+/g, ' ').trim(), h: a.href })));
   let linkler = await topla();
+  // Sayfa bazen bağlantıları geç getiriyor: hiç KPSS duyurusu görünmüyorsa biraz bekleyip bir kez daha aç
+  if (!linkler.some(l => /KPSS/i.test(l.t))) { await page.waitForTimeout(8000); await page.goto(ANA, { waitUntil: 'load', timeout: 60000 }); await page.waitForTimeout(6000); linkler = await topla(); }
   const tum = linkler.find(l => /tüm duyurular|duyurular/i.test(l.t) && l.h.startsWith('https://www.osym.gov.tr'));
   if (tum) { try { await page.goto(tum.h, { waitUntil: 'domcontentloaded', timeout: 60000 }); await page.waitForTimeout(2000); linkler = linkler.concat(await topla()); } catch {} }
   const gorulen = new Set();

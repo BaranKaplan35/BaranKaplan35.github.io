@@ -298,7 +298,9 @@ async function main() {
   // 3) ÖSYM KPSS tercih / yerleştirme duyuruları (kısa sürüyor, İŞKUR'dan önce)
   try {
     const d = await kpssDuyurular(page);
-    if (d.atlandi) log.osym = d.atlandi; else { duyurular = d.duyurular; log.osym = d.duyurular.length; }
+    if (d.atlandi) log.osym = d.atlandi;
+    else if (!d.duyurular.length && duyurular.length) { log.osym = 0; log.hatalar.push({ kaynak: 'osym', hata: 'Sayfada duyuru görünmedi, eldekiler korundu' }); }
+    else { duyurular = d.duyurular; log.osym = d.duyurular.length; }
   } catch (e) { log.hatalar.push({ kaynak: 'osym', hata: String(e).slice(0, 300) }); }
   await kaydet();
 
