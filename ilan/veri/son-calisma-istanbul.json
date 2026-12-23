@@ -1,26 +1,19 @@
 {
- "basla": "2026-12-23T20:51:30.476Z",
+ "basla": "2026-12-23T23:02:09.146Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
- "hatalar": [
-  {
-   "id": "iskur-00009943633",
-   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=SnZNfC4TZTo3gR%2b2kFMntg%3d%3d&isyeriTuru=%C3%96zel"
-  }
- ],
+ "hatalar": [],
  "iskurOzel": {
   "İstanbul": {
-   "listelenen": 375,
-   "okunan": 59,
-   "yarim": "kesin",
-   "tazelenen": 183,
-   "korunan": 2204,
-   "metin": 838,
-   "tamMetin": 1020,
-   "toplam": 2578,
+   "listelenen": 2568,
+   "okunan": 38,
+   "tazelenen": 300,
+   "metin": 1166,
+   "tamMetin": 1166,
+   "toplam": 2568,
    "eksik": 0
   }
  },
- "bitir": "2026-12-23T21:39:13.791Z"
+ "bitir": "2026-12-23T23:23:42.911Z"
 }
