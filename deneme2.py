@@ -65,7 +65,8 @@ def olay():   # uygulama neden arkaya gitti: son etkinlik olayları
     L = sh('logcat', '-d', '-b', 'events,system,crash', t=120).split('\n')
     yaz('\n'.join('    ' + l[:210] for l in L if re.search(r'wm_(on_paused|on_resumed|finish|create|restart|pause|resume|set_resumed)|am_(crash|kill|proc_died|anr|proc_start)|Launcher.*(restart|recreat|config)|force.?stop', l, re.I))[-5200:])
 def onde_tut():
-    if PK in onde(): return
+    o = onde()
+    if PK in o or 'permission' in o.lower() or 'settings' in o.lower(): return
     yaz('  UYGULAMA ARKADA:', onde()); olay(); baslat(); time.sleep(6)
 _bas = bas
 def bas(*a, **k): onde_tut(); return _bas(*a, **k)
@@ -74,8 +75,12 @@ for _ in range(4):
     if PK in onde() and var('Seni tanıyalım', 12): break
     baslat(); time.sleep(6)
 bas('Erkek', True); bas('Devam et'); bas('Devam et'); bas('İlçe', True, True); time.sleep(1); bas('Buca', True) or (kaydir(900), bas('Buca', True)); bas('Devam et'); kaydirBas('ilanı göster') or kaydirBas('İlanları göster'); time.sleep(4)
-yaz('  izin sorusu', bas('Don’t allow', True)); K('liste açık', var('uygun ilan', 20)); sh('am', 'force-stop', PK); baslat(); time.sleep(7); bas('Don’t allow', True); sh('am', 'force-stop', PK); baslat(); time.sleep(7); K('iki kez hayır diyene bir daha sormaz', PK in onde(), onde())
-bas('Profil', True, True); time.sleep(1); K('“Bildirimleri aç” düğmesi', kaydirBas('Bildirimleri aç')); time.sleep(4); K('telefonun bildirim ayarı açıldı', 'settings' in onde().lower(), onde()); cek('bildirim-ayari')
+for k in range(3):
+    if var('Don’t allow', 6): yaz('  izin sorusu', k + 1, _bas('Don’t allow', True))
+    else: break
+    time.sleep(2); K('liste açık', var('uygun ilan', 20)) if not k else None; sh('am', 'force-stop', PK); baslat(); time.sleep(8)
+K('iki kez hayır diyene bir daha sormaz', PK in onde() and k == 2, (k, onde()))
+bas('Profil', True, True); time.sleep(2); cek('profil'); K('“Bildirimleri aç” düğmesi', kaydirBas('Bildirimleri aç')); time.sleep(4); K('telefonun bildirim ayarı açıldı', 'settings' in onde().lower(), onde()); cek('bildirim-ayari')
 sh('pm', 'grant', PK, 'android.permission.POST_NOTIFICATIONS'); geri(); time.sleep(3); cek('donus'); K('izin verilince düğme kalkar', PK in onde() and not var('Bildirimleri aç'), metinler()[-25:])
 sh('am', 'force-stop', PK); baslat(); time.sleep(7); bas('Profil', True, True); time.sleep(1); K('yakın ekleme düğmesi', kaydirBas('Yakınım için ekle')); time.sleep(3); cek('yakin'); K('yakın kurulumu açıldı', var('Yakının için ara', 5), metinler()[:8]); geri(); time.sleep(2); K('geri: uygulamada kalır', PK in onde(), onde()); cek('yakindan-geri')
 L = sh('logcat', '-d', t=120); K('çökme yok', not re.search(r'FATAL EXCEPTION[\s\S]{0,300}' + re.escape(PK), L))
