@@ -57,6 +57,9 @@ yayin = urllib.request.urlopen(SITE + 'guzel-isim.apk').read(); yaz('yayındaki 
 open('t.cmd', 'w').write('_ --disable-fre --no-default-browser-check --no-first-run'); sp.run(['adb', 'push', 't.cmd', '/data/local/tmp/chrome-command-line'], capture_output=True); sh('am', 'set-debug-app', '--persistent', 'com.android.chrome')
 yaz('1 ESKİ SÜRÜM (2.0) KURULU'); yaz(sp.run(['adb', 'install', 'eski.apk'], capture_output=True, text=True).stdout.strip()); sh('logcat', '-c'); baslat(); time.sleep(9)
 if not bas('Allow', True): bas('İzin ver')
+for _ in range(4):   # sanal telefonun ana ekranı bazen öne geçiyor
+    if PK in onde() and var('Seni tanıyalım', 12): break
+    yaz('  önde değil, yeniden', onde()); baslat(); time.sleep(6)
 var('Seni tanıyalım', 20); bas('Kadın', True); bas('Devam et'); bas('Devam et'); bas('İlçe', True, True); time.sleep(1); bas('Buca', True) or (kaydir(900), bas('Buca', True)); bas('Devam et'); [kaydir(1100) for _ in range(6)]; bas('ilanı göster', son=True) or bas('İlanları göster', son=True)
 K('2.0 kuruldu, liste açık', var('uygun ilan', 20)); K('güncelleme kartı', var('Yeni sürüm hazır (2.1)', 10), metinler()[:14]); cek('guncelleme-karti')
 yaz('2 KARTA DOKUN'); bas('Yeni sürüm hazır'); time.sleep(8); yaz('  önde', onde()); cek('karttan-sonra'); K('karta dokununca tarayıcı açıldı', 'chrome' in onde().lower() or 'download' in onde().lower() or 'browser' in onde().lower(), onde())
