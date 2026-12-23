@@ -1,6 +1,5 @@
 package com.raintigerstudio.guzelisim;
 
-import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
@@ -14,13 +13,16 @@ import java.io.FileOutputStream;
 
 /** Web uygulamasının çağırdığı köprü (window.GuzelIsimApp). */
 public class Kopru {
-    private final Activity a;
-    Kopru(Activity a) { this.a = a; }
+    private final MainActivity a;
+    Kopru(MainActivity a) { this.a = a; }
 
     /** Profil kaydedilince bildirim servisi aynı profille ilan süzer. Profil sadece telefonda kalır. */
     @JavascriptInterface
     public void profilKaydet(String json) {
-        a.getSharedPreferences("guzelisim", Context.MODE_PRIVATE).edit().putString("profil", json).apply();
+        android.content.SharedPreferences sp = a.getSharedPreferences("guzelisim", Context.MODE_PRIVATE);
+        boolean ilk = !sp.contains("profil");
+        sp.edit().putString("profil", json).apply();
+        if (ilk) a.runOnUiThread(a::bildirimIzni);
     }
 
     @JavascriptInterface
@@ -45,6 +47,20 @@ public class Kopru {
         } catch (Exception e) {
             paylas(metin);
         }
+    }
+
+    /** Sayfa açık ya da koyu görünüme geçince telefonun üst ve alt çubukları da uysun. */
+    @JavascriptInterface
+    public void tema(boolean koyu) { a.runOnUiThread(() -> a.tema(koyu)); }
+
+    /** Profil sayfası "bildirimler açık / kapalı" yazısını buradan bilir. */
+    @JavascriptInterface
+    public boolean bildirimAcik() { return androidx.core.app.NotificationManagerCompat.from(a).areNotificationsEnabled(); }
+
+    @JavascriptInterface
+    public void bildirimAyari() {
+        a.runOnUiThread(() -> a.startActivity(new Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS)
+                .putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, a.getPackageName())));
     }
 
     @JavascriptInterface
