@@ -1,0 +1,21 @@
+name: Gemini kör sınav
+on:
+  push:
+    branches: [gemini-sinav]
+permissions:
+  contents: write
+jobs:
+  sinav:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node sinav.mjs
+      - name: Kaydet
+        if: always()
+        run: |
+          [ -f sonuc.json ] || exit 0
+          mkdir s && cp sonuc.json s/ && cd s && git init -q -b s && git config user.name ilan-botu && git config user.email actions@users.noreply.github.com
+          git add -A && git commit -qm "Gemini sinav cevaplari" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/gemini-sinav-sonuc
