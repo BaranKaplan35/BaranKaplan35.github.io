@@ -47,6 +47,7 @@
   // İli belirtilmemiş ya da Türkiye geneli ilanlar her zaman gösterilir.
   function kamuYerTutar(i, profil) {
     if ((profil.kamuKapsam || 'il') === 'turkiye') return true;
+    if (E.cokIlli(i)) return E.yerelYerler(i, profil).length > 0 || !i.yerlerTam || !['il', 'ilce'].includes(i.ikamet);
     if (!i.il || /türkiye|tüm iller|genel/i.test(i.il)) return true;
     return low(i.il) === low(profil.il);
   }
@@ -104,11 +105,12 @@
   // Telefonda kayıtlı diğer kişiler (anne, kardeş...) için yeni çıkanlar; "bilinen" uygulamada zaten görülenlerdir
   const yakinIlanlari = (veri, ozel, l) => (l || []).flatMap(y => {
     const b = new Set(y.bilinen || []);
-    return uygunlar(veri, ozel, y.profil).filter(x => !b.has(x.i.id)).map(x => ({ id: y.id + ':' + x.i.id, baslik: `${y.ad} için: ${x.i.baslik}`, yer: x.i.ilce || x.i.il || '' }));
+    return uygunlar(veri, ozel, y.profil).filter(x => !b.has(x.i.id)).map(x => ({ id: y.id + ':' + x.i.id, baslik: `${y.ad} için: ${x.i.baslik}`, yer: bildirimYeri(x.i, y.profil) }));
   });
+  const bildirimYeri = (i, p) => E.cokIlli(i) ? (E.yerelYerler(i, p).length ? p.il : 'Birçok il') : i.ilce || i.il || '';
   function bildirimListesi(veri, ozel, profil) {
     return hatirlatmalar(profil.takip).concat(uygunlar(veri, ozel, profil)
-      .map(x => ({ id: x.i.id, baslik: x.i.baslik, yer: x.i.ilce || x.i.il || '' })))
+      .map(x => ({ id: x.i.id, baslik: x.i.baslik, yer: bildirimYeri(x.i, profil) })))
       .concat(yakinIlanlari(veri, ozel, profil.yakinlar))
       .concat(duyurular(veri, profil).map(d => ({ id: d.id, baslik: 'ÖSYM: ' + duyuruAdi(d), yer: '' })));
   }

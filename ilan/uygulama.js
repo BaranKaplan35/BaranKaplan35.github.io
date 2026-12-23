@@ -322,11 +322,23 @@
   // Başlığında geçmeyen ama metninde geçen ilanlar ("excel", "ingilizce" gibi aramalar için)
   const metinSonuclari = () => !arama ? [] : G.sonuclar(veri, ozel, profil, '').filter(x => !gizli[x.i.id] && !A.eslesir(x.i, arama) && A.metinde(x.i, arama));
 
-  const yerAd = i => i.ilce ? `${i.ilce}, ${i.il || ''}` : (i.il || 'Yer belirtilmemiş');
+  const yerAd = i => E.cokIlli(i) ? (profil && E.yerelYerler(i, profil).length ? `${profil.il} ve başka iller` : 'Birçok il') : i.ilce ? `${i.ilce}, ${i.il || ''}` : (i.il || 'Yer belirtilmemiş');
   const yerKisa = i => i.ilce && low(i.il) === low(profil.il) ? i.ilce : yerAd(i);   // kendi ilindeki ilanda ilçe yeter
   const etiketSatiri = (i, n) => { const l = E.etiketler(i).slice(0, n).map(k => E.ETIKET_AD[k]); if (i.ilet) l.unshift(i.ilet.tel ? 'Telefon yazıyor' : 'E-posta yazıyor'); return l.length ? `<div class="et">${l.map(a => `<span>${a}</span>`).join('')}</div>` : ''; };
   const telYaz = t => t.replace(/^(\d{4})(\d{3})(\d\d)(\d\d)$/, '$1 $2 $3 $4');
   // İşverenin ilan metnine yazdığı telefon ve e-posta: özel ilanların bir kısmına İŞKUR'a girmeden de ulaşılabiliyor
+  // Bakanlık alımı: kişinin ilindeki kadrolar, her biri kendi İŞKUR sayfasına bağlı. İlinde yoksa kadro olan iller.
+  const yerlerBlogu = i => {
+    const hepsi = i.yerler || []; if (!hepsi.length) return '';
+    const l = profil ? E.yerelYerler(i, profil) : [], kendi = y => profil.ilce && low(y.ilce) === low(profil.ilce);
+    if (!l.length) {
+      const iller = new Map(); for (const y of hepsi) iller.set(y.il, (iller.get(y.il) || 0) + (y.sayi || 0));
+      return `<div class="blok"><h3>Kadro olan iller</h3><p class="kucuk">${[...iller].sort((a, b) => String(a[0]).localeCompare(String(b[0]), 'tr')).map(([il, s]) => esc(il || 'Belirtilmemiş') + (s ? ` (${s})` : '')).join(', ')}</p></div>`;
+    }
+    const satirlar = [...l].sort((a, b) => kendi(b) - kendi(a) || String(a.ilce || '').localeCompare(String(b.ilce || ''), 'tr'))
+      .map(y => `<a class="yer" href="${esc(y.url)}" target="_blank" rel="noopener"><span><b>${esc(unvan(y.unvan))}</b><span>${[y.ilce && esc(y.ilce), y.sayi && `${y.sayi} kişi`].filter(Boolean).join(', ')}</span></span>${ic('dis')}</a>`);
+    return `<div class="blok"><h3>${esc(E.bulunma(profil.il))}ki kadrolar</h3>${satirlar.slice(0, 6).join('')}${satirlar.length > 6 ? `<details class="yerler"><summary>${satirlar.length - 6} kadro daha</summary>${satirlar.slice(6).join('')}</details>` : ''}<p class="kucuk">Her birinin İŞKUR'da ayrı ilanı var, istediğine oradan başvur.</p></div>`;
+  };
   const iletisimBlogu = i => !i.ilet ? '' : `<div class="blok"><h3>İşveren ilana iletişim bilgisi yazmış</h3><div class="ilet">${(i.ilet.tel || []).map(t => `<div><a href="tel:${esc(t)}">${ic('telefon')}${telYaz(esc(t))}</a><button class="metin-dugme" data-kopyala="${esc(t)}">Kopyala</button></div>`).join('')}${(i.ilet.eposta || []).map(e => `<div><a href="mailto:${esc(e)}?subject=${encodeURIComponent('İş başvurusu: ' + unvan(i.baslik))}">${ic('posta')}${esc(e)}</a><button class="metin-dugme" data-kopyala="${esc(e)}">Kopyala</button></div>`).join('')}</div><p class="kucuk">Ararken ilanı İŞKUR'da gördüğünü söyle. Başvuru için senden para isteyen olursa verme.</p></div>`;
   const ucretEk = i => ((i.ucret && i.ucret.ek) || []).map(e => '+ ' + e).join(' ');
   const ucretSatiri = i => i.ucret ? `<div class="ucret">${ic('para')}<b>${esc(i.ucret.yazi)}</b>${ucretEk(i) ? `<span>${esc(ucretEk(i))}</span>` : ''}</div>` : '';
@@ -340,7 +352,7 @@
       + (sekme === 'basvuru' && !(g < 0) && yayindanKalkti(i) ? '<span class="rozet uyari">Yayından kalktı</span>' : yeniMi(i) && sekme !== 'basvuru' ? '<span class="rozet yeni">Yeni</span>' : '');
     const kurum = i.sektor === 'ozel' ? `Özel sektör, ${esc(low(i.calisma) || 'İŞKUR ilanı')}` : esc(bas(i.kurum));
     const sira = { x: 0, q: 1, ok: 2 };
-    const nedenler = nedenGoster ? s.nedenler.filter(n => !/^Son başvuru/.test(n.t)).sort((a, b) => sira[a.k] - sira[b.k]).slice(0, 3) : [];
+    const nedenler = nedenGoster ? s.nedenler.filter(n => !/^Son başvuru/.test(n.t)).sort((a, b) => (b.o || 0) - (a.o || 0) || sira[a.k] - sira[b.k]).slice(0, 3) : [];
     return `<article class="kart${genis() && secili === i.id ? ' secili' : ''}" data-id="${esc(i.id)}">
       <div class="ust"><div class="ad"><h3><a href="${esc(ilanAdresi(i))}">${esc(unvan(i.baslik))}</a></h3><div class="kurum">${kurum}</div></div>${kaydetDugmesi(i, b)}</div>
       <div class="meta">${rozet}${metaSatiri(i, s, yerKisa(i))}</div>${ucretSatiri(i)}${etiketSatiri(i, 3)}
@@ -801,7 +813,7 @@
         <ul class="neden">${s.nedenler.map(n => `<li class="${n.k}">${ic(n.k === 'ok' ? 'tik' : n.k === 'q' ? 'soru' : 'carpi')}<span>${esc(dil(n.t))}</span></li>`).join('')}</ul></div>`}
       ${metin ? `<div class="blok"><h3>${ozelMi ? 'İlan metninden' : 'İlan özeti'}</h3><p>${esc(metin)}</p>${metin.endsWith('…') ? '<p class="kucuk">Metnin başı. Tamamı resmi ilanda.</p>' : ''}</div>` : ''}
       ${i.sart && i.sart.arti ? `<div class="blok"><h3>Olursa artı sayılır</h3><p class="kucuk arti">${esc(E.belgeYaz(i.sart.arti))}. Şart değil, tercih sebebi yazıyor.</p></div>` : ''}
-      ${iletisimBlogu(i)}
+      ${iletisimBlogu(i)}${yerlerBlogu(i)}
       ${E.etiketler(i).length ? `<div class="blok"><h3>İlanda yazan çalışma koşulları</h3><div class="et buyuk">${E.etiketler(i).map(k => `<span>${E.ETIKET_AD[k]}</span>`).join('')}</div><p class="kucuk">İlan metninden okundu, görüşmede bir daha sor.</p></div>` : ''}
       <div class="blok"><dl>
         ${satir('Tür', esc(TUR[E.kategori(i)] || 'Diğer'))}
@@ -818,7 +830,7 @@
         ${misafir ? '' : k.sonuc[0] === 'ok' ? `<br><span class="ok">${D('Sana uygun', 'Ona uygun')}</span>` : k.sonuc[0] === 'x' ? `<br><span class="x">${esc(k.sonuc[1])}</span>` : ''}</div></div>`).join('') || '<div class="kadro"><div class="m">Kadro bilgisi okunamadı</div></div>'}
         ${i.nitelik ? `<div class="kadro"><b>Aranan nitelikler</b><div class="m">${esc(kirpik(cumle(i.nitelik), 200))}</div></div>` : ''}</div>
       ${misafir ? '' : `<div class="blok"><h3>${D('Başvuru durumun', 'Başvuru durumu')}</h3><div class="takip">${DURUMLAR.map(d => `<button class="opt${b && b.d === d ? ' on' : ''}" aria-pressed="${!!(b && b.d === d)}" data-d="${d}">${d}</button>`).join('')}</div></div>`}
-      ${i.iskurUrl ? `<a class="btn ikinci" href="${esc(i.iskurUrl)}" target="_blank" rel="noopener">İŞKUR başvuru sayfası ${ic('dis')}</a>` : ''}
+      ${i.iskurUrl && !(profil && E.yerelYerler(i, profil).length) ? `<a class="btn ikinci" href="${esc(i.iskurUrl)}" target="_blank" rel="noopener">İŞKUR başvuru sayfası ${ic('dis')}</a>` : ''}
       <div class="ikili"><button class="btn ikinci" data-paylas>${ic('paylas')}Paylaş</button>${misafir ? '' : `<button class="btn ikinci" id="gizle">${ic('gizle')}Bu ilanı gizle</button>`}</div>
       <p class="dipnot">Kaynak: ${esc(i.kaynak || 'ilan.gov.tr')}${i.yayim ? `, yayım tarihi ${esc(E.tarih(i.yayim))}` : ''}. ${iskur ? 'İŞKUR\'da başvuru için e-Devlet ile giriş yapman gerekir.' : 'Özet yapay zekâ ile çıkarılmıştır; resmi ilan metni esastır.'} <a href="mailto:raintigerstudio@gmail.com?subject=${encodeURIComponent('Güzel İşim: hatalı ilan ' + (i.ilanNo || i.id))}&body=${encodeURIComponent('İlan: ' + i.baslik + '\n' + i.url + '\n\nYanlış olan: ')}">Bu ilanda hata mı var? Bildir</a></p>
       <div class="eylem">${misafir ? '' : `<button class="btn ikinci kaydet-buyuk${b ? ' on' : ''}" data-kaydet="${esc(i.id)}" aria-pressed="${!!b}">${ic('ayrac')}<span>${b ? esc(b.d) : 'Kaydet'}</span></button>`}<a class="btn" href="${esc(i.url)}" target="_blank" rel="noopener">${iskur ? 'İlanı İŞKUR\'da aç' : 'Resmi ilanı aç'} ${ic('dis')}</a></div>

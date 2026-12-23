@@ -50,7 +50,7 @@ export async function ac(page, url, secici) {
  *  Hiç işaret yoksa ancak yarısından kısa gelirse şüphelen. */
 export function korunacak(eskiler, satir, bugun) {
   const sinir = { kesin: Infinity, belki: 0.9 }[satir.yarim] || 0.5;
-  if (eskiler.length < 30 || satir.length >= eskiler.length * sinir) return [];
+  if ((eskiler.length < 30 && satir.yarim !== 'kesin') || satir.length >= eskiler.length * sinir) return [];   // az ilanda oran bir şey söylemez
   const gorulen = new Set(satir.map(r => 'iskur-' + r.no));
   return eskiler.filter(i => !gorulen.has(i.id) && (!i.sonBasvuru || i.sonBasvuru >= bugun));
 }
@@ -91,6 +91,7 @@ async function tekListele(page, { kamu, il = null, maxSayfa = 120 }) {
   const hepsi = new Map();
   let yarim = 'belki', bosDeneme = 0;   // son sayfa düzgün görülürse false olur
   for (let s = 0; s < maxSayfa; s++) {
+    if (Date.now() > sinir.son && hepsi.size) { yarim = 'kesin'; break; }   // süre doldu: eldekiyle yetin, kapananları silme
     await page.waitForSelector('a[id*="_flag_"]', { timeout: 20000 }).catch(() => {});
     const satirlar = await page.$$eval('a[id*="_flag_"]', as => as.map(a => {
       const tr = a.closest('tr');
@@ -187,13 +188,24 @@ export async function detay(page, r, kamu) {
   };
 }
 
-/** İŞKUR kamu ilanı ilan.gov.tr'de zaten var mı? (aynı kurum + aynı unvan) */
+/** Kurum adındaki ayırt edici kelimeler: "TÜRKİYE PETROLLERİ A.O. GENEL MÜDÜRLÜĞÜ" → petrolleri */
+const GENEL_KELIME = /^(t|c|a|o|ş|ao|aş|tc|ve|ile|türkiye|genel|merkez|il|ilçe|bölge|bakanlı\S*|başkanlı\S*|müdürlü\S*|rektörlü\S*|belediye\S*|kurum\S*|işletme\S*|kasaba\S*|dosya\S*|anonim|şirket\S*|ortaklı\S*|personel|cumhurbaşkanlı\S*)$/;
+const sade = s => (s || '').toLocaleLowerCase('tr-TR').replace(/[^a-zçğıöşüâîû0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+const kurumKelime = s => sade(s).split(' ').filter(w => w && !GENEL_KELIME.test(w));
+/** İŞKUR kamu ilanı ilan.gov.tr'de zaten var mı? (aynı kurum + aynı unvan). Liste satırındaki bilgi yeter. */
 export function ayniMi(iskur, ilan) {
-  const n = s => (s || '').toLocaleLowerCase('tr-TR').replace(/[^a-zçğıöşü0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
-  const k1 = n(iskur.kurum).split(' ').filter(w => w.length > 3 && !/belediye|başkanlığı|kasabası|merkez|dosyası|müdürlüğü/.test(w))[0];
-  if (!k1 || !n(ilan.kurum).includes(k1)) return false;
-  const u = n(iskur.kadrolar[0].unvan);
-  return (ilan.kadrolar || []).some(k => n(k.unvan).includes(u.split(' ')[0]) || u.includes(n(k.unvan).split(' ')[0]));
+  const a = kurumKelime(iskur.kurum), b = kurumKelime(ilan.kurum);
+  if (!a.length || !b.length) return false;
+  const [kisa, uzun] = a.length <= b.length ? [a, b] : [b, a];
+  if (!kisa.every(w => uzun.includes(w))) return false;   // "Türkiye Su Enstitüsü" ile "Türkiye Petrolleri" karışmasın
+  const u = sade(iskur.kadrolar[0].unvan);
+  return (ilan.kadrolar || []).some(k => sade(k.unvan).includes(u.split(' ')[0]) || u.includes(sade(k.unvan).split(' ')[0]));
+}
+
+/** Büyük bir kamu alımının İŞKUR'daki tek satırı: hangi il, ilçe, unvan, kaç kişi */
+export function yer(r, kisa) {
+  const ik = /İlçe Geneli/i.test(r.yer) ? 'ilce' : /İl Geneli|Bölge/i.test(r.yer) ? 'il' : null;
+  return { il: kisa.il, ...(kisa.ilce ? { ilce: kisa.ilce } : {}), unvan: r.unvan, ...(kisa.kadroSayisi ? { sayi: kisa.kadroSayisi } : {}), ...(ik ? { ik } : {}), url: kisa.url };
 }
 
 /** TYP (Toplum Yararına Program) başvuruları. Tablo başlıklarına göre okunur (sütun sırası değişse de bozulmaz). */

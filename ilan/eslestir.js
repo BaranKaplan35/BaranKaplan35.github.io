@@ -95,13 +95,19 @@
   }
   const ETIKET_AD = Object.fromEntries(ETIKET.map(e => [e[0], e[1]]));
 
+  // "En az lise mezunu olmak" bölüm değil öğrenim şartıdır; geriye bölüm adı kalmıyorsa bölüm şartı yok say
+  const bolumSarti = b => {
+    b = (b || '').trim();
+    if (!b || /^(tüm|her|herhangi|fark etmez|farketmez|belirtilmemiş)/i.test(b)) return '';
+    return low(b).replace(/en az|en fazla|\d+ yıllık|dengi|ilkokul|ilköğretim|ortaokul|ortaöğretim|lise|ön ?lisans|yüksek ?lisans|lisans|doktora|mezun\S*|okul\S*|düzey\S*|olmak|olan|veya|ya da|ve|[^a-zçğıöşüâîû]/g, '').length < 3 ? '' : b;
+  };
   function kadroUygun(k, p) {
     // ret: 'ok' | 'q' | 'x' ve sebep
     const min = SEV[k.ogrenimMin];
     if (min == null) return ['q', 'öğrenim şartı henüz okunmadı'];
     if (min > p.egitim) return ['x', SEV_AD[min] + ' mezunu isteniyor'];
-    const max = SEV[k.ogrenimMax];
-    if (max != null && max < p.egitim && max < 2) return ['x', 'en fazla ' + SEV_AD[max] + ' mezunu isteniyor'];
+    const max = SEV[k.ogrenimMax], bolum = bolumSarti(k.bolum);
+    if (max != null && max < p.egitim && max < 2) return max === min && /en az/i.test(k.bolum || '') ? ['q', `${SEV_AD[min]} mezunu yazıyor, senden yüksek mezun alınıyor mu ilandan bak`] : ['x', 'en fazla ' + SEV_AD[max] + ' mezunu isteniyor'];
     if (p.cinsiyet && k.cinsiyet && k.cinsiyet !== 'farketmez' && k.cinsiyet !== p.cinsiyet)
       return ['x', (k.cinsiyet === 'erkek' ? 'erkek' : 'kadın') + ' adaylar için'];
     if (p.ehliyet === 'yok' && ARAC.test(k.unvan || '')) return ['x', 'ehliyet / sürücü belgesi gerektiren iş'];
@@ -109,21 +115,43 @@
     if (!p.cinsiyet && k.cinsiyet && k.cinsiyet !== 'farketmez') return ['q', `sadece ${k.cinsiyet === 'erkek' ? 'erkek' : 'kadın'} adaylar için, profilinde cinsiyet boş`];
     if (!p.ehliyet && ARAC.test(k.unvan || '')) return ['q', 'ehliyet gerekebilir, profilinde ehliyet bilgisi boş'];
     // Bölüm şartı: ön lisans/lisans kadrolarının çoğu belirli bölüm ister
-    const bolum = (k.bolum || '').trim();
-    if (bolum && !/^(tüm|her|herhangi|fark etmez|farketmez|belirtilmemiş)/i.test(bolum)) {
+    if (bolum) {
       if (p.bolum && bolumUyar(bolum, p.bolum)) return ['ok', '', bolum];
       return ['q', `Bölüm şartı: ${bolum}`];
     }
     return ['ok', ''];
   }
 
+  // Kadroları birden çok ilde olan kamu alımı (bakanlığın taşra teşkilatı gibi). İlan kurumun merkezinde, Ankara'da görünse de
+  // herkes kendi ilinden başvurur. Hangi ilde kaç kişi alınacağı İŞKUR listesinden gelir: i.yerler [{il, ilce, unvan, sayi, ik, url}]
+  function cokIlli(i) {
+    if (i.sektor === 'ozel' || i.kaynak === 'İŞKUR' || i.tur === 'typ') return false;
+    if ((i.yerler || []).length) return new Set(i.yerler.map(y => low(y.il))).size > 1;
+    return !i.il || /türkiye|tüm il|çeşitli|farklı|muhtelif|genel/.test(low(i.il)) || /taşra|(çeşitli|farklı|muhtelif|tüm|81) il|illerde/.test(low(`${i.baslik} ${i.ozet || ''}`));
+  }
+  const yerelYerler = (i, p) => (i.yerler || []).filter(y => low(y.il) === low(p.il));
+  const ayniUnvan = (a, b) => { const x = low(a).replace(/[^a-zçğıöşüâîû0-9 ]/g, ' ').trim(), y = low(b).replace(/[^a-zçğıöşüâîû0-9 ]/g, ' ').trim(); return x.includes(y.split(' ')[0]) || y.includes(x.split(' ')[0]); };
+  const topla = l => l.reduce((a, y) => a + (y.sayi || 0), 0);
+
+  // ilan.gov.tr ilanlarında grup ayrı alan olarak gelmiyor, başlıkta yazıyor: "Engelli Personel Alımı", "Eski Hükümlü / TMY İşçi Alımı"
+  const ozelGrup = i => {
+    if (i.ozelGrup || i.sektor === 'ozel') return i.ozelGrup;
+    const b = low(i.baslik), l = [/engelli/.test(b) && 'engelli', /eski hükümlü/.test(b) && 'eski hükümlü', /terörle mücadele|(^|[^a-zçğıöşü])tmy([^a-zçğıöşü]|$)/.test(b) && 'tmy'].filter(Boolean);
+    return l.join(', ') || null;
+  };
+
   function eslestir(i, p) {
     const n = [];
+    const cok = cokIlli(i), yerel = cok ? yerelYerler(i, p) : [];
     let kotu = false, supheli = false;
     if (i.iptal) return { durum: 'degil', nedenler: [{ t: 'Bu bir iptal / düzeltme duyurusu', k: 'x' }], kadrolar: [] };
 
     // Kadrolar
-    const ks = (i.kadrolar || []).map(k => ({ ...k, sonuc: kadroUygun(k, p) }));
+    // Büyük alımda kişinin ilinde yalnızca bazı unvanlar olabilir: ona göre, o ilin sayılarıyla bak
+    const buIlde = (i.kadrolar || []).map(k => ({ k, y: yerel.filter(y => ayniUnvan(y.unvan, k.unvan)) })).filter(x => x.y.length).map(({ k, y }) => ({ ...k, sayi: topla(y) || k.sayi }));
+    const ks = (buIlde.length ? buIlde : i.kadrolar || []).map(k => ({ ...k, sonuc: kadroUygun(k, p) }));
+    // Kamu ilanı güvenlik görevlisi için kimlik kartı istiyorsa ve kişide yoksa o kadro kesin uygun sayılmaz
+    if (!belgemVar(p, 'guvenlik') && (i.ekSartlar || []).some(s => /güvenlik.{0,40}(kimlik|kart|sertifika)/i.test(s))) for (const k of ks) if (k.sonuc[0] === 'ok' && /güvenlik/i.test(k.unvan || '')) k.sonuc = ['q', 'özel güvenlik kimlik kartı gerekiyor'];
     const iyi = ks.filter(k => k.sonuc[0] === 'ok'), belki = ks.filter(k => k.sonuc[0] === 'q');
     if (iyi.length) {
       const sayi = iyi.reduce((a, k) => a + (k.sayi || 0), 0);
@@ -157,8 +185,9 @@
     if (!p.yas && (i.yasAlt || i.yasUst)) { n.push({ t: `Yaş şartı var (${i.yasAlt && i.yasUst ? i.yasAlt + '-' + i.yasUst : i.yasUst ? 'en fazla ' + i.yasUst : 'en az ' + i.yasAlt}), profilinde yaşın boş`, k: 'q' }); supheli = true; }
 
     // Engelli / eski hükümlü / TMY gibi özel gruplara açılan ilanlar
-    if (i.ozelGrup && !(p.ozelDurum || []).some(d => i.ozelGrup.includes(d))) {
-      n.unshift({ t: `Sadece "${i.ozelGrup}" belgesi olanlar başvurabilir`, k: 'x' }); kotu = true;
+    const grup = ozelGrup(i);
+    if (grup && !(p.ozelDurum || []).some(d => grup.includes(d))) {
+      n.unshift({ t: `Sadece "${grup.replace(/\btmy\b/, 'TMY')}" belgesi olanlar başvurabilir`, k: 'x' }); kotu = true;
     }
 
     // Yer
@@ -166,6 +195,17 @@
     const ilceAyni = !!(i.ilce && p.ilce && low(i.ilce) === low(p.ilce));
     if (i.sektor === 'ozel') {
       n.push(ilceAyni ? { t: `${bulunma(i.ilce)}, evine yakın`, k: 'ok' } : ilAyni ? { t: `${i.ilce || i.il}, ${i.il} içinde`, k: 'ok' } : { t: `İş yeri ${i.ilce ? i.ilce + ', ' : ''}${i.il}`, k: 'q' });
+    } else if (cok) {
+      const sart = i.ikamet === 'il' || i.ikamet === 'ilce', ilceler = [...new Set(yerel.map(y => y.ilce).filter(Boolean))];
+      if (yerel.length) {
+        const sayi = topla(yerel), ilceSarti = yerel.every(y => y.ik === 'ilce') && ilceler.length;
+        const ad = ilceler.length && ilceler.length <= 3 ? ` (${ilceler.join(', ')})` : ilceler.length ? `, ${ilceler.length} ilçede` : '';
+        if (ilceSarti && p.ilce && !ilceler.some(x => low(x) === low(p.ilce))) { n.push({ t: `${bulunma(p.il)} kadrolar yalnızca ${ilceler.slice(0, 4).join(', ')} ikametlilerine`, k: 'x' }); kotu = true; }
+        else n.push({ t: `${bulunma(p.il)} ${sayi ? sayi + ' kişi alınacak' : 'kadro var'}${ad}`, k: 'ok', o: 1 });
+      } else if (i.yerlerTam) {
+        n.push({ t: `${bulunma(p.il)} kadro yok, ${new Set(i.yerler.map(y => low(y.il))).size} başka ilde var`, k: sart ? 'x' : 'q' }); if (sart) kotu = true;
+      } else if (sart) { n.push({ t: `Kadrolar birçok ilde, herkes yaşadığı ilden başvuruyor. ${bulunma(p.il)} kadro var mı, ilana bak`, k: 'q' }); supheli = true; }
+      else n.push({ t: i.ikamet === 'yok' ? 'Kadrolar birçok ilde, ikamet şartı yok' : 'Kadrolar birçok ilde, hangileri olduğu ilanda yazıyor', k: i.ikamet === 'yok' ? 'ok' : 'q' });
     } else if (i.ikamet === 'ilce') {
       if (ilceAyni) n.push({ t: `${i.ilce} ikametlilere, sen de oradasın`, k: 'ok' });
       else { n.push({ t: `Sadece ${i.ilce || i.il} ikametlileri başvurabiliyor`, k: 'x' }); kotu = true; }
@@ -186,6 +226,11 @@
     const elinde = s => [['src', /\bsrc\b/i], ['psiko', /psikotekn/i], ['guvenlik', /güvenlik.{0,20}(kimlik|kart|sertifika)/i], ['hijyen', /hijyen.{0,12}(belge|sertifika)/i], ['myk', /\bmyk\b|mesleki yeterlilik/i], ['ustalik', /ustalık|kalfalık/i]]
       .filter(([, re]) => re.test(s));
     (i.ekSartlar || []).slice(0, 6).forEach(s => {
+      // "Şoför için CE sınıfı ehliyet": kişi başka kadroya uyuyorsa bu şart onu ilgilendirmez
+      const ic = s.match(/^(.{3,45}?) için\s/i) || s.match(/\(([^)]{3,40}?) için\)/i);
+      if (ic && iyi.length) { const ilgili = ks.filter(k => ayniUnvan(k.unvan, ic[1])); if (ilgili.length && !ilgili.some(k => iyi.includes(k))) return; }
+      if (/(emekli|yaşlılık|malul)\S*.{0,40}aylı|(görev yapıyor|çalışıyor|çalışmıyor) olma/i.test(s)) return;
+      if (/18 yaşını (tamamla|doldur|bitir)/i.test(s) && !(p.yas && p.yas < 18)) return;
       if (/adli sicil|sağlık rapor|fotoğraf|nüfus|ikametgah|657 sayılı|48\. madde|genel şart|ilgi beyan|başvuru(lar)? (elden|posta)|e-posta|kurye|dilekçe/i.test(s)) return;
       const b = elinde(s);
       if (b.length && b.every(([k]) => belgemVar(p, k)) && !/yıl|deneyim|tecrübe/i.test(s)) { n.push({ t: s + ', sende var', k: 'ok' }); return; }
@@ -203,10 +248,10 @@
     else if (i.sektor === 'ozel') metinSartlari(i, p).forEach(t => { n.push({ t, k: 'q' }); supheli = true; });
 
     const durum = kotu ? 'degil' : supheli ? 'belki' : 'uygun';
-    return { durum, nedenler: n, kadrolar: ks, yakin: ilAyni, ilceAyni };
+    return { durum, nedenler: n, kadrolar: ks, yakin: ilAyni || yerel.length > 0, ilceAyni: ilceAyni || yerel.some(y => p.ilce && low(y.ilce) === low(p.ilce)) };
   }
   const cap = s => s ? s[0].toLocaleUpperCase('tr-TR') + s.slice(1) : s;
   // İlanın hangi kategoriye girdiği (profilde açılıp kapatılabilir)
   const kategori = i => i.sektor === 'ozel' ? 'ozel' : i.tur === 'typ' ? 'typ' : i.tur === 'kpss' ? 'kpss' : i.tur === 'isci' ? 'isci' : i.tur === 'memur' ? 'memur' : i.tur === 'sozlesmeli' ? 'sozlesmeli' : 'diger';
-  g.Eslestir = { eslestir, gun, tarih, bulunma, SEV_AD, kategori, etiketler, ETIKET_AD, belgeYaz };
+  g.Eslestir = { eslestir, cokIlli, yerelYerler, gun, tarih, bulunma, SEV_AD, kategori, etiketler, ETIKET_AD, belgeYaz };
 })(window);

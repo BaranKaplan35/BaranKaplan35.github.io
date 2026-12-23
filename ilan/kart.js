@@ -43,7 +43,8 @@
     const kp = i.kpss || {};
     if (kp.gerekli) l.push(`KPSS ${(kp.puanTurleri || []).map(p => String(p).replace(/^KPSS\s*/i, '')).join(', ')}${kp.tabanPuan ? ', taban puan ' + kp.tabanPuan : ''}`.replace(/KPSS ,/, 'KPSS,'));
     else if (i.sektor !== 'ozel' && kp.gerekli === false) l.push('KPSS şartı yok');
-    if (i.ikamet === 'ilce') l.push(`Yalnızca ${i.ilce || i.il} ikametliler`);
+    if (g.Eslestir && g.Eslestir.cokIlli(i)) l.push(i.ikamet === 'yok' ? 'Birçok ilde, ikamet şartı yok' : i.ikamet === 'belirsiz' ? 'Birçok ilde kadro var' : 'Herkes yaşadığı ilden başvuruyor');
+    else if (i.ikamet === 'ilce') l.push(`Yalnızca ${i.ilce || i.il} ikametliler`);
     else if (i.ikamet === 'il') l.push(`Yalnızca ${i.il} ikametliler`);
     else if (i.ikamet === 'yok') l.push('İkamet şartı yok');
     return l.slice(0, 4);
@@ -75,7 +76,7 @@
     const gun = i.sonBasvuru ? Math.floor((new Date(i.sonBasvuru + 'T23:59:59+03:00') - Date.now()) / 864e5) : null;
     const tarih = i.sonBasvuru ? new Date(i.sonBasvuru + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' }) : '';
     const kutular = [
-      ['Çalışma yeri', i.ilce ? `${i.ilce}, ${i.il}` : (i.il || 'Belirtilmemiş')],
+      ['Çalışma yeri', g.Eslestir && g.Eslestir.cokIlli(i) ? 'Birçok il' : i.ilce ? `${i.ilce}, ${i.il}` : (i.il || 'Belirtilmemiş')],
       ['Son başvuru', tarih ? `${tarih}${gun != null && gun >= 0 ? ` (${gun ? gun + ' gün' : 'bugün'})` : ''}` : 'Belirtilmemiş'],
       ['Alınacak kişi', i.kadroSayisi ? `${i.kadroSayisi} kişi` : 'Belirtilmemiş'],
     ];

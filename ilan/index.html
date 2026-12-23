@@ -227,6 +227,10 @@ nav button em:empty{display:none}
 dl{margin:0}
 .blok .neden{border-top:0;margin:0;padding:8px 14px 14px}
 .kadro{padding:11px 14px;border-top:1px solid var(--cizgi);font-size:14px}
+.yer{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:9px 14px;border-top:1px solid var(--cizgi);color:inherit;text-decoration:none;font-size:14px;margin-top:8px}
+.yer+.yer,.yerler .yer{margin-top:0}
+.yer b{display:block;font-weight:600;color:var(--vurgu)} .yer span span{display:block;color:var(--ikincil);font-size:13px;margin-top:1px} .yer svg.i{color:var(--ucuncul)}
+.yerler summary{padding:12px 14px;border-top:1px solid var(--cizgi);font-weight:600;font-size:14px;color:var(--vurgu);cursor:pointer;min-height:44px}
 .kadro .m{color:var(--ikincil);font-size:13px;margin-top:2px}
 .kadro .m .ok{color:var(--ok)} .kadro .m .x{color:var(--hata)}
 .takip{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px 14px}
@@ -422,10 +426,10 @@ try{
   Object.keys(localStorage).filter(k=>k.startsWith("radar.")).forEach(k=>{const y="guzelisim."+k.slice(6);if(localStorage.getItem(y)===null)localStorage.setItem(y,localStorage.getItem(k));localStorage.removeItem(k)});
 }catch(e){}
 </script>
-<script src="eslestir.js?v=18"></script>
+<script src="eslestir.js?v=19"></script>
 <script src="arama.js?v=9"></script>
-<script src="ortak.js?v=17"></script>
-<script src="kart.js?v=5"></script>
-<script src="uygulama.js?v=31"></script>
+<script src="ortak.js?v=18"></script>
+<script src="kart.js?v=6"></script>
+<script src="uygulama.js?v=32"></script>
 </body>
 </html>

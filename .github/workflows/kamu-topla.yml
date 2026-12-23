@@ -1,0 +1,49 @@
+name: Kamu ilanlarını topla
+
+# ilan.gov.tr, ÖSYM duyuruları, İŞKUR'daki kamu işçi alımları ve TYP. Özel sektör ilanları ilan-topla.yml'de.
+on:
+  schedule:
+    - cron: '5 5,9,13,17 * * *'   # Türkiye saatiyle 08:05, 12:05, 16:05, 20:05
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'ilan/toplayici/**'
+      - '.github/workflows/kamu-topla.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kamu-topla
+  cancel-in-progress: false
+
+jobs:
+  kamu:
+    name: Kamu ilanları
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Bağımlılıklar
+        working-directory: ilan/toplayici
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: İlanları topla
+        working-directory: ilan/toplayici
+        env:
+          MOD: kamu
+          SURE_DK: '40'   # süre dolunca topla.mjs okuduklarını kaydedip kendisi biter
+        run: node topla.mjs
+      - name: Kaydet
+        run: |
+          git config user.name "ilan-botu"
+          git config user.email "BaranKaplan35@users.noreply.github.com"
+          git add ilan/veri
+          git diff --cached --quiet && exit 0; git commit -m "İlanlar güncellendi kamu"; for i in 1 2 3 4 5 6; do git fetch -q origin main && git rebase -q -X theirs origin/main && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep $((RANDOM % 15 + 5)); done; exit 1

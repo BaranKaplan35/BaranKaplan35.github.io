@@ -28,7 +28,7 @@ const LOG = new URL(`../veri/son-calisma${MOD === 'ozel' ? '-' + (process.env.IL
 const MAX_PAGES = 15;       // 12 ilan/sayfa
 const MAX_NEW = 80;         // bir çalışmada en fazla bu kadar yeni ilan okunur
 const PAUSE = 1500;
-const SURUM = 2;
+const SURUM = 3;   // okuma tarifi değişince artırılır, eski ilanlar yeniden okunur
 const TAZELE = +(process.env.TAZELE || 200);   // tam metni henüz okunmamış eski özel ilanlardan bir çalışmada yeniden açılacak sayı
 // Süre bütçesi: İŞKUR yavaşladığında iş GitHub'ın sınırına takılıp topladıklarını kaybetmesin; kalanı sonraki çalışmaya bırakılır
 const BASLANGIC = Date.now(), SURE = +(process.env.SURE_DK || 40) * 6e4;
@@ -68,13 +68,14 @@ const PROMPT = (meta, text) => `Aşağıda bir Türkiye kamu personel alımı il
 
 {
   "baslik": "kısa ilan başlığı",
-  "il": "ilanın geçerli olduğu il (büyük harfle değil, normal yazımla)",
+  "il": "işe alınacakların çalışacağı il (normal yazımla). Kadrolar birden çok ildeyse ya da bakanlığın taşra teşkilatı içinse \"Türkiye geneli\" yaz; kurumun merkezi Ankara'da diye Ankara yazma",
   "ilce": "ilçe varsa, yoksa null",
   "tur": "isci | memur | sozlesmeli | gecici | diger",
   "kadroSayisi": toplam alınacak kişi sayısı (sayı) ya da null,
-  "kadrolar": [ { "unvan": "...", "sayi": sayı|null, "ogrenimMin": "ilkokul|ortaokul|lise|onlisans|lisans|yukseklisans|null", "ogrenimMax": "aynı değerler ya da null", "bolum": "aranan bölüm/alan ya da null", "cinsiyet": "kadin | erkek | farketmez" } ]  (en fazla 15 kadro yaz; daha fazlaysa benzerlerini tek satırda birleştir),
+  "kadrolar": [ { "unvan": "...", "sayi": sayı|null, "ogrenimMin": "ilkokul|ortaokul|lise|onlisans|lisans|yukseklisans|null", "ogrenimMax": "daha yüksek mezunlar başvuramıyorsa aynı değerlerden biri; 'en az lise' gibi yalnız alt sınır varsa null", "bolum": "aranan bölüm/alan (öğrenim düzeyini buraya yazma) ya da null", "cinsiyet": "kadin | erkek | farketmez" } ]  (en fazla 15 kadro yaz; daha fazlaysa benzerlerini tek satırda birleştir),
   "kpss": { "gerekli": true|false, "puanTurleri": ["P94", ...], "tabanPuan": sayı|null },
   "yasUst": üst yaş sınırı (sayı) ya da null,
+  "ozelGrup": ilanın tamamı yalnızca belli bir gruba açıksa "engelli", "eski hükümlü" ya da "tmy" (terörle mücadelede yaralananlar), değilse null,
   "ikamet": "ilce | il | yok | belirsiz"  (başvuru için o ilçede/ilde ikamet etme şartı var mı; İŞKUR işçi alımlarında Adres Kayıt Sistemi'ndeki yerleşim yeri esas alınıyorsa ilanın düzeyine göre ilce ya da il yaz),
   "basvuruYolu": "İŞKUR | Kariyer Kapısı | e-Devlet | Kurum sitesi | Şahsen/Posta | Diğer",
   "basvuruBaslangic": "YYYY-MM-DD" ya da null,
@@ -228,6 +229,20 @@ async function main() {
   }
   const data = await load();
   const known = new Map(data.ilanlar.map(i => [i.id, deneyimDuzelt(i)]));
+  let duyurular = data.duyurular || [];
+  // Her adımdan sonra kaydet: İŞKUR yavaşlayıp iş yarıda kalınca o ana kadar okunanlar kaybolmasın.
+  // Süresi geçenler atılır, son başvurusu yakın olan üste gelir.
+  const kaydet = async () => {
+    const t = today(), ilanlar = [...known.values()].filter(i => !i.sonBasvuru || i.sonBasvuru >= t).sort((a, b) => (a.sonBasvuru || '9999').localeCompare(b.sonBasvuru || '9999'));
+    log.toplam = ilanlar.length;
+    await fs.writeFile(OUT, JSON.stringify({ guncelleme: new Date().toISOString(), kaynaklar: ['ilan.gov.tr', 'İŞKUR'], duyurular, ozelIller: await mevcutIller(), ilanlar }, null, 1));
+    await fs.writeFile(LOG, JSON.stringify(log, null, 1));
+  };
+  // Bir sayfa takılıp kalırsa GitHub işi iptal ediyor ve hiçbir şey kaydedilmiyordu: süre dolunca eldekiyle kendimiz bitirelim
+  const bekci = setTimeout(async () => {
+    log.hatalar.push({ kaynak: 'sure', hata: 'Süre doldu, o ana kadar okunanlar kaydedildi' });
+    await kaydet().catch(() => {}); console.log(JSON.stringify(log)); process.exit(0);
+  }, SURE);
   const browser = await chromium.launch();
   const page = await browser.newPage({ locale: 'tr-TR', userAgent: 'Mozilla/5.0 (ilan-takip; ogrenci projesi; github.com/BaranKaplan35)' });
 
@@ -267,7 +282,7 @@ async function main() {
         yayim: trDate(meta(body, 'Resmî Gazete Yayım Tarihi') || meta(body, 'Yayım Tarihi') || meta(body, 'İlan Tarihi') || meta(body, 'Yayın Tarihi') || (body.slice(body.lastIndexOf('İlan Bilgileri')).match(/\d{2}\.\d{2}\.\d{4}/) || [])[0]),
       };
       const x = await extract(m, text);
-      known.set(id, { id, url, kaynak: 'ilan.gov.tr', kurum: m.kurum, ilanNo: m.no, sehir: m.sehir, yayim: m.yayim, ...x, v: SURUM, eklendi: known.get(id)?.eklendi || today() });
+      known.set(id, { id, url, kaynak: 'ilan.gov.tr', kurum: m.kurum, ilanNo: m.no, sehir: m.sehir, yayim: m.yayim, ...x, v: SURUM, eklendi: known.get(id)?.eklendi || today(), ...(known.get(id)?.yerler ? { yerler: known.get(id).yerler, yerlerTam: known.get(id).yerlerTam, iskurUrl: known.get(id).iskurUrl } : {}) });
       log.okunan++;
     } catch (e) {
       log.hatalar.push({ id, hata: String(e).slice(0, 200) });
@@ -275,7 +290,16 @@ async function main() {
     await wait(PAUSE);
   }
 
-  // 3) İŞKUR kamu işçi ilanları (tüm Türkiye)
+  await kaydet();
+
+  // 3) ÖSYM KPSS tercih / yerleştirme duyuruları (kısa sürüyor, İŞKUR'dan önce)
+  try {
+    const d = await kpssDuyurular(page);
+    if (d.atlandi) log.osym = d.atlandi; else { duyurular = d.duyurular; log.osym = d.duyurular.length; }
+  } catch (e) { log.hatalar.push({ kaynak: 'osym', hata: String(e).slice(0, 300) }); }
+  await kaydet();
+
+  // 4) İŞKUR kamu işçi ilanları (tüm Türkiye)
   log.iskurKamu = { listelenen: 0, okunan: 0 };
   try {
     const satir = await iskur.listele(page, { kamu: true });
@@ -283,45 +307,43 @@ async function main() {
     const gorulen = new Set(satir.map(r => 'iskur-' + r.no));
     const koru = new Set(iskur.korunacak([...known.values()].filter(i => i.kaynak === 'İŞKUR' && i.tur !== 'typ'), satir, today()).map(i => i.id));
     for (const [id, i] of known) if (i.kaynak === 'İŞKUR' && !gorulen.has(id) && !koru.has(id)) known.delete(id); // kapanan ilanlar
+    // Bakanlıkların büyük alımları İŞKUR'da il il ayrı ilan olarak duruyor. ilan.gov.tr'deki tek ilana bağlanır,
+    // hangi ilde kaç kişi alınacağı "yerler"e yazılır. Eşleşme liste satırından anlaşılır, sayfayı açmak gerekmez.
+    const resmi = [...known.values()].filter(i => i.kaynak !== 'İŞKUR'), yerler = new Map();
     for (const r of satir) {
       const id = 'iskur-' + r.no;
       if (known.has(id)) continue;
+      const kisa = iskur.satirdan(r, true), es = resmi.find(i => iskur.ayniMi(kisa, i));
+      if (es) { if (!yerler.has(es)) yerler.set(es, []); yerler.get(es).push(iskur.yer(r, kisa)); continue; }
+      if (!vakitVar()) { log.iskurKamu.kalan = (log.iskurKamu.kalan || 0) + 1; continue; }   // sonraki çalışmada açılır
       try {
         const x = await iskur.detay(page, r, true);
-        const es = [...known.values()].find(i => i.kaynak !== 'İŞKUR' && iskur.ayniMi(x, i));
-        if (es) { es.iskurUrl = x.url; continue; }
         known.set(id, { ...x, v: SURUM, eklendi: today() });
         log.iskurKamu.okunan++;
       } catch (e) { log.hatalar.push({ id, hata: String(e).slice(0, 200) }); }
       await wait(PAUSE);
     }
+    for (const i of resmi) {
+      const l = yerler.get(i);
+      if (l && (satir.yarim === false || l.length >= (i.yerler || []).length)) { i.yerler = l; i.iskurUrl = l[0].url; i.yerlerTam = satir.yarim === false; }
+      else if (!l && satir.yarim === false && i.yerler) { delete i.yerler; delete i.yerlerTam; delete i.iskurUrl; }   // İŞKUR'daki ilanları kapanmış
+    }
+    log.iskurKamu.eslesen = [...yerler.values()].reduce((a, l) => a + l.length, 0);
   } catch (e) { log.hatalar.push({ kaynak: 'iskur-kamu', hata: String(e).slice(0, 300) }); }
+  await kaydet();
 
-  // 3b) TYP (Toplum Yararına Program) — tüm Türkiye
+  // 5) TYP (Toplum Yararına Program), tüm Türkiye. Liste okunamazsa eldekiler kalır.
   log.typ = 0;
   try {
+    const l = await iskur.typ(page);
     for (const [id, i] of known) if (i.tur === 'typ') known.delete(id);
-    for (const x of await iskur.typ(page)) { known.set(x.id, { ...x, v: SURUM, eklendi: today() }); log.typ++; }
+    for (const x of l) { known.set(x.id, { ...x, v: SURUM, eklendi: today() }); log.typ++; }
   } catch (e) { log.hatalar.push({ kaynak: 'typ', hata: String(e).slice(0, 300) }); }
 
-  // 3c) ÖSYM KPSS tercih / yerleştirme duyuruları
-  let duyurular = data.duyurular || [];
-  try {
-    const d = await kpssDuyurular(page);
-    if (d.atlandi) log.osym = d.atlandi; else { duyurular = d.duyurular; log.osym = d.duyurular.length; }
-  } catch (e) { log.hatalar.push({ kaynak: 'osym', hata: String(e).slice(0, 300) }); }
-
-  await browser.close();
-
-  // 5) Süresi geçenleri at, tarihe göre sırala, kaydet
-  const t = today();
-  const ilanlar = [...known.values()]
-    .filter(i => !i.sonBasvuru || i.sonBasvuru >= t)
-    .sort((a, b) => (a.sonBasvuru || '9999').localeCompare(b.sonBasvuru || '9999'));
-  await fs.writeFile(OUT, JSON.stringify({ guncelleme: new Date().toISOString(), kaynaklar: ['ilan.gov.tr', 'İŞKUR'], duyurular, ozelIller: await mevcutIller(), ilanlar }, null, 1));
+  clearTimeout(bekci);
+  await browser.close().catch(() => {});
   log.bitir = new Date().toISOString();
-  log.toplam = ilanlar.length;
-  await fs.writeFile(LOG, JSON.stringify(log, null, 1));
+  await kaydet();
   console.log(JSON.stringify(log));
 }
 
