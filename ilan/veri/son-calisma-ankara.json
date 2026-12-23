@@ -1,18 +1,19 @@
 {
- "basla": "2026-12-23T12:25:35.599Z",
+ "basla": "2026-12-23T15:54:52.090Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
- "hatalar": [],
+ "hatalar": [
+  {
+   "kaynak": "iskur-ozel-Ankara",
+   "hata": "Error: page.$$eval: Execution context was destroyed, most likely because of a navigation"
+  }
+ ],
  "iskurOzel": {
   "Ankara": {
-   "listelenen": 1238,
-   "okunan": 76,
-   "tazelenen": 78,
-   "tamMetin": 1228,
-   "toplam": 1228,
-   "eksik": 0
+   "listelenen": 0,
+   "okunan": 0
   }
  },
- "bitir": "2026-12-23T12:36:41.067Z"
+ "bitir": "2026-12-23T16:33:44.506Z"
 }
