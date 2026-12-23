@@ -49,7 +49,7 @@ def ag(acik):
 def baslat():
     c = sh('am', 'start', '-W', '-n', PK + '/.MainActivity'); yaz('  başlat:', ' '.join(c.split())[-160:]); return c
 sp.run(['adb', 'root'], capture_output=True); time.sleep(4); sp.run(['adb', 'wait-for-device'])
-sh('settings', 'put', 'global', 'hide_error_dialogs', '1'); time.sleep(45); metinler(); yaz('açılışta ekranda', metinler()[:6])
+sh('settings', 'put', 'global', 'hide_error_dialogs', '1'); time.sleep(75); metinler(); yaz('açılışta ekranda', metinler()[:6])
 
 
 def kaydirBas(yazi):   # sayfada ekranın dışında kalan düğmeyi görünene kadar kaydır, sonra dokun
@@ -60,6 +60,15 @@ def kaydirBas(yazi):   # sayfada ekranın dışında kalan düğmeyi görünene 
             if 330 < o < 2050 and a[3] - a[1] > 20: tikla(x); return True
         kaydir(600)
     yaz('  BULUNAMADI', yazi, metinler()[-20:]); return False
+
+def olay():   # uygulama neden arkaya gitti: son etkinlik olayları
+    L = sh('logcat', '-d', '-b', 'events,system,crash', t=120).split('\n')
+    yaz('\n'.join('    ' + l[:210] for l in L if re.search(r'wm_(on_paused|on_resumed|finish|create|restart|pause|resume|set_resumed)|am_(crash|kill|proc_died|anr|proc_start)|Launcher.*(restart|recreat|config)|force.?stop', l, re.I))[-5200:])
+def onde_tut():
+    if PK in onde(): return
+    yaz('  UYGULAMA ARKADA:', onde()); olay(); baslat(); time.sleep(6)
+_bas = bas
+def bas(*a, **k): onde_tut(); return _bas(*a, **k)
 yaz('KURULUM'); yaz(sp.run(['adb', 'install', 'yeni.apk'], capture_output=True, text=True).stdout.strip()); sh('logcat', '-c'); baslat(); time.sleep(9)
 for _ in range(4):
     if PK in onde() and var('Seni tanıyalım', 12): break
