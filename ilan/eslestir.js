@@ -97,9 +97,9 @@
 
   // "En az lise mezunu olmak" bölüm değil öğrenim şartıdır; geriye bölüm adı kalmıyorsa bölüm şartı yok say
   const bolumSarti = b => {
-    b = (b || '').trim();
+    b = (b || '').replace(/\([^)]*\)/g, ' ').trim();
     if (!b || /^(tüm|her|herhangi|fark etmez|farketmez|belirtilmemiş)|herhangi (bir )?(alan|bölüm|program)|(alan|bölüm) (şartı )?(aranma|yok)/i.test(b)) return '';
-    return low(b).replace(/en az|en fazla|\d+ yıllık|dengi|ilkokul|ilköğretim|ortaokul|ortaöğretim|lise|ön ?lisans|yüksek ?lisans|lisans|doktora|mezun\S*|okul\S*|kurum\S*|düzey\S*|olmak|olan|veya|ya da|ve|[^a-zçğıöşüâîû]/g, '').length < 3 ? '' : b;
+    return low(b).replace(/en az|en fazla|(\d+|iki|üç|dört|beş|sekiz) yıllık|dengi|program[ıi]?(?![a-zçğıöşü])|ilkokul|ilköğretim|ortaokul|ortaöğretim|lise|ön ?lisans|yüksek ?lisans|lisans|doktora|mezun\S*|okul\S*|kurum\S*|düzey\S*|olmak|olan|veya|ya da|ve|[^a-zçğıöşüâîû]/g, '').length < 3 ? '' : b;
   };
   function kadroUygun(k, p) {
     // ret: 'ok' | 'q' | 'x' ve sebep
@@ -155,7 +155,7 @@
     const iyi = ks.filter(k => k.sonuc[0] === 'ok'), belki = ks.filter(k => k.sonuc[0] === 'q');
     if (iyi.length) {
       const sayi = iyi.reduce((a, k) => a + (k.sayi || 0), 0);
-      n.push({ t: `${ks.length === 1 ? '' : iyi.length === ks.length ? 'Tüm kadrolar ' : iyi.length + ' kadro '}${ks.length === 1 ? SEV_AD[p.egitim] : SEV_AD[p.egitim].toLocaleLowerCase('tr-TR')} mezununa açık${sayi ? ` (${sayi} kişi)` : ''}`, k: 'ok' });
+      n.push({ t: `${ks.length === 1 ? '' : iyi.length === ks.length ? 'Tüm kadrolar ' : iyi.length === 1 && iyi[0].unvan ? String(iyi[0].unvan).slice(0, 60) + ' kadrosu ' : iyi.length + ' kadro '}${ks.length === 1 ? SEV_AD[p.egitim] : SEV_AD[p.egitim].toLocaleLowerCase('tr-TR')} mezununa açık${sayi ? ` (${sayi} kişi)` : ''}`, k: 'ok' });
       const bu = iyi.find(k => k.sonuc[2]);
       if (bu) n.push({ t: `Bölüm şartı bölümünle uyuşuyor: ${bu.sonuc[2]}`, k: 'ok' });
     } else if (belki.length) {
@@ -196,7 +196,7 @@
     if (i.sektor === 'ozel') {
       n.push(ilceAyni ? { t: `${bulunma(i.ilce)}, evine yakın`, k: 'ok' } : ilAyni ? { t: `${i.ilce || i.il}, ${i.il} içinde`, k: 'ok' } : { t: `İş yeri ${i.ilce ? i.ilce + ', ' : ''}${i.il}`, k: 'q' });
     } else if (cok) {
-      const sart = i.ikamet === 'il' || i.ikamet === 'ilce', ilceler = [...new Set(yerel.map(y => y.ilce).filter(Boolean))];
+      const sart = i.ikamet === 'il' || i.ikamet === 'ilce', ilceler = [...new Set(yerel.map(y => y.ilce).filter(x => x && !/merkez$/i.test(x)))];
       if (yerel.length) {
         const sayi = topla(yerel), ilceSarti = yerel.every(y => y.ik === 'ilce') && ilceler.length;
         const ad = ilceler.length && ilceler.length <= 3 ? ` (${ilceler.join(', ')})` : ilceler.length ? `, ${ilceler.length} ilçede` : '';
@@ -235,7 +235,7 @@
         const ilgili = ks.filter(k => ayniUnvan(k.unvan, kime)), diger = ks.filter(k => !ilgili.includes(k));
         if (ilgili.length && sira(diger) && sira(diger) >= sira(ilgili)) return;
       }
-      if (/(emekli|yaşlılık|malul)\S*.{0,40}aylı|(görev yapıyor|çalışıyor|çalışmıyor) olma/i.test(s)) return;
+      if (/(emekli|yaşlılık|malul)\S*.{0,40}aylı|(görev yapıyor|çalışıyor|çalışmıyor) olma|çalışanlar başvuramaz/i.test(s)) return;
       if (/18 yaşını (tamamla|doldur|bitir)/i.test(s) && !(p.yas && p.yas < 18)) return;
       if (/adli sicil|sağlık (kurulu |heyet )?rapor|fotoğraf|nüfus|ikametgah|657 sayılı|48\. madde|genel şart|ilgi beyan|başvuru(lar)? (elden|posta|elektronik|yalnız)|e-posta|elektronik posta|kurye|dilekçe|özgeçmiş|sisteme (gir|yükle)|noter kurası|arşiv araştırması|yalnızca bir (pozisyon|kadro)/i.test(s)) return;
       // Yukarıda zaten bakılan şartların tekrarı: yaş sınırı, KPSS puanı, öğrenim düzeyi, cinsiyet

@@ -68,7 +68,7 @@ const PROMPT = (meta, text) => `Aşağıda bir Türkiye kamu personel alımı il
 
 {
   "baslik": "kısa ilan başlığı",
-  "il": "işe alınacakların çalışacağı il (normal yazımla). Kadrolar birden çok ildeyse ya da bakanlığın taşra teşkilatı içinse \"Türkiye geneli\" yaz; kurumun merkezi Ankara'da diye Ankara yazma",
+  "il": "işe alınacakların çalışacağı il, 'İzmir' gibi yaz. Kurumun merkezine ya da merkez teşkilatına alım yapılıyorsa merkezin olduğu il (bakanlık ve genel müdürlüklerde Ankara). Yalnızca metinde kadroların birden çok ilde ya da taşra teşkilatında olduğu yazıyorsa 'Türkiye geneli'",
   "ilce": "ilçe varsa, yoksa null",
   "tur": "isci | memur | sozlesmeli | gecici | diger",
   "kadroSayisi": toplam alınacak kişi sayısı (sayı) ya da null,
@@ -109,6 +109,8 @@ function onar(t) {
   return null;
 }
 
+// Yapay zekâ il adını bazen "MUĞLA" diye veriyor
+const adYaz = s => s && s === s.toLocaleUpperCase('tr-TR') ? s.toLocaleLowerCase('tr-TR').replace(/(^|[\s-])\S/g, c => c.toLocaleUpperCase('tr-TR')) : s;
 async function extract(m, text) {
   for (let deneme = 0; deneme < 3; deneme++) {
     try {
@@ -282,6 +284,7 @@ async function main() {
         yayim: trDate(meta(body, 'Resmî Gazete Yayım Tarihi') || meta(body, 'Yayım Tarihi') || meta(body, 'İlan Tarihi') || meta(body, 'Yayın Tarihi') || (body.slice(body.lastIndexOf('İlan Bilgileri')).match(/\d{2}\.\d{2}\.\d{4}/) || [])[0]),
       };
       const x = await extract(m, text);
+      x.il = adYaz(x.il); x.ilce = adYaz(x.ilce);
       known.set(id, { id, url, kaynak: 'ilan.gov.tr', kurum: m.kurum, ilanNo: m.no, sehir: m.sehir, yayim: m.yayim, ...x, v: SURUM, eklendi: known.get(id)?.eklendi || today(), ...(known.get(id)?.yerler ? { yerler: known.get(id).yerler, yerlerTam: known.get(id).yerlerTam, iskurUrl: known.get(id).iskurUrl } : {}) });
       log.okunan++;
     } catch (e) {
@@ -325,7 +328,10 @@ async function main() {
     }
     for (const i of resmi) {
       const l = yerler.get(i);
-      if (l && (satir.yarim === false || l.length >= (i.yerler || []).length)) { i.yerler = l; i.iskurUrl = l[0].url; i.yerlerTam = satir.yarim === false; }
+      if (l && (satir.yarim === false || l.length >= (i.yerler || []).length)) {
+        i.yerler = l; i.iskurUrl = l[0].url; i.yerlerTam = satir.yarim === false;
+        if (i.yerlerTam && new Set(l.map(y => y.il)).size === 1 && l[0].il) i.il = l[0].il;   // hepsi tek ildeymiş
+      }
       else if (!l && satir.yarim === false && i.yerler) { delete i.yerler; delete i.yerlerTam; delete i.iskurUrl; }   // İŞKUR'daki ilanları kapanmış
     }
     log.iskurKamu.eslesen = [...yerler.values()].reduce((a, l) => a + l.length, 0);
