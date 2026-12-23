@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T13:20:41.855Z",
+ "guncelleme": "2026-12-23T20:56:28.552Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -279,12 +279,12 @@
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 517
+   "adet": 526
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 2013
+   "adet": 2613
   },
   {
    "il": "Ankara",
@@ -299,21 +299,22 @@
   {
    "il": "Kocaeli",
    "dosya": "ozel-kocaeli.json",
-   "adet": 849
+   "adet": 852
   }
  ],
  "ilanlar": [
   {
    "id": "2301151",
    "url": "https://www.ilan.gov.tr/ilan/2301151/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-kultur-ve-turizm-uzman-yardimciligi-yarisma-sinav-ilani",
+   "kaynak": "ilan.gov.tr",
    "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
    "ilanNo": "DPB845602",
    "sehir": "ANKARA",
    "yayim": "2026-11-24",
-   "baslik": "Kültür ve Turizm Uzman Yardımcısı Alımı",
-   "il": "Ankara",
+   "baslik": "Kültür ve Turizm Uzman Yardımcılığı Yarışma Sınavı İlanı",
+   "il": "Türkiye geneli",
    "ilce": null,
-   "tur": "memur",
+   "tur": "sozlesmeli",
    "kadroSayisi": 20,
    "kadrolar": [
     {
@@ -321,7 +322,7 @@
      "sayi": 20,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "Mimarlık, Şehir Planlama, Mühendislik, İktisat, İşletme ve ilgili bölümler",
+     "bolum": "Mimarlık, Şehir ve Bölge Planlama, Makine Mühendisliği, Çevre Mühendisliği, İktisat, İşletme, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İlişkiler, Sanat Tarihi",
      "cinsiyet": "farketmez"
     }
    ],
@@ -336,28 +337,32 @@
     "tabanPuan": 80
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-09",
    "sonBasvuru": "2026-12-23",
    "iptal": false,
    "ekSartlar": [
-    "35 yaşını doldurmamış olmak",
-    "2025 veya 2026 KPSS'den en az 80 puan almış olmak"
+    "657 sayılı Kanun'un 48. maddesindeki genel şartları taşımak",
+    "Sınavın yapılacağı yılın Ocak ayının ilk günü itibariyle 35 yaşını doldurmamış olmak",
+    "Belirtilen lisans bölümlerinden mezun olmak",
+    "KPSS'den ilgili puan türünden en az 80 puan almış olmak"
    ],
-   "ozet": "Kültür ve Turizm Bakanlığı merkez teşkilatına 20 uzman yardımcısı alınacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "Kültür ve Turizm Bakanlığı merkez teşkilatında istihdam edilmek üzere farklı lisans bölümlerinden 20 Kültür ve Turizm Uzman Yardımcısı alınacaktır. Başvurular e-Devlet veya Kariyer Kapısı üzerinden 09.12.2026 - 23.12.2026 tarihleri arasında yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-11-28"
   },
   {
    "id": "2283208",
    "url": "https://www.ilan.gov.tr/ilan/2283208/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ula-belediye-baskanligi-zabita-memuru-alim-ilani",
+   "kaynak": "ilan.gov.tr",
    "kurum": "ULA BELEDİYE BAŞKANLIĞI",
    "ilanNo": "DPB845580",
    "sehir": "MUĞLA",
    "yayim": "2026-11-07",
    "baslik": "Ula Belediye Başkanlığı Zabıta Memuru Alım İlanı",
-   "il": "Muğla",
+   "il": "MUĞLA",
    "ilce": "Ula",
    "tur": "memur",
    "kadroSayisi": 4,
@@ -367,7 +372,7 @@
      "sayi": 4,
      "ogrenimMin": "onlisans",
      "ogrenimMax": "onlisans",
-     "bolum": "Herhangi bir önlisans programından mezun olmak",
+     "bolum": "Herhangi bir önlisans programı",
      "cinsiyet": "farketmez"
     }
    ],
@@ -379,6 +384,7 @@
     "tabanPuan": 70
    },
    "yasUst": 30,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Şahsen/Posta",
    "basvuruBaslangic": "2026-12-21",
@@ -386,23 +392,23 @@
    "iptal": false,
    "ekSartlar": [
     "En az (B) sınıfı sürücü belgesine sahip olmak",
-    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak",
-    "Boy ve kilo arasında (+,-) 10 kg'dan fazla fark olmamak",
+    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak ve boy-kilo şartını taşımak",
     "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak"
    ],
-   "ozet": "Ula Belediye Başkanlığı, önlisans mezunu 4 zabıta memuru alacak. Başvurular şahsen Ula Belediye Başkanlığına yapılacaktır.",
-   "v": 2,
+   "ozet": "Ula Belediye Başkanlığı, 4 önlisans mezunu zabıta memuru alımı yapacaktır. Başvurular 21-12-2026 / 23-12-2026 tarihleri arasında şahsen yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-11-28"
   },
   {
    "id": "2283096",
    "url": "https://www.ilan.gov.tr/ilan/2283096/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bozkoy-belediye-baskanligi-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
    "kurum": "BOZKÖY BELEDİYE BŞK.",
    "ilanNo": "DPB845571",
    "sehir": "NİĞDE",
    "yayim": "2026-11-08",
    "baslik": "Bozköy Belediye Başkanlığı İtfaiye Eri Alım İlanı",
-   "il": "Niğde",
+   "il": "NİĞDE",
    "ilce": "Çiftlik",
    "tur": "memur",
    "kadroSayisi": 1,
@@ -424,6 +430,7 @@
     "tabanPuan": 65
    },
    "yasUst": 30,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Şahsen/Posta",
    "basvuruBaslangic": "2026-12-21",
@@ -434,8 +441,8 @@
     "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak ve boy-kilo şartını taşımak",
     "Kapalı mekan, dar alan ve yükseklik fobisi olmamak"
    ],
-   "ozet": "Bozköy Belediye Başkanlığı, 657 sayılı Kanuna tabi istihdam edilmek üzere lisans mezunu 1 itfaiye eri alacaktır. Başvurular 21-23 Aralık 2026 tarihleri arasında şahsen yapılacaktır.",
-   "v": 2,
+   "ozet": "Bozköy Belediye Başkanlığı, lisans mezunu 1 itfaiye eri alımı yapacaktır. Başvurular şahsen Niğde'deki belediye binasına yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-11-28"
   },
   {
@@ -446,14 +453,14 @@
    "ilanNo": "DPB845649",
    "sehir": "TUNCELİ",
    "yayim": "2026-12-09",
-   "baslik": "Munzur Üniversitesi 657/4-B Sözleşmeli Personel Alım İlanı",
+   "baslik": "Munzur Üniversitesi 4/B Sözleşmeli Personel Alım İlanı",
    "il": "Tunceli",
    "ilce": null,
    "tur": "sozlesmeli",
    "kadroSayisi": 10,
    "kadrolar": [
     {
-     "unvan": "Mühendis (Bilgisayar Mühendisliği)",
+     "unvan": "Mühendis",
      "sayi": 1,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
@@ -464,15 +471,15 @@
      "unvan": "Destek Personeli (Şoför)",
      "sayi": 1,
      "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
+     "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "erkek"
     },
     {
      "unvan": "Destek Personeli (Temizlik)",
-     "sayi": 5,
+     "sayi": 6,
      "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
+     "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
     },
@@ -480,7 +487,7 @@
      "unvan": "Destek Personeli (Aşçı)",
      "sayi": 1,
      "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
+     "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "erkek"
     },
@@ -503,20 +510,21 @@
     "tabanPuan": 60
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-09",
    "sonBasvuru": "2026-12-23",
    "iptal": false,
    "ekSartlar": [
-    "Kariyer Kapısı üzerinden yapılan başvuru çıktısının Personel Daire Başkanlığına şahsen teslim edilmesi zorunludur.",
-    "Açık veya uzaktan öğretim dışında aktif öğrenci olmamak.",
-    "Şoför kadrosu için E ve G sınıfı sürücü belgesi ile Kepçe Operatörü belgesi gereklidir.",
-    "Kalorifer ateşçisi kadrosu için MEB onaylı katı, sıvı ve doğalgaz yakıtlı kalorifer ateşçisi belgesi gereklidir.",
-    "Aşçı kadrosu için MEB onaylı Aşçılık belgesi gereklidir."
+    "Kariyer Kapısı'ndan alınan başvuru belgesinin Personel Daire Başkanlığına şahsen teslim edilmesi gerekir",
+    "Aktif örgün eğitim öğrencisi olmamak",
+    "Vardiyalı çalışmaya engel durumu olmamak",
+    "Şoför kadrosu için E ve G sınıfı sürücü belgesi ile kepçe operatörü belgesi",
+    "Aşçı ve ilgili temizlik kadrosu için MEB onaylı ilgili sertifikalar"
    ],
-   "ozet": "Munzur Üniversitesi Rektörlüğü bünyesinde istihdam edilmek üzere KPSS (B) grubu puan sırasına göre çeşitli unvanlarda 10 sözleşmeli personel alınacaktır. Başvurular Kariyer Kapısı üzerinden elektronik olarak yapılacak olup, çıktıların şahsen teslim edilmesi gerekmektedir.",
-   "v": 2,
+   "ozet": "Munzur Üniversitesi bünyesinde istihdam edilmek üzere 2026 KPSS puan sırasına göre farklı unvanlarda 10 sözleşmeli personel alınacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılacak olup, çıktıların şahsen teslim edilmesi gerekmektedir.",
+   "v": 3,
    "eklendi": "2026-12-09"
   },
   {
@@ -527,8 +535,8 @@
    "ilanNo": "DPB845657",
    "sehir": "ANKARA",
    "yayim": "2026-12-11",
-   "baslik": "TİKA Sözleşmeli Alan Uzmanı Alım İlanı",
-   "il": "Ankara",
+   "baslik": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı Sözleşmeli Alan Uzmanı Alım İlanı",
+   "il": "Türkiye geneli",
    "ilce": null,
    "tur": "sozlesmeli",
    "kadroSayisi": 20,
@@ -537,32 +545,32 @@
      "unvan": "Alan Uzmanı 1",
      "sayi": 10,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Hukuk, İİBF, Siyasal Bilgiler, İktisat, İşletme",
+     "ogrenimMax": null,
+     "bolum": "Hukuk, İktisadi ve İdari Bilimler, Siyasal Bilgiler, İktisat, İşletme, Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Ekonomi, Ekonometri, Maliye",
      "cinsiyet": "farketmez"
     },
     {
      "unvan": "Alan Uzmanı 2",
      "sayi": 3,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Dil ve Edebiyat, Mütercim-Tercümanlık, Çeviribilim",
+     "ogrenimMax": null,
+     "bolum": "Arap Dili ve Edebiyatı, Arapça Mütercim ve Tercümanlık, Fransız Dili ve Edebiyatı, Fransızca Mütercim ve Tercümanlık, İspanyol Dili ve Edebiyatı, İspanyolca Mütercim ve Tercümanlık, Rus Dili ve Edebiyatı, Rusça Mütercim ve Tercümanlık, Mütercim-Tercümanlık, Çeviribilim",
      "cinsiyet": "farketmez"
     },
     {
      "unvan": "Alan Uzmanı 3",
      "sayi": 3,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "İletişim ve İletişim Bilimleri fakülteleri",
+     "ogrenimMax": null,
+     "bolum": "İletişim, İletişim Bilimleri, Medya ve İletişim, Reklamcılık, Halkla İlişkiler ve Tanıtım, İletişim Tasarımı, Gazetecilik, Radyo, Televizyon ve Sinema",
      "cinsiyet": "farketmez"
     },
     {
      "unvan": "Alan Uzmanı 4",
      "sayi": 4,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Mühendislik, Mimarlık ve ilgili bölümler",
+     "ogrenimMax": null,
+     "bolum": "Elektrik Mühendisliği, Bilişim Sistemleri Mühendisliği, Kültür Varlıklarını Koruma ve Onarım, Elektrik ve Elektronik Mühendisliği, Siber Güvenlik Mühendisliği, Bilgisayar ve Yazılım Mühendisliği, İç Mimarlık, Makine Mühendisliği, Elektronik Mühendisliği, Yapay Zekâ Mühendisliği",
      "cinsiyet": "farketmez"
     }
    ],
@@ -572,18 +580,19 @@
     "tabanPuan": null
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-14",
    "sonBasvuru": "2026-12-23",
    "iptal": false,
    "ekSartlar": [
-    "Belirtilen alanlarda mesleki tecrübe şartı",
-    "YDS/e-YDS veya eşdeğer sınavdan asgari puan",
-    "Yurt içi ve yurt dışı saha çalışmalarına katılım"
+    "Yabancı dil şartı (Alan Uzmanı 2 için en az 90, diğerleri için en az 80 YDS/e-YDS veya eşdeğer puan)",
+    "Pozisyon gruplarına göre değişen 1 ila 5 yıl arası mesleki tecrübe şartı",
+    "Yurt içi ve yurt dışı saha çalışmalarına ve seyahatlere katılım engeli olmamak"
    ],
-   "ozet": "TİKA, farklı alanlarda toplam 20 sözleşmeli uzman alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "TİKA Başkanlığı bünyesinde istihdam edilmek üzere KPSS'siz, farklı branşlardan toplam 20 sözleşmeli alan uzmanı alınacaktır. Başvurular Kariyer Kapısı üzerinden yapılmaktadır.",
+   "v": 3,
    "eklendi": "2026-12-12"
   },
   {
@@ -632,6 +641,7 @@
   {
    "id": "2283081",
    "url": "https://www.ilan.gov.tr/ilan/2283081/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-akseki-belediye-baskanligi-memur-alim-ilani",
+   "kaynak": "ilan.gov.tr",
    "kurum": "AKSEKİ BELEDİYE BAŞKANLIĞI",
    "ilanNo": "DPB845569",
    "sehir": "ANTALYA",
@@ -646,7 +656,7 @@
      "unvan": "Mühendis",
      "sayi": 1,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
+     "ogrenimMax": null,
      "bolum": "harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik mühendisliği",
      "cinsiyet": "farketmez"
     }
@@ -659,17 +669,18 @@
     "tabanPuan": 75
    },
    "yasUst": null,
-   "ikamet": "belirsiz",
+   "ozelGrup": null,
+   "ikamet": "yok",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": "2026-12-21",
    "sonBasvuru": "2026-12-25",
    "iptal": false,
    "ekSartlar": [
     "En az (B) sınıfı sürücü belgesine sahip olmak",
-    "2026 yılı KPSS (B) grubu sınavına girmiş olmak"
+    "2026 yılı KPSS P3 puan türünden en az 75 almak"
    ],
-   "ozet": "Akseki Belediye Başkanlığı, en az 75 KPSS puanı ile 1 lisans mezunu Mühendis (Harita/Jeodezi ve Fotogrametri/Geomatik) alacaktır. Başvurular 21-25 Aralık 2026 tarihlerinde Kurum sitesi / e-posta veya şahsen yapılacaktır.",
-   "v": 2,
+   "ozet": "Akseki Belediye Başkanlığı, 1 lisans mezunu Mühendis (harita/jeodezi/geomatik) kadrosu için memur alacaktır. Başvurular 21-25 Aralık 2026 tarihleri arasında kurum e-posta adresine veya şahsen/posta yoluyla yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-11-28"
   },
   {
@@ -681,7 +692,7 @@
    "sehir": "ANKARA",
    "yayim": "2026-12-02",
    "baslik": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı Alan Uzmanı Alım İlanı",
-   "il": "Ankara",
+   "il": "Türkiye geneli",
    "ilce": null,
    "tur": "sozlesmeli",
    "kadroSayisi": 11,
@@ -691,7 +702,7 @@
      "sayi": 11,
      "ogrenimMin": "lisans",
      "ogrenimMax": null,
-     "bolum": "Lisans düzeyinde eğitim veren bölümler",
+     "bolum": null,
      "cinsiyet": "farketmez"
     }
    ],
@@ -700,20 +711,21 @@
     "puanTurleri": [],
     "tabanPuan": null
    },
-   "yasUst": 35,
-   "ikamet": "yok",
+   "yasUst": 1991,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-02",
    "sonBasvuru": "2026-12-25",
    "iptal": false,
    "ekSartlar": [
-    "YDS'den en az B düzeyi puan veya denkliği olan yabancı dil belgesi",
-    "Belirtilen ülkelerde eğitim veya alan tecrübesi şartı",
-    "01.01.1991 ve sonraki doğumlu olmak",
-    "Kompozisyon şeklinde el yazısıyla yazılmış özgeçmiş"
+    "Belirtilen yabancı dillerden en az (B) düzeyinde YDS veya denklik belgesine sahip olmak",
+    "İlgili alanlarda mesleki tecrübe şartını taşımak",
+    "01.01.1991 ve sonraki tarihlerde doğmuş olmak",
+    "Erkek adaylar için askerlik ile ilişiği olmamak"
    ],
-   "ozet": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı, lisans mezunu 11 sözleşmeli Alan Uzmanı alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı, lisans mezunu 11 sözleşmeli alan uzmanı alacaktır. Başvurular Kariyer Kapısı üzerinden yapılmaktadır.",
+   "v": 3,
    "eklendi": "2026-12-02"
   },
   {
@@ -724,7 +736,7 @@
    "ilanNo": "DPB845656",
    "sehir": "İSTANBUL",
    "yayim": "2026-12-11",
-   "baslik": "Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "baslik": "Marmara Üniversitesi Sözleşmeli Personel Alım İlanı",
    "il": "İstanbul",
    "ilce": null,
    "tur": "sozlesmeli",
@@ -735,7 +747,7 @@
      "sayi": 3,
      "ogrenimMin": "lise",
      "ogrenimMax": "lise",
-     "bolum": "Ortaöğretim kurumlarının herhangi bir alanı",
+     "bolum": "Ortaöğretim kurumlarının herhangi bir alanından mezun olmak",
      "cinsiyet": "erkek"
     }
    ],
@@ -747,20 +759,21 @@
     "tabanPuan": null
    },
    "yasUst": 35,
-   "ikamet": "belirsiz",
+   "ozelGrup": null,
+   "ikamet": "yok",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-11",
    "sonBasvuru": "2026-12-25",
    "iptal": false,
    "ekSartlar": [
-    "B, E veya yeni tip D sınıfı sürücü belgesi",
-    "Şoförlük alanında en az 2 yıl tecrübe (SGK dökümü ile)",
-    "Vardiyalı çalışma usulüne uygun olma",
-    "Lisans veya önlisans mezuniyeti/öğrencisi olmama",
-    "Kariyer Kapısı başvurusuna ek olarak belgelerin şahsen teslim edilmesi"
+    "B veya E sınıfı ya da yeni tip D sınıfı sürücü belgesine sahip olmak",
+    "Şoförlük alanında en az 2 yıl tecrübeye sahip olmak",
+    "Vardiyalı çalışma usulüne uygun olmak",
+    "Lisans veya önlisans mezuniyeti/öğrencisi olmamak",
+    "Kariyer Kapısı başvurusu sonrası evrakları şahsen teslim etmek"
    ],
-   "ozet": "Marmara Üniversitesi Rektörlüğü, lise mezunu erkek 3 Destek Personeli (Şoför) alımı yapacaktır. Başvurular Kariyer Kapısı üzerinden elektronik olarak ve şahsen yapılacaktır.",
-   "v": 2,
+   "ozet": "Marmara Üniversitesi Rektörlüğü 3 erkek Destek Personeli (Şoför) alacak. Lise mezunu ve P94 puanlı adaylar Kariyer Kapısı üzerinden başvuru yapabilir.",
+   "v": 3,
    "eklendi": "2026-12-12"
   },
   {
@@ -771,7 +784,7 @@
    "ilanNo": "DPB845655",
    "sehir": "ÇANAKKALE",
    "yayim": "2026-12-11",
-   "baslik": "Çanakkale Onsekiz Mart Üniversitesi Sözleşmeli Personel Alım İlanı",
+   "baslik": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü 4/B Sözleşmeli Personel Alımı",
    "il": "Çanakkale",
    "ilce": null,
    "tur": "sozlesmeli",
@@ -794,18 +807,18 @@
     "tabanPuan": 60
    },
    "yasUst": null,
-   "ikamet": "yok",
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-11",
    "sonBasvuru": "2026-12-25",
    "iptal": false,
    "ekSartlar": [
     "Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olmak",
-    "Nöbet usulü çalışmaya engel bir durumun bulunmaması",
-    "Erkek adaylar için askerlikle ilişiği bulunmamak"
+    "Nöbet usulü çalışmaya engel bir durumun olmaması"
    ],
-   "ozet": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü, KPSS P3 puan sıralamasıyla 2 adet sözleşmeli Psikolog alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü, KPSS P3 puan sıralamasıyla 2 psikolog alacak. Başvurular Kariyer Kapısı üzerinden yapılacak.",
+   "v": 3,
    "eklendi": "2026-12-12"
   },
   {
@@ -816,8 +829,8 @@
    "ilanNo": "DPB845689",
    "sehir": "ANKARA",
    "yayim": null,
-   "baslik": "TCDD İşletmesi Genel Müdürlüğü İşçi Alım İlanı",
-   "il": "çeşitli iller",
+   "baslik": "TCDD İşletmesi Genel Müdürlüğü 77 İşçi Alım İlanı",
+   "il": "Türkiye geneli",
    "ilce": null,
    "tur": "isci",
    "kadroSayisi": 77,
@@ -826,16 +839,16 @@
      "unvan": "Tren Teşkil İşçisi",
      "sayi": 57,
      "ogrenimMin": "lise",
-     "ogrenimMax": "onlisans",
-     "bolum": "Meslek Lisesi veya Meslek Yüksekokulu ilgili bölümleri",
+     "ogrenimMax": null,
+     "bolum": "Meslek lisesi veya meslek yüksekokulu ilgili bölümleri",
      "cinsiyet": "erkek"
     },
     {
      "unvan": "İstasyon Operasyon İşçisi",
      "sayi": 20,
      "ogrenimMin": "lise",
-     "ogrenimMax": "onlisans",
-     "bolum": "Meslek Lisesi veya Meslek Yüksekokulu ilgili bölümleri",
+     "ogrenimMax": null,
+     "bolum": "Meslek lisesi veya meslek yüksekokulu ilgili bölümleri",
      "cinsiyet": "erkek"
     }
    ],
@@ -845,38 +858,380 @@
     "tabanPuan": null
    },
    "yasUst": 31,
+   "ozelGrup": null,
    "ikamet": "il",
    "basvuruYolu": "İŞKUR",
    "basvuruBaslangic": "2026-12-21",
    "sonBasvuru": "2026-12-25",
    "iptal": false,
    "ekSartlar": [
-    "Sadece erkek adaylar başvuru yapabilir.",
-    "31 yaşından gün almamış olmak.",
-    "Uyuşturucu ve uyarıcı madde testi raporu istenecektir.",
-    "Demiryolu Emniyet Kritik Görevler Yönetmeliği A Grubu sağlık şartlarına uygunluk.",
-    "Noter kurası ile adaylar belirlenecektir."
+    "Sadece erkek adaylar başvurabilir",
+    "31 yaşından gün almamış olmak",
+    "Uyuşturucu ve uyarıcı madde testi raporu istenmektedir",
+    "Demiryolu A Grubu emniyet kritik görevler sağlık kurulu raporu şartı",
+    "İstasyon operasyon işçisi için İstanbul'da ikamet etme şartı"
    ],
-   "ozet": "TCDD İşletmesi Genel Müdürlüğü bünyesinde istihdam edilmek üzere, ilgili meslek lisesi ve MYO mezunu erkek adaylar arasından kura ile toplam 77 işçi alınacaktır. Başvurular İŞKUR üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "TCDD İşletmesi Genel Müdürlüğü bünyesinde istihdam edilmek üzere İŞKUR üzerinden kurayla toplam 77 işçi (tren teşkil ve istasyon operasyon işçisi) alımı yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-21",
-   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YegEB1k63H2O4Q%2bNaWBtfA%3d%3d&isyeriTuru=Kamu"
+   "yerler": [
+    {
+     "il": "Bilecik",
+     "ilce": "Bilecik Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 2,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=XSYw8B1ScgsWThpLh8GFFw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Tekirdağ",
+     "ilce": "Tekirdağ Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=PUD%2fjisrxBKE7i%2fzS7KqvQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Edirne",
+     "ilce": "Edirne Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 2,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=oRrjfoOtIGeYo4zrBEEzbg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Edirne",
+     "ilce": "Edirne Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=AU3YkUrfP4aKoorx04GxYw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kırklareli",
+     "ilce": "Kırklareli Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=D6dP8G99LQypCQb%2fuZv3fQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Bursa",
+     "ilce": "Bursa Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 2,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=vHobCo%2bEdJmdvLOmgdMGOA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "İstanbul",
+     "ilce": "İstanbul Merkez",
+     "unvan": "İstasyon Operasyon İşçisi",
+     "sayi": 20,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=SgG6A%2fbU%2fRyufDmq1JzCcg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Bursa",
+     "ilce": "Bursa Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wMkYl%2bhJShkSfAMqIakdog%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kırklareli",
+     "ilce": "Kırklareli Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=R2r2KAYLHeydTngkN9AeHQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kırklareli",
+     "ilce": "Kırklareli Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=4cg4i8hZzLXQ4Iz1wCS82g%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Yozgat",
+     "ilce": "Yozgat Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=HOHTEoazdX7LO%2bf7GdTecA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kayseri",
+     "ilce": "Kayseri Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=CvA%2bKFgU2aLqJwIWTYr3IA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kırıkkale",
+     "ilce": "Kırıkkale Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=l%2bVCnieHrO4GVE7pjTTK1w%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "İzmir",
+     "ilce": "İzmir Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=REaksrlKw3KrAQJpbJI%2fng%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Manisa",
+     "ilce": "Manisa Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=20Yv0DipI7i9aMTx8vCbbg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Sivas",
+     "ilce": "Sivas Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 3,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kQfE%2filxutj7Zqre1ypt%2bw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Malatya",
+     "ilce": "Malatya Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 2,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hAxvgoBCxNxfiCjLZcZXHA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Batman",
+     "ilce": "Batman Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 2,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hn0n9V%2fhD4%2bV2Yt9CcXVYg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Diyarbakır",
+     "ilce": "Diyarbakır Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 4,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2MvRYaVLEfmPVF9bGlBe2w%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Elazığ",
+     "ilce": "Elazığ Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Ki14gMuPZ%2bI95qR1k%2bBMEg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Elazığ",
+     "ilce": "Elazığ Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QddLx8rIw6nxFtoCyQSkBg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Hatay",
+     "ilce": "Hatay Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 3,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=bo8wBDSJaemWYKW6EnMemQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kahramanmaraş",
+     "ilce": "Kahramanmaraş Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=%2bSO7zg7gt4gm3gUCdiX5aQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Erzurum",
+     "ilce": "Erzurum Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=WwDQr3wYMR5E6Gn4Kke47A%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kars",
+     "ilce": "Kars Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 2,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=lm%2bGWCKBg4Wn7JCQYKhAkQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Manisa",
+     "ilce": "Manisa Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=EUk2l%2f7Y%2fcYcHsxHW0RduA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "İzmir",
+     "ilce": "İzmir Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 2,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2QP2t4%2fwVxak6U8GGRuiBA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Sivas",
+     "ilce": "Sivas Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 3,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QPFAnXfV%2banS%2fTuxeOUhZw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Diyarbakır",
+     "ilce": "Diyarbakır Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BuGQN2V8Gj5BNTNaCG1vtg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Diyarbakır",
+     "ilce": "Diyarbakır Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=LbX%2fsi2kZBKKND%2fd333dYQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Bitlis",
+     "ilce": "Bitlis Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 3,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=mU5QEDgw%2foGtFLN0mBhyuA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Malatya",
+     "ilce": "Malatya Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=6SPnWqkMaYA7iwDTisqXAw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Hatay",
+     "ilce": "Hatay Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 3,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wuF7JKmJYbByANJ2OQk1SQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Hatay",
+     "ilce": "Hatay Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DiOZNKA5TbZHH1jasCNKdw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kars",
+     "ilce": "Kars Merkez",
+     "unvan": "Tren Teşkil İşçisi",
+     "sayi": 4,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YegEB1k63H2O4Q%2bNaWBtfA%3d%3d&isyeriTuru=Kamu"
+    }
+   ],
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=XSYw8B1ScgsWThpLh8GFFw%3d%3d&isyeriTuru=Kamu",
+   "yerlerTam": true
+  },
+  {
+   "id": "iskur-00009942540",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=uGHJsRr1aDg%2bcDSAcWwnEQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009942540",
+   "kurum": "İZMİR DSİ 2.BÖLGE MÜDÜRLÜĞÜ",
+   "baslik": "İzmir Dsi 2.bölge Müdürlüğü · Büro İşçisi",
+   "il": "İzmir",
+   "ilce": "Bornova",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Büro İşçisi",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-25",
+   "ozet": "İzmir Dsi 2.bölge Müdürlüğü, Bornova için 1 Büro İşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "17) Ataması Yapılacak Olan Aday Doğrudan Noter Kurasıyla Belirlenecektir. (sınava Tabi Tutulmaksızın) Noter Kura Çekimi İle Açık İş Sayısı K"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-23"
+  },
+  {
+   "id": "iskur-00009942580",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=boxFDAhGCYw8UmTMFXFEbA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009942580",
+   "kurum": "KAYSERİ KARAYOLLARI6.BÖLGE MÜDÜRLÜĞÜ",
+   "baslik": "Kayseri Karayolları6.bölge Müdürlüğü · Beden İşçisi (Genel)",
+   "il": "Kayseri",
+   "ilce": "Melikgazi",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Genel)",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2026-12-25",
+   "ozet": "Kayseri Karayolları6.bölge Müdürlüğü, Melikgazi için 1 Beden İşçisi (Genel) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir"
+   ],
+   "nitelik": null,
+   "ucret": {
+    "yazi": "Günlük 2.665 TL",
+    "enAz": 2665,
+    "enCok": 2665,
+    "donem": "gun"
+   },
+   "v": 3,
+   "eklendi": "2026-12-23"
   },
   {
    "id": "2304234",
    "url": "https://www.ilan.gov.tr/ilan/2304234/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim-ve-orman-bakanligi-turkiye-su-enstitusu-baskanligi-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
    "kurum": "TÜRKİYE SU ENSTİTÜSÜ",
    "ilanNo": "DPB845606",
    "sehir": "İSTANBUL",
    "yayim": "2026-11-26",
-   "baslik": "Türkiye Su Enstitüsü Sözleşmeli Personel Alımı",
-   "il": "İstanbul",
+   "baslik": "Türkiye Su Enstitüsü Sözleşmeli Mühendis Alımı",
+   "il": "İSTANBUL",
    "ilce": null,
    "tur": "sozlesmeli",
    "kadroSayisi": 1,
    "kadrolar": [
     {
-     "unvan": "Mühendis (Bilgisayar Mühendisi)",
+     "unvan": "Mühendis",
      "sayi": 1,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
@@ -892,19 +1247,19 @@
     "tabanPuan": 70
    },
    "yasUst": null,
-   "ikamet": "yok",
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-11-26",
    "sonBasvuru": "2026-12-26",
    "iptal": false,
    "ekSartlar": [
-    "İngilizce dilinden YDS/e-YDS veya dengi sınavdan en az 60 puan almış olmak",
-    "Erkek adaylar için askerlik hizmetini yapmış, muaf veya tecilli olmak"
+    "İngilizce dilinden YDS/e-YDS en az 60 puan",
+    "Erkek adaylar için askerlik durumu"
    ],
-   "ozet": "Türkiye Su Enstitüsü Başkanlığı, İstanbul'da istihdam edilmek üzere 1 Bilgisayar Mühendisi alımı yapacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda gerçekleştirilecektir.",
-   "v": 2,
-   "eklendi": "2026-11-28",
-   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=OMBGuDfYOGi7dJtMJxIZDg%3d%3d&isyeriTuru=Kamu"
+   "ozet": "Türkiye Su Enstitüsü, KPSS P3 puanı ile 1 Bilgisayar Mühendisi alımı için Kariyer Kapısı üzerinden başvuruları kabul etmektedir.",
+   "v": 3,
+   "eklendi": "2026-11-28"
   },
   {
    "id": "2307880",
@@ -915,7 +1270,7 @@
    "sehir": "İSTANBUL",
    "yayim": "2026-11-29",
    "baslik": "İSKİ Genel Müdürlüğü Müfettiş Yardımcısı Alım İlanı",
-   "il": "İstanbul",
+   "il": "İSTANBUL",
    "ilce": null,
    "tur": "memur",
    "kadroSayisi": 5,
@@ -924,7 +1279,7 @@
      "unvan": "Müfettiş Yardımcısı",
      "sayi": 5,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
+     "ogrenimMax": null,
      "bolum": "Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri",
      "cinsiyet": "farketmez"
     }
@@ -937,18 +1292,19 @@
     "tabanPuan": 70
    },
    "yasUst": 35,
-   "ikamet": "belirsiz",
+   "ozelGrup": null,
+   "ikamet": "yok",
    "basvuruYolu": "e-Devlet",
    "basvuruBaslangic": "2026-12-21",
    "sonBasvuru": "2026-12-28",
    "iptal": false,
    "ekSartlar": [
     "Yazılı sınavın yapıldığı yılın Ocak ayının birinci günü itibariyle 35 yaşını doldurmamış olmak",
-    "Sınava en fazla iki defa katılmış olmak",
-    "657 sayılı Kanun'un 48. maddesindeki genel şartları taşımak"
+    "Bu sınava en fazla iki defa katılmış olmak",
+    "Erkek adaylar için askerlik durumu itibariyle ilgisi bulunmamak veya askerlik hizmetini yapmış/ertelenmiş olmak"
    ],
-   "ozet": "İstanbul Su ve Kanalizasyon İdaresi (İSKİ) Genel Müdürlüğü, lisans mezunu 5 Müfettiş Yardımcısı alacaktır. Başvurular e-Devlet üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "İSKİ Genel Müdürlüğü bünyesinde istihdam edilmek üzere lisans mezunu 5 Müfettiş Yardımcısı alınacaktır. Başvurular e-Devlet üzerinden yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-11-30"
   },
   {
@@ -961,7 +1317,7 @@
    "yayim": "2026-12-28",
    "baslik": "İSKİ Müfettiş Yardımcısı Alım İlanı",
    "il": "İstanbul",
-   "ilce": "Eyüpsultan",
+   "ilce": null,
    "tur": "memur",
    "kadroSayisi": 5,
    "kadrolar": [
@@ -970,7 +1326,7 @@
      "sayi": 5,
      "ogrenimMin": "lisans",
      "ogrenimMax": null,
-     "bolum": "Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri",
+     "bolum": "Hukuk, Siyasal Bilgiler, İktisat, İşletme, İİBF",
      "cinsiyet": "farketmez"
     }
    ],
@@ -982,19 +1338,18 @@
     "tabanPuan": 70
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
-   "basvuruYolu": "e-Devlet",
+   "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-21",
    "sonBasvuru": "2026-12-28",
    "iptal": false,
    "ekSartlar": [
-    "Yazılı sınavın yapıldığı yılın Ocak ayının birinci günü itibariyle 35 yaşını doldurmamış olmak",
-    "2025 veya 2026 yılında yapılan KPSS P48 puan türünden en az 70 puan almış olmak",
-    "Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakültelerinden mezun olmak",
-    "Bu sınava en fazla iki defa katılmış olmak"
+    "35 yaşını doldurmamış olmak",
+    "En fazla iki defa sınava katılmış olmak"
    ],
-   "ozet": "İSKİ Genel Müdürlüğü bünyesinde istihdam edilmek üzere 5 Müfettiş Yardımcısı alınacaktır. Lisans mezuniyet şartı ve KPSS P48 puanı aranan kadro için başvurular e-Devlet üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "İSKİ Genel Müdürlüğü, 5 lisans mezunu Müfettiş Yardımcısı alımı için Kariyer Kapısı üzerinden başvuru alacaktır.",
+   "v": 3,
    "eklendi": "2026-12-03"
   },
   {
@@ -1005,7 +1360,7 @@
    "ilanNo": "DPB845650",
    "sehir": "BURSA",
    "yayim": "2026-12-10",
-   "baslik": "Bursa Teknik Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "baslik": "Bursa Teknik Üniversitesi 4/B Sözleşmeli Personel Alım İlanı",
    "il": "Bursa",
    "ilce": null,
    "tur": "sozlesmeli",
@@ -1016,7 +1371,7 @@
      "sayi": 2,
      "ogrenimMin": "lise",
      "ogrenimMax": "lise",
-     "bolum": "Ortaöğretim (Lise ve dengi)",
+     "bolum": "Ortaöğretim (Lise ve dengi) mezunu olmak",
      "cinsiyet": "kadin"
     }
    ],
@@ -1028,18 +1383,18 @@
     "tabanPuan": 70
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-10",
    "sonBasvuru": "2026-12-28",
    "iptal": false,
    "ekSartlar": [
-    "Yükseköğretim kurumlarının örgün eğitim programlarında aktif veya pasif öğrenci kaydı bulunmamak",
-    "Tam teşekküllü bir sağlık kuruluşundan sağlık kurulu raporu almak",
-    "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almamak"
+    "Yükseköğretim örgün eğitim kaydı bulunmamak",
+    "Sağlık kurulu raporu alabilmek"
    ],
-   "ozet": "Bursa Teknik Üniversitesi Rektörlüğü, lise mezunu 2 kadın sözleşmeli destek personeli alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "Bursa Teknik Üniversitesi, KPSS P94 puanıyla 2 kadın lise mezunu destek personeli alacaktır.",
+   "v": 3,
    "eklendi": "2026-12-11"
   },
   {
@@ -1050,7 +1405,7 @@
    "ilanNo": "DPB845659",
    "sehir": "ERZURUM",
    "yayim": "2026-12-14",
-   "baslik": "Atatürk Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "baslik": "Atatürk Üniversitesi Rektörlüğü Sözleşmeli Personel Alımı",
    "il": "Erzurum",
    "ilce": null,
    "tur": "sozlesmeli",
@@ -1061,7 +1416,7 @@
      "sayi": 3,
      "ogrenimMin": "lisans",
      "ogrenimMax": "yukseklisans",
-     "bolum": "Psikoloji",
+     "bolum": "Psikoloji (Klinik Psikoloji Yüksek Lisans yapmış olmak)",
      "cinsiyet": "farketmez"
     },
     {
@@ -1069,7 +1424,7 @@
      "sayi": 2,
      "ogrenimMin": "lise",
      "ogrenimMax": "lise",
-     "bolum": "Hasta ve Yaşlı Hizmetleri",
+     "bolum": "Hasta ve Yaşlı Hizmetleri alanı ve dalları",
      "cinsiyet": "farketmez"
     }
    ],
@@ -1082,18 +1437,18 @@
     "tabanPuan": 60
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-14",
    "sonBasvuru": "2026-12-28",
    "iptal": false,
    "ekSartlar": [
-    "Psikolog pozisyonu için Klinik Psikoloji Alanında Yüksek Lisans yapmış olmak",
-    "Erkek adaylar için askerliğini yapmış, muaf veya tecilli olmak",
-    "İhtiyaç halinde vardiyalı ve nöbet usulü çalışma düzenine uyum sağlamak"
+    "Destek personeli için vardiyalı çalışma düzenine uyum sağlamak",
+    "Psikolog pozisyonu için Klinik Psikoloji alanında yüksek lisans yapmış olmak"
    ],
-   "ozet": "Atatürk Üniversitesi Rektörlüğü, lise ve lisans mezunu 5 sözleşmeli personel (Psikolog, Destek Personeli) alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "Atatürk Üniversitesi Rektörlüğü, 3 psikolog ve 2 destek personeli olmak üzere toplam 5 sözleşmeli personel alacaktır. Başvurular Kariyer Kapısı üzerinden yapılmakta olup, son başvuru tarihi 28.12.2026'dır.",
+   "v": 3,
    "eklendi": "2026-12-15"
   },
   {
@@ -1104,7 +1459,7 @@
    "ilanNo": "DPB845658",
    "sehir": "ANKARA",
    "yayim": "2026-12-14",
-   "baslik": "Orman Genel Müdürlüğü 76 Sözleşmeli Koruma ve Güvenlik Görevlisi Alım İlanı",
+   "baslik": "Orman Genel Müdürlüğü 76 Sözleşmeli Koruma ve Güvenlik Görevlisi Alımı",
    "il": "Ankara",
    "ilce": null,
    "tur": "sozlesmeli",
@@ -1115,7 +1470,7 @@
      "sayi": 76,
      "ogrenimMin": "lise",
      "ogrenimMax": "lise",
-     "bolum": "Ortaöğretim kurumlarının (lise ve dengi) herhangi bir alanı",
+     "bolum": null,
      "cinsiyet": "farketmez"
     }
    ],
@@ -1126,21 +1481,22 @@
     ],
     "tabanPuan": 70
    },
-   "yasUst": 35,
+   "yasUst": 34,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-14",
    "sonBasvuru": "2026-12-28",
    "iptal": false,
    "ekSartlar": [
-    "Geçerli silahlı özel güvenlik görevlisi kimlik kartına sahip olmak",
+    "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
     "Erkekler için en az 170 cm, kadınlar için en az 160 cm boyunda olmak",
     "29/12/1991 ve sonrası doğumlu olmak",
-    "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olmamak",
-    "7/24 vardiyalı çalışmaya engel durumu olmamak"
+    "Aktif örgün eğitim öğrencisi olmamak",
+    "Sağlık kurulu raporu ibraz etmek"
    ],
    "ozet": "Orman Genel Müdürlüğü bünyesinde istihdam edilmek üzere KPSS P94 puanıyla 76 lise mezunu sözleşmeli koruma ve güvenlik görevlisi alınacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
+   "v": 3,
    "eklendi": "2026-12-15"
   },
   {
@@ -1151,10 +1507,10 @@
    "ilanNo": "DPB845677",
    "sehir": "ANKARA",
    "yayim": "2026-12-17",
-   "baslik": "Diyanet İşleri Uzman Yardımcısı Alım İlanı",
-   "il": "Ankara",
+   "baslik": "Diyanet İşleri Başkanlığı Diyanet İşleri Uzman Yardımcısı Alım İlanı",
+   "il": "Türkiye geneli",
    "ilce": null,
-   "tur": "memur",
+   "tur": "sozlesmeli",
    "kadroSayisi": 10,
    "kadrolar": [
     {
@@ -1162,7 +1518,7 @@
      "sayi": 10,
      "ogrenimMin": "lisans",
      "ogrenimMax": null,
-     "bolum": "en az dört yıllık dini yükseköğrenim",
+     "bolum": "dini yükseköğrenim",
      "cinsiyet": "farketmez"
     }
    ],
@@ -1174,20 +1530,19 @@
     "tabanPuan": 70
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": "2026-12-18",
    "sonBasvuru": "2026-12-28",
    "iptal": false,
    "ekSartlar": [
-    "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-    "Sınavın yapılacağı yılın ilk günü itibarıyla 35 yaşını doldurmamış olmak",
-    "2025 veya 2026 yılları KPSS P3 puan türünden en az 70 puan almış olmak",
-    "En az dört yıllık dini yükseköğrenim mezunu olmak",
-    "Sınav ücretini yatırmak"
+    "01.01.1992 ve sonrasında doğmuş olmak",
+    "2025 veya 2026 KPSS P3 puanı",
+    "Yazılı sınav ücreti (750 TL) ödenmesi"
    ],
-   "ozet": "Diyanet İşleri Başkanlığı merkez teşkilatına en az dört yıllık dini yükseköğrenim mezunu 10 Diyanet İşleri Uzman Yardımcısı alınacaktır. Başvurular Diyanet İşleri Başkanlığının internet sitesi üzerinden yapılacak olup KPSS şartı aranmaktadır.",
-   "v": 2,
+   "ozet": "Diyanet İşleri Başkanlığı merkez teşkilatı için en az dört yıllık dini yükseköğrenim mezunu 10 Diyanet İşleri Uzman Yardımcısı alacaktır. Başvurular sinav.diyanet.gov.tr adresi üzerinden yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-17"
   },
   {
@@ -1198,18 +1553,18 @@
    "ilanNo": "DPB845676",
    "sehir": "ANKARA",
    "yayim": "2026-12-17",
-   "baslik": "Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu Uzman Yardımcısı Alım İlanı",
-   "il": "Ankara",
+   "baslik": "Din İşleri Yüksek Kurulu Uzman Yardımcısı Alımı",
+   "il": "Türkiye geneli",
    "ilce": null,
-   "tur": "memur",
+   "tur": "sozlesmeli",
    "kadroSayisi": 7,
    "kadrolar": [
     {
      "unvan": "Din İşleri Yüksek Kurulu Uzman Yardımcısı",
      "sayi": 7,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Dini yükseköğrenim (en az dört yıllık)",
+     "ogrenimMax": null,
+     "bolum": "dini yükseköğrenim",
      "cinsiyet": "farketmez"
     }
    ],
@@ -1221,18 +1576,19 @@
     "tabanPuan": 70
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": "2026-12-18",
    "sonBasvuru": "2026-12-28",
    "iptal": false,
    "ekSartlar": [
-    "Sınavın yapılacağı yılın ilk günü itibariyle 35 yaşını doldurmamış olmak",
-    "2025 veya 2026 yılları KPSS P3 puanından en az 70 puan almış olmak",
-    "En az dört yıllık dini yükseköğrenim mezunu olmak"
+    "Sınavın yapılacağı yılın ilk günü itibarıyla 35 yaşını doldurmamış olmak",
+    "2025 veya 2026 yılı KPSS P3 puanından en az 70 puan almış olmak",
+    "Yazılı sınav ücreti olan 750 TL'yi ödemek"
    ],
-   "ozet": "Diyanet İşleri Başkanlığı, en az dört yıllık dini yükseköğrenim mezunu 7 Din İşleri Yüksek Kurulu uzman yardımcısı alacaktır. Başvurular kurumun internet sitesi üzerinden yapılmaktadır.",
-   "v": 2,
+   "ozet": "Diyanet İşleri Başkanlığı, 7 dini yükseköğrenim mezunu uzman yardımcısı alımı için kurum internet sitesi üzerinden başvuru alacaktır.",
+   "v": 3,
    "eklendi": "2026-12-17"
   },
   {
@@ -1244,9 +1600,9 @@
    "sehir": "ANKARA",
    "yayim": "2026-12-17",
    "baslik": "Diyanet İşleri Başkanlığı Muhasebeci Alım İlanı",
-   "il": "Ankara",
+   "il": "Türkiye geneli",
    "ilce": null,
-   "tur": "memur",
+   "tur": "sozlesmeli",
    "kadroSayisi": 3,
    "kadrolar": [
     {
@@ -1266,6 +1622,7 @@
     "tabanPuan": 60
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": "2026-12-18",
@@ -1273,11 +1630,10 @@
    "iptal": false,
    "ekSartlar": [
     "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-    "Güvenlik soruşturması ve arşiv araştırması olumlu olmak",
-    "Belirtilen lisans bölümlerinden mezun olmak"
+    "Güvenlik soruşturması ve arşiv araştırması olumlu olmak"
    ],
-   "ozet": "Diyanet İşleri Başkanlığı, merkez teşkilatında istihdam edilmek üzere KPSS P3 puanı ile 3 muhasebeci alacaktır. Başvurular sinav.diyanet.gov.tr adresi üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "Diyanet İşleri Başkanlığı, KPSS P3 puanı en az 60 olan lisans mezunu 3 muhasebeci alacaktır. Başvurular kurumun internet sitesi üzerinden yapılmaktadır.",
+   "v": 3,
    "eklendi": "2026-12-17"
   },
   {
@@ -1288,8 +1644,8 @@
    "ilanNo": "DPB845696",
    "sehir": "ANKARA",
    "yayim": "2026-12-22",
-   "baslik": "Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı",
-   "il": "Ankara",
+   "baslik": "Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı İlanı",
+   "il": "Türkiye geneli",
    "ilce": null,
    "tur": "isci",
    "kadroSayisi": 8939,
@@ -1298,16 +1654,16 @@
      "unvan": "Temizlik Görevlisi",
      "sayi": 7209,
      "ogrenimMin": "ilkokul",
-     "ogrenimMax": "ilkokul",
-     "bolum": "En az 5 yıllık ilkokul mezunu olmak",
+     "ogrenimMax": null,
+     "bolum": "En az 5 yıllık ilkokul (Yetişkinler II. Kademesi eğitimi başarı belgesine sahip olanlar dahil)",
      "cinsiyet": "farketmez"
     },
     {
      "unvan": "Güvenlik Görevlisi (Silahsız)",
      "sayi": 874,
      "ogrenimMin": "ortaokul",
-     "ogrenimMax": "lisans",
-     "bolum": "İlköğretim, ortaokul, ortaöğretim, önlisans veya lisans mezunu olmak",
+     "ogrenimMax": null,
+     "bolum": "En az sekiz yıllık ilköğretim veya ortaokul veya ortaöğretim veya önlisans veya lisans programı",
      "cinsiyet": "farketmez"
     },
     {
@@ -1325,21 +1681,970 @@
     "tabanPuan": null
    },
    "yasUst": 40,
+   "ozelGrup": null,
    "ikamet": "il",
    "basvuruYolu": "İŞKUR",
    "basvuruBaslangic": "2026-12-22",
    "sonBasvuru": "2026-12-28",
    "iptal": false,
    "ekSartlar": [
-    "18 yaşını tamamlamış olmak",
-    "Güvenlik görevlisi için silahsız özel güvenlik kimlik kartına sahip olmak",
-    "Emeklilik, yaşlılık veya malullük aylığı almamak",
-    "Sağlık Bakanlığı merkez ve taşra teşkilatında sürekli işçi kadrosunda görev yapıyor olmamak"
+    "Güvenlik görevlisi için geçerli silahsız/silahlı özel güvenlik kimlik kartına sahip olmak",
+    "18 yaşını tamamlamış ve 40 yaşından gün almamış olmak",
+    "Adrese Dayalı Nüfus Kayıt Sistemi'ndeki adres esas alınacaktır",
+    "Kurum merkez ve taşra teşkilatında halihazırda sürekli işçi olarak çalışanlar başvuramaz",
+    "Emeklilik, yaşlılık veya malullük aylığı alanlar başvuramaz"
    ],
-   "ozet": "Sağlık Bakanlığı taşra teşkilatında istihdam edilmek üzere ilkokul, lise ve üzeri mezuniyetlerden toplam 8.939 sürekli işçi alacaktır. Başvurular İŞKUR üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "Sağlık Bakanlığı taşra teşkilatında istihdam edilmek üzere ilkokul, ortaokul, lise, önlisans ve lisans mezunlarından toplam 8.939 sürekli işçi (temizlik, güvenlik ve klinik destek elemanı) alacaktır. Başvurular İŞKUR üzerinden yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-22",
-   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=O%2bxjTqi16wYAAH0YrCP5mQ%3d%3d&isyeriTuru=Kamu"
+   "yerler": [
+    {
+     "il": "Adana",
+     "ilce": "Adana Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 18,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=nvzR27XGeJC7n0Rw153HBA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Muş",
+     "ilce": "Muş Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 9,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=pf1oQ%2bwAWaJcHn2esj9yNg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Adana",
+     "ilce": "Adana Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 21,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=H1a4y56YN9WNWWGiYsSUDg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Adıyaman",
+     "ilce": "Adıyaman Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 8,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=x1cBeZowmiph%2fFlhS7s3SQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Afyonkarahisar",
+     "ilce": "Afyonkarahisar Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 12,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=1td%2bP3XsAhl9ent%2bya0aVg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Antalya",
+     "ilce": "Antalya Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 29,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=N1%2fTQER1c4NeOuEY1Ru6Tg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Aydın",
+     "ilce": "Aydın Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 12,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=fwfXcA6Jhqjd0EZCh4ej0g%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Bartın",
+     "ilce": "Bartın Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 12,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ccq2zECKDPOoxYiL15ZjSg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Bayburt",
+     "ilce": "Bayburt Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 8,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=y6F25JtIhWoXlkedTqhewA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Bingöl",
+     "ilce": "Bingöl Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 32,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=izdZR7wa7Tz7lN6mZxOQ4A%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Bursa",
+     "ilce": "Bursa Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 26,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Yd6MmJtSKLx%2bERyd%2fDiB4w%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Diyarbakır",
+     "ilce": "Diyarbakır Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 16,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=eCGoLSYWooATv%2bTh3Y3%2fWQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Gaziantep",
+     "ilce": "Gaziantep Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 7,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=MTo2VFGr5Xtjd9Gc5bbZ1A%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "İstanbul",
+     "ilce": "İstanbul Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 65,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=O%2bxjTqi16wYAAH0YrCP5mQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "İzmir",
+     "ilce": "İzmir Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 34,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=s4Of5P%2f4usGWlWpx9qy6gQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kahramanmaraş",
+     "ilce": "Kahramanmaraş Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 17,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=sWwVM71EZ4ZrFs%2fHx3zKXg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Karaman",
+     "ilce": "Karaman Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 17,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=pPd9vZK82g%2f9wbrXD3eBLw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kırşehir",
+     "ilce": "Kırşehir Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 31,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wKkks5kwknDZA61Sj6nGeA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Konya",
+     "ilce": "Konya Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 16,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=7ryRaoqrDwM371CKBk46Og%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kütahya",
+     "ilce": "Kütahya Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 12,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=uaPZ8JTFKsv9HJVSx%2bBnqw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Manisa",
+     "ilce": "Manisa Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 35,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=w9gBP4%2bQF%2f%2bayzMovvs2rw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Mersin",
+     "ilce": "Mersin Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 11,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9QBAjRsoW40Uaad37i%2ftag%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Muğla",
+     "ilce": "Muğla Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 12,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kU2P9QZSMqSDbWOG2gj4Nw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Ordu",
+     "ilce": "Ordu Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 16,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=UaXLb4iNEGF7kCTgcC%2biJQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Osmaniye",
+     "ilce": "Osmaniye Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 8,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=tU1rM8x0S80KEPhpCp19Yw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Rize",
+     "ilce": "Rize Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 87,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ZuRTBuJhsB8P90Q%2fOQc8IQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Samsun",
+     "ilce": "Samsun Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 23,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=rqhAoU6LqYJSauVHPPSvHQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Sakarya",
+     "ilce": "Sakarya Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 95,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=RC1UAAUzkNYAPzhEv0oy1g%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Şanlıurfa",
+     "ilce": "Şanlıurfa Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 37,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ovF2QDIOnz8bDphA%2bLtEsg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Siirt",
+     "ilce": "Siirt Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 27,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=pThFOSgnj2NXwRd9t%2b9Yag%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Adıyaman",
+     "ilce": "Adıyaman Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 12,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=fjnEt8MMxDO%2fjlDfElRtjA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Şırnak",
+     "ilce": "Şırnak Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 12,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xgDPOR4QcWNADldzbYrLRQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Antalya",
+     "ilce": "Antalya Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 23,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=4DNQ%2fG3t51RapQNhMEYyTw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Bartın",
+     "ilce": "Bartın Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 8,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=1Nloz1Xd1LI%2f3cKfKwxq7w%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Bayburt",
+     "ilce": "Bayburt Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 8,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ym50GDSRDHw%2fPLSDwTnXAw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Bingöl",
+     "ilce": "Bingöl Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 53,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=oEkg%2bS4gAxkcjObrFLPmkg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Bursa",
+     "ilce": "Bursa Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 42,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2YMvfL0NvqV8%2fn48wx1OFg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Diyarbakır",
+     "ilce": "Diyarbakır Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 9,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=gOiIOsAcbxcIQBNf2z7Qyg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Düzce",
+     "ilce": "Düzce Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 7,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=e9w0mnK1lIaA7UV39CPLXw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Gaziantep",
+     "ilce": "Gaziantep Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 11,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Z4o2lZJ2XtJhS%2bQr8tTgqg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Hatay",
+     "ilce": "Hatay Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 9,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=fhZP5Y9MVQAhaKU4kONpnw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "İstanbul",
+     "ilce": "İstanbul Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 42,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=jBFp6mfrbgqdsEa8TIe2uQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "İzmir",
+     "ilce": "İzmir Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 8,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=UkFDp2NRdv38YnZb%2bMQzQQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kahramanmaraş",
+     "ilce": "Kahramanmaraş Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 32,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=46geB2klpVWLoKCP8HJigw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Karaman",
+     "ilce": "Karaman Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 15,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=WwhwI34lJU0jLlbN8MOVJQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kırşehir",
+     "ilce": "Kırşehir Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 25,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=z7p%2fV1Xep6ZwS8LSsREHIg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kocaeli",
+     "ilce": "Kocaeli Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 12,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=eayC36N%2buco5M0Oyitonog%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kütahya",
+     "ilce": "Kütahya Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 10,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=oTNqZGVRBIVkkCQcIAvD%2bQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Manisa",
+     "ilce": "Manisa Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 12,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=5sldiKCmBPmDYm41Fhh1dg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Mersin",
+     "ilce": "Mersin Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 9,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=misNHMr6raDsWE0TmqK1DA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Muş",
+     "ilce": "Muş Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 12,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=%2f5ccPBT0h8ITAE5jIQoqGw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Osmaniye",
+     "ilce": "Osmaniye Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 12,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=eQ5pwSWjoA2KS0BptDw30g%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Rize",
+     "ilce": "Rize Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 167,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Pv1OLI%2fJ%2f1Er%2boeMJo7Prg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Sakarya",
+     "ilce": "Sakarya Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 112,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=NPvRMDDF7QmCtFD8VxOe8Q%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Samsun",
+     "ilce": "Samsun Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 32,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=D9YcQfa6i0j7qH%2fAabiojw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Siirt",
+     "ilce": "Siirt Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 29,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=FUBiJ%2fqt3uLlD%2ftVdNMdVA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Şanlıurfa",
+     "ilce": "Şanlıurfa Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 28,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=LaT0HThqI1e6P6w3itzR1Q%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Şırnak",
+     "ilce": "Şırnak Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 12,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=k5deMF7aflIq6sQFDipkSA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Tekirdağ",
+     "ilce": "Tekirdağ Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 12,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=rijB%2fTiwJxYFV24P5zzAvg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Trabzon",
+     "ilce": "Trabzon Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 102,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=10E%2bsobFgulnie6n3SeemQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Zonguldak",
+     "ilce": "Zonguldak Merkez",
+     "unvan": "Özel Güvenlik Görevlisi (Silahsız)",
+     "sayi": 9,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=S85VH3jYiHr92%2fMH%2bOYblA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Trabzon",
+     "ilce": "Trabzon Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 77,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=q11w%2bG2EDOGK2WC6cOTdgg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Yozgat",
+     "ilce": "Yozgat Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 11,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=RI4KhDVe%2bMthThlMnxL0CQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Tekirdağ",
+     "ilce": "Tekirdağ Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 12,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3yqfBcAUnbp0luMioJoZUQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Zonguldak",
+     "ilce": "Zonguldak Merkez",
+     "unvan": "Klinik Destek Elemanı (Hastane)",
+     "sayi": 9,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=vpxkjQbGdlp8bKa69R%2bhbw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Adıyaman",
+     "ilce": "Adıyaman Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 77,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=jj48%2bawZND%2f80V4KCz7iIA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Afyonkarahisar",
+     "ilce": "Afyonkarahisar Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 22,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ZpwTNUkKiqbLyurUvK7img%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Ağrı",
+     "ilce": "Ağrı Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 20,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=qrfln313hAtH7WV7b0qDew%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Antalya",
+     "ilce": "Antalya Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 251,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=zQzfnGN1%2f8lYhNQ%2b3omirQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Aydın",
+     "ilce": "Aydın Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 65,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=VvAyKYFRyGhkPLNwK8kGpA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Balıkesir",
+     "ilce": "Balıkesir Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 85,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=4nIstWapW3qg%2fYrwr5o%2biw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Amasya",
+     "ilce": "Amasya Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 12,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=GZOB9MUjczPfPf2mw5hsuw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Bartın",
+     "ilce": "Bartın Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 67,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3D0ZbyW9sspDSUjXY%2bIQNg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Bingöl",
+     "ilce": "Bingöl Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 238,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=1VVzqZWGI8k8dceNoazsQw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Burdur",
+     "ilce": "Burdur Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 11,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=r53l9P8ysiEPTRj11DvuoA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Bayburt",
+     "ilce": "Bayburt Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 27,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Mi%2frncv%2bntlef%2bnPTkEY%2fg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Bursa",
+     "ilce": "Bursa Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 222,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ZJ8r6Flyc2u1Ao56vrry4A%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Çanakkale",
+     "ilce": "Çanakkale Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 18,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=eZ6XxLqW23o6gs0%2bBGcgoQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Çorum",
+     "ilce": "Çorum Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 38,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=4L5cNQ9cHbmeaPW9WFplYQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Diyarbakır",
+     "ilce": "Diyarbakır Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 57,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=1gypHim6ItO4LVSxVeXl8g%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Düzce",
+     "ilce": "Düzce Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 56,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QJKkbVGL0Wf7PaSoP5qL9w%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Edirne",
+     "ilce": "Edirne Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 33,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=1UjCLkvdth3geKTI5hl5vw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Giresun",
+     "ilce": "Giresun Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 11,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=1510ZlyGiH%2fJFL7sz3vq2A%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Hakkari",
+     "ilce": "Hakkari Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 37,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=c6ct0NBT9JQdhSgYtpbV5w%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Hatay",
+     "ilce": "Hatay Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 23,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ETPKqMbm0dSOQVWcYiGM%2fA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "İstanbul",
+     "ilce": "İstanbul Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 1351,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=f%2bxu7uewEQtpVJ%2fOAT4FFA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "İzmir",
+     "ilce": "İzmir Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 54,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=l1JIUy4Zso%2fZaDqPzcehBA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kahramanmaraş",
+     "ilce": "Kahramanmaraş Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 113,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3DiBFRXK8OEqo0soQprxGQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Karaman",
+     "ilce": "Karaman Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 151,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=EH2VqtRQ2Ga6K6S9lm%2fzWg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kastamonu",
+     "ilce": "Kastamonu Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 35,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=e2vFhoDVb76HVEOfTthQ3Q%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kırıkkale",
+     "ilce": "Kırıkkale Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 18,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=GTz7mCFd11YcczfBPTq1JA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kırklareli",
+     "ilce": "Kırklareli Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 23,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=j42hnkUiewUXkeWnQnQRXg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kırşehir",
+     "ilce": "Kırşehir Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 143,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=%2f8GkHOwYg6OZylWE7PWKpQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kocaeli",
+     "ilce": "Kocaeli Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 84,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=r6eiUdwP4hoPa2l9pUYaMQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Konya",
+     "ilce": "Konya Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 87,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=HVlFmtEkLFSaUy%2brnq7Lmw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Kütahya",
+     "ilce": "Kütahya Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 46,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xp6LAoFGsqfOEVvIcwQBjA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Malatya",
+     "ilce": "Malatya Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 36,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=aLS48V0OjsjkBd%2bEsy4%2b0A%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Manisa",
+     "ilce": "Manisa Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 85,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=0HDSSPoFjrd%2fx3IRBUFvEg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Mardin",
+     "ilce": "Mardin Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 37,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Hxnb0sIqtPRRJ37wZq5ETQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Mersin",
+     "ilce": "Mersin Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 15,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=x8rR9lba%2bn9GfZzCyjj%2fig%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Muğla",
+     "ilce": "Muğla Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 65,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=8FlBy9Xd4IkBH7VME5ojuQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Muş",
+     "ilce": "Muş Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 63,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2ppF3Z8JaiTGTkTL72O42A%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Nevşehir",
+     "ilce": "Nevşehir Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 20,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=PWdHn8uAKCwKWRss5Z9Kmg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Niğde",
+     "ilce": "Niğde Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 34,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=qGFzTjTr1jZTpLWrrfkRzA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Ordu",
+     "ilce": "Ordu Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 82,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=4zsq3w1w%2fW18VhR2mUzaiQ%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Osmaniye",
+     "ilce": "Osmaniye Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 111,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=OuWhjKDwhgtpemPL%2bYaDxw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Rize",
+     "ilce": "Rize Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 762,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=79yjiWa6dEW%2bzm8nlv0UAg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Sakarya",
+     "ilce": "Sakarya Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 897,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YHl1TbOBEr4TlvV0c0bQjw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Samsun",
+     "ilce": "Samsun Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 224,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=H%2fu81PY20HMBczBpDCMalg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Siirt",
+     "ilce": "Siirt Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 227,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ImXtKpzmZBtrm9WFgHy4gw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Sivas",
+     "ilce": "Sivas Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 39,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=29mQBNI3m%2f5V9rWOznOWzg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Şanlıurfa",
+     "ilce": "Şanlıurfa Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 233,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=%2f9Dgr3fsOFsEuYoMKkbDag%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Şırnak",
+     "ilce": "Şırnak Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 85,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=rAbJyGUG0yYfBuapgvh36w%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Tekirdağ",
+     "ilce": "Tekirdağ Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 113,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=EdglUJWLrMLBnXTFUiuE9w%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Trabzon",
+     "ilce": "Trabzon Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 523,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Ov2X4303dnoA2jcAo7fr6g%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Uşak",
+     "ilce": "Uşak Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 24,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=TKYpWMsE6vvzlLodk1GVjw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Zonguldak",
+     "ilce": "Zonguldak Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 18,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xx8LksTZH2Y0jN1ieL77fg%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "Ankara",
+     "ilce": "Ankara Merkez",
+     "unvan": "Temizlik Görevlisi",
+     "sayi": 23,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ui1xfOWAxIqhJ52zqzD6RQ%3d%3d&isyeriTuru=Kamu"
+    }
+   ],
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=nvzR27XGeJC7n0Rw153HBA%3d%3d&isyeriTuru=Kamu",
+   "yerlerTam": true
   },
   {
    "id": "iskur-00009944735",
@@ -1390,8 +2695,8 @@
    "sehir": "ANKARA",
    "yayim": "2026-12-29",
    "baslik": "Sanayi ve Teknoloji Bakanlığı Bireysel Danışmanlık Hizmeti Alımı",
-   "il": "Ankara",
-   "ilce": "Çankaya",
+   "il": "Türkiye geneli",
+   "ilce": null,
    "tur": "sozlesmeli",
    "kadroSayisi": 6,
    "kadrolar": [
@@ -1424,7 +2729,7 @@
      "sayi": 1,
      "ogrenimMin": "lisans",
      "ogrenimMax": null,
-     "bolum": null,
+     "bolum": "İş Sağlığı ve Güvenliği",
      "cinsiyet": "farketmez"
     },
     {
@@ -1442,19 +2747,20 @@
     "tabanPuan": null
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kurum sitesi",
-   "basvuruBaslangic": "2026-12-01",
+   "basvuruBaslangic": null,
    "sonBasvuru": "2026-12-29",
    "iptal": false,
    "ekSartlar": [
     "Türkçe ve İngilizce özgeçmiş istenmektedir",
-    "Başvurular elektronik posta yoluyla PDF formatında gönderilmelidir"
+    "Başvuru formata uygun olarak PDF formatında e-posta ile gönderilmelidir",
+    "Pozisyon adı ve referans numarası belirtilmelidir"
    ],
-   "ozet": "Sanayi ve Teknoloji Bakanlığı projesi kapsamında farklı unvanlarda 6 tam zamanlı danışman alacaktır. Başvurular kurumun belirttiği e-posta adresine Türkçe ve İngilizce CV ile yapılmaktadır.",
-   "v": 2,
-   "eklendi": "2026-12-01",
-   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009914796&isyeriTuru=Kamu"
+   "ozet": "Sanayi ve Teknoloji Bakanlığı, Dünya Bankası finansmanlı proje kapsamında farklı branşlarda 6 bireysel danışman alımı yapacaktır. Başvurular e-posta yoluyla Kurum sitesinde belirtilen formata uygun olarak yapılmalıdır.",
+   "v": 3,
+   "eklendi": "2026-12-01"
   },
   {
    "id": "2324500",
@@ -1464,14 +2770,14 @@
    "ilanNo": "DPB845661",
    "sehir": "ANKARA",
    "yayim": "2026-12-14",
-   "baslik": "Gazi Üniversitesi Rektörlüğü 4/B Sözleşmeli Personel Alım İlanı",
+   "baslik": "Gazi Üniversitesi Rektörlüğü 20 Sözleşmeli Personel Alım İlanı",
    "il": "Ankara",
    "ilce": null,
    "tur": "sozlesmeli",
    "kadroSayisi": 20,
    "kadrolar": [
     {
-     "unvan": "Destek Personeli (Temizlik)",
+     "unvan": "Destek Personeli",
      "sayi": 9,
      "ogrenimMin": "lise",
      "ogrenimMax": "lise",
@@ -1482,39 +2788,39 @@
      "unvan": "Diğer Sağlık Personeli (Perfüzyonist)",
      "sayi": 2,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Perfüzyon lisans programı",
+     "ogrenimMax": null,
+     "bolum": "Perfüzyon",
      "cinsiyet": "farketmez"
     },
     {
-     "unvan": "Mühendis (Bilgisayar)",
+     "unvan": "Mühendis",
      "sayi": 1,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Bilgisayar, Yazılım, Bilişim Sistemleri Mühendisliği",
+     "ogrenimMax": null,
+     "bolum": "Bilgisayar Mühendisliği ve ilgili bölümler",
      "cinsiyet": "farketmez"
     },
     {
      "unvan": "Koruma ve Güvenlik Görevlisi",
      "sayi": 4,
      "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
+     "ogrenimMax": null,
      "bolum": "Güvenlik ve Koruma ön lisans programları",
      "cinsiyet": "erkek"
     },
     {
-     "unvan": "Tekniker (İnşaat)",
+     "unvan": "Tekniker",
      "sayi": 1,
      "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
+     "ogrenimMax": null,
      "bolum": "İnşaat, İnşaat Teknikerliği, İnşaat Teknolojisi",
      "cinsiyet": "farketmez"
     },
     {
-     "unvan": "Sağlık Teknikeri (İlk ve Acil Yardım)",
+     "unvan": "Sağlık Teknikeri",
      "sayi": 3,
      "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
+     "ogrenimMax": null,
      "bolum": "İlk ve Acil Yardım, Paramedik",
      "cinsiyet": "farketmez"
     }
@@ -1529,6 +2835,7 @@
     "tabanPuan": 60
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-14",
@@ -1536,11 +2843,11 @@
    "iptal": false,
    "ekSartlar": [
     "Vardiyalı çalışmaya engel durumu olmamak",
-    "Güvenlik görevlisi için boy-kilo ve silahlı/silahsız kimlik kartı şartı",
-    "Aktif örgün eğitim öğrencisi olmamak (bazı kadrolar için)"
+    "Güvenlik görevlisi için boy-kilo şartı ve silahsız/silahlı güvenlik kartı",
+    "Örgün eğitim öğrencisi olmamak"
    ],
-   "ozet": "Gazi Üniversitesi bünyesinde istihdam edilmek üzere KPSS puan sıralamasıyla çeşitli unvanlarda 20 sözleşmeli personel alımı yapılacaktır.",
-   "v": 2,
+   "ozet": "Gazi Üniversitesi bünyesinde istihdam edilmek üzere KPSS puan sıralamasıyla farklı unvanlarda 20 sözleşmeli personel alınacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-15"
   },
   {
@@ -1582,6 +2889,7 @@
     "tabanPuan": null
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-15",
@@ -1589,12 +2897,12 @@
    "iptal": false,
    "ekSartlar": [
     "Tespihçilik Ustalık Yeterlilik Belgesi",
-    "Mesleki tecrübe şartı (SGK hizmet dökümü veya çalışma belgesi ile)",
+    "Altın-gümüş işlemeciliği veya tespih imalatı alanında tecrübe",
     "Yükseköğretim kurumlarında eğitmenlik yaptığını belgelemek",
-    "Kariyer Kapısı başvuru belgesinin şahsen elden teslim edilmesi"
+    "Aday Başvuru Bilgileri dokümanının şahsen elden teslim edilmesi gerekiyor"
    ],
-   "ozet": "Mardin Artuklu Üniversitesi Rektörlüğü, KPSS P94 puanı ve mesleki yeterlilik şartlarıyla sözleşmeli personel alacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılacaktır.",
-   "v": 2,
+   "ozet": "Mardin Artuklu Üniversitesi Rektörlüğü, Kariyer Kapısı üzerinden 4/B sözleşmeli destek personeli (tespihçi) ve telkari ustası alımı yapacaktır.",
+   "v": 3,
    "eklendi": "2026-12-16"
   },
   {
@@ -1606,17 +2914,41 @@
    "sehir": "ANKARA",
    "yayim": "2026-12-15",
    "baslik": "Adalet Bakanlığı Sözleşmeli Mühendis Alım İlanı",
-   "il": "Ankara",
+   "il": "Türkiye geneli",
    "ilce": null,
    "tur": "sozlesmeli",
    "kadroSayisi": 18,
    "kadrolar": [
     {
-     "unvan": "Sözleşmeli Mühendis",
-     "sayi": 18,
+     "unvan": "Mühendis (Yazılım Test Uzmanı)",
+     "sayi": null,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Bilgisayar Mühendisliği, Bilgisayar ve Yazılım Mühendisliği, Bilgisayar Sistemleri Mühendisliği, Bilişim Sistemleri Mühendisliği, Elektrik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği, Endüstri Mühendisliği, Matematik Mühendisliği veya Yazılım Mühendisliği",
+     "ogrenimMax": null,
+     "bolum": "İlgili mühendislik bölümleri",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Mühendis (Java Yazılım Geliştirme Uzmanı)",
+     "sayi": null,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "İlgili mühendislik bölümleri",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Mühendis (Mobil Uygulama Geliştirme Uzmanı)",
+     "sayi": null,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "İlgili mühendislik bölümleri",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Mühendis (Ağ ve Sistem Mühendisi)",
+     "sayi": null,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "İlgili mühendislik bölümleri",
      "cinsiyet": "farketmez"
     }
    ],
@@ -1628,18 +2960,18 @@
     "tabanPuan": 60
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": null,
    "sonBasvuru": "2026-12-29",
    "iptal": false,
    "ekSartlar": [
-    "İlgili mühendislik bölümlerinden mezun olmak",
-    "Alanına göre en az 2 veya 3 yıl mesleki tecrübe sahibi olmak ve bunu belgelemek",
-    "657 sayılı Kanunun 48. maddesindeki genel şartları taşımak"
+    "Alanında en az 2-3 yıl mesleki tecrübe",
+    "KPSS P3 puan türünden en az 60 almak"
    ],
-   "ozet": "Adalet Bakanlığı Bilgi İşlem Genel Müdürlüğü bünyesinde istihdam edilmek üzere KPSS P3 puanından en az 60 alan 18 sözleşmeli mühendis alınacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "Adalet Bakanlığı, 2026 KPSS P3 puanı ile 18 sözleşmeli mühendis alacaktır.",
+   "v": 3,
    "eklendi": "2026-12-16"
   },
   {
@@ -1650,8 +2982,8 @@
    "ilanNo": "DPB845646",
    "sehir": "ANKARA",
    "yayim": "2026-12-08",
-   "baslik": "Kültür ve Turizm Bakanlığı 6 Sözleşmeli Restoratör Alım İlanı",
-   "il": "Ankara",
+   "baslik": "Kültür ve Turizm Bakanlığı Sözleşmeli Restoratör Alım İlanı",
+   "il": "Türkiye geneli",
    "ilce": null,
    "tur": "sozlesmeli",
    "kadroSayisi": 6,
@@ -1660,7 +2992,7 @@
      "unvan": "Restoratör-1",
      "sayi": 3,
      "ogrenimMin": "onlisans",
-     "ogrenimMax": "lisans",
+     "ogrenimMax": null,
      "bolum": "Kültür Varlıklarını Koruma ve Onarım, Restorasyon ve Konservasyon, Taşınabilir Kültür Varlıklarını Koruma ve Onarım, Sanat Eserleri Konservasyonu ve Restorasyonu, Rölöve-Restorasyon, Eser Koruma veya Mimari Restorasyon",
      "cinsiyet": "farketmez"
     },
@@ -1668,7 +3000,7 @@
      "unvan": "Restoratör-2",
      "sayi": 3,
      "ogrenimMin": "onlisans",
-     "ogrenimMax": "yukseklisans",
+     "ogrenimMax": null,
      "bolum": "Kültür Varlıklarını Koruma ve Onarım, Restorasyon ve Konservasyon, Taşınabilir Kültür Varlıklarını Koruma ve Onarım, Rölöve-Restorasyon, Eser Koruma veya Mimari Restorasyon",
      "cinsiyet": "farketmez"
     }
@@ -1679,19 +3011,19 @@
     "tabanPuan": null
    },
    "yasUst": null,
-   "ikamet": "yok",
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-16",
    "sonBasvuru": "2026-12-30",
    "iptal": false,
    "ekSartlar": [
-    "Deneyim belgesi veya çalışma belgesi ibraz etmek",
-    "Detaylı özgeçmiş yüklemek",
-    "Sağlık kurulu (heyet) raporu almak",
-    "Kağıt koruma ve onarımı alanında belge ibraz etmek (Restoratör-2 için)"
+    "Mesleki uygulama deneyimi veya ilgili belge şartı",
+    "Detaylı özgeçmiş yükleme zorunluluğu",
+    "Sağlık kurulu raporu (atanma aşamasında)"
    ],
-   "ozet": "Kültür ve Turizm Bakanlığı, taşra teşkilatında istihdam edilmek üzere mesleki uygulamalı sınavla 6 sözleşmeli restoratör alacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla yapılacaktır.",
-   "v": 2,
+   "ozet": "Kültür ve Turizm Bakanlığı taşra teşkilatına 6 sözleşmeli restoratör alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-09"
   },
   {
@@ -1702,7 +3034,7 @@
    "ilanNo": "DPB845668",
    "sehir": "ANKARA",
    "yayim": "2026-12-15",
-   "baslik": "Hacettepe Üniversitesi Sözleşmeli Bilişim Personeli Alımı",
+   "baslik": "Hacettepe Üniversitesi Sözleşmeli Bilişim Personeli Alım İlanı",
    "il": "Ankara",
    "ilce": null,
    "tur": "sozlesmeli",
@@ -1712,24 +3044,24 @@
      "unvan": "Kıdemli Yazılım Geliştirme Uzmanı (Java)",
      "sayi": 1,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Bilgisayar, yazılım, elektrik-elektronik ve endüstri mühendisliği",
+     "ogrenimMax": null,
+     "bolum": "Bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği veya bunlara denkliği YÖK tarafından kabul edilmiş yurt dışı yükseköğretim kurumları",
      "cinsiyet": "farketmez"
     },
     {
      "unvan": "Frontend Yazılım Geliştirme Uzmanı",
      "sayi": 1,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Mühendislik, fen-edebiyat, eğitim ve istatistik/matematik/fizik",
+     "ogrenimMax": null,
+     "bolum": "Mühendislik bölümleri, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik bölümleri veya denkliği kabul edilmiş yurt dışı yükseköğretim kurumları",
      "cinsiyet": "farketmez"
     },
     {
      "unvan": "Sistem Uzmanı",
      "sayi": 1,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Mühendislik, fen-edebiyat, eğitim ve istatistik/matematik/fizik",
+     "ogrenimMax": null,
+     "bolum": "Mühendislik bölümleri, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik bölümleri veya denkliği kabul edilmiş yurt dışı yükseköğretim kurumları",
      "cinsiyet": "farketmez"
     }
    ],
@@ -1739,18 +3071,20 @@
     "tabanPuan": null
    },
    "yasUst": null,
-   "ikamet": "yok",
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-15",
    "sonBasvuru": "2026-12-30",
    "iptal": false,
    "ekSartlar": [
-    "En az 3 ila 5 yıl mesleki tecrübe",
-    "Programlama dillerini gösteren onaylı belge veya transkript",
-    "Erkek adaylar için askerlik durumunu tamamlamış veya muaf olmak"
+    "Mesleki tecrübe şartı (en az 3 veya 5 yıl)",
+    "Erkek adaylar için askerlikle ilişiği olmamak",
+    "Programlama dillerini gösterir onaylı transkript veya sertifika",
+    "CV ve mezuniyet belgeleri"
    ],
-   "ozet": "Hacettepe Üniversitesi Rektörlüğü, lisans mezunu 3 sözleşmeli bilişim personeli alımını Kariyer Kapısı üzerinden gerçekleştirecektir.",
-   "v": 2,
+   "ozet": "Hacettepe Üniversitesi Rektörlüğü bünyesinde istihdam edilmek üzere 3 sözleşmeli bilişim personeli alınacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-16"
   },
   {
@@ -1768,18 +3102,18 @@
    "kadroSayisi": 35,
    "kadrolar": [
     {
-     "unvan": "Müfettiş Yardımcısı (I. Grup)",
+     "unvan": "Müfettiş Yardımcısı",
      "sayi": 20,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
+     "ogrenimMax": null,
      "bolum": "İktisadi ve İdari Bilimler, Siyasal Bilgiler, İktisat, İşletme Fakülteleri",
      "cinsiyet": "farketmez"
     },
     {
-     "unvan": "Müfettiş Yardımcısı (II. Grup)",
+     "unvan": "Müfettiş Yardımcısı",
      "sayi": 15,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
+     "ogrenimMax": null,
      "bolum": "Hukuk Fakültesi",
      "cinsiyet": "farketmez"
     }
@@ -1793,19 +3127,18 @@
     "tabanPuan": 80
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-21",
    "sonBasvuru": "2026-12-31",
    "iptal": false,
    "ekSartlar": [
-    "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-    "Yurdun her yerinde görev ve yolculuk yapmaya engeli olmamak",
-    "Son bir ay içinde çekilmiş vesikalık fotoğraf",
-    "Kendi el yazısıyla yazılmış özgeçmiş"
+    "Son bir ay içerisinde çekilmiş vesikalık fotoğraf",
+    "Kendi el yazısı ile yazılmış özgeçmiş"
    ],
-   "ozet": "Sağlık Bakanlığı Teftiş Kurulu Başkanlığı bünyesinde istihdam edilmek üzere İİBF, Siyasal Bilgiler, İktisat, İşletme ve Hukuk fakültesi mezunu 35 Müfettiş Yardımcısı alınacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "Sağlık Bakanlığı Teftiş Kurulu Başkanlığı, İİBF/Siyasal/İktisat/İşletme ve Hukuk fakülteleri mezunu 35 Müfettiş Yardımcısı alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-11-30"
   },
   {
@@ -1816,7 +3149,7 @@
    "ilanNo": "ILN02609140",
    "sehir": "ANKARA",
    "yayim": "2026-12-31",
-   "baslik": "Sanayi ve Teknoloji Bakanlığı İş Sağlığı ve Güvenliği Uzmanı Alımı",
+   "baslik": "Sanayi ve Teknoloji Bakanlığı İş Sağlığı ve Güvenliği Uzmanı Danışman Alımı",
    "il": "Ankara",
    "ilce": "Çankaya",
    "tur": "sozlesmeli",
@@ -1825,7 +3158,7 @@
     {
      "unvan": "İş Sağlığı ve Güvenliği Uzmanı",
      "sayi": 1,
-     "ogrenimMin": null,
+     "ogrenimMin": "lisans",
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -1837,17 +3170,20 @@
     "tabanPuan": null
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": null,
    "sonBasvuru": "2026-12-31",
    "iptal": false,
    "ekSartlar": [
-    "Türkçe ve İngilizce özgeçmiş istenmektedir",
-    "Başvuru elektronik posta yoluyla PDF formatında yapılmalıdır"
+    "Tam zamanlı bireysel danışmanlık hizmeti",
+    "Türkçe ve İngilizce özgeçmiş hazırlama",
+    "Belirtilen CV formatına uygunluk",
+    "PDF formatında e-posta ile başvuru"
    ],
-   "ozet": "Sanayi ve Teknoloji Bakanlığı Sanayi Bölgeleri Genel Müdürlüğü bünyesinde istihdam edilmek üzere 1 İş Sağlığı ve Güvenliği Uzmanı alınacaktır. Başvurular kurumun e-posta adresine yapılmaktadır.",
-   "v": 2,
+   "ozet": "Sanayi ve Teknoloji Bakanlığı bünyesinde projede görevlendirilmek üzere 1 İş Sağlığı ve Güvenliği Uzmanı danışman alınacaktır. Başvurular e-posta yoluyla kurumun belirttiği adrese yapılmaktadır.",
+   "v": 3,
    "eklendi": "2026-12-03"
   },
   {
@@ -1859,7 +3195,7 @@
    "sehir": "ANKARA",
    "yayim": "2026-12-07",
    "baslik": "Tarım ve Orman Uzman Yardımcısı Alımı",
-   "il": "Ankara",
+   "il": "Türkiye geneli",
    "ilce": null,
    "tur": "memur",
    "kadroSayisi": 24,
@@ -1885,7 +3221,7 @@
      "sayi": 6,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "Veteriner",
+     "bolum": "Veteriner Fakültesi",
      "cinsiyet": "farketmez"
     },
     {
@@ -1901,7 +3237,7 @@
      "sayi": 3,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "İktisat, İşletme, Kamu Yönetimi vb.",
+     "bolum": "İktisat, İşletme, Kamu Yönetimi, Maliye, Çeko",
      "cinsiyet": "farketmez"
     },
     {
@@ -1928,18 +3264,18 @@
     "tabanPuan": 70
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-14",
    "sonBasvuru": "2026-12-31",
    "iptal": false,
    "ekSartlar": [
-    "Son 5 yıl içinde YDS/e-YDS'den en az D düzeyinde İngilizce, Rusça veya Çince puanı almış olmak.",
-    "01.01.1992 ve daha sonra doğmuş olmak.",
-    "Özgeçmişi Kariyer Kapısı üzerinden sisteme yüklemek."
+    "Son beş yıl içinde en az D düzeyinde YDS/e-YDS belgesine sahip olmak",
+    "01.01.1992 ve daha sonra doğmuş olmak"
    ],
-   "ozet": "Tarım ve Orman Bakanlığı, 24 lisans mezunu uzman yardımcısını KPSS ve yarışma sınavı ile Kariyer Kapısı üzerinden alacaktır.",
-   "v": 2,
+   "ozet": "Tarım ve Orman Bakanlığı, 2025-2026 KPSS puanı ve YDS şartıyla 24 uzman yardımcısı alacak olup başvuru Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-07"
   },
   {
@@ -1950,18 +3286,18 @@
    "ilanNo": "DPB845653",
    "sehir": "ANKARA",
    "yayim": "2026-12-10",
-   "baslik": "Nükleer Düzenleme Kurumu Veri Hazırlama ve Kontrol İşletmeni Alımı",
-   "il": "Ankara",
-   "ilce": "Çankaya",
-   "tur": "memur",
+   "baslik": "Nükleer Düzenleme Kurumu Veri Hazırlama ve Kontrol İşletmeni Personel Alımı İlanı",
+   "il": "Türkiye geneli",
+   "ilce": null,
+   "tur": "sozlesmeli",
    "kadroSayisi": 7,
    "kadrolar": [
     {
      "unvan": "Veri Hazırlama ve Kontrol İşletmeni",
      "sayi": 7,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "İktisadi ve İdari Bilimler Fakültesi, İktisat, İşletme, Siyasal Bilgiler ve ilgili fakülteler",
+     "ogrenimMax": null,
+     "bolum": "İktisadi ve İdari Bilimler Fakültesi, İktisat, İşletme, Siyasal Bilgiler ve denk fakülteler",
      "cinsiyet": "farketmez"
     }
    ],
@@ -1973,19 +3309,20 @@
     "tabanPuan": 80
    },
    "yasUst": null,
-   "ikamet": "yok",
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-21",
    "sonBasvuru": "2026-12-31",
    "iptal": false,
    "ekSartlar": [
-    "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
+    "2026 yılı KPSS P3 puan türünden en az 80 puan almış olmak",
     "Belirtilen lisans programlarından mezun olmak",
-    "Denklik belgesi gerekenler için sisteme yükleme zorunluluğu",
-    "Özgeçmiş formu doldurularak sisteme yüklenmesi"
+    "Yurtdışı mezunları için denklik belgesi zorunludur",
+    "Özgeçmiş formu sisteme yüklenmelidir"
    ],
-   "ozet": "Nükleer Düzenleme Kurumu, 7 lisans mezunu Veri Hazırlama ve Kontrol İşletmeni alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "Nükleer Düzenleme Kurumu, merkez teşkilatında istihdam edilmek üzere 7 lisans mezunu VHKİ alacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-11"
   },
   {
@@ -1996,7 +3333,7 @@
    "ilanNo": "ILN02625310",
    "sehir": "MANİSA",
    "yayim": "2026-12-31",
-   "baslik": "Salihli Ticaret ve Sanayi Odası Personel Alımı",
+   "baslik": "Salihli Ticaret ve Sanayi Odası Personel Alım İlanı",
    "il": "Manisa",
    "ilce": "Salihli",
    "tur": "isci",
@@ -2006,8 +3343,8 @@
      "unvan": "Personel",
      "sayi": null,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "İşletme, İktisat, Maliye, Muhasebe, Uluslararası İlişkiler",
+     "ogrenimMax": null,
+     "bolum": "İşletme, İktisat, Maliye Muhasebe, Uluslararası İlişkiler",
      "cinsiyet": "erkek"
     }
    ],
@@ -2017,19 +3354,21 @@
     "tabanPuan": null
    },
    "yasUst": 30,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Şahsen/Posta",
-   "basvuruBaslangic": "2026-12-21",
+   "basvuruBaslangic": null,
    "sonBasvuru": "2026-12-31",
    "iptal": false,
    "ekSartlar": [
     "Askerliğini yapmış olmak",
     "En az B sınıfı ehliyet sahibi olmak ve seyahat engeli olmamak",
-    "Web tasarımı, veri tabanı ve network sistemlerine hakim olmak",
-    "İngilizce bilmek"
+    "Web sitesi tasarımı, veri tabanı ve network sistemlerine hakim olmak",
+    "İngilizce bilmek",
+    "Proje yönetimi ve Kalite Yönetim Sistemleri konusunda bilgi sahibi olmak"
    ],
-   "ozet": "Salihli Ticaret ve Sanayi Odası, lisans mezunu erkek personel alacaktır. Başvurular 31 Aralık 2026 tarihine kadar şahsen kurum genel sekreterliğine yapılmalıdır.",
-   "v": 2,
+   "ozet": "Salihli Ticaret ve Sanayi Odası, 4857 sayılı İş Kanunu kapsamında lisans mezunu erkek personel alacaktır. Başvurular 31 Aralık 2026 tarihine kadar şahsen veyaposta yoluyla Oda Genel Sekreterliği'ne yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-21"
   },
   {
@@ -2040,7 +3379,7 @@
    "ilanNo": "DPB845684",
    "sehir": "TRABZON",
    "yayim": "2026-12-21",
-   "baslik": "Trabzon Üniversitesi 4/B Sözleşmeli Personel Alım İlanı",
+   "baslik": "Trabzon Üniversitesi 4/B Sözleşmeli Personel Alımı",
    "il": "Trabzon",
    "ilce": null,
    "tur": "sozlesmeli",
@@ -2051,7 +3390,7 @@
      "sayi": 4,
      "ogrenimMin": "onlisans",
      "ogrenimMax": "onlisans",
-     "bolum": "Herhangi bir ön lisans programı",
+     "bolum": "Yükseköğretim kurumlarının herhangi bir ön lisans programı",
      "cinsiyet": "erkek"
     }
    ],
@@ -2063,23 +3402,26 @@
     "tabanPuan": 70
    },
    "yasUst": 30,
-   "ikamet": "yok",
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-21",
    "sonBasvuru": "2027-01-04",
    "iptal": false,
    "ekSartlar": [
-    "Geçerli silahlı/silahsız özel güvenlik görevlisi kartına sahip olmak",
-    "En az 170 cm boyunda olmak ve beden kitle endeksi şartını taşımak",
-    "Örgün eğitim öğrencisi olmamak ve vardiyalı çalışmaya engel durumu bulunmamak"
+    "Silahlı/silahsız özel güvenlik görevlisi kartına sahip olmak",
+    "170 cm'den kısa olmamak",
+    "Beden kitle endeksi 18 ile 27 arasında olmak",
+    "Nöbet/vardiya usulü çalışmaya engel durumu olmamak"
    ],
-   "ozet": "Trabzon Üniversitesi Rektörlüğü, ön lisans mezunu 4 erkek Koruma ve Güvenlik Görevlisi alımı için Kariyer Kapısı üzerinden başvuru kabul etmektedir.",
-   "v": 2,
+   "ozet": "Trabzon Üniversitesi Rektörlüğü bünyesinde istihdam edilmek üzere 4 erkek Koruma ve Güvenlik Görevlisi (ön lisans mezunu) alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-21"
   },
   {
    "id": "2283105",
    "url": "https://www.ilan.gov.tr/ilan/2283105/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gundogmus-belediye-baskanligi-memur-alim-ilani",
+   "kaynak": "ilan.gov.tr",
    "kurum": "GÜNDOĞMUŞ BELEDİYE BAŞKANLIĞI",
    "ilanNo": "DPB845574",
    "sehir": "ANTALYA",
@@ -2131,80 +3473,18 @@
     "tabanPuan": 60
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": "2026-12-21",
    "sonBasvuru": "2027-01-05",
    "iptal": false,
    "ekSartlar": [
-    "En az (B) sınıfı sürücü belgesine sahip olmak",
-    "2026 yılı KPSS (B) grubu sınavına girmiş olmak"
+    "En az (B) sınıfı sürücü belgesine sahip olmak"
    ],
-   "ozet": "Gündoğmuş Belediye Başkanlığı, 4 lisans mezunu memur alımı yapacağını duyurmuştur. Başvurular e-posta veya şahsen/posta yoluyla kurumun ilgili birimine yapılacaktır.",
-   "v": 2,
+   "ozet": "Gündoğmuş Belediye Başkanlığı, 4 lisans mezunu memur (mühendis, mimar, muhasebeci, memur) alımı yapacaktır. Başvurular e-posta veya şahsen/posta yoluyla kurumun belirlediği adreslere yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-11-28"
-  },
-  {
-   "id": "2332293",
-   "url": "https://www.ilan.gov.tr/ilan/2332293/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0devlet%C2%A0tiyatrolari%C2%A0genel%C2%A0mudurlugunden-sozlesmeli-personel-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ",
-   "ilanNo": "DPB845690",
-   "sehir": "ANKARA",
-   "yayim": "2026-12-21",
-   "baslik": "Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğü 4/B Sözleşmeli Personel Alımı",
-   "il": "Ankara",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 3,
-   "kadrolar": [
-    {
-     "unvan": "Koruma ve Güvenlik Görevlisi",
-     "sayi": 1,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": "Özel Güvenlik ve Koruma",
-     "cinsiyet": "kadin"
-    },
-    {
-     "unvan": "Destek Personeli (Temizlik Görevlisi)",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": "Lise ve dengi okul",
-     "cinsiyet": "erkek"
-    },
-    {
-     "unvan": "Destek Personeli (Şoför)",
-     "sayi": 1,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": "Lise ve dengi okul",
-     "cinsiyet": "erkek"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "KPSSP93",
-     "KPSSP94"
-    ],
-    "tabanPuan": 60
-   },
-   "yasUst": 35,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-21",
-   "sonBasvuru": "2027-01-05",
-   "iptal": false,
-   "ekSartlar": [
-    "35 yaşını doldurmamış olmak",
-    "Deneyim ve sertifika şartları (ÖGG kimlik, Hijyen, Sürücü belgesi vb.)",
-    "Örgün eğitime kayıtlı olmamak"
-   ],
-   "ozet": "Kültür ve Turizm Bakanlığı, KPSS 60 puan şartıyla farklı illerde istihdam edilmek üzere 3 sözleşmeli personel alacaktır.",
-   "v": 2,
-   "eklendi": "2026-12-21"
   },
   {
    "id": "2335309",
@@ -2214,7 +3494,7 @@
    "ilanNo": "YOK853872",
    "sehir": "BALIKESİR",
    "yayim": "2026-12-23",
-   "baslik": "Balıkesir Üniversitesi 4/B Sözleşmeli Personel Alım İlanı",
+   "baslik": "Balıkesir Üniversitesi Sözleşmeli Personel Alım İlanı",
    "il": "Balıkesir",
    "ilce": null,
    "tur": "sozlesmeli",
@@ -2225,7 +3505,7 @@
      "sayi": 2,
      "ogrenimMin": "onlisans",
      "ogrenimMax": "onlisans",
-     "bolum": "Herhangi bir önlisans programı",
+     "bolum": null,
      "cinsiyet": "erkek"
     }
    ],
@@ -2236,8 +3516,9 @@
     ],
     "tabanPuan": 60
    },
-   "yasUst": 34,
-   "ikamet": "belirsiz",
+   "yasUst": null,
+   "ozelGrup": null,
+   "ikamet": "yok",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-23",
    "sonBasvuru": "2027-01-06",
@@ -2245,11 +3526,10 @@
    "ekSartlar": [
     "Silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak",
     "01.01.1992-01.01.2002 tarihleri arasında doğmuş olmak",
-    "Vardiyalı ve gece çalışmasına engel durumu olmamak",
-    "Herhangi bir yükseköğretim kurumunda örgün eğitime devam etmiyor olmak"
+    "Örgün eğitime devam etmiyor olmak"
    ],
-   "ozet": "Balıkesir Üniversitesi Rektörlüğü, hastanesinde istihdam edilmek üzere önlisans mezunu 2 erkek Koruma ve Güvenlik Görevlisi alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "Balıkesir Üniversitesi Rektörlüğü, hastanesinde istihdam edilmek üzere 2 erkek ön lisans mezunu koruma ve güvenlik görevlisi alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-23"
   },
   {
@@ -2267,7 +3547,7 @@
    "kadroSayisi": 90,
    "kadrolar": [
     {
-     "unvan": "Zabıta Memuru (Ön Lisans)",
+     "unvan": "Zabıta Memuru",
      "sayi": 45,
      "ogrenimMin": "onlisans",
      "ogrenimMax": "onlisans",
@@ -2275,7 +3555,7 @@
      "cinsiyet": "erkek"
     },
     {
-     "unvan": "Zabıta Memuru (İktisadi ve İdari Bilimler - Erkek)",
+     "unvan": "Zabıta Memuru",
      "sayi": 22,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
@@ -2283,7 +3563,7 @@
      "cinsiyet": "erkek"
     },
     {
-     "unvan": "Zabıta Memuru (İktisadi ve İdari Bilimler - Kadın)",
+     "unvan": "Zabıta Memuru",
      "sayi": 13,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
@@ -2291,7 +3571,7 @@
      "cinsiyet": "kadin"
     },
     {
-     "unvan": "Zabıta Memuru (Turizm/Dil - Kadın)",
+     "unvan": "Zabıta Memuru",
      "sayi": 5,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
@@ -2299,7 +3579,7 @@
      "cinsiyet": "kadin"
     },
     {
-     "unvan": "Zabıta Memuru (Turizm/Dil - Erkek)",
+     "unvan": "Zabıta Memuru",
      "sayi": 5,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
@@ -2316,19 +3596,20 @@
     "tabanPuan": 70
    },
    "yasUst": 30,
-   "ikamet": "belirsiz",
+   "ozelGrup": null,
+   "ikamet": "yok",
    "basvuruYolu": "Şahsen/Posta",
    "basvuruBaslangic": "2027-01-04",
    "sonBasvuru": "2027-01-08",
    "iptal": false,
    "ekSartlar": [
     "En az (B) sınıfı sürücü belgesine sahip olmak",
-    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak ve boy-kilo şartını taşımak",
-    "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak",
+    "Boy ve kilo arasında (+,-) 10 kg'dan fazla fark olmamak",
     "Yazılı ve uygulamalı sınava şahsen katılmak"
    ],
-   "ozet": "Bursa Büyükşehir Belediyesi, KPSS 70 taban puanı ve ilgili lisans/ön lisans bölümlerinden mezun, 30 yaşını doldurmamış 90 zabıta memuru alacak. Başvurular 04-08 Ocak 2027 tarihleri arasında şahsen yapılacaktır.",
-   "v": 2,
+   "ozet": "Bursa Büyükşehir Belediyesi, ön lisans ve lisans mezunu 90 zabıta memuru alacak. Başvurular 04-08 Ocak 2027 tarihleri arasında şahsen yapılacak.",
+   "v": 3,
    "eklendi": "2026-11-30"
   },
   {
@@ -2339,7 +3620,7 @@
    "ilanNo": "DPB845611",
    "sehir": "KARAMAN",
    "yayim": "2026-11-29",
-   "baslik": "Başyayla Belediye Başkanlığı Mühendis Alım İlanı",
+   "baslik": "Başyayla Belediye Başkanlığı Sözleşmeli Mühendis Alımı",
    "il": "Karaman",
    "ilce": "Başyayla",
    "tur": "sozlesmeli",
@@ -2350,7 +3631,7 @@
      "sayi": 1,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "inşaat mühendisliği",
+     "bolum": "İnşaat Mühendisliği",
      "cinsiyet": "farketmez"
     }
    ],
@@ -2362,6 +3643,7 @@
     "tabanPuan": 75
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": "2027-01-06",
@@ -2370,8 +3652,8 @@
    "ekSartlar": [
     "En az (B) sınıfı sürücü belgesine sahip olmak"
    ],
-   "ozet": "Karaman Başyayla Belediye Başkanlığı, inşaat mühendisliği bölümü mezunu 1 sözleşmeli mühendis alacaktır. Başvurular e-posta veya şahsen kurum adresine yapılabilir.",
-   "v": 2,
+   "ozet": "Karaman Başyayla Belediye Başkanlığı, KPSS P3 puanı en az 75 olan 1 İnşaat Mühendisi sözleşmeli personel alacaktır. Başvurular kurumun e-posta adresine veya şahsen yapılabilir.",
+   "v": 3,
    "eklendi": "2026-11-30"
   },
   {
@@ -2405,6 +3687,7 @@
     "tabanPuan": 70
    },
    "yasUst": 30,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Şahsen/Posta",
    "basvuruBaslangic": "2027-01-06",
@@ -2412,11 +3695,13 @@
    "iptal": false,
    "ekSartlar": [
     "En az (B) sınıfı sürücü belgesine sahip olmak",
-    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak ve boy-kilo şartını taşımak",
-    "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak"
+    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak",
+    "Boy ve kilo arasında (+,-) 10 kg'dan fazla fark olmamak",
+    "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+    "Şahsen başvuru zorunludur"
    ],
-   "ozet": "Gerede Belediye Başkanlığı bünyesinde istihdam edilmek üzere 1 ortaöğretim mezunu zabıta memuru alımı yapılacaktır. Başvurular şahsen belediyeye yapılacaktır.",
-   "v": 2,
+   "ozet": "Gerede Belediye Başkanlığı bünyesinde istihdam edilmek üzere 1 ortaöğretim mezunu zabıta memuru alınacaktır. Başvurular 06.01.2027 - 08.01.2027 tarihleri arasında şahsen yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-08"
   },
   {
@@ -2428,16 +3713,16 @@
    "sehir": "ANKARA",
    "yayim": "2026-12-08",
    "baslik": "TCDD İşletmesi Genel Müdürlüğü Müfettiş Yardımcısı Alım İlanı",
-   "il": "Ankara",
+   "il": "ANKARA",
    "ilce": "Altındağ",
-   "tur": "memur",
+   "tur": "sozlesmeli",
    "kadroSayisi": 3,
    "kadrolar": [
     {
      "unvan": "Müfettiş Yardımcısı",
      "sayi": 3,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
+     "ogrenimMax": null,
      "bolum": "Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri",
      "cinsiyet": "farketmez"
     }
@@ -2450,6 +3735,7 @@
     "tabanPuan": 70
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Şahsen/Posta",
    "basvuruBaslangic": "2026-12-09",
@@ -2457,12 +3743,12 @@
    "iptal": false,
    "ekSartlar": [
     "01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak",
-    "KPSS P48 puan türünden en az 70 puan almış olmak ve en yüksek puanlı ilk 60 aday arasında yer almak",
-    "Sağlık durumu bakımından yurdun her tarafında görev yapmaya elverişli olmak",
+    "KPSS P48 puan türünden asgari 70 puan almış olmak ve ilk 60 aday içerisinde yer almak",
+    "Yurdun her tarafına giderek görev yapmaya elverişli olmak",
     "Sınava ilk veya ikinci defa giriyor olmak"
    ],
-   "ozet": "TCDD İşletmesi Genel Müdürlüğü Teftiş Kurulu Başkanlığı bünyesinde istihdam edilmek üzere, ilgili fakültelerden mezun 3 Müfettiş Yardımcısı alınacaktır. Başvurular şahsen veya posta yoluyla Kuruma yapılacaktır.",
-   "v": 2,
+   "ozet": "TCDD İşletmesi Genel Müdürlüğü Teftiş Kurulu Başkanlığı bünyesinde istihdam edilmek üzere, ilgili fakültelerden mezun ve KPSS P48 puan şartını sağlayan 3 Müfettiş Yardımcısı alınacaktır. Başvurular şahsen veya posta yoluyla yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-09"
   },
   {
@@ -2483,8 +3769,8 @@
      "unvan": "Müfettiş Yardımcısı",
      "sayi": 3,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri",
+     "ogrenimMax": null,
+     "bolum": "Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri veya denkliği kabul edilen bölümler",
      "cinsiyet": "farketmez"
     }
    ],
@@ -2496,19 +3782,20 @@
     "tabanPuan": 70
    },
    "yasUst": 35,
-   "ikamet": "belirsiz",
+   "ozelGrup": null,
+   "ikamet": "yok",
    "basvuruYolu": "Şahsen/Posta",
    "basvuruBaslangic": "2026-12-10",
    "sonBasvuru": "2027-01-08",
    "iptal": false,
    "ekSartlar": [
     "01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak",
-    "2025 veya 2026 KPSS P48 puan türünden en az 70 almak",
-    "En yüksek puanlı ilk 60 aday arasına girmek",
-    "Sağlık durumu açısından yurdun her tarafında görev yapmaya elverişli olmak"
+    "ÖSYM 2025 veya 2026 KPSS P48 puan türünden en az 70 almak",
+    "En yüksek puanlı ilk 60 aday arasında yer almak",
+    "İngilizce, Fransızca veya Almanca dillerinden birini bilmek"
    ],
-   "ozet": "TCDD Genel Müdürlüğü Teftiş Kurulu Başkanlığı bünyesinde istihdam edilmek üzere lisans mezunu 3 Müfettiş Yardımcısı alınacaktır. Başvurular şahsen veya posta yoluyla kurum adresine yapılacaktır.",
-   "v": 2,
+   "ozet": "TCDD Genel Müdürlüğü Teftiş Kurulu Başkanlığı bünyesinde istihdam edilmek üzere 3 Müfettiş Yardımcısı alınacaktır. Başvurular şahsen veya posta yoluyla kuruma yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-09"
   },
   {
@@ -2519,7 +3806,7 @@
    "ilanNo": "DPB845654",
    "sehir": "ANKARA",
    "yayim": "2026-12-11",
-   "baslik": "Hazine ve Maliye Bakanlığı Stajyer Muhasebat Kontrolörlüğü Giriş Sınavı",
+   "baslik": "Stajyer Muhasebat Kontrolörlüğü Giriş Sınavı",
    "il": "Ankara",
    "ilce": null,
    "tur": "memur",
@@ -2529,8 +3816,8 @@
      "unvan": "Stajyer Muhasebat Kontrolörü",
      "sayi": 10,
      "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "iktisadi ve idari bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakülteleri",
+     "ogrenimMax": "lisans",
+     "bolum": "iktisadi ve idarî bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakülteleri veya denkliği kabul edilen fakülteler",
      "cinsiyet": "farketmez"
     }
    ],
@@ -2542,18 +3829,18 @@
     "tabanPuan": 80
    },
    "yasUst": 35,
-   "ikamet": "yok",
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-28",
    "sonBasvuru": "2027-01-08",
    "iptal": false,
    "ekSartlar": [
-    "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-    "Giriş sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak",
-    "Stajyer Muhasebat Kontrolörlüğü giriş sınavına daha önce iki defadan fazla katılmamış olmak"
+    "Giriş sınavının yazılı aşamasının yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak.",
+    "Stajyer Muhasebat Kontrolörlüğü giriş sınavına daha önce iki defadan fazla katılmamış olmak."
    ],
-   "ozet": "Hazine ve Maliye Bakanlığı Muhasebat Genel Müdürlüğü bünyesinde istihdam edilmek üzere 10 Stajyer Muhasebat Kontrolörü alımı için Kariyer Kapısı üzerinden başvuru yapılacaktır.",
-   "v": 2,
+   "ozet": "Hazine ve Maliye Bakanlığı, en az dört yıllık lisans mezunu adaylar arasından KPSSP48 puanı ile 10 Stajyer Muhasebat Kontrolörü alacak. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-12"
   },
   {
@@ -2595,17 +3882,18 @@
     "tabanPuan": 70
    },
    "yasUst": null,
-   "ikamet": "belirsiz",
+   "ozelGrup": null,
+   "ikamet": "yok",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-25",
    "sonBasvuru": "2027-01-11",
    "iptal": false,
    "ekSartlar": [
-    "Uzman personel için YDS/e-YDS İngilizce dilinden en az 70 puan almış olmak",
+    "Uzman personel için YDS İngilizce en az 70 puan",
     "Askerlikle ilgisi bulunmamak"
    ],
-   "ozet": "Ankara Kalkınma Ajansı, farklı lisans mezuniyetlerine sahip 2 personel (1 Uzman, 1 Destek Personeli) alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "Ankara Kalkınma Ajansı bünyesinde istihdam edilmek üzere lisans mezunu 1 Uzman ve 1 Destek Personeli alımı yapacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda gerçekleştirilecektir.",
+   "v": 3,
    "eklendi": "2026-12-07"
   },
   {
@@ -2616,7 +3904,7 @@
    "ilanNo": "DPB845648",
    "sehir": "İSTANBUL",
    "yayim": "2026-12-09",
-   "baslik": "Zeytinburnu Belediye Başkanlığı Zabıta Memuru Alımı",
+   "baslik": "Zeytinburnu Belediyesi Zabıta Memuru Alımı",
    "il": "İstanbul",
    "ilce": "Zeytinburnu",
    "tur": "memur",
@@ -2647,18 +3935,19 @@
     "tabanPuan": 70
    },
    "yasUst": 30,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Şahsen/Posta",
    "basvuruBaslangic": "2027-01-11",
    "sonBasvuru": "2027-01-13",
    "iptal": false,
    "ekSartlar": [
-    "En az B sınıfı sürücü belgesi (erkek adaylar için)",
-    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boy",
-    "Boy ve kilo arasında (+,-) 10 kg'dan fazla fark olmamak"
+    "En az (B) sınıfı sürücü belgesine sahip olmak",
+    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak ve boy-kilo şartını taşımak",
+    "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak"
    ],
-   "ozet": "Zeytinburnu Belediye Başkanlığı, önlisans mezunu 30 zabıta memuru alımı için 11-13 Ocak 2027 tarihleri arasında şahsen başvuru alacaktır.",
-   "v": 2,
+   "ozet": "Zeytinburnu Belediye Başkanlığı bünyesinde istihdam edilmek üzere önlisans mezunu 30 zabıta memuru alınacaktır. Başvurular şahsen kurum adresine yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-09"
   },
   {
@@ -2669,9 +3958,9 @@
    "ilanNo": "DPB845635",
    "sehir": "KASTAMONU",
    "yayim": "2026-12-04",
-   "baslik": "Kuzey Anadolu Kalkınma Ajansı Uzman Personel Alımı",
-   "il": "Kastamonu",
-   "ilce": "Merkez",
+   "baslik": "Kuzey Anadolu Kalkınma Ajansı Uzman Personel Alım İlanı",
+   "il": "Türkiye geneli",
+   "ilce": null,
    "tur": "sozlesmeli",
    "kadroSayisi": 4,
    "kadrolar": [
@@ -2680,7 +3969,7 @@
      "sayi": 4,
      "ogrenimMin": "lisans",
      "ogrenimMax": null,
-     "bolum": "İİBF, Siyasal Bilgiler, Mühendislik ve Şehir Planlama",
+     "bolum": "İşletme, İktisat, Maliye, Kamu Yönetimi, Mühendislikler, Şehir ve Bölge Planlama ve ilgili diğer bölümler",
      "cinsiyet": "farketmez"
     }
    ],
@@ -2701,17 +3990,18 @@
     "tabanPuan": 80
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-24",
    "sonBasvuru": "2027-01-14",
    "iptal": false,
    "ekSartlar": [
-    "YDS/e-YDS'den en az C düzeyinde İngilizce puanı",
-    "Askerlikle ilgisi bulunmamak"
+    "YDS/e-YDS İngilizce sınavından en az C düzeyinde puan almış olmak",
+    "Seyahat engeli olmamak"
    ],
-   "ozet": "Kuzey Anadolu Kalkınma Ajansı, lisans mezunu 4 uzman personel alımı için Kariyer Kapısı üzerinden başvuru kabul etmektedir.",
-   "v": 2,
+   "ozet": "Kuzey Anadolu Kalkınma Ajansı, TR82 Bölgesinde istihdam edilmek üzere 4 uzman personel alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-04"
   },
   {
@@ -2733,7 +4023,7 @@
      "sayi": 6,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "iktisat, siyasal bilgiler, işletme, iktisadi ve idari bilimler fakülteleri",
+     "bolum": "iktisat, siyasal bilgiler, işletme, iktisadi ve idarî bilimler fakülteleri veya denkliği kabul edilen kurumlar",
      "cinsiyet": "farketmez"
     }
    ],
@@ -2745,19 +4035,20 @@
     "tabanPuan": 80
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2027-01-04",
    "sonBasvuru": "2027-01-15",
    "iptal": false,
    "ekSartlar": [
-    "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-    "01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak",
+    "1 Ocak 2027 tarihi itibarıyla 35 yaşını doldurmamış olmak",
     "Erkek adaylar için askerlikle ilişiği olmamak",
-    "Daha önce giriş sınavına en fazla iki kez katılmış olmak"
+    "Daha önce giriş sınavına en fazla iki kez katılmış olmak",
+    "KPSS P48 puan türünden en az 80 puan almış olmak"
    ],
-   "ozet": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı bünyesinde istihdam edilmek üzere 6 Müfettiş Yardımcısı alınacaktır. Başvurular lisans mezuniyet şartı ve KPSSP48 puanı ile Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı bünyesinde istihdam edilmek üzere 6 Hazine ve Maliye Müfettiş Yardımcısı alınacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-18"
   },
   {
@@ -2768,8 +4059,8 @@
    "ilanNo": "DPB845695",
    "sehir": "ANKARA",
    "yayim": "2026-12-22",
-   "baslik": "Vakıflar Genel Müdürlüğü Müfettiş Yardımcılığı İlanı",
-   "il": "Ankara",
+   "baslik": "Vakıflar Genel Müdürlüğü Müfettiş Yardımcılığı Alım İlanı",
+   "il": "Türkiye geneli",
    "ilce": null,
    "tur": "memur",
    "kadroSayisi": 8,
@@ -2778,8 +4069,8 @@
      "unvan": "Müfettiş Yardımcısı",
      "sayi": 8,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "hukuk, siyasal bilgiler, iktisat, işletme, İİBF",
+     "ogrenimMax": null,
+     "bolum": "hukuk, siyasal bilgiler, iktisat, işletme, iktisadî ve idarî bilimler fakülteleri",
      "cinsiyet": "farketmez"
     }
    ],
@@ -2791,18 +4082,18 @@
     "tabanPuan": 80
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-28",
    "sonBasvuru": "2027-01-15",
    "iptal": false,
    "ekSartlar": [
-    "2025 veya 2026 KPSS P48 puan türünden en az 80 puan almış olmak",
-    "Son 5 yıl içinde YDS/e-YDS'den Almanca, Arapça, Fransızca veya İngilizce dillerinden en az 50 puan almış olmak",
-    "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak"
+    "Son beş yıl içinde YDS/e-YDS'den Almanca, Arapça, Fransızca veya İngilizce dillerinden en az 50 puan almış olmak",
+    "01.01.1992 ve daha sonra doğmuş olmak"
    ],
-   "ozet": "Vakıflar Genel Müdürlüğü, en az dört yıllık lisans mezunu adaylar arasından 8 Müfettiş Yardımcısı alımı için Kariyer Kapısı üzerinden başvuru kabul etmektedir.",
-   "v": 2,
+   "ozet": "Vakıflar Genel Müdürlüğü, 8 Müfettiş Yardımcısı alımı için lisans mezunu ve KPSS P48 puan şartı aranan giriş sınavı başvurularını Kariyer Kapısı üzerinden alacaktır.",
+   "v": 3,
    "eklendi": "2026-12-22"
   },
   {
@@ -2813,8 +4104,8 @@
    "ilanNo": "DPB845694",
    "sehir": "ANKARA",
    "yayim": "2026-12-22",
-   "baslik": "Vakıflar Genel Müdürlüğü Müfettiş Yardımcılığı Alım İlanı",
-   "il": "Ankara",
+   "baslik": "Vakıflar Genel Müdürlüğü Müfettiş Yardımcılığı Giriş Sınavı",
+   "il": "Türkiye geneli",
    "ilce": null,
    "tur": "memur",
    "kadroSayisi": 8,
@@ -2823,8 +4114,8 @@
      "unvan": "Müfettiş Yardımcısı",
      "sayi": 8,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "hukuk, siyasal bilgiler, iktisat, işletme, iktisadî ve idarî bilimler fakülteleri veya denkliği kabul edilen yükseköğretim kurumları",
+     "ogrenimMax": null,
+     "bolum": "hukuk, siyasal bilgiler, iktisat, işletme, iktisadî ve idarî bilimler fakülteleri veya denkliği kabul edilmiş yükseköğretim kurumları",
      "cinsiyet": "farketmez"
     }
    ],
@@ -2836,17 +4127,18 @@
     "tabanPuan": 80
    },
    "yasUst": 35,
-   "ikamet": "yok",
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2026-12-28",
    "sonBasvuru": "2027-01-15",
    "iptal": false,
    "ekSartlar": [
-    "Son beş yıl içinde YDS/e-YDS'den (Almanca, Arapça, Fransızca veya İngilizce) en az 50 puan almış olmak",
-    "01.01.1992 ve daha sonra doğanlar başvurabilecektir"
+    "ÖSYM YDS/e-YDS veya eşdeğer sınavlardan Almanca, Arapça, Fransızca veya İngilizce dillerinden en az 50 puan almış olmak",
+    "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar)"
    ],
-   "ozet": "Vakıflar Genel Müdürlüğü tarafından 8 Müfettiş Yardımcısı alınacaktır. Başvurular lisans mezunu adaylar arasından KPSS P48 ve YDS şartıyla Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 2,
+   "ozet": "Vakıflar Genel Müdürlüğü, 8 Müfettiş Yardımcısı alımı için lisans mezunları arasından Kariyer Kapısı üzerinden başvuru kabul etmektedir.",
+   "v": 3,
    "eklendi": "2026-12-22"
   },
   {
@@ -2857,7 +4149,7 @@
    "ilanNo": "DPB845632",
    "sehir": "KIRŞEHİR",
    "yayim": "2026-12-03",
-   "baslik": "Mucur Belediye Başkanlığından Memur Alım İlanı",
+   "baslik": "Mucur Belediye Başkanlığı Memur Alım İlanı",
    "il": "Kırşehir",
    "ilce": "Mucur",
    "tur": "memur",
@@ -2880,6 +4172,7 @@
     "tabanPuan": 55
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": "2027-01-18",
@@ -2887,10 +4180,10 @@
    "iptal": false,
    "ekSartlar": [
     "En az (B) sınıfı sürücü belgesine sahip olmak",
-    "Lisans düzeyinde belirtilen bölümlerden mezun olmak"
+    "İşletme, İstatistik veya İktisat fakültelerinden mezun olmak"
    ],
-   "ozet": "Mucur Belediye Başkanlığı, 657 sayılı Kanuna tabi istihdam edilmek üzere lisans mezunu 1 memur alacaktır. Başvurular 18-20 Ocak 2027 tarihleri arasında elektronik ortamda veya şahsen/posta yoluyla yapılabilir.",
-   "v": 2,
+   "ozet": "Mucur Belediye Başkanlığı, 1 lisans mezunu memur alacaktır. Başvurular e-posta veya şahsen/posta yoluyla kurumun ilgili adresine yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-03"
   },
   {
@@ -2924,6 +4217,7 @@
     "tabanPuan": 55
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": "2027-01-18",
@@ -2931,10 +4225,10 @@
    "iptal": false,
    "ekSartlar": [
     "En az (B) sınıfı sürücü belgesine sahip olmak",
-    "2026 yılı KPSS P3 puan türünden en az 55 puan almış olmak"
+    "İşletme, İstatistik veya İktisat lisans mezunu olmak"
    ],
-   "ozet": "Mucur Belediye Başkanlığı, 1 lisans mezunu Memur alımı yapacağını duyurmuştur. Başvurular kurum mail adresi veya şahsen/posta yoluyla yapılabilmektedir.",
-   "v": 2,
+   "ozet": "Mucur Belediye Başkanlığı, 1 lisans mezunu memur alımı yapacağını duyurmuştur. Başvurular kurumun e-posta adresi veya şahsen/posta yoluyla yapılabilmektedir.",
+   "v": 3,
    "eklendi": "2026-12-09"
   },
   {
@@ -2945,7 +4239,7 @@
    "ilanNo": "DPB845652",
    "sehir": "NİĞDE",
    "yayim": "2026-12-10",
-   "baslik": "Bozköy Belediye Başkanlığı Zabıta Memuru Alımı",
+   "baslik": "Bozköy Belediye Başkanlığından Zabıta Memuru Alım İlanı",
    "il": "Niğde",
    "ilce": "Çiftlik",
    "tur": "memur",
@@ -2956,7 +4250,7 @@
      "sayi": 1,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "antrenörlük eğitimi, beden eğitimi ve spor öğretmenliği, spor yöneticiliği, egzersiz ve spor bilimleri, rekreasyon, engellilerde beden eğitimi ve spor öğretmenliği, engellilerde egzersiz ve spor bilimleri",
+     "bolum": "Antrenörlük eğitimi, beden eğitimi ve spor öğretmenliği, spor yöneticiliği, egzersiz ve spor bilimleri, rekreasyon, engellilerde beden eğitimi ve spor öğretmenliği, engellilerde egzersiz ve spor bilimleri programları",
      "cinsiyet": "farketmez"
     }
    ],
@@ -2968,7 +4262,8 @@
     "tabanPuan": 65
    },
    "yasUst": 30,
-   "ikamet": "yok",
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
    "basvuruYolu": "Şahsen/Posta",
    "basvuruBaslangic": "2027-01-18",
    "sonBasvuru": "2027-01-20",
@@ -2976,10 +4271,11 @@
    "ekSartlar": [
     "En az (B) sınıfı sürücü belgesine sahip olmak",
     "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak ve boy-kilo şartını taşımak",
-    "Şahsen başvuru esnasında boy ve kilo ölçümü yapılacaktır"
+    "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+    "Şahsen başvuru esnasında boy ve kilo ölçümü yapılması zorunludur"
    ],
-   "ozet": "Niğde Bozköy Belediye Başkanlığı, 1 lisans mezunu antrenörlük/spor bilimleri mezunu zabıta memuru alacak. Başvurular 18-20 Ocak 2027 tarihleri arasında şahsen belediyeye yapılacaktır.",
-   "v": 2,
+   "ozet": "Bozköy Belediye Başkanlığı, lisans mezunu 1 zabıta memuru alımı yapacaktır. Başvurular şahsen Niğde Çiftlik'teki belediye binasına yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-11"
   },
   {
@@ -2991,8 +4287,8 @@
    "sehir": "GAZİANTEP",
    "yayim": "2026-12-14",
    "baslik": "İpekyolu Kalkınma Ajansı Personel Alım İlanı",
-   "il": "Gaziantep",
-   "ilce": "Şehitkamil",
+   "il": "Türkiye geneli",
+   "ilce": null,
    "tur": "sozlesmeli",
    "kadroSayisi": 2,
    "kadrolar": [
@@ -3001,7 +4297,7 @@
      "sayi": 1,
      "ogrenimMin": "lisans",
      "ogrenimMax": null,
-     "bolum": "Mühendislik, İşletme, İktisat, İstatistik, Ekonometri, Çalışma Ekonomisi, Hukuk, Maliye, Kamu Yönetimi, Siyaset Bilimi, Uluslararası İlişkiler",
+     "bolum": "Mühendislik ve İlgili İİBF/SBF Bölümleri",
      "cinsiyet": "farketmez"
     },
     {
@@ -3009,7 +4305,7 @@
      "sayi": 1,
      "ogrenimMin": "lisans",
      "ogrenimMax": null,
-     "bolum": "İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi",
+     "bolum": "İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi",
      "cinsiyet": "farketmez"
     }
    ],
@@ -3039,18 +4335,19 @@
     "tabanPuan": 70
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2027-01-06",
    "sonBasvuru": "2027-01-20",
    "iptal": false,
    "ekSartlar": [
-    "Uzman personel için YDS'den en az C düzeyinde puan almış olmak",
-    "Her aday yalnızca bir pozisyon için başvuru yapabilir",
-    "Askerlikle ilgisi bulunmamak"
+    "Uzman personel için en az C seviyesi YDS şartı",
+    "2025 veya 2026 KPSS puanı",
+    "Her aday yalnızca bir pozisyona başvurabilir"
    ],
-   "ozet": "İpekyolu Kalkınma Ajansı, Gaziantep ve bölge illerinde görevlendirmek üzere lisans mezunu 1 Uzman ve 1 Destek Personeli alımı yapacaktır. Başvurular Kariyer Kapısı üzerinden online olarak yapılacaktır.",
-   "v": 2,
+   "ozet": "İpekyolu Kalkınma Ajansı, KPSS ve YDS şartlarıyla 1 uzman ve 1 büro görevlisi alımı için Kariyer Kapısı üzerinden başvuru kabul etmektedir.",
+   "v": 3,
    "eklendi": "2026-12-15"
   },
   {
@@ -3072,15 +4369,15 @@
      "sayi": 1,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "İnşaat Mühendisliği",
+     "bolum": "İnşaat mühendisliği",
      "cinsiyet": "farketmez"
     },
     {
-     "unvan": "Mühendis (Harita/Jeodezi)",
+     "unvan": "Mühendis (Harita)",
      "sayi": 1,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "Jeodezi ve Fotogrametri Mühendisliği, Jeodezi ve Haritacılık Mühendisliği, Harita Mühendisliği, Geomatik Mühendisliği",
+     "bolum": "Jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık mühendisliği, harita mühendisliği, geomatik mühendisliği",
      "cinsiyet": "farketmez"
     }
    ],
@@ -3092,17 +4389,17 @@
     "tabanPuan": 70
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": "2027-01-20",
    "sonBasvuru": "2027-01-22",
    "iptal": false,
    "ekSartlar": [
-    "En az (B) sınıfı sürücü belgesine sahip olmak",
-    "2026 yılı KPSS P3 puan türünden en az 70 puan almış olmak"
+    "En az (B) sınıfı sürücü belgesine sahip olmak"
    ],
-   "ozet": "Emirdağ Belediye Başkanlığı, 2 inşaat ve harita mühendisi alacaktır. Lisans mezunu ve en az 70 KPSS P3 puanı olan adaylar, kurumun e-posta adresine veya şahsen/posta yoluyla başvurabilir.",
-   "v": 2,
+   "ozet": "Emirdağ Belediye Başkanlığı, lisans mezunu 2 mühendis alımı yapacaktır. Başvurular e-posta veya şahsen/posta yoluyla kurumun ilgili adresine yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-21"
   },
   {
@@ -3113,7 +4410,7 @@
    "ilanNo": "DPB845651",
    "sehir": "KARABÜK",
    "yayim": "2026-12-10",
-   "baslik": "Safranbolu Belediye Başkanlığı Sözleşmeli Şehir Plancısı Alımı",
+   "baslik": "Safranbolu Belediye Başkanlığı Sözleşmeli Personel Alımı",
    "il": "Karabük",
    "ilce": "Safranbolu",
    "tur": "sozlesmeli",
@@ -3136,6 +4433,7 @@
     "tabanPuan": 70
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": "2027-01-25",
@@ -3143,10 +4441,10 @@
    "iptal": false,
    "ekSartlar": [
     "En az (B) sınıfı sürücü belgesine sahip olmak",
-    "657 sayılı Kanun'un 48. maddesindeki genel şartları taşımak"
+    "2026 yılı KPSS (B) grubu sınavından ilgili puan türünden en az 70 puan almış olmak"
    ],
-   "ozet": "Safranbolu Belediye Başkanlığı, Şehir ve Bölge Planlama lisans mezunu 1 sözleşmeli Şehir Plancısı alacaktır. Başvurular e-posta veya şahsen/posta yoluyla kurumun ilgili adresine yapılacaktır.",
-   "v": 2,
+   "ozet": "Safranbolu Belediye Başkanlığı, 1 Şehir Plancısı kadrosu için lisans mezunu, KPSS P3 puanı en az 70 olan sözleşmeli personel alacaktır. Başvurular kurumun e-posta adresine veya şahsen/posta yoluyla yapılabilir.",
+   "v": 3,
    "eklendi": "2026-12-11"
   },
   {
@@ -3180,6 +4478,7 @@
     "tabanPuan": 65
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": "2027-01-25",
@@ -3188,8 +4487,8 @@
    "ekSartlar": [
     "En az (B) sınıfı sürücü belgesine sahip olmak"
    ],
-   "ozet": "Adıyaman Belediye Başkanlığı, lisans mezunu 3 Mimar kadrosu için memur alımı yapacaktır. Başvurular e-posta veya şahsen/posta yoluyla kurumun ilgili adresine yapılacaktır.",
-   "v": 2,
+   "ozet": "Adıyaman Belediye Başkanlığı, 3 Mimar kadrosu için lisans mezunu ve KPSS P3 puanı en az 65 olan memur alımı yapacaktır. Başvurular kurum sitesi mail adresi üzerinden veya şahsen/posta yoluyla yapılabilmektedir.",
+   "v": 3,
    "eklendi": "2026-12-18"
   },
   {
@@ -3211,7 +4510,7 @@
      "sayi": 91,
      "ogrenimMin": "onlisans",
      "ogrenimMax": "onlisans",
-     "bolum": "İtfaiyecilik ve Yangın Güvenliği, İtfaiyecilik ve Sivil Savunma, Sivil Savunma ve İtfaiyecilik",
+     "bolum": "İtfaiyecilik ve Sivil Savunma ön lisans programları",
      "cinsiyet": "erkek"
     },
     {
@@ -3219,7 +4518,7 @@
      "sayi": 6,
      "ogrenimMin": "onlisans",
      "ogrenimMax": "onlisans",
-     "bolum": "Mekatronik, Mekatronik Teknolojisi, Otomotiv Teknolojisi, Oto Elektrik-Elektronik, Motor, Makine Motor",
+     "bolum": "Mekatronik, Otomotiv, Makine Motor ön lisans",
      "cinsiyet": "erkek"
     },
     {
@@ -3227,7 +4526,7 @@
      "sayi": 3,
      "ogrenimMin": "onlisans",
      "ogrenimMax": "onlisans",
-     "bolum": "Elektronik Haberleşme Teknolojisi, Elektronik Haberleşme, Haberleşme, Haberleşme Teknolojisi",
+     "bolum": "Elektronik Haberleşme, Haberleşme ön lisans",
      "cinsiyet": "erkek"
     }
    ],
@@ -3239,20 +4538,19 @@
     "tabanPuan": 65
    },
    "yasUst": 30,
-   "ikamet": "yok",
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
    "basvuruYolu": "Şahsen/Posta",
    "basvuruBaslangic": "2027-01-25",
    "sonBasvuru": "2027-01-29",
    "iptal": false,
    "ekSartlar": [
-    "En az (C) veya (B) sınıfı sürücü belgesi",
-    "Erkeklerde en az 1.67 m boy, boy-kilo şartı",
-    "30 yaşını doldurmamış olmak",
-    "Kapalı mekan, dar alan ve yükseklik fobisi olmamak",
-    "Askerlikle ilişiği olmamak"
+    "En az B veya C sınıfı sürücü belgesi",
+    "Erkeklerde en az 1.67 m boy ve boy-kilo şartı",
+    "Kapalı mekan ve yükseklik fobisi olmamak"
    ],
-   "ozet": "Konya Büyükşehir Belediyesi bünyesinde 657 sayılı Kanuna tabi istihdam edilmek üzere ön lisans mezunu 100 erkek itfaiye eri alımı yapılacaktır. Başvurular şahsen yapılacaktır.",
-   "v": 2,
+   "ozet": "Konya Büyükşehir Belediyesi, ön lisans mezunu 100 erkek itfaiye eri alımı için şahsen başvuru alacaktır.",
+   "v": 3,
    "eklendi": "2026-12-21"
   },
   {
@@ -3262,18 +4560,18 @@
    "kurum": "GELİR İDARESİ BAŞKANLIĞI",
    "ilanNo": "DPB845623",
    "sehir": "ANKARA",
-   "yayim": null,
+   "yayim": "2026-12-01",
    "baslik": "Gelir İdaresi Başkanlığı Devlet Gelir Uzman Yardımcısı Alım İlanı",
    "il": "Ankara",
    "ilce": null,
-   "tur": "memur",
+   "tur": "sozlesmeli",
    "kadroSayisi": 40,
    "kadrolar": [
     {
      "unvan": "Devlet Gelir Uzman Yardımcısı",
      "sayi": 40,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
+     "ogrenimMax": null,
      "bolum": "hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri",
      "cinsiyet": "farketmez"
     }
@@ -3291,19 +4589,19 @@
     "tabanPuan": 70
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
-   "basvuruYolu": "Kurum sitesi",
+   "basvuruYolu": "ÖSYM",
    "basvuruBaslangic": "2027-01-13",
    "sonBasvuru": "2027-02-03",
    "iptal": false,
    "ekSartlar": [
-    "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-    "Belirtilen lisans fakültelerinden mezun olmak",
-    "2025 veya 2026 yılı KPSS'den en az 70 puan almış olmak",
-    "Ocak 2027 itibarıyla 35 yaşını doldurmamış olmak"
+    "657 sayılı Kanun 48. madde genel şartlarını taşımak",
+    "ÖSYM tarafından yapılacak yazılı ve sözlü sınava katılmak",
+    "Sınavın yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak"
    ],
-   "ozet": "Gelir İdaresi Başkanlığı merkez teşkilatına 40 Devlet Gelir Uzman Yardımcısı alınacaktır. Başvurular ÖSYM üzerinden yapılacak olup, adayların ilgili lisans bölümlerinden mezun ve 2025/2026 KPSS'den en az 70 puan almış olması gerekmektedir.",
-   "v": 2,
+   "ozet": "Gelir İdaresi Başkanlığı merkez teşkilatına 40 Devlet Gelir Uzman Yardımcısı alınacaktır. İlgili lisans mezunları, belirtilen KPSS puan türlerinden en az 70 puan alarak ÖSYM üzerinden başvurabilirler.",
+   "v": 3,
    "eklendi": "2026-11-30"
   },
   {
@@ -3314,18 +4612,18 @@
    "ilanNo": "DPB845686",
    "sehir": "Plancısı\tTH\t5\t3\t-Lisans düzeyinde eğitim veren fakültelerin Şehir ve Bölge Planlama lisans programından mezun olmak,",
    "yayim": "2026-12-19",
-   "baslik": "Konya Büyükşehir Belediye Başkanlığı Memur Alım İlanı",
+   "baslik": "Konya Büyükşehir Belediyesi Memur Alım İlanı",
    "il": "Konya",
    "ilce": null,
    "tur": "memur",
-   "kadroSayisi": 116,
+   "kadroSayisi": 132,
    "kadrolar": [
     {
      "unvan": "Mühendis",
-     "sayi": 49,
+     "sayi": 55,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "Bilgisayar, yazılım, yapay zeka, çevre, elektrik-elektronik, elektronik ve haberleşme, elektrik, endüstri, harita, inşaat, kimya, makine mühendisliği",
+     "bolum": "Çeşitli mühendislik programları",
      "cinsiyet": "farketmez"
     },
     {
@@ -3333,7 +4631,7 @@
      "sayi": 12,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "Mimarlık, iç mimarlık, peyzaj mimarlığı, şehir ve bölge planlama",
+     "bolum": "Mimarlık, İç Mimarlık, Peyzaj Mimarlığı, Şehir ve Bölge Planlama",
      "cinsiyet": "farketmez"
     },
     {
@@ -3341,7 +4639,7 @@
      "sayi": 2,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "İngilizce mütercim ve tercümanlık",
+     "bolum": "İngilizce Mütercim ve Tercümanlık",
      "cinsiyet": "farketmez"
     },
     {
@@ -3349,7 +4647,7 @@
      "sayi": 28,
      "ogrenimMin": "onlisans",
      "ogrenimMax": "onlisans",
-     "bolum": "Bilgisayar programcılığı, çevre, elektrik, harita, inşaat, makine önlisans programları",
+     "bolum": "Çeşitli teknik önlisans programları",
      "cinsiyet": "farketmez"
     },
     {
@@ -3357,7 +4655,7 @@
      "sayi": 52,
      "ogrenimMin": "onlisans",
      "ogrenimMax": "lisans",
-     "bolum": "Kamu yönetimi, siyaset bilimi, işletme, iktisat, mahalli idareler, adalet, hukuk büro yönetimi ve sekreterliği",
+     "bolum": "İlgili lisans ve önlisans programları",
      "cinsiyet": "farketmez"
     }
    ],
@@ -3370,17 +4668,19 @@
     "tabanPuan": 60
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": "2027-02-09",
    "sonBasvuru": "2027-02-11",
    "iptal": false,
    "ekSartlar": [
-    "En az (B) sınıfı sürücü belgesine sahip olmak",
-    "Tercüman kadrosu için YDS (İngilizce) en az (A) düzeyinde puan almış olmak"
+    "En az B sınıfı sürücü belgesi",
+    "Tercüman için YDS A düzey İngilizce",
+    "Belirtilen KPSS taban puanını almış olmak"
    ],
-   "ozet": "Konya Büyükşehir Belediye Başkanlığı, farklı lisans ve önlisans mezuniyetlerine sahip 116 memur alacak. Başvurular Kurumun internet sitesi üzerinden elektronik ortamda yapılacaktır.",
-   "v": 2,
+   "ozet": "Konya Büyükşehir Belediyesi, KPSS puanı ile lisans ve önlisans mezunu 132 memur alımı için 9-11 Şubat 2027 tarihleri arasında internet üzerinden başvuru alacaktır.",
+   "v": 3,
    "eklendi": "2026-12-21"
   },
   {
@@ -3391,8 +4691,8 @@
    "ilanNo": "DPB845680",
    "sehir": "MERSİN",
    "yayim": "2026-12-18",
-   "baslik": "Mersin Büyükşehir Belediye Başkanlığı 40 Zabıta Memuru Alım İlanı",
-   "il": "Mersin",
+   "baslik": "Mersin Büyükşehir Belediyesi 40 İtfaiye Eri Alım İlanı",
+   "il": "MERSİN",
    "ilce": null,
    "tur": "memur",
    "kadroSayisi": 40,
@@ -3401,8 +4701,8 @@
      "unvan": "İtfaiye Eri",
      "sayi": 40,
      "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
-     "bolum": "İtfaiyecilik ve Sivil Savunma, İtfaiyecilik ve Yangın Güvenliği, Sivil Savunma ve İtfaiyecilik",
+     "ogrenimMax": null,
+     "bolum": "İtfaiyecilik ve Sivil Savunma veya benzeri önlisans",
      "cinsiyet": "farketmez"
     }
    ],
@@ -3414,34 +4714,33 @@
     "tabanPuan": 60
    },
    "yasUst": 30,
-   "ikamet": "yok",
-   "basvuruYolu": "Kurum sitesi",
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Şahsen/Posta",
    "basvuruBaslangic": "2027-02-15",
    "sonBasvuru": "2027-02-19",
    "iptal": false,
    "ekSartlar": [
-    "En az (C) sınıfı sürücü belgesine sahip olmak",
-    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak ve boy-kilo şartını taşımak",
-    "Kapalı mekân, dar alan ve yükseklik fobisi olmamak",
-    "Şahsen başvuru esnasında boy ve kilo ölçümü yapılacaktır",
-    "Askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş/yapmış/ertelenmiş olmak"
+    "En az C sınıfı sürücü belgesi sahibi olmak",
+    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak",
+    "Kapalı mekan ve yükseklik fobisi olmamak"
    ],
-   "ozet": "Mersin Büyükşehir Belediyesi, İtfaiyecilik ve Sivil Savunma benzeri önlisans bölümlerinden mezun, KPSS P93 puan türünden en az 60 alan 40 itfaiye eri alacaktır. Başvurular kurumun internet sitesinden form doldurularak şahsen yapılacaktır.",
-   "v": 2,
+   "ozet": "Mersin Büyükşehir Belediyesi, KPSS P93 puanıyla 40 itfaiye eri alımı için 15-19 Şubat 2027 tarihleri arasında şahsen başvuru alacaktır.",
+   "v": 3,
    "eklendi": "2026-12-18"
   },
   {
    "id": "2329129",
-   "url": "https://www.ilan.gov.tr/ilan/2329129/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-vergi-denetim-kurulu-baskanligi",
+   "url": "https://www.ilan.gov.tr/ilan/2329129/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-vergi-denetim-kurulu-baskanligi-100-vergi-mufettis-yardimcisi-alacak",
    "kaynak": "ilan.gov.tr",
    "kurum": "T.C. HAZİNE VE MALİYE BAKANLIĞI VERGİ DENETİM KURULU BAŞKANLIĞI",
    "ilanNo": "DPB845678",
    "sehir": "ANKARA",
    "yayim": "2026-12-17",
-   "baslik": "Vergi Müfettiş Yardımcılığı Giriş Sınavı",
-   "il": "Ankara",
+   "baslik": "Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı 100 Vergi Müfettiş Yardımcısı Alımı",
+   "il": "Türkiye geneli",
    "ilce": null,
-   "tur": "memur",
+   "tur": "sozlesmeli",
    "kadroSayisi": 100,
    "kadrolar": [
     {
@@ -3464,9 +4763,6 @@
    "kpss": {
     "gerekli": true,
     "puanTurleri": [
-     "KPSSP1",
-     "KPSSP2",
-     "KPSSP3",
      "KPSSP17",
      "KPSSP18",
      "KPSSP22",
@@ -3474,11 +4770,15 @@
      "KPSSP27",
      "KPSSP28",
      "KPSSP47",
-     "KPSSP48"
+     "KPSSP48",
+     "KPSSP1",
+     "KPSSP2",
+     "KPSSP3"
     ],
     "tabanPuan": 80
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "yok",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": "2027-03-01",
@@ -3486,12 +4786,11 @@
    "iptal": false,
    "ekSartlar": [
     "Erkek adaylar için askerlikle ilişiği olmamak",
-    "Daha önce Vergi Müfettiş Yardımcılığı Giriş Sınavı’na katılmamış veya en fazla iki kez katılmış olmak",
-    "Sağlıkla ilgili görevini devamlı yapmaya engel bir durumu olmamak",
-    "İlgili KPSS puan türlerinden 80 ve üzeri alıp sıralamada kontenjana (400 veya 100 aday) girmek"
+    "Daha önce Vergi Müfettiş Yardımcılığı Giriş Sınavı'na en fazla iki kez katılmış olmak",
+    "Yazılı sınavın yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak"
    ],
-   "ozet": "Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı bünyesinde istihdam edilmek üzere, belirtilen fakülte ve mühendislik bölümlerinden mezun 100 Vergi Müfettiş Yardımcısı alınacaktır. Başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılacaktır.",
-   "v": 2,
+   "ozet": "Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı bünyesinde istihdam edilmek üzere, ilgili lisans bölümlerinden mezun 100 Vergi Müfettiş Yardımcısı alınacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-17"
   },
   {
@@ -3510,27 +4809,51 @@
    "kadrolar": [
     {
      "unvan": "Zabıta Memuru",
-     "sayi": 11,
+     "sayi": 9,
      "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": "Mesleki ve teknik lise alanları",
-     "cinsiyet": "farketmez"
+     "ogrenimMax": null,
+     "bolum": "Mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanı",
+     "cinsiyet": "erkek"
     },
     {
      "unvan": "Zabıta Memuru",
-     "sayi": 10,
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": "Mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanı",
+     "cinsiyet": "kadin"
+    },
+    {
+     "unvan": "Zabıta Memuru",
+     "sayi": 8,
      "ogrenimMin": "onlisans",
-     "ogrenimMax": "onlisans",
+     "ogrenimMax": null,
      "bolum": "Herhangi bir önlisans programı",
-     "cinsiyet": "farketmez"
+     "cinsiyet": "erkek"
     },
     {
      "unvan": "Zabıta Memuru",
-     "sayi": 10,
+     "sayi": 2,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": null,
+     "bolum": "Herhangi bir önlisans programı",
+     "cinsiyet": "kadin"
+    },
+    {
+     "unvan": "Zabıta Memuru",
+     "sayi": 8,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "İktisat, İşletme, Maliye, Kamu Yönetimi vb.",
-     "cinsiyet": "farketmez"
+     "ogrenimMax": null,
+     "bolum": "İktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, kamu yönetimi, yerel yönetimler, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler",
+     "cinsiyet": "erkek"
+    },
+    {
+     "unvan": "Zabıta Memuru",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "İktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, kamu yönetimi, yerel yönetimler, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler",
+     "cinsiyet": "kadin"
     }
    ],
    "kpss": {
@@ -3543,28 +4866,31 @@
     "tabanPuan": 65
    },
    "yasUst": 30,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Şahsen/Posta",
    "basvuruBaslangic": "2027-03-15",
    "sonBasvuru": "2027-03-19",
    "iptal": false,
    "ekSartlar": [
-    "En az B veya A2 sürücü belgesine sahip olmak",
-    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak",
-    "Sınav tarihinde 30 yaşını doldurmamış olmak"
+    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak ve boy-kilo şartını sağlamak",
+    "Ehliyet şartı (unvana göre (A2) veya (B) sınıfı sürücü belgesi)",
+    "Askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş/yapmış olmak",
+    "Sadece şahsen başvuru kabul edilmektedir"
    ],
-   "ozet": "Kadıköy Belediyesi, 2026 KPSS puanı ile lise, önlisans ve lisans mezunu 30 zabıta memuru alımı için şahsen başvuru kabul etmektedir.",
-   "v": 2,
+   "ozet": "Kadıköy Belediye Başkanlığı bünyesinde istihdam edilmek üzere lise, önlisans ve lisans mezunu 30 zabıta memuru alınacaktır. Başvurular 15-19 Mart 2027 tarihlerinde şahsen yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-21"
   },
   {
    "id": "2305858",
    "url": "https://www.ilan.gov.tr/ilan/2305858/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iptal-ilani-bozkoy-belediye-baskanligi-",
+   "kaynak": "ilan.gov.tr",
    "kurum": "BOZKÖY BELEDİYE BŞK.",
    "ilanNo": "DPB845608",
    "sehir": "NİĞDE",
    "yayim": "2026-11-27",
-   "baslik": "Bozköy Belediye Başkanlığı İtfaiye Eri Alımı İptal Duyurusu",
+   "baslik": "Bozköy Belediye Başkanlığı İtfaiye Eri Alımı İptal İlanı",
    "il": "Niğde",
    "ilce": "Bozköy",
    "tur": "memur",
@@ -3580,19 +4906,20 @@
     }
    ],
    "kpss": {
-    "gerekli": true,
+    "gerekli": false,
     "puanTurleri": [],
     "tabanPuan": null
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": null,
    "sonBasvuru": null,
    "iptal": true,
    "ekSartlar": [],
-   "ozet": "Bozköy Belediye Başkanlığı tarafından 08.11.2026 tarihinde Resmî Gazete'de yayımlanan itfaiye eri alımı ilanı iptal edilmiştir.",
-   "v": 2,
+   "ozet": "Bozköy Belediye Başkanlığı tarafından daha önce yayımlanan itfaiye eri alımı ilanı iptal edilmiştir.",
+   "v": 3,
    "eklendi": "2026-11-28"
   },
   {
@@ -4040,14 +5367,15 @@
     "tabanPuan": null
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": null,
    "sonBasvuru": null,
    "iptal": true,
    "ekSartlar": [],
-   "ozet": "Mucur Belediye Başkanlığı memur alımı ilanına ilişkin başvuru, sınav ve değerlendirme süreçlerini içeren bir düzeltme duyurusudur.",
-   "v": 2,
+   "ozet": "Mucur Belediye Başkanlığı tarafından daha önce yayımlanan memur alım ilanına ilişkin bazı maddelerin düzeltilmesini içeren duyurudur.",
+   "v": 3,
    "eklendi": "2026-12-07"
   },
   {
@@ -4058,66 +5386,58 @@
    "ilanNo": "DPB845663",
    "sehir": "ANKARA",
    "yayim": "2026-12-14",
-   "baslik": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alımı",
-   "il": "Ankara",
+   "baslik": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı 4/B Sözleşmeli Personel Alımı",
+   "il": "Türkiye geneli",
    "ilce": null,
    "tur": "sozlesmeli",
    "kadroSayisi": 255,
    "kadrolar": [
     {
-     "unvan": "Avukat",
-     "sayi": 4,
+     "unvan": "Avukat, Mühendis, Diyetisyen",
+     "sayi": 7,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Hukuk",
+     "ogrenimMax": null,
+     "bolum": "İlgili lisans programları",
      "cinsiyet": "farketmez"
     },
     {
-     "unvan": "Mühendis",
-     "sayi": 2,
+     "unvan": "Büro Personeli (Lisans)",
+     "sayi": 15,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Elektrik / Makine Mühendisliği",
+     "ogrenimMax": null,
+     "bolum": "İşletme, İktisat, Bilgi ve Belge Yönetimi vb.",
      "cinsiyet": "farketmez"
     },
     {
-     "unvan": "Diyetisyen",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Beslenme ve Diyetetik",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Büro Personeli",
-     "sayi": 33,
+     "unvan": "Büro Personeli (Ön Lisans)",
+     "sayi": 28,
      "ogrenimMin": "onlisans",
-     "ogrenimMax": "lisans",
-     "bolum": "İşletme, İktisat, Maliye, Büro Yönetimi vb.",
+     "ogrenimMax": null,
+     "bolum": "İnsan Kaynakları, Büro Yönetimi, Muhasebe vb.",
      "cinsiyet": "farketmez"
     },
     {
      "unvan": "Teknisyen",
      "sayi": 20,
      "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": "Mesleki ve teknik lise ilgili alanlar",
+     "ogrenimMax": null,
+     "bolum": "Ortaöğretim ilgili alanları",
      "cinsiyet": "farketmez"
     },
     {
      "unvan": "Koruma ve Güvenlik Görevlisi",
      "sayi": 60,
      "ogrenimMin": "lise",
-     "ogrenimMax": "onlisans",
-     "bolum": "null",
+     "ogrenimMax": null,
+     "bolum": null,
      "cinsiyet": "farketmez"
     },
     {
-     "unvan": "Destek Personeli",
-     "sayi": 133,
+     "unvan": "Destek Personeli (Şoför, Temizlik, Aşçı)",
+     "sayi": 125,
      "ogrenimMin": "lise",
-     "ogrenimMax": "onlisans",
-     "bolum": "Şoför, Temizlik, Aşçı",
+     "ogrenimMax": null,
+     "bolum": null,
      "cinsiyet": "farketmez"
     }
    ],
@@ -4131,19 +5451,19 @@
     "tabanPuan": 60
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": null,
    "sonBasvuru": null,
    "iptal": false,
    "ekSartlar": [
-    "Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak",
-    "2026 yılı KPSS puanına sahip olmak",
-    "Vardiyalı çalışmaya engel durumu bulunmamak",
-    "Avukatlar için avukatlık ruhsatnamesine sahip olmak"
+    "35 yaşını doldurmamış olmak",
+    "Vardiyalı çalışmaya engel durumu olmamak",
+    "2026 yılı KPSS puanına sahip olmak"
    ],
-   "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı merkez ve İstanbul birimlerinde istihdam edilmek üzere 255 sözleşmeli personel alacaktır. Alım KPSS puanı ve sözlü/uygulamalı sınav ile yapılacaktır.",
-   "v": 2,
+   "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı bünyesinde istihdam edilmek üzere 255 sözleşmeli personel alınacaktır.",
+   "v": 3,
    "eklendi": "2026-12-15"
   },
   {
@@ -4154,7 +5474,7 @@
    "ilanNo": "DPB845667",
    "sehir": "ANKARA",
    "yayim": "2026-12-15",
-   "baslik": "Adalet Bakanlığı Sözleşmeli Bilişim Personeli Alımı",
+   "baslik": "Adalet Bakanlığı Sözleşmeli Bilişim Personeli Alım İlanı",
    "il": "Ankara",
    "ilce": null,
    "tur": "sozlesmeli",
@@ -4164,24 +5484,24 @@
      "unvan": "Kıdemli DevOps Mühendisi",
      "sayi": null,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Endüstri Mühendisliği",
+     "ogrenimMax": null,
+     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Endüstri Mühendisliği veya ilgili mühendislik/fen-edebiyat/eğitim fakültesi bölümleri",
      "cinsiyet": "farketmez"
     },
     {
      "unvan": "Kıdemli Java Yazılım Geliştirme Uzmanı",
      "sayi": null,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Endüstri Mühendisliği",
+     "ogrenimMax": null,
+     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Endüstri Mühendisliği veya ilgili mühendislik/fen-edebiyat/eğitim fakültesi bölümleri",
      "cinsiyet": "farketmez"
     },
     {
      "unvan": "Kıdemli Oracle Veri Tabanı Uzmanı",
      "sayi": null,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Endüstri Mühendisliği",
+     "ogrenimMax": null,
+     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Endüstri Mühendisliği veya ilgili mühendislik/fen-edebiyat/eğitim fakültesi bölümleri",
      "cinsiyet": "farketmez"
     }
    ],
@@ -4191,19 +5511,20 @@
     "tabanPuan": null
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": null,
    "sonBasvuru": null,
    "iptal": false,
    "ekSartlar": [
-    "En az 3 veya 5 yıl mesleki tecrübe şartı",
+    "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
+    "En az 3 veya 5 yıl mesleki tecrübe sahibi olmak",
     "Güncel programlama dillerinden en az ikisini bildiğini belgelemek",
-    "657 sayılı Kanunun 48. maddesindeki genel şartları taşımak",
-    "Pozisyonlara göre özel teknik şartlar ve tecrübeler"
+    "Pozisyonlara göre özel teknik şartları ve tecrübeleri sağlamak"
    ],
-   "ozet": "Adalet Bakanlığı Bilgi İşlem Genel Müdürlüğü bünyesinde istihdam edilmek üzere sözlü sınav sonucuna göre 22 sözleşmeli bilişim personeli alınacaktır.",
-   "v": 2,
+   "ozet": "Adalet Bakanlığı bünyesinde istihdam edilmek üzere sözlü sınav sonucuna göre toplam 22 sözleşmeli bilişim personeli alınacaktır.",
+   "v": 3,
    "eklendi": "2026-12-16"
   },
   {
@@ -4224,24 +5545,24 @@
      "unvan": "Kıdemli Yazılım Uzmanı",
      "sayi": 4,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği",
+     "ogrenimMax": null,
+     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği veya denk bölümler",
      "cinsiyet": "farketmez"
     },
     {
      "unvan": "Kıdemli Yapay Zekâ Uzmanı",
      "sayi": 1,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği",
+     "ogrenimMax": null,
+     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği veya denk bölümler",
      "cinsiyet": "farketmez"
     },
     {
      "unvan": "Kıdemli Sızma Testi Uzmanı",
      "sayi": 1,
      "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği",
+     "ogrenimMax": null,
+     "bolum": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Endüstri Mühendisliği veya denk bölümler",
      "cinsiyet": "farketmez"
     }
    ],
@@ -4253,19 +5574,20 @@
     "tabanPuan": null
    },
    "yasUst": null,
+   "ozelGrup": null,
    "ikamet": "yok",
-   "basvuruYolu": "Kurum sitesi",
+   "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": null,
    "sonBasvuru": null,
    "iptal": false,
    "ekSartlar": [
-    "En az 5 yıllık mesleki tecrübe sahibi olmak",
+    "En az 5 yıllık mesleki tecrübeye sahip olmak",
     "Güncel programlama dillerinden en az ikisini bildiğini belgelemek",
-    "YDS veya dengi yabancı dil puanı bulunmak",
-    "Erkek adaylar için askerlikle ilişiği olmamak"
+    "Erkek adaylar için askerlikle ilişiği olmamak",
+    "YDS veya dengi yabancı dil belgesine sahip olmak"
    ],
-   "ozet": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Genel Müdürlüğü bünyesinde istihdam edilmek üzere farklı unvanlarda 9 sözleşmeli bilişim personeli alınacaktır. Başvurular KPSS ve YDS puan sıralamasına göre mülakata çağrılarak gerçekleştirilecektir.",
-   "v": 2,
+   "ozet": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Genel Müdürlüğü bünyesinde istihdam edilmek üzere farklı unvanlarda 9 sözleşmeli bilişim personeli alınacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-17"
   },
   {
@@ -4276,14 +5598,14 @@
    "ilanNo": "DPB845692",
    "sehir": "ANKARA",
    "yayim": "2026-12-20",
-   "baslik": "8. Dönem PAEM Sivil Kaynaklı Öğrenci Alımı",
-   "il": "Ankara",
+   "baslik": "8. Dönem PAEM Sivil Kaynaklı Adayların Giriş Sınavı İlanı",
+   "il": "Türkiye geneli",
    "ilce": null,
    "tur": "sozlesmeli",
    "kadroSayisi": 75,
    "kadrolar": [
     {
-     "unvan": "Komiser Yardımcısı Adayı (Öğrenci)",
+     "unvan": "Komiser Yardımcısı Adayı",
      "sayi": 15,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
@@ -4291,7 +5613,7 @@
      "cinsiyet": "farketmez"
     },
     {
-     "unvan": "Komiser Yardımcısı Adayı (Öğrenci)",
+     "unvan": "Komiser Yardımcısı Adayı",
      "sayi": 15,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
@@ -4299,19 +5621,19 @@
      "cinsiyet": "farketmez"
     },
     {
-     "unvan": "Komiser Yardımcısı Adayı (Öğrenci)",
+     "unvan": "Komiser Yardımcısı Adayı",
      "sayi": 15,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "Siyasal Bilgiler ve İİBF",
+     "bolum": "Siyasal Bilgiler/İktisadi ve İdari Bilimler Fakültesi",
      "cinsiyet": "farketmez"
     },
     {
-     "unvan": "Komiser Yardımcısı Adayı (Öğrenci)",
+     "unvan": "Komiser Yardımcısı Adayı",
      "sayi": 30,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "Diğer Fakülteler ve Bölümler",
+     "bolum": "Diğer Fakülteler/Bölümler",
      "cinsiyet": "farketmez"
     }
    ],
@@ -4323,18 +5645,21 @@
     "tabanPuan": 65
    },
    "yasUst": 28,
-   "ikamet": "belirsiz",
+   "ozelGrup": null,
+   "ikamet": "yok",
    "basvuruYolu": "Kurum sitesi",
    "basvuruBaslangic": null,
    "sonBasvuru": null,
    "iptal": false,
    "ekSartlar": [
-    "28 yaşından gün almamış olmak",
-    "Silah taşımaya hukuki engeli bulunmamak",
-    "Güvenlik soruşturması olumlu olmak"
+    "2025 veya 2026 yılı KPSS P3 puan türünden en az 65 almış olmak",
+    "Sınavın yapıldığı yılın 1 Ocak tarihi itibarıyla 28 yaşından gün almamış olmak",
+    "Silah taşımaya veya silahlı görev yapmaya hukuki engeli bulunmamak",
+    "Emniyet Teşkilatı Sağlık Şartları Yönetmeliği hükümlerini taşımak",
+    "Güvenlik soruşturması ve arşiv araştırması olumlu olmak"
    ],
-   "ozet": "Polis Akademisi Başkanlığı 75 lisans mezunu öğrenci alımı yapacak olup başvurular kurum sitesinden duyurulacaktır.",
-   "v": 2,
+   "ozet": "Emniyet Genel Müdürlüğü Polis Akademisi Başkanlığı, lisans mezunları arasından 60 erkek ve 15 kadın olmak üzere toplam 75 Komiser Yardımcısı adayı alacaktır. Başvurular Polis Akademisi resmi internet sitesinden duyurulan takvime göre yapılacaktır.",
+   "v": 3,
    "eklendi": "2026-12-21"
   },
   {
@@ -4345,8 +5670,8 @@
    "ilanNo": "DPB845688",
    "sehir": "İSTANBUL",
    "yayim": "2026-12-21",
-   "baslik": "Kıyı Emniyeti Genel Müdürlüğü Daimi İşçi Alımı",
-   "il": "İstanbul",
+   "baslik": "Kıyı Emniyeti Genel Müdürlüğü Daimi İşçi Alım İlanı",
+   "il": "Türkiye geneli",
    "ilce": null,
    "tur": "isci",
    "kadroSayisi": 12,
@@ -4380,7 +5705,7 @@
      "sayi": 1,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "Denizcilik alanında lisans düzeyinde eğitim veren bölümler",
+     "bolum": "Denizcilik alanındaki lisans programları",
      "cinsiyet": "farketmez"
     }
    ],
@@ -4393,22 +5718,57 @@
     "tabanPuan": null
    },
    "yasUst": 36,
+   "ozelGrup": null,
    "ikamet": "il",
    "basvuruYolu": "İŞKUR",
    "basvuruBaslangic": null,
    "sonBasvuru": null,
    "iptal": false,
    "ekSartlar": [
-    "En az Gemici veya Yağcı gemiadamı yeterlilik belgesi",
-    "CE sürücü ehliyeti (şoför için)",
-    "Uzakyol Kaptanı yeterlilik belgesi (operatör için)",
-    "Güvenlik soruşturması ve arşiv araştırmasının olumlu gelmesi",
-    "Deniz hizmeti tecrübesi"
+    "Gemici veya Yağcı gemiadamı yeterlilik belgesi",
+    "CE sürücü ehliyeti (Tahlisiyeci-Şoför için)",
+    "Uzakyol Kaptanı yeterlilik belgesi (Deniz Trafik Operatörü için)",
+    "YDS en az 60 puan veya denk yabancı dil belgesi",
+    "Güvenlik soruşturması ve arşiv araştırmasının olumlu gelmesi"
    ],
-   "ozet": "Kıyı Emniyeti Genel Müdürlüğü bünyesinde istihdam edilmek üzere İŞKUR üzerinden farklı unvanlarda toplam 12 daimi işçi alınacaktır.",
-   "v": 2,
+   "ozet": "Kıyı Emniyeti Genel Müdürlüğü bünyesinde istihdam edilmek üzere ön lisans ve lisans mezunu toplam 12 daimi işçi alınacaktır. Başvurular Türkiye İş Kurumu (İŞKUR) üzerinden yapılmaktadır.",
+   "v": 3,
    "eklendi": "2026-12-21",
-   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=8wqKpe1J5vg2dlMRGAeahA%3d%3d&isyeriTuru=Kamu"
+   "yerler": [
+    {
+     "il": "İstanbul",
+     "ilce": "Üsküdar",
+     "unvan": "Tahlisiye Personeli",
+     "sayi": 8,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=yr3xIuSO5lVBmWSTyAHiFA%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "İstanbul",
+     "ilce": "Üsküdar",
+     "unvan": "Tahlisiye Personeli",
+     "sayi": 2,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=d67OzQmQU6fndm65rhw54w%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "İstanbul",
+     "ilce": "Üsküdar",
+     "unvan": "Diğer Mühendisler",
+     "sayi": 1,
+     "ik": "il",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Q9SHiIS4e%2bc1CQvbLHobaw%3d%3d&isyeriTuru=Kamu"
+    },
+    {
+     "il": "İstanbul",
+     "ilce": "İstanbul Merkez",
+     "unvan": "Deniz Trafik Operatörü",
+     "sayi": 1,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=8wqKpe1J5vg2dlMRGAeahA%3d%3d&isyeriTuru=Kamu"
+    }
+   ],
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=yr3xIuSO5lVBmWSTyAHiFA%3d%3d&isyeriTuru=Kamu",
+   "yerlerTam": true
   },
   {
    "id": "2332189",
@@ -4418,8 +5778,8 @@
    "ilanNo": "DPB845683",
    "sehir": "ANKARA",
    "yayim": null,
-   "baslik": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı 30 Sözleşmeli Personel Alacak",
-   "il": "Ankara",
+   "baslik": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı 30 Sözleşmeli Personel Alımı",
+   "il": "Türkiye geneli",
    "ilce": null,
    "tur": "sozlesmeli",
    "kadroSayisi": 30,
@@ -4437,7 +5797,7 @@
      "sayi": 2,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri, İktisadi ve İdari Bilimler",
+     "bolum": "İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri, İktisadi ve İdari Bilimler fakülteleri",
      "cinsiyet": "farketmez"
     },
     {
@@ -4445,7 +5805,7 @@
      "sayi": 5,
      "ogrenimMin": "onlisans",
      "ogrenimMax": "onlisans",
-     "bolum": null,
+     "bolum": "Herhangi bir ön lisans programı",
      "cinsiyet": "farketmez"
     },
     {
@@ -4461,7 +5821,7 @@
      "sayi": 13,
      "ogrenimMin": "lise",
      "ogrenimMax": "lise",
-     "bolum": "Ahşap, Metal, Elektrik-Elektronik, İnşaat veya Tesisat teknolojisi alanları",
+     "bolum": "Ahşap, Metal, Elektrik-Elektronik, Tesisat Teknolojisi ve İklimlendirme ve ilgili alanlar",
      "cinsiyet": "farketmez"
     },
     {
@@ -4473,16 +5833,8 @@
      "cinsiyet": "farketmez"
     },
     {
-     "unvan": "Destek Personeli (Temizlik)",
-     "sayi": 4,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Destek Personeli (Bahçıvan)",
-     "sayi": 1,
+     "unvan": "Destek Personeli (Temizlik/Bahçıvan)",
+     "sayi": 5,
      "ogrenimMin": "lise",
      "ogrenimMax": "lise",
      "bolum": null,
@@ -4499,17 +5851,18 @@
     "tabanPuan": 60
    },
    "yasUst": null,
-   "ikamet": "yok",
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": null,
    "sonBasvuru": null,
    "iptal": false,
    "ekSartlar": [
-    "Güvenlik görevlileri için silahlı özel güvenlik görevlisi kimlik kartına sahip olmak",
+    "Koruma ve güvenlik görevlileri için silahlı özel güvenlik görevlisi kimlik kartı",
     "Herhangi bir kamu kurumunda 4/B sözleşmeli olarak çalışmıyor olmak"
    ],
-   "ozet": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı bünyesinde istihdam edilmek üzere çeşitli unvanlarda 30 sözleşmeli personel alınacaktır.",
-   "v": 2,
+   "ozet": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı bünyesinde istihdam edilmek üzere farklı öğrenim düzeylerinden 30 sözleşmeli personel alınacaktır.",
+   "v": 3,
    "eklendi": "2026-12-21"
   },
   {
@@ -4520,10 +5873,10 @@
    "ilanNo": "DPB845687",
    "sehir": "NEVŞEHİR",
    "yayim": "2026-12-21",
-   "baslik": "Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı Sürekli İşçi Alımı",
-   "il": "Nevşehir",
+   "baslik": "Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı Personel Alım İlanı",
+   "il": "NEVŞEHİR",
    "ilce": null,
-   "tur": "isci",
+   "tur": "sozlesmeli",
    "kadroSayisi": 15,
    "kadrolar": [
     {
@@ -4543,19 +5896,11 @@
      "cinsiyet": "farketmez"
     },
     {
-     "unvan": "İnşaat Mühendisi",
-     "sayi": 1,
+     "unvan": "Mühendis",
+     "sayi": 2,
      "ogrenimMin": "lisans",
      "ogrenimMax": "lisans",
-     "bolum": "İnşaat Mühendisliği",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Makine Mühendisi",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Makine Mühendisliği",
+     "bolum": "İnşaat veya Makine Mühendisliği",
      "cinsiyet": "farketmez"
     },
     {
@@ -4575,25 +5920,9 @@
      "cinsiyet": "farketmez"
     },
     {
-     "unvan": "Şoför",
-     "sayi": 1,
+     "unvan": "Şoför ve Destek / Koruma Personeli",
+     "sayi": 5,
      "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Destek Personeli",
-     "sayi": 2,
-     "ogrenimMin": null,
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Koruma ve Güvenlik Görevlisi",
-     "sayi": 2,
-     "ogrenimMin": null,
      "ogrenimMax": null,
      "bolum": null,
      "cinsiyet": "farketmez"
@@ -4609,18 +5938,19 @@
     "tabanPuan": 60
    },
    "yasUst": 35,
+   "ozelGrup": null,
    "ikamet": "belirsiz",
    "basvuruYolu": "Kariyer Kapısı",
    "basvuruBaslangic": null,
    "sonBasvuru": null,
    "iptal": false,
    "ekSartlar": [
-    "Bazı pozisyonlar için mesleki deneyim şartı ve SGK hizmet dökümü ibrazı",
-    "Avukatlık ruhsatnamesine sahip olmak",
-    "35 yaşını doldurmamış olmak"
+    "35 yaşını doldurmamış olmak",
+    "Bazı pozisyonlar için mesleki deneyim şartı",
+    "Arazi ve şantiye şartlarında çalışmaya engel hali olmamak"
    ],
-   "ozet": "Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı bünyesinde istihdam edilmek üzere çeşitli unvanlarda 15 sürekli işçi alınacaktır. Başvurular ilgili şartlar doğrultusunda yapılacaktır.",
-   "v": 2,
+   "ozet": "Kapadokya Alan Başkanlığı bünyesinde istihdam edilmek üzere çeşitli unvanlarda 15 sözlü sınavlı personel alınacaktır.",
+   "v": 3,
    "eklendi": "2026-12-22"
   }
  ]
