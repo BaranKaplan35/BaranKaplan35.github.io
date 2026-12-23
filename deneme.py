@@ -43,7 +43,7 @@ W, H = 1080, 2400
 def kaydir(y=900): sh('input', 'swipe', str(W // 2), str(int(H * .7)), str(W // 2), str(max(int(H * .7) - y, 100)), '300'); time.sleep(1.2)
 def geri(): sh('input', 'keyevent', 'BACK'); time.sleep(2)
 def onde():
-    m = re.search(r'mCurrentFocus=.*?(\S+)\}', sh('dumpsys', 'window')); return m.group(1) if m else '?'
+    m = re.search(r'topResumedActivity=ActivityRecord\{\S+ \S+ (\S+)', sh('dumpsys', 'activity', 'activities')); return m.group(1) if m else '?'
 def ag(acik):
     for k in ('wifi', 'data'): sh('svc', k, 'enable' if acik else 'disable')
 def baslat():
@@ -80,7 +80,12 @@ yaz('6 BÜYÜK YAZI, KÜÇÜK EKRAN, YAN ÇEVİRME'); sh('settings', 'put', 'sys
 sh('wm', 'size', '720x1280'); sh('wm', 'density', '320'); time.sleep(6); cek('kucuk-ekran'); sh('wm', 'size', 'reset'); sh('wm', 'density', 'reset'); time.sleep(5)
 sh('settings', 'put', 'system', 'accelerometer_rotation', '0'); sh('settings', 'put', 'system', 'user_rotation', '1'); time.sleep(5); cek('yan'); sh('settings', 'put', 'system', 'user_rotation', '0'); time.sleep(4)
 yaz('7 BİLDİRİM'); XML = f'/data/data/{PK}/shared_prefs/guzelisim.xml'
+saat = 0
+def ileri_al():   # periyodik iş 3 saatten önce çalışmayı reddediyor: telefonun saatini ileri al
+    global saat; saat += 1
+    sh('settings', 'put', 'global', 'auto_time', '0'); yaz('  saat', sh('cmd', 'alarm', 'set-time', str(int((time.time() + saat * 3.3 * 3600) * 1000))).strip(), sh('date').strip()); time.sleep(3)
 def calistir():
+    ileri_al()
     d = sh('dumpsys', 'jobscheduler'); ids = sorted({m for m in re.findall(r'u0a\d+/(\d+):? .*' + re.escape(PK), d)}); yaz('işler', ids)
     for x in ids: yaz(' ', sh('cmd', 'jobscheduler', 'run', '-f', '-n', 'androidx.work.systemjobscheduler', PK, x).strip())
     time.sleep(35)

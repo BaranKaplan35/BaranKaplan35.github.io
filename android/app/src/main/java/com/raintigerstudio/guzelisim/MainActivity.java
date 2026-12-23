@@ -89,6 +89,8 @@ public class MainActivity extends ComponentActivity {
                 return WindowInsets.CONSUMED;
             });
         }
+        // Telefon yan çevrilince kameranın yanında siyah şerit kalmasın; boşluğu yukarıdaki çerçeve zaten bırakıyor
+        if (Build.VERSION.SDK_INT >= 30) getWindow().getAttributes().layoutInDisplayCutoutMode = android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS;
         setContentView(cerceve);
         // Görünüm ya da ekran yoğunluğu değişince ekran yeniden kurulur: açık olan sekme ya da ilan adresiyle geri gelir.
         // (WebView'in kendi durumunu geri yüklemek eski yakınlaştırmayı da getiriyor, yazılar ekrandan taşıyordu.)
