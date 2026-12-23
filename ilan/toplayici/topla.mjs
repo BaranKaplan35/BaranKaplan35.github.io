@@ -4,7 +4,7 @@
 import { chromium } from 'playwright';
 import fs from 'node:fs/promises';
 import * as iskur from './iskur.mjs';
-import { oku, govde } from './okur.mjs';
+import { oku, govde, TAM } from './okur.mjs';
 
 // Eski kayıtlardaki yarım deneyim satırlarını düzelt ("1 Yıl  3 deneyim" -> "1 yıl 3 ay deneyim")
 const deneyimDuzelt = i => {
@@ -172,7 +172,7 @@ async function ozelTopla(page, { il, maxSayfa, maxDetay }) {
       const id = 'iskur-' + r.no;
       if (onceki.has(id) && r.link) onceki.get(id).url = r.link;   // eski numaralı adresler artık açılmıyor
       const eskisi = onceki.get(id);
-      if (eskisi && !eskisi.eksik && (eskisi.tam || tazelenen >= TAZELE || !vakitVar())) { sonuc.push(eskisi); continue; }
+      if (eskisi && !eskisi.eksik && (eskisi.tam >= TAM || tazelenen >= TAZELE || !vakitVar())) { sonuc.push(eskisi); continue; }
       if (eskisi && !eskisi.eksik) {   // eski ilan: Küçük Okur tam metni okusun diye bir kez daha açılır
         tazelenen++;
         try { sonuc.push({ ...(await iskur.detay(page, r, false)), eklendi: eskisi.eklendi }); st.tazelenen = (st.tazelenen || 0) + 1; }
@@ -195,7 +195,7 @@ async function ozelTopla(page, { il, maxSayfa, maxDetay }) {
         const acildi = /Meslek Bilgileri/.test(i.sayfa || ''), metin = i.sayfa && govde(i.sayfa); delete i.sayfa;
         if (metin) metinler.push({ id: i.id, il, baslik: i.baslik, govde: metin });
         if (i.eksik) { i.ms = metinCumleleri(i); delete i.et; i.et = globalThis.Eslestir.etiketler(i); }
-        else if (metin || !i.tam) { oku(i, metin); if (acildi) i.tam = 1; }   // tam metni zaten okunmuş ilanın sonucu korunur
+        else if (metin || !i.tam) { oku(i, metin); if (acildi) i.tam = TAM; }   // tam metni zaten okunmuş ilanın sonucu korunur
         sadelestir(i);
       }
       // Yalnızca model eğitimi için elle istendiğinde: bu çalışmada açılan ilanların tam metinleri (siteye konmaz)

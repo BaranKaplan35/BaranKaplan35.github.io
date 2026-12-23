@@ -3,6 +3,10 @@
 import fs from 'node:fs/promises';
 import { yukle } from '../../okur/model.js';
 import { ucretBul } from './ucret.mjs';
+import { iletisimBul } from './iletisim.mjs';
+
+// Tam metni okunmuş ilanın işareti. Metinden yeni bir bilgi çıkarmaya başlayınca artırılır; eski ilanlar birkaç çalışmada yeniden okunur.
+export const TAM = 2;   // 2: iletişim bilgisi eklendi
 
 const model = yukle(JSON.parse(await fs.readFile(new URL('../../okur/model.json', import.meta.url), 'utf8')));
 // Yaş ya da cinsiyet ilanı tamamen elediği için model çok emin değilse sadece "kontrol et" denir.
@@ -44,6 +48,8 @@ export function oku(i, tamMetin) {
   i.et = ETIKET.filter(([alan, , deger]) => r[alan] === deger).map(e => e[1]);
   const u = ucretBul(metin);
   if (u) i.ucret = u; else delete i.ucret;
-  if (tamMetin) i.tam = 1;
+  const c = iletisimBul(metin);
+  if (c) i.ilet = c; else if (tamMetin) delete i.ilet;
+  if (tamMetin) i.tam = TAM;
   return i;
 }

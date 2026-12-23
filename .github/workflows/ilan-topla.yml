@@ -23,10 +23,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  kamu:
+  kamu:   # kısa sürüyor ve son günleri daha kritik: önce bu
     name: Kamu ilanları
-    needs: ozel
-    if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -56,6 +54,8 @@ jobs:
 
   ozel:
     name: Özel sektör ${{ matrix.il }}
+    needs: kamu
+    if: ${{ !cancelled() }}   # kamu tarafı aksasa da özel ilanlar toplansın
     runs-on: ubuntu-latest
     timeout-minutes: 130
     strategy:
@@ -82,8 +82,8 @@ jobs:
           IL: ${{ matrix.il }}
           # Commit mesajında [metin] varsa ya da elle istenirse: daha çok eski ilan açılır, tam metinler model için ayrılır
           METIN: ${{ (github.event.inputs.metin == 'evet' || contains(github.event.head_commit.message, '[metin]')) && '1' || '' }}
-          TAZELE: ${{ (github.event.inputs.metin == 'evet' || contains(github.event.head_commit.message, '[metin]')) && '900' || '200' }}
-          SURE_DK: ${{ (github.event.inputs.metin == 'evet' || contains(github.event.head_commit.message, '[metin]')) && '95' || '40' }}
+          TAZELE: ${{ (github.event.inputs.metin == 'evet' || contains(github.event.head_commit.message, '[metin]')) && '900' || '300' }}
+          SURE_DK: ${{ (github.event.inputs.metin == 'evet' || contains(github.event.head_commit.message, '[metin]')) && '95' || '50' }}
         run: node topla.mjs
       - name: Kaydet
         run: |
