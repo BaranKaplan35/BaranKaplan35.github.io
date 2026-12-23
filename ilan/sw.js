@@ -1,7 +1,7 @@
 // Çevrimdışı çalışma. Uygulama dosyaları önce sunucudan istenir (değişmediyse hızlı 304); internet yoksa ya da
 // 4 saniyede cevap gelmezse telefondaki kopya açılır. İlan verisine (veri/) ve APK'ya (indir/) karışmaz:
 // veriyi uygulama kendisi "guzelisim-veri" önbelleğinde tutuyor (uygulama.js).
-const C = 'guzelisim-v27', VERI = 'guzelisim-veri';
+const C = 'guzelisim-v28', VERI = 'guzelisim-veri';
 const DOSYALAR = ['./', 'eslestir.js', 'arama.js', 'ortak.js', 'kart.js', 'uygulama.js', 'ikon.svg', 'manifest.json', 'ikon-192.png', '../fontlar/plex.css',
   ...['latin', 'latin-ext'].flatMap(a => [400, 500, 600].map(k => `../fontlar/ibm-plex-sans-${a}-${k}-normal.woff2`))];
 // ?v= ve ?t= gibi ekler atılır: aynı dosyanın her adresi için ayrı kopya birikmesin
