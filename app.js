@@ -517,6 +517,8 @@
     const tl = D.timeline[lang];
     const skills = D.skills[lang];
     const keyProjects = D.featured.slice(0, 6);
+    // Virgülden sonra gelen metin küçük harfle başlasın; MEB, IT gibi kısaltmalar kalsın
+    const kucuk = (x) => (/^[A-ZÇĞİÖŞÜ]{2}/.test(x) ? x : x.charAt(0).toLocaleLowerCase(lang) + x.slice(1));
 
     return `
       <div class="cv-sheet-head">
@@ -526,10 +528,10 @@
         </div>
         <div class="cv-sheet-contacts">
           <span>${escapeHtml(meta.location)}</span>
-          <span>raintigerstudio@gmail.com</span>
-          <span>barankaplan35.github.io</span>
-          <span>github.com/BaranKaplan35</span>
-          <span>linkedin.com/in/baran-kaplan-b8147544a</span>
+          <a href="mailto:barankaplan1233@gmail.com">barankaplan1233@gmail.com</a>
+          <a href="https://barankaplan35.github.io/">barankaplan35.github.io</a>
+          <a href="https://github.com/BaranKaplan35">github.com/BaranKaplan35</a>
+          <a href="https://www.linkedin.com/in/baran-kaplan-b8147544a/">linkedin.com/in/baran-kaplan-b8147544a</a>
         </div>
       </div>
 
@@ -545,11 +547,10 @@
             (e) => `
             <div class="cv-sheet-entry">
               <div class="cv-sheet-row">
-                <strong>${escapeHtml(e.org)}</strong>
+                <div><strong>${escapeHtml(e.org)}</strong>, ${escapeHtml(kucuk(e.role))}</div>
                 <span>${escapeHtml(e.period)}</span>
               </div>
-              <div class="cv-sheet-sub">${escapeHtml(e.cvKisa || e.role)}</div>
-              ${e.cvKisa ? '' : `<ul>
+              ${e.cvSade ? '' : `<ul>
                 ${e.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join('')}
               </ul>`}
             </div>`
@@ -561,7 +562,7 @@
         <h2>${escapeHtml(meta.certTitle)}</h2>
         <div class="cv-sheet-certs">
           ${D.sertifikalar[lang]
-            .map((c) => `<div class="cv-sheet-row"><div><strong>${escapeHtml(c.ad)}</strong>, ${escapeHtml(c.bilgi.charAt(0) === 'M' ? c.bilgi : c.bilgi.charAt(0).toLocaleLowerCase(lang) + c.bilgi.slice(1))}</div><span>${escapeHtml(c.tarih)}</span></div>`)
+            .map((c) => `<div class="cv-sheet-row"><div><strong>${escapeHtml(c.ad)}</strong>, ${escapeHtml(kucuk(c.bilgi))}</div><span>${escapeHtml(c.tarih)}</span></div>`)
             .join('')}
         </div>
       </section>
@@ -575,7 +576,7 @@
               return `
                 <div class="cv-sheet-proj">
                   <strong>${escapeHtml(loc.title)}, ${escapeHtml(/^(Android|AI|Windows)/.test(loc.category) ? loc.category : loc.category.charAt(0).toLocaleLowerCase(lang) + loc.category.slice(1))}</strong>
-                  <p>${escapeHtml(loc.lead)} (${escapeHtml(getStack(p).slice(0, 4).join(', '))})</p>
+                  <p>${escapeHtml(loc.cvLead || loc.lead)} (${escapeHtml(getStack(p).slice(0, 4).join(', '))})</p>
                 </div>`;
             })
             .join('')}
@@ -591,6 +592,7 @@
                 `<div><strong>${escapeHtml(grp.group)}:</strong> ${escapeHtml(grp.items.join(', '))}</div>`
             )
             .join('')}
+          <div><strong>${escapeHtml(meta.dilAd)}:</strong> ${escapeHtml(meta.dil)}</div>
         </div>
       </section>`;
   }
@@ -771,7 +773,7 @@
       printBtn.addEventListener('click', () => {
         // PDF'ler hazır durur (cv/). CV metni değişince yeniden üretilmeli.
         const a = document.createElement('a');
-        a.href = `${KOK}cv/Baran-Kaplan-CV${lang === 'en' ? '-EN' : ''}.pdf?v=3`;
+        a.href = `${KOK}cv/Baran-Kaplan-CV${lang === 'en' ? '-EN' : ''}.pdf?v=4`;
         a.download = lang === 'en' ? 'Baran-Kaplan-CV-EN.pdf' : 'Baran-Kaplan-CV.pdf';
         document.body.append(a);
         a.click();

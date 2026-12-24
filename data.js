@@ -186,6 +186,7 @@ window.PORTFOLIO_DATA = {
         status: 'Canlı',
         title: 'Küçük Okur',
         kisa: 'Kendi eğittiğim, iş ilanı okuyan yapay zekâ modeli.',
+        cvLead: 'Türkçe iş ilanından yaş, ehliyet, deneyim gibi şartları çıkaran, kendi eğittiğim model. 210 yeni ilanın 185’ini hatasız okudu, Gemini 162’de kaldı.',
         lead: 'Kendi eğittiğim yapay zekâ modeli. Türkçe iş ilanını okuyup yaş, ehliyet, deneyim gibi şartları çıkarıyor.',
         desc: 'Büyük modelin işaretlediği ilanlardan öğrenen küçük bir model. İnternetsiz, doğrudan tarayıcıda çalışıyor. Güzel İşim’deki özel sektör ilanlarını da o okuyor.',
         highlights: [],
@@ -235,6 +236,7 @@ window.PORTFOLIO_DATA = {
         status: 'Live',
         title: 'Küçük Okur',
         kisa: 'An AI model I trained myself that reads job ads.',
+        cvLead: 'A model I trained myself that pulls requirements out of Turkish job ads. Read 185 of 210 new ads without an error, Gemini read 162.',
         lead: 'An AI model I trained myself. It reads Turkish job ads and pulls out requirements such as age, licence and experience.',
         desc: 'A small model that learned from ads labelled by a large one. It runs offline, directly in the browser, and reads the private-sector ads in Güzel İşim.',
         highlights: [],
@@ -507,6 +509,7 @@ window.PORTFOLIO_DATA = {
         category: 'Voice assistant',
         status: 'I use it every day',
         title: 'KAPTORIX',
+        cvLead: 'My voice assistant for my computer and a smart plug at home.',
         lead: 'My assistant, which runs my computer and a smart plug at home by voice.',
         desc: 'I took an open-source assistant and rebuilt it for myself. It has 32 tools: it checks the calendar, reads the screen and switches the plug. When I am out, I reach it from a phone app and Telegram.',
         highlights: ['Has 32 tools', 'Speaks through Gemini Live', 'Reachable through Telegram'],
@@ -937,35 +940,45 @@ window.PORTFOLIO_DATA = {
   timeline: {
     tr: [
       {
+        org: 'Aliağa Robotik',
+        role: 'Bilişim stajyeri',
+        period: 'Yaz 2026 – bugün',
+        points: [
+          'Yaklaşık 40 GB’lık 77 dersi internetsiz çalışan tek uygulamada topladım, 24 bilgisayarda aktif kullanılıyor.',
+          'Öğretmen, öğrenci ve veli takibi ile TV Sergi Modu sunan Yarışma Merkezi portalını geliştiriyorum.',
+          'Atölyede gördüğüm devre arızalarından yola çıkarak Arduino UNO tabanlı Devre Doktoru’nu tasarladım.'
+        ]
+      },
+      {
         org: 'Raintiger Studio',
         role: 'Kurucu ve geliştirici',
         period: 'Aralık 2026 – bugün',
         points: [
-          'Bağımsız oyun stüdyosunu kurdu, ücretsiz iş ilanı uygulaması Güzel İşim’i bu çatı altında yayınladı.',
-          'Godot ve GDScript ile üç Android oyunu (Çınar Apartmanı, Buzul Dalışı, Gevrek ve Çay Büfe) geliştiriyor.'
-        ]
-      },
-      {
-        org: 'Aliağa Robotik',
-        role: 'Bilişim stajyeri',
-        period: '2026 – bugün',
-        points: [
-          'Yaklaşık 40 GB’lık 77 dersi internetsiz çalışan tek uygulamada topladı, 24 bilgisayarda aktif kullanılıyor.',
-          'Öğretmen, öğrenci ve veli takibi ile TV Sergi Modu sunan Yarışma Merkezi portalını geliştiriyor.',
-          'Atölyede gözlemlediği devre arızalarından yola çıkarak Arduino UNO tabanlı Devre Doktoru’nu tasarladı.'
+          'Bağımsız oyun stüdyomu kurdum, ücretsiz iş ilanı uygulamam Güzel İşim’i bu çatı altında yayınladım.',
+          'Godot ve GDScript ile üç Android oyunu (Çınar Apartmanı, Buzul Dalışı, Gevrek ve Çay Büfe) geliştiriyorum.'
         ]
       },
       {
         org: 'Teknik lise, bilişim teknolojileri',
         role: '12. sınıf öğrencisi, İzmir',
-        cvKisa: '12. sınıf öğrencisi, İzmir. Yazılım, web, gömülü sistemler ve yapay zekâ üzerine teknik eğitim.',
-        period: 'Devam ediyor',
+        cvSade: true,
+        period: 'Mezuniyet: Haziran 2027',
         points: [
           'Yazılım, web, gömülü sistemler ve yapay zekâ üzerine teknik eğitim.'
         ]
       }
     ],
     en: [
+      {
+        org: 'Aliağa Robotik',
+        role: 'IT intern',
+        period: 'Summer 2026 – now',
+        points: [
+          'Put about 40 GB of lessons, 77 in total, into one app that works offline. It is in active use on 24 computers there.',
+          'Developing the Yarışma Merkezi portal: student and parent tracking plus a TV Exhibition Mode.',
+          'Designed Devre Doktoru, based on an Arduino UNO, after seeing the same circuit faults again and again in class.'
+        ]
+      },
       {
         org: 'Raintiger Studio',
         role: 'Founder and developer',
@@ -976,20 +989,10 @@ window.PORTFOLIO_DATA = {
         ]
       },
       {
-        org: 'Aliağa Robotik',
-        role: 'IT intern',
-        period: '2026 – now',
-        points: [
-          'Put about 40 GB of lessons, 77 in total, into one app that works offline. It is in active use on 24 computers there.',
-          'Developing the Yarışma Merkezi portal: student and parent tracking plus a TV Exhibition Mode.',
-          'Designed Devre Doktoru, based on an Arduino UNO, after seeing the same circuit faults again and again in class.'
-        ]
-      },
-      {
         org: 'Technical high school, information technologies',
         role: '12th grade student, İzmir',
-        cvKisa: '12th grade student, İzmir. Technical training in software, web, embedded systems and AI.',
-        period: 'Ongoing',
+        cvSade: true,
+        period: 'Graduating June 2027',
         points: [
           'Technical training in software, web, embedded systems and AI.'
         ]
@@ -1000,7 +1003,7 @@ window.PORTFOLIO_DATA = {
   skills: {
     tr: [
       {
-        group: 'Diller',
+        group: 'Programlama dilleri',
         items: ['Python', 'JavaScript', 'C++', 'Java', 'HTML ve CSS', 'GDScript']
       },
       {
@@ -1018,7 +1021,7 @@ window.PORTFOLIO_DATA = {
     ],
     en: [
       {
-        group: 'Languages',
+        group: 'Programming languages',
         items: ['Python', 'JavaScript', 'C++', 'Java', 'HTML and CSS', 'GDScript']
       },
       {
@@ -1073,22 +1076,26 @@ window.PORTFOLIO_DATA = {
       location: 'İzmir, Türkiye',
       summaryTitle: 'Profil',
       summary:
-        'Teknik lisede bilişim okuyan 12. sınıf öğrencisi, Aliağa Robotik’te stajyer ve Raintiger Studio’nun kurucusu. İş ilanlarını okuyan 100 KB’lık kendi modelini (Küçük Okur) eğitti, bu modeli kullanan Android uygulaması Güzel İşim’i yayınladı, kurumun 77 dersini internetsiz çalışan, 24 bilgisayarda kullanılan bir uygulamada topladı. 288 saatlik, MEB belgeli web tasarımı kursunu bitirdi. Arduino ve ESP32 ile donanım prototipleri geliştiriyor. Mezun olunca bir yazılım ya da yapay zekâ ekibinde çalışmak istiyor.',
+        'Teknik lisede bilişim okuyorum, 12. sınıftayım ve Aliağa Robotik’te stajyerim. İş ilanlarını okuyan 100 KB’lık kendi modelimi (Küçük Okur) eğittim, onu kullanan Android uygulamam Güzel İşim’i yayınladım, kurumun 77 dersini internetsiz çalışan ve 24 bilgisayarda kullanılan bir uygulamada topladım. 288 saatlik, MEB belgeli web tasarımı kursunu bitirdim. Arduino ve ESP32 ile donanım prototipleri geliştiriyorum. Haziran 2027’de mezun olunca bir yazılım ya da yapay zekâ ekibinde çalışmak istiyorum.',
       expTitle: 'Deneyim ve eğitim',
       certTitle: 'Sertifikalar',
       projTitle: 'Projeler',
-      skillsTitle: 'Teknolojiler'
+      skillsTitle: 'Beceriler',
+      dilAd: 'Yabancı dil',
+      dil: 'İngilizce, okuma ve anlama B2, konuşma orta seviye'
     },
     en: {
       role: 'AI, software and embedded systems developer',
       location: 'İzmir, Turkey',
       summaryTitle: 'Profile',
       summary:
-        '12th grade IT student at a technical high school, intern at Aliağa Robotik and founder of Raintiger Studio. Trained his own 100 KB model that reads job ads (Küçük Okur), published the Android app that uses it (Güzel İşim) and put 77 lessons into an offline app used on 24 computers. Completed a 288-hour, state-certified web design course. Builds hardware prototypes with Arduino and ESP32. Wants to join a software or AI team after graduation.',
+        'I am a 12th grade IT student at a technical high school and an intern at Aliağa Robotik. I trained my own 100 KB model that reads job ads (Küçük Okur), published the Android app that uses it (Güzel İşim) and put 77 lessons into an offline app used on 24 computers. I completed a 288-hour, state-certified web design course and build hardware prototypes with Arduino and ESP32. I graduate in June 2027 and want to join a software or AI team.',
       expTitle: 'Experience and education',
       certTitle: 'Certificates',
       projTitle: 'Projects',
-      skillsTitle: 'Technologies'
+      skillsTitle: 'Skills',
+      dilAd: 'Foreign language',
+      dil: 'English, B2 reading and listening, intermediate speaking'
     }
   }
 };
