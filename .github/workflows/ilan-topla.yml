@@ -2,8 +2,10 @@
 name: İlan topla
 
 on:
+  # GitHub zamanlanmış işlerin çoğunu saatlerce geciktiriyor ya da atlıyor (günde dört istedik, iki çalıştı).
+  # Bu yüzden 06.00 ile 23.00 arasında saatte bir deneniyor; son okuma 3,5 saatten yeniyse iş hemen bitiyor.
   schedule:
-    - cron: '15 5,9,13,17 * * *'   # Türkiye saatiyle 08:15, 12:15, 16:15, 20:15
+    - cron: '23 3-20 * * *'
   workflow_dispatch:
     inputs:
       metin:
@@ -28,8 +30,31 @@ env:
   METIN_DALI: '0'
 
 jobs:
+  bak:
+    name: Sırası geldi mi
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      gerek: ${{ steps.bak.outputs.gerek }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: ilan/veri
+      - id: bak
+        env:
+          OLAY: ${{ github.event_name }}
+        run: |
+          son=$(jq -rs 'map(.basla // empty) | max // empty' ilan/veri/son-calisma-*.json)
+          gerek=true
+          if [ "$OLAY" = schedule ] && [ -n "$son" ] && [ $(( $(date +%s) - $(date -d "$son" +%s) )) -lt 12600 ]; then gerek=false; fi
+          echo "son okuma: $son, gerek: $gerek"
+          echo "gerek=$gerek" >> "$GITHUB_OUTPUT"
+
   ozel:
     name: Özel sektör ${{ matrix.il }}
+    needs: bak
+    if: needs.bak.outputs.gerek == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 130
     strategy:

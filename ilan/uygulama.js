@@ -233,7 +233,7 @@
   const tanitim = () => `<aside class="tanitim"><div class="t-marka">${LOGO}<b>Güzel İşim</b></div>
       <div class="t-orta"><h1 class="t-baslik">Kamu ve özel iş ilanlarından sana uyanları ayırır.</h1>
         <ul><li>${ic('tik')}<span>Okul, yaş, cinsiyet, ehliyet ve adres şartına her ilanda senin yerine bakar.</span></li>
-          <li>${ic('tik')}<span>Kamu ilanları, İŞKUR'daki özel sektör ilanları ve ÖSYM duyuruları günde dört kez yenilenir.</span></li>
+          <li>${ic('tik')}<span>Kamu ilanları, İŞKUR'daki özel sektör ilanları ve ÖSYM duyuruları gün içinde birkaç kez yenilenir.</span></li>
           <li>${ic('tik')}<span>Üyelik yok. Yazdıkların bu cihazda kalır.</span></li></ul></div>
       <div class="t-sayi" id="tSayi">${$('#tSayi') ? $('#tSayi').innerHTML : ''}</div></aside>`;
   function opt(ad, deger, secili) { return `<button class="opt${secili ? ' on' : ''}" aria-pressed="${!!secili}" data-v="${esc(deger)}">${esc(ad)}</button>`; }
@@ -669,7 +669,7 @@
             ? bosDurum(`“${esc(arama)}” için uygun ilan bulunamadı`, 'Tüm ilanlar sekmesinde şartlarını tutmayan ilanlar da listelenir.')
             : ufiltre === 'kamu' && (profil.kamuKapsam || 'il') === 'il' ? bosDurum(`${esc(E.bulunma(profil.il))} şu an ${D('sana uygun', 'ona uygun')} kamu ilanı yok`, 'Yukarıdan “Tüm Türkiye”yi seçersen ikamet şartı olmayan diğer şehirlerdeki ilanları da görürsün.')
             : aktifFiltre() ? bosDurum('Bu filtrelerle ilan yok', 'Filtreleri gevşetmeyi ya da temizlemeyi dene.')
-            : bosDurum('Şu an şartlara uyan açık ilan yok', 'İlanlar günde dört kez güncellenir. Profil\'den kategori ekleyebilir ya da özel sektör mesafesini genişletebilirsin.'), arama ? '' : duyuruKartlari()) + ozelNotu;
+            : bosDurum('Şu an şartlara uyan açık ilan yok', 'İlanlar gün içinde birkaç kez güncellenir. Profil\'den kategori ekleyebilir ya da özel sektör mesafesini genişletebilirsin.'), arama ? '' : duyuruKartlari()) + ozelNotu;
       } else {
         h = ust('Tüm ilanlar', bekle ? 'İlanlar indiriliyor' : l.length === havuz.length ? `${havuz.length} açık ilan` : `${havuz.length} ilandan ${l.length} tanesi`) + aramaKutusu() + kamuCipleri() + mesafeCipleri()
           + liste(gosterilecek, bekle ? iskelet : inmedi ? yuklenemedi : arama && !aktifFiltre() ? bosDurum(`“${esc(arama)}” için ilan bulunamadı`, 'Daha kısa bir kelime dene, örneğin “kasa” ya da “depo”.') : aktifFiltre() ? bosDurum('Bu filtrelerle ilan yok', 'Filtreleri gevşetmeyi ya da temizlemeyi dene.') : bosDurum('Şu an açık ilan yok', 'Profil\'den kategori ekleyebilir ya da özel sektör mesafesini genişletebilirsin.')) + ozelNotu;
@@ -790,7 +790,7 @@
         ${baslik(uygulamaIcinde() ? 'Bildirimler' : ios ? 'iPhone\'da kullan' : androidMi ? 'Android uygulaması' : 'Uygulamayı kur')}${kur}
         ${baslik('Kaynaklar')}
         <div class="blok"><dl>${satir('ilan.gov.tr', 'Kamu personel alımları')}${satir('İŞKUR', `Kamu işçi ilanları ve ${esc((veri.ozelIller || []).map(x => x.il).join(', ') || 'seçili iller')} özel sektör ilanları`)}${satir('İŞKUR TYP', 'Toplum Yararına Program başvuruları')}</dl></div>
-        <p class="dipnot">İlanlar günde dört kez resmi kaynaklardan okunur. Kamu ilanlarının özetlerini yapay zekâ çıkarır, özel sektör ilanlarını kendi modelimiz <a href="../okur/" target="_blank" rel="noopener">Küçük Okur</a> okur; ikisi de yanılabilir. Başvurmadan önce resmi ilan metnini oku. Başvurular ilgili kurumun sitesinden yapılır. <a href="../guzel-isim/gizlilik.html" target="_blank" rel="noopener">Gizlilik politikası</a></p>
+        <p class="dipnot">İlanlar gün içinde birkaç kez resmi kaynaklardan okunur. Kamu ilanlarının özetlerini yapay zekâ çıkarır, özel sektör ilanlarını kendi modelimiz <a href="../okur/" target="_blank" rel="noopener">Küçük Okur</a> okur; ikisi de yanılabilir. Başvurmadan önce resmi ilan metnini oku. Başvurular ilgili kurumun sitesinden yapılır. <a href="../guzel-isim/gizlilik.html" target="_blank" rel="noopener">Gizlilik politikası</a></p>
         <p class="dipnot">Güzel İşim bir <a href="https://raintigerstudio.com" target="_blank" rel="noopener">Raintiger Studio</a> uygulamasıdır. Geliştiren: Baran Kaplan. Öneri ve hata için <a href="mailto:raintigerstudio@gmail.com?subject=${encodeURIComponent('Güzel İşim')}">raintigerstudio@gmail.com</a></p>
       </section></div>`;
   }
