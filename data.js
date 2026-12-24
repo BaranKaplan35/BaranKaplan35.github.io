@@ -57,7 +57,7 @@ window.PORTFOLIO_DATA = {
       archiveSubtitle: 'Bir satıra dokununca ayrıntısı açılıyor.',
       detailLabel: 'Ayrıntı',
       studioSubtitle: 'Kurduğum oyun stüdyosu. Sırada üç mobil oyun var.',
-      aboutLead: 'Teknik lisede bilişim okuyorum, son sınıftayım. Bir fikri uzun uzun planlamak yerine kısa sürede çalışan bir ilk sürüm çıkarıyor, kullananların dediklerine göre düzeltiyorum.',
+      aboutLead: 'Teknik lisede bilişim okuyorum, son sınıftayım. 2025 yazında 288 saatlik, MEB belgeli web tasarımı kursunu bitirdim. Bir fikri uzun uzun planlamak yerine kısa sürede çalışan bir ilk sürüm çıkarıyor, kullananların dediklerine göre düzeltiyorum.',
       originNote: 'Baran yağmur, Kaplan kaplan demek. Raintiger Studio’nun adı da buradan geliyor.',
       contactTitle: 'Bana yaz',
       contactSubtitle: 'Staj, junior yazılım ya da yapay zekâ işi, ortak proje: hepsi için mail atabilirsin.',
@@ -135,7 +135,7 @@ window.PORTFOLIO_DATA = {
       archiveSubtitle: 'Select a row to see the details.',
       detailLabel: 'Details',
       studioSubtitle: 'The game studio I founded. Three mobile games are on the way.',
-      aboutLead: 'I am in my last year of technical high school, studying IT. Instead of planning an idea for a long time, I get a first working version out quickly and improve it with what users tell me.',
+      aboutLead: 'I am in my last year of technical high school, studying IT. In the summer of 2025 I completed a 288-hour, state-certified web design course. Instead of planning an idea for a long time, I get a first working version out quickly and improve it with what users tell me.',
       originNote: 'In Turkish, Baran means rain and Kaplan means tiger. That is where the name Raintiger Studio comes from.',
       contactTitle: 'Write to me',
       contactSubtitle: 'An internship, a junior software or AI job, a project together: email is the fastest way for all of them.',
@@ -1096,7 +1096,7 @@ window.PORTFOLIO_DATA = {
       location: 'İzmir, Türkiye',
       summaryTitle: 'Profil',
       summary:
-        'Teknik lisede bilişim okuyan 12. sınıf öğrencisi, Aliağa Robotik’te stajyer ve Raintiger Studio’nun kurucusu. İş ilanlarını okuyan 100 KB’lık kendi modelini (Küçük Okur) eğitti, bu modeli kullanan Android uygulaması Güzel İşim’i yayınladı, kurumun 77 dersini internetsiz çalışan, 24 bilgisayarda kullanılan bir uygulamada topladı. Arduino ve ESP32 ile donanım prototipleri geliştiriyor. Mezun olunca bir yazılım ya da yapay zekâ ekibinde çalışmak istiyor.',
+        'Teknik lisede bilişim okuyan 12. sınıf öğrencisi, Aliağa Robotik’te stajyer ve Raintiger Studio’nun kurucusu. İş ilanlarını okuyan 100 KB’lık kendi modelini (Küçük Okur) eğitti, bu modeli kullanan Android uygulaması Güzel İşim’i yayınladı, kurumun 77 dersini internetsiz çalışan, 24 bilgisayarda kullanılan bir uygulamada topladı. 288 saatlik, MEB belgeli web tasarımı kursunu bitirdi. Arduino ve ESP32 ile donanım prototipleri geliştiriyor. Mezun olunca bir yazılım ya da yapay zekâ ekibinde çalışmak istiyor.',
       expTitle: 'Deneyim ve eğitim',
       projTitle: 'Projeler',
       skillsTitle: 'Teknolojiler'
@@ -1106,7 +1106,7 @@ window.PORTFOLIO_DATA = {
       location: 'İzmir, Turkey',
       summaryTitle: 'Profile',
       summary:
-        '12th grade IT student at a technical high school, intern at Aliağa Robotik and founder of Raintiger Studio. Trained his own 100 KB model that reads job ads (Küçük Okur), published the Android app that uses it (Güzel İşim) and put 77 lessons into an offline app used on 24 computers. Builds hardware prototypes with Arduino and ESP32. Wants to join a software or AI team after graduation.',
+        '12th grade IT student at a technical high school, intern at Aliağa Robotik and founder of Raintiger Studio. Trained his own 100 KB model that reads job ads (Küçük Okur), published the Android app that uses it (Güzel İşim) and put 77 lessons into an offline app used on 24 computers. Completed a 288-hour, state-certified web design course. Builds hardware prototypes with Arduino and ESP32. Wants to join a software or AI team after graduation.',
       expTitle: 'Experience and education',
       projTitle: 'Projects',
       skillsTitle: 'Technologies'
