@@ -949,12 +949,22 @@ window.PORTFOLIO_DATA = {
         ]
       },
       {
+        org: 'Menemen Halk Eğitimi Merkezi (MEB)',
+        role: 'Web tasarımı kursu, 288 saat',
+        cvKisa: 'Grafik ve Animasyon Tabanlı Web Sayfası Hazırlama kursu (HTML ve CSS), 288 saat, MEB belgeli.',
+        period: 'Temmuz – Ağustos 2025',
+        points: [
+          'Grafik ve Animasyon Tabanlı Web Sayfası Hazırlama programını bitirdi (HTML ve CSS).',
+          'MEB onaylı kurs bitirme belgesi var.'
+        ]
+      },
+      {
         org: 'Teknik lise, bilişim teknolojileri',
         role: '12. sınıf öğrencisi, İzmir',
+        cvKisa: '12. sınıf öğrencisi, İzmir. Yazılım, web, gömülü sistemler ve yapay zekâ üzerine teknik eğitim.',
         period: 'Devam ediyor',
         points: [
-          'Yazılım, web, gömülü sistemler ve yapay zekâ üzerine teknik eğitim.',
-          'HTML ve CSS sertifikası var.'
+          'Yazılım, web, gömülü sistemler ve yapay zekâ üzerine teknik eğitim.'
         ]
       }
     ],
@@ -989,12 +999,22 @@ window.PORTFOLIO_DATA = {
         ]
       },
       {
+        org: 'Menemen Public Education Centre',
+        role: 'Web design course, 288 hours',
+        cvKisa: 'Web page design with graphics and animation, 288 hours (HTML and CSS). Ministry-certified.',
+        period: 'July – August 2025',
+        points: [
+          'Completed a 288-hour program on web page design with graphics and animation (HTML and CSS).',
+          'Certified by the Turkish Ministry of National Education.'
+        ]
+      },
+      {
         org: 'Technical high school, information technologies',
         role: '12th grade student, İzmir',
+        cvKisa: '12th grade student, İzmir. Technical training in software, web, embedded systems and AI.',
         period: 'Ongoing',
         points: [
-          'Technical training in software, web, embedded systems and AI.',
-          'Certified in HTML & CSS.'
+          'Technical training in software, web, embedded systems and AI.'
         ]
       }
     ]
