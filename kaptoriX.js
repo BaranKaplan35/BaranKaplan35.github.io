@@ -122,7 +122,7 @@
           '- Baran is a 12th-grade IT student at a technical high school in İzmir and an intern at Aliağa Robotik.\n' +
           '- At the internship he packed 77 lessons (40 GB) into an app that works without internet, in active use on 24 computers there. He is building Yarışma Merkezi, and started Devre Doktoru there.\n' +
           '- He founded the game studio Raintiger Studio in December 2026. His Android app Güzel İşim is out and he is making three games.\n' +
-          '- Training: in July and August 2025 he completed a 288-hour web design course (HTML, CSS) at the Menemen Public Education Centre, certified by the Ministry of National Education. In December 2026 he earned BTK Akademi certificates in AI Ethics (exam score 100) and Game Marketing Basics.\n' +
+          '- Training: in July and August 2025 he completed a 288-hour web design course (HTML, CSS), certified by the Ministry of National Education. In December 2026 he completed online courses with certificates in AI Ethics (exam score 100) and Game Marketing Basics.\n' +
           '- After school he wants to work in a good software or AI team.\n' +
           '- His standout, technically strongest work: Küçük Okur (an AI model he trained himself), Ders Kütüphanesi in use on 24 computers, Güzel İşim, Devre Doktoru in hardware, and KAPTORIX.\n' +
           '- Contact: raintigerstudio@gmail.com, GitHub: github.com/BaranKaplan35',
@@ -153,7 +153,7 @@
         '- Baran, İzmir’de teknik lisede bilişim okuyor, 12. sınıf. Stajını Aliağa Robotik’te yapıyor.\n' +
         '- Stajda 77 dersi (40 GB) internetsiz çalışan bir uygulamada topladı, uygulama kurumda 24 bilgisayarda aktif kullanılıyor. Yarışma Merkezi’ni geliştiriyor, Devre Doktoru fikri de orada doğdu.\n' +
         '- Aralık 2026’da Raintiger Studio adında bir oyun stüdyosu kurdu. Android uygulaması Güzel İşim yayında, üç oyun geliştiriyor.\n' +
-        '- Eğitimleri: Temmuz ve Ağustos 2025’te Menemen Halk Eğitimi Merkezi’nde 288 saatlik, MEB belgeli web tasarımı kursunu (HTML, CSS) bitirdi. Aralık 2026’da BTK Akademi’den Yapay Zekâ Etiği (sınav puanı 100) ve Oyun Pazarlama Temelleri sertifikalarını aldı.\n' +
+        '- Eğitimleri: Temmuz ve Ağustos 2025’te 288 saatlik, MEB belgeli web tasarımı kursunu (HTML, CSS) bitirdi. Aralık 2026’da çevrimiçi eğitimle Yapay Zekâ Etiği (sınav puanı 100) ve Oyun Pazarlama Temelleri sertifikalarını aldı.\n' +
         '- Okul bitince iyi bir yazılım ya da yapay zekâ ekibinde çalışmak istiyor.\n' +
         '- Öne çıkan, teknik olarak en güçlü işleri: Küçük Okur (kendi eğittiği yapay zekâ modeli), 24 bilgisayarda kullanılan Ders Kütüphanesi, Güzel İşim, donanımda Devre Doktoru, bir de KAPTORIX.\n' +
         '- İletişim: raintigerstudio@gmail.com, GitHub: github.com/BaranKaplan35',

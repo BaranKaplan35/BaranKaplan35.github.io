@@ -50,7 +50,7 @@ window.PORTFOLIO_DATA = {
         'Hangi teknolojileri iyi biliyor?'
       ],
       cvTitle: 'Deneyim ve eğitim',
-      cvSubtitle: 'Aynısı tek sayfalık CV olarak da var, açıp PDF kaydedebilirsin.',
+      cvSubtitle: 'Aynısı tek sayfalık CV olarak da var, açıp PDF olarak indirebilirsin.',
       openFullCv: 'CV’yi aç',
       skillsHeading: 'Kullandığım teknolojiler',
       archiveTitle: 'Diğer projeler',
@@ -72,7 +72,7 @@ window.PORTFOLIO_DATA = {
       modalClose: 'Kapat',
       modalOpenRepo: 'GitHub’da aç',
       cvModalTitle: 'CV',
-      printPdfBtn: 'PDF kaydet',
+      printPdfBtn: 'PDF indir',
       toastCopied: 'E-posta adresi kopyalandı',
       ariaMainNav: 'Ana menü',
       ariaLang: 'Dil seçimi',
@@ -151,7 +151,7 @@ window.PORTFOLIO_DATA = {
       modalClose: 'Close',
       modalOpenRepo: 'Open on GitHub',
       cvModalTitle: 'CV',
-      printPdfBtn: 'Save as PDF',
+      printPdfBtn: 'Download PDF',
       toastCopied: 'Email address copied',
       ariaMainNav: 'Main navigation',
       ariaLang: 'Language selection',
@@ -941,22 +941,22 @@ window.PORTFOLIO_DATA = {
         ]
       },
       {
-        org: 'BTK Akademi',
-        role: 'Çevrim içi eğitim sertifikaları',
-        cvKisa: 'Çevrim içi eğitim sertifikaları: Yapay Zekâ Etiği (sınav puanı 100 üzerinden 100), Oyun Pazarlama Temelleri.',
+        org: 'Yapay Zekâ Etiği ve Oyun Pazarlama Temelleri',
+        role: 'Çevrimiçi eğitim',
+        cvKisa: 'Çevrimiçi eğitim, sertifikalı. Yapay Zekâ Etiği sınav puanı 100 üzerinden 100.',
         period: 'Aralık 2026',
         points: [
-          'Yapay Zekâ Etiği (sınav puanı 100 üzerinden 100).',
-          'Oyun Pazarlama Temelleri.'
+          'İki eğitimi de sertifikayla bitirdi.',
+          'Yapay Zekâ Etiği sınav puanı 100 üzerinden 100.'
         ]
       },
       {
-        org: 'Menemen Halk Eğitimi Merkezi (MEB)',
-        role: 'Web tasarımı kursu, 288 saat',
-        cvKisa: 'Grafik ve Animasyon Tabanlı Web Sayfası Hazırlama kursu (HTML ve CSS), 288 saat, MEB belgeli.',
+        org: 'Grafik ve Animasyon Tabanlı Web Sayfası Hazırlama',
+        role: 'MEB onaylı kurs, 288 saat',
+        cvKisa: 'MEB onaylı, 288 saatlik kurs. HTML ve CSS.',
         period: 'Temmuz – Ağustos 2025',
         points: [
-          'Grafik ve Animasyon Tabanlı Web Sayfası Hazırlama programını bitirdi (HTML ve CSS).',
+          'HTML ve CSS ile web sayfası tasarımı.',
           'MEB onaylı kurs bitirme belgesi var.'
         ]
       },
@@ -991,22 +991,22 @@ window.PORTFOLIO_DATA = {
         ]
       },
       {
-        org: 'BTK Akademi',
-        role: 'Online course certificates',
-        cvKisa: 'Online course certificates: AI Ethics (exam score 100 out of 100), Game Marketing Basics.',
+        org: 'AI Ethics and Game Marketing Basics',
+        role: 'Online courses',
+        cvKisa: 'Online courses, both certified. AI Ethics exam score 100 out of 100.',
         period: 'December 2026',
         points: [
-          'Yapay Zekâ Etiği (AI Ethics), exam score 100 out of 100.',
-          'Oyun Pazarlama Temelleri (Game Marketing Basics).'
+          'Completed both courses with a certificate.',
+          'AI Ethics exam score 100 out of 100.'
         ]
       },
       {
-        org: 'Menemen Public Education Centre',
-        role: 'Web design course, 288 hours',
-        cvKisa: 'Web page design with graphics and animation, 288 hours (HTML and CSS). Ministry-certified.',
+        org: 'Web Page Design with Graphics and Animation',
+        role: 'State-certified course, 288 hours',
+        cvKisa: 'State-certified 288-hour course. HTML and CSS.',
         period: 'July – August 2025',
         points: [
-          'Completed a 288-hour program on web page design with graphics and animation (HTML and CSS).',
+          'Web page design with HTML and CSS.',
           'Certified by the Turkish Ministry of National Education.'
         ]
       },

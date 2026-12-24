@@ -753,8 +753,13 @@
     const printBtn = document.getElementById('printCvBtn');
     if (printBtn) {
       printBtn.addEventListener('click', () => {
-        renderCvSheet();
-        window.print();
+        // PDF'ler hazır durur (cv/). CV metni değişince yeniden üretilmeli.
+        const a = document.createElement('a');
+        a.href = `${KOK}cv/Baran-Kaplan-CV${lang === 'en' ? '-EN' : ''}.pdf?v=1`;
+        a.download = lang === 'en' ? 'Baran-Kaplan-CV-EN.pdf' : 'Baran-Kaplan-CV.pdf';
+        document.body.append(a);
+        a.click();
+        a.remove();
       });
     }
 
