@@ -50,6 +50,7 @@ window.PORTFOLIO_DATA = {
         'Hangi teknolojileri iyi biliyor?'
       ],
       cvTitle: 'Deneyim ve eğitim',
+      certHeading: 'Sertifikalar',
       cvSubtitle: 'Aynısı tek sayfalık CV olarak da var, açıp PDF olarak indirebilirsin.',
       openFullCv: 'CV’yi aç',
       skillsHeading: 'Kullandığım teknolojiler',
@@ -129,6 +130,7 @@ window.PORTFOLIO_DATA = {
         'Which technologies does he know well?'
       ],
       cvTitle: 'Experience and education',
+      certHeading: 'Certificates',
       cvSubtitle: 'The same content is available as a one-page CV you can save as a PDF.',
       openFullCv: 'Open the CV',
       skillsHeading: 'Technologies I use',
@@ -919,6 +921,19 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
+  sertifikalar: {
+    tr: [
+      { ad: 'Grafik ve Animasyon Tabanlı Web Sayfası Hazırlama', bilgi: 'MEB onaylı, 288 saat', tarih: 'Temmuz – Ağustos 2025' },
+      { ad: 'Yapay Zekâ Etiği', bilgi: 'Çevrimiçi eğitim, sınav puanı 100/100', tarih: 'Aralık 2026' },
+      { ad: 'Oyun Pazarlama Temelleri', bilgi: 'Çevrimiçi eğitim', tarih: 'Aralık 2026' }
+    ],
+    en: [
+      { ad: 'Web Page Design with Graphics and Animation', bilgi: 'State-certified, 288 hours', tarih: 'July – August 2025' },
+      { ad: 'AI Ethics', bilgi: 'Online course, exam score 100/100', tarih: 'December 2026' },
+      { ad: 'Game Marketing Basics', bilgi: 'Online course', tarih: 'December 2026' }
+    ]
+  },
+
   timeline: {
     tr: [
       {
@@ -935,35 +950,9 @@ window.PORTFOLIO_DATA = {
         role: 'Bilişim stajyeri',
         period: '2026 – bugün',
         points: [
-          'Yaklaşık 40 GB’lık 77 dersi internetsiz çalışan tek uygulamada topladı. Uygulama kurumda 24 bilgisayarda aktif kullanılıyor.',
+          'Yaklaşık 40 GB’lık 77 dersi internetsiz çalışan tek uygulamada topladı, 24 bilgisayarda aktif kullanılıyor.',
           'Öğretmen, öğrenci ve veli takibi ile TV Sergi Modu sunan Yarışma Merkezi portalını geliştiriyor.',
           'Atölyede gözlemlediği devre arızalarından yola çıkarak Arduino UNO tabanlı Devre Doktoru’nu tasarladı.'
-        ]
-      },
-      {
-        org: 'Yapay Zekâ Etiği',
-        role: 'Çevrimiçi eğitim, sertifikalı',
-        cvTek: 'çevrimiçi eğitim, sertifikalı, sınav puanı 100 üzerinden 100',
-        period: 'Aralık 2026',
-        points: [
-          'Sınav puanı 100 üzerinden 100.'
-        ]
-      },
-      {
-        org: 'Oyun Pazarlama Temelleri',
-        role: 'Çevrimiçi eğitim, sertifikalı',
-        cvTek: 'çevrimiçi eğitim, sertifikalı',
-        period: 'Aralık 2026',
-        points: []
-      },
-      {
-        org: 'Grafik ve Animasyon Tabanlı Web Sayfası Hazırlama',
-        role: 'MEB onaylı kurs, 288 saat',
-        cvTek: 'MEB onaylı, 288 saat',
-        period: 'Temmuz – Ağustos 2025',
-        points: [
-          'HTML ve CSS ile web sayfası tasarımı.',
-          'MEB onaylı kurs bitirme belgesi var.'
         ]
       },
       {
@@ -994,32 +983,6 @@ window.PORTFOLIO_DATA = {
           'Put about 40 GB of lessons, 77 in total, into one app that works offline. It is in active use on 24 computers there.',
           'Developing the Yarışma Merkezi portal: student and parent tracking plus a TV Exhibition Mode.',
           'Designed Devre Doktoru, based on an Arduino UNO, after seeing the same circuit faults again and again in class.'
-        ]
-      },
-      {
-        org: 'AI Ethics',
-        role: 'Online course, certified',
-        cvTek: 'online course, certified, exam score 100 out of 100',
-        period: 'December 2026',
-        points: [
-          'Exam score 100 out of 100.'
-        ]
-      },
-      {
-        org: 'Game Marketing Basics',
-        role: 'Online course, certified',
-        cvTek: 'online course, certified',
-        period: 'December 2026',
-        points: []
-      },
-      {
-        org: 'Web Page Design with Graphics and Animation',
-        role: 'State-certified course, 288 hours',
-        cvTek: 'state-certified, 288 hours',
-        period: 'July – August 2025',
-        points: [
-          'Web page design with HTML and CSS.',
-          'Certified by the Turkish Ministry of National Education.'
         ]
       },
       {
@@ -1112,6 +1075,7 @@ window.PORTFOLIO_DATA = {
       summary:
         'Teknik lisede bilişim okuyan 12. sınıf öğrencisi, Aliağa Robotik’te stajyer ve Raintiger Studio’nun kurucusu. İş ilanlarını okuyan 100 KB’lık kendi modelini (Küçük Okur) eğitti, bu modeli kullanan Android uygulaması Güzel İşim’i yayınladı, kurumun 77 dersini internetsiz çalışan, 24 bilgisayarda kullanılan bir uygulamada topladı. 288 saatlik, MEB belgeli web tasarımı kursunu bitirdi. Arduino ve ESP32 ile donanım prototipleri geliştiriyor. Mezun olunca bir yazılım ya da yapay zekâ ekibinde çalışmak istiyor.',
       expTitle: 'Deneyim ve eğitim',
+      certTitle: 'Sertifikalar',
       projTitle: 'Projeler',
       skillsTitle: 'Teknolojiler'
     },
@@ -1122,6 +1086,7 @@ window.PORTFOLIO_DATA = {
       summary:
         '12th grade IT student at a technical high school, intern at Aliağa Robotik and founder of Raintiger Studio. Trained his own 100 KB model that reads job ads (Küçük Okur), published the Android app that uses it (Güzel İşim) and put 77 lessons into an offline app used on 24 computers. Completed a 288-hour, state-certified web design course. Builds hardware prototypes with Arduino and ESP32. Wants to join a software or AI team after graduation.',
       expTitle: 'Experience and education',
+      certTitle: 'Certificates',
       projTitle: 'Projects',
       skillsTitle: 'Technologies'
     }

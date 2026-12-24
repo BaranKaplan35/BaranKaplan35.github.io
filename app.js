@@ -287,12 +287,19 @@
             <div>
               <strong class="timeline-org">${escapeHtml(item.org)}</strong>
               <div class="timeline-role">${escapeHtml(item.role)}</div>
-              ${item.points.length ? `<ul class="timeline-points">
+              <ul class="timeline-points">
                 ${item.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join('')}
-              </ul>` : ''}
+              </ul>
             </div>
           </article>`
         )
+        .join('');
+    }
+
+    const certEl = document.getElementById('certList');
+    if (certEl) {
+      certEl.innerHTML = D.sertifikalar[lang]
+        .map((c) => `<li><strong>${escapeHtml(c.ad)}</strong><span>${escapeHtml(c.bilgi)}</span><span class="cert-tarih">${escapeHtml(c.tarih)}</span></li>`)
         .join('');
     }
 
@@ -538,16 +545,25 @@
             (e) => `
             <div class="cv-sheet-entry">
               <div class="cv-sheet-row">
-                ${e.cvTek ? `<div><strong>${escapeHtml(e.org)}</strong>, ${escapeHtml(e.cvTek)}</div>` : `<strong>${escapeHtml(e.org)}</strong>`}
+                <strong>${escapeHtml(e.org)}</strong>
                 <span>${escapeHtml(e.period)}</span>
               </div>
-              ${e.cvTek ? '' : `<div class="cv-sheet-sub">${escapeHtml(e.cvKisa || e.role)}</div>`}
-              ${e.cvKisa || e.cvTek ? '' : `<ul>
+              <div class="cv-sheet-sub">${escapeHtml(e.cvKisa || e.role)}</div>
+              ${e.cvKisa ? '' : `<ul>
                 ${e.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join('')}
               </ul>`}
             </div>`
           )
           .join('')}
+      </section>
+
+      <section class="cv-sheet-sec">
+        <h2>${escapeHtml(meta.certTitle)}</h2>
+        <div class="cv-sheet-certs">
+          ${D.sertifikalar[lang]
+            .map((c) => `<div class="cv-sheet-row"><div><strong>${escapeHtml(c.ad)}</strong>, ${escapeHtml(c.bilgi.charAt(0) === 'M' ? c.bilgi : c.bilgi.charAt(0).toLocaleLowerCase(lang) + c.bilgi.slice(1))}</div><span>${escapeHtml(c.tarih)}</span></div>`)
+            .join('')}
+        </div>
       </section>
 
       <section class="cv-sheet-sec">
@@ -755,7 +771,7 @@
       printBtn.addEventListener('click', () => {
         // PDF'ler hazır durur (cv/). CV metni değişince yeniden üretilmeli.
         const a = document.createElement('a');
-        a.href = `${KOK}cv/Baran-Kaplan-CV${lang === 'en' ? '-EN' : ''}.pdf?v=2`;
+        a.href = `${KOK}cv/Baran-Kaplan-CV${lang === 'en' ? '-EN' : ''}.pdf?v=3`;
         a.download = lang === 'en' ? 'Baran-Kaplan-CV-EN.pdf' : 'Baran-Kaplan-CV.pdf';
         document.body.append(a);
         a.click();
