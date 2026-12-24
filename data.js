@@ -1082,7 +1082,7 @@ window.PORTFOLIO_DATA = {
       projTitle: 'Projeler',
       skillsTitle: 'Beceriler',
       dilAd: 'Yabancı dil',
-      dil: 'İngilizce, okuma ve anlama B2, konuşma orta seviye'
+      dil: 'İngilizce, okuma ve anlama B1-B2, konuşma orta seviye'
     },
     en: {
       role: 'AI, software and embedded systems developer',
@@ -1095,7 +1095,7 @@ window.PORTFOLIO_DATA = {
       projTitle: 'Projects',
       skillsTitle: 'Skills',
       dilAd: 'Foreign language',
-      dil: 'English, B2 reading and listening, intermediate speaking'
+      dil: 'English, B1-B2 reading and listening, intermediate speaking'
     }
   }
 };
