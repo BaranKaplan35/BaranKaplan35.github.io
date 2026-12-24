@@ -287,9 +287,9 @@
             <div>
               <strong class="timeline-org">${escapeHtml(item.org)}</strong>
               <div class="timeline-role">${escapeHtml(item.role)}</div>
-              <ul class="timeline-points">
+              ${item.points.length ? `<ul class="timeline-points">
                 ${item.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join('')}
-              </ul>
+              </ul>` : ''}
             </div>
           </article>`
         )
@@ -538,11 +538,11 @@
             (e) => `
             <div class="cv-sheet-entry">
               <div class="cv-sheet-row">
-                <strong>${escapeHtml(e.org)}</strong>
+                ${e.cvTek ? `<div><strong>${escapeHtml(e.org)}</strong>, ${escapeHtml(e.cvTek)}</div>` : `<strong>${escapeHtml(e.org)}</strong>`}
                 <span>${escapeHtml(e.period)}</span>
               </div>
-              <div class="cv-sheet-sub">${escapeHtml(e.cvKisa || e.role)}</div>
-              ${e.cvKisa ? '' : `<ul>
+              ${e.cvTek ? '' : `<div class="cv-sheet-sub">${escapeHtml(e.cvKisa || e.role)}</div>`}
+              ${e.cvKisa || e.cvTek ? '' : `<ul>
                 ${e.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join('')}
               </ul>`}
             </div>`
@@ -755,7 +755,7 @@
       printBtn.addEventListener('click', () => {
         // PDF'ler hazır durur (cv/). CV metni değişince yeniden üretilmeli.
         const a = document.createElement('a');
-        a.href = `${KOK}cv/Baran-Kaplan-CV${lang === 'en' ? '-EN' : ''}.pdf?v=1`;
+        a.href = `${KOK}cv/Baran-Kaplan-CV${lang === 'en' ? '-EN' : ''}.pdf?v=2`;
         a.download = lang === 'en' ? 'Baran-Kaplan-CV-EN.pdf' : 'Baran-Kaplan-CV.pdf';
         document.body.append(a);
         a.click();

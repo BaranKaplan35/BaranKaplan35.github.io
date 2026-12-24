@@ -941,19 +941,25 @@ window.PORTFOLIO_DATA = {
         ]
       },
       {
-        org: 'Yapay Zekâ Etiği ve Oyun Pazarlama Temelleri',
-        role: 'Çevrimiçi eğitim',
-        cvKisa: 'Çevrimiçi eğitim, sertifikalı. Yapay Zekâ Etiği sınav puanı 100 üzerinden 100.',
+        org: 'Yapay Zekâ Etiği',
+        role: 'Çevrimiçi eğitim, sertifikalı',
+        cvTek: 'çevrimiçi eğitim, sertifikalı, sınav puanı 100 üzerinden 100',
         period: 'Aralık 2026',
         points: [
-          'İki eğitimi de sertifikayla bitirdi.',
-          'Yapay Zekâ Etiği sınav puanı 100 üzerinden 100.'
+          'Sınav puanı 100 üzerinden 100.'
         ]
+      },
+      {
+        org: 'Oyun Pazarlama Temelleri',
+        role: 'Çevrimiçi eğitim, sertifikalı',
+        cvTek: 'çevrimiçi eğitim, sertifikalı',
+        period: 'Aralık 2026',
+        points: []
       },
       {
         org: 'Grafik ve Animasyon Tabanlı Web Sayfası Hazırlama',
         role: 'MEB onaylı kurs, 288 saat',
-        cvKisa: 'MEB onaylı, 288 saatlik kurs. HTML ve CSS.',
+        cvTek: 'MEB onaylı, 288 saat',
         period: 'Temmuz – Ağustos 2025',
         points: [
           'HTML ve CSS ile web sayfası tasarımı.',
@@ -991,19 +997,25 @@ window.PORTFOLIO_DATA = {
         ]
       },
       {
-        org: 'AI Ethics and Game Marketing Basics',
-        role: 'Online courses',
-        cvKisa: 'Online courses, both certified. AI Ethics exam score 100 out of 100.',
+        org: 'AI Ethics',
+        role: 'Online course, certified',
+        cvTek: 'online course, certified, exam score 100 out of 100',
         period: 'December 2026',
         points: [
-          'Completed both courses with a certificate.',
-          'AI Ethics exam score 100 out of 100.'
+          'Exam score 100 out of 100.'
         ]
+      },
+      {
+        org: 'Game Marketing Basics',
+        role: 'Online course, certified',
+        cvTek: 'online course, certified',
+        period: 'December 2026',
+        points: []
       },
       {
         org: 'Web Page Design with Graphics and Animation',
         role: 'State-certified course, 288 hours',
-        cvKisa: 'State-certified 288-hour course. HTML and CSS.',
+        cvTek: 'state-certified, 288 hours',
         period: 'July – August 2025',
         points: [
           'Web page design with HTML and CSS.',
