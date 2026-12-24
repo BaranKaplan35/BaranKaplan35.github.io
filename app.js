@@ -81,7 +81,6 @@
       ['#siteNav', t.ariaMainNav],
       ['.lang-switch', t.ariaLang],
       ['#themeToggle', t.ariaTheme],
-      ['#portre', t.ariaPortre],
       ['#projectFilters', t.ariaFilters],
       ['#kxPresets', t.ariaPresets],
       ['#kxInput', t.ariaKxInput],

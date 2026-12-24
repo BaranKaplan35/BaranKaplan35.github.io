@@ -84,7 +84,8 @@ window.PORTFOLIO_DATA = {
       ariaKxInput: 'KAPTORIX sorusu',
       ariaCloseModal: 'Kapat',
       altFoto: 'Baran, deniz kenarında',
-      ariaPortre: 'Yağmur altında kaplan kapüşonlu piksel Baran, elinde breadboard'
+      okDeneyim: 'Deneyim', okDeneyimV: 'En az 3 yıl', okEhliyet: 'Ehliyet', okEhliyetV: 'D sınıfı', okYas: 'Yaş', okYasV: 'En fazla 55', okTatil: 'Tatil', okTatilV: 'Hafta sonu', okYemek: 'Yemek', okYemekV: 'Var',
+      okAlt: 'Kendi eğittiğim model Küçük Okur, iş ilanını böyle okuyor.', okLink: 'Kendi ilanınla dene'
     },
     en: {
       pageTitles: {
@@ -162,7 +163,8 @@ window.PORTFOLIO_DATA = {
       ariaKxInput: 'Ask KAPTORIX',
       ariaCloseModal: 'Close',
       altFoto: 'Baran by the sea',
-      ariaPortre: 'Pixel art Baran in a tiger hood under the rain, holding a breadboard'
+      okDeneyim: 'Experience', okDeneyimV: 'At least 3 years', okEhliyet: 'Licence', okEhliyetV: 'Class D', okYas: 'Age', okYasV: '55 at most', okTatil: 'Days off', okTatilV: 'Weekend', okYemek: 'Meals', okYemekV: 'Included',
+      okAlt: 'Küçük Okur, a model I trained myself, reads Turkish job ads like this.', okLink: 'Try it with your own ad'
     }
   },
 

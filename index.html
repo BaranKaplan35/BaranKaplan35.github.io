@@ -9,13 +9,12 @@
   <link rel="canonical" href="https://barankaplan35.github.io/">
   <meta property="og:title" content="Baran Kaplan: yazılım, yapay zekâ ve donanım">
   <meta property="og:description" content="Teknik lisede bilişim okuyorum. Devre kuruyorum, içine yapay zekâ koyuyorum, oyun yapıyorum.">
-  <meta property="og:image" content="https://barankaplan35.github.io/img/og-kaplan.png">
+  <meta property="og:image" content="https://barankaplan35.github.io/img/og-baran.png">
   <meta property="og:url" content="https://barankaplan35.github.io/">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="img/ikon.png">
-  <link rel="apple-touch-icon" href="img/ikon.png">
+  <link rel="icon" type="image/png" href="img/bk.png">
+  <link rel="apple-touch-icon" href="img/bk.png">
   <link rel="preload" href="font/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="font/jersey-10-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script>
     (function () {
       try {
@@ -30,7 +29,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">İçeriğe geç</a>
@@ -38,7 +37,6 @@
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a class="brand" href="./">
-        <img src="img/ikon.png" alt="" width="40" height="40">
         <span>Baran Kaplan</span>
       </a>
 
@@ -97,21 +95,38 @@
   <main id="main">
     <section class="hero" id="giris">
       <div class="container hero-layout">
-        <h1 class="hero-title"><span>Baran</span> <span>Kaplan</span></h1>
-
-        <figure class="portre">
-          <canvas id="portre" role="img" aria-label="Yağmur altında kaplan kapüşonlu piksel Baran, elinde breadboard"></canvas>
-        </figure>
+        <h1 class="hero-title">Baran Kaplan</h1>
 
         <div class="hero-metin">
           <p class="hero-role" data-i18n="heroRole">Yapay zekâ, yazılım ve gömülü sistem geliştiricisi</p>
           <p class="hero-summary" data-i18n="heroSummary">Teknik lisede bilişim okuyorum, Aliağa Robotik’te stajdayım. Devre kuruyorum, içine yapay zekâ koyuyorum, oyun yapıyorum.</p>
 
           <div class="hero-actions">
-            <a href="projeler/" class="btn btn-primary" data-i18n="heroProjectsBtn">Projelerimi gör</a>
-            <button type="button" class="btn btn-secondary" data-open-cv data-i18n="heroCvBtn">CV’mi aç</button>
+            <a href="projeler/" class="btn btn-acik" data-i18n="heroProjectsBtn">Projelerimi gör</a>
+            <button type="button" class="btn btn-cizgi" data-open-cv data-i18n="heroCvBtn">CV’mi aç</button>
           </div>
         </div>
+
+        <figure class="okuma">
+          <div class="okuma-pano">
+            <div class="okuma-ilan" lang="tr">
+              <b>Servis Şoförü</b>
+              <p>Personel servisinde çalışacak, en az <mark style="--i:0">3</mark> yıl <mark style="--i:0">deneyimli</mark> şoför aranıyor.</p>
+              <p><mark style="--i:1">D</mark> sınıfı ehliyet, SRC 2 ve psikoteknik belgesi şarttır.</p>
+              <p><mark style="--i:2">55</mark> yaşını aşmamış olmalı.</p>
+              <p>Hafta içi çalışılır, <mark style="--i:3">hafta sonu</mark> tatildir.</p>
+              <p><mark style="--i:4">Yemek</mark> kartı verilir.</p>
+            </div>
+            <dl class="okuma-sonuc">
+              <div style="--i:0"><dt data-i18n="okDeneyim">Deneyim</dt><dd data-i18n="okDeneyimV">En az 3 yıl</dd></div>
+              <div style="--i:1"><dt data-i18n="okEhliyet">Ehliyet</dt><dd data-i18n="okEhliyetV">D sınıfı</dd></div>
+              <div style="--i:2"><dt data-i18n="okYas">Yaş</dt><dd data-i18n="okYasV">En fazla 55</dd></div>
+              <div style="--i:3"><dt data-i18n="okTatil">Tatil</dt><dd data-i18n="okTatilV">Hafta sonu</dd></div>
+              <div style="--i:4"><dt data-i18n="okYemek">Yemek</dt><dd data-i18n="okYemekV">Var</dd></div>
+            </dl>
+          </div>
+          <figcaption><span data-i18n="okAlt">Kendi eğittiğim model Küçük Okur, iş ilanını böyle okuyor.</span> <a href="okur/" data-i18n="okLink">Kendi ilanınla dene</a></figcaption>
+        </figure>
       </div>
     </section>
 
@@ -206,8 +221,7 @@
   <!-- Toast -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="data.js?v=9"></script>
-  <script src="portre.js?v=6"></script>
-  <script src="app.js?v=7"></script>
+  <script src="data.js?v=10"></script>
+  <script src="app.js?v=8"></script>
 </body>
 </html>
