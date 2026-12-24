@@ -3,44 +3,43 @@
 <title>Küçük Okur</title>
 <meta name="description" content="Türkçe iş ilanını okuyup şartları çıkaran 100 KB'lık model. Tarayıcında, internetsiz çalışır.">
 <link rel="canonical" href="https://barankaplan35.github.io/okur/">
-<link rel="icon" type="image/png" href="../img/ikon.png">
+<link rel="icon" type="image/png" href="../img/bk.png">
 <meta property="og:title" content="Küçük Okur: iş ilanı okuyan 100 KB'lık yapay zekâ modeli">
 <meta property="og:description" content="Gemini'den öğrendi, 210 yeni ilanda onu geçti. Tarayıcında canlı dene.">
-<meta property="og:image" content="https://barankaplan35.github.io/img/og-okur.png">
+<meta property="og:image" content="https://barankaplan35.github.io/img/og-kucuk-okur.png">
 <meta property="og:url" content="https://barankaplan35.github.io/okur/">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-@font-face{font-family:Jersey;src:url(../font/jersey-10-latin-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+2000-206F}
-@font-face{font-family:Jersey;src:url(../font/jersey-10-latin-ext-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0100-0130,U+0132-02BA,U+1E00-1E9F}
 @font-face{font-family:Onest;src:url(../font/onest-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+2000-206F}
 @font-face{font-family:Onest;src:url(../font/onest-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-0130,U+0132-02BA,U+1E00-1E9F}
-:root{color-scheme:light;--t:#ff7a1a;--ink:#1a1214;--pet:#0b3442;--gri:#5e5652;--cz:#e4ded4;--sari:#ffe14d;--p:Jersey,monospace;--f:Onest,"Segoe UI",system-ui,sans-serif}
+:root{color-scheme:light;--t:#0f6f88;--ink:#10242c;--pet:#0b3442;--gri:#5f7179;--cz:#dde4e7;--sari:#ffe066;--f:Onest,"Segoe UI",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 var(--f);overflow-x:clip}
-a{color:inherit}p,ul,dl,dd{margin:0;padding:0;list-style:none}h1,h2,h3{margin:0;text-wrap:balance}h1{font-family:var(--p);font-weight:400}h2{font-weight:750;line-height:1.06;letter-spacing:-.03em}
-button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+a{color:inherit}p,ul,dl,dd{margin:0;padding:0;list-style:none}h1,h2,h3{margin:0;text-wrap:balance}h1{font-weight:700}h2{font-weight:700;line-height:1.06;letter-spacing:-.03em}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:2px solid #2a8aa3;outline-offset:3px}
 .ic{width:min(1160px,100% - 40px);margin-inline:auto}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body><main>
 <style>
-.giris{background:var(--t);padding:34px 0 44px}
-.bas{display:grid;grid-template-columns:auto minmax(0,46ch);gap:12px 40px;align-items:end;justify-content:space-between;margin-bottom:26px}
-h1{font-size:clamp(76px,12vw,148px);line-height:.72;margin-left:-.03em;padding-bottom:.08em}.bas p{font-size:19px;line-height:1.45}
-.dene{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);border:3px solid var(--ink);background:#fff}
-.sol{display:flex;flex-direction:column;border-right:3px solid var(--ink)}
-.orn{display:flex;flex-wrap:wrap;border-bottom:3px solid var(--ink)}.orn button{flex:1 1 auto;min-height:48px;border:0;border-right:2px solid var(--ink);background:#fff;font:600 16px/1 var(--f);padding:6px 14px;white-space:nowrap}.orn button:last-child{border-right:0}
-.orn button[aria-pressed=true]{background:var(--ink);color:#fff}.orn button:hover:not([aria-pressed=true]){background:#fff3e0}
+.giris{background:var(--pet);color:#fff;padding:20px 0 52px}.ust{display:flex;justify-content:space-between;gap:16px;margin-bottom:28px;font-size:16px;font-weight:600}.ust a{padding:10px 0;text-decoration:none}.ust a:hover{text-decoration:underline;text-underline-offset:4px}.ust a+a{font-weight:450;color:#c3d6dc}.giris :focus-visible{outline-color:var(--sari)}
+.bas{display:grid;grid-template-columns:auto minmax(0,46ch);gap:16px 40px;align-items:end;justify-content:space-between;margin-bottom:26px}
+h1{font-size:clamp(52px,9vw,112px);line-height:1;letter-spacing:-.05em;margin-left:-.05em}.bas p{font-size:18px;line-height:1.5;color:#c3d6dc}
+.dene{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);border-radius:12px;overflow:hidden;background:#fff;color:var(--ink)}
+.sol{display:flex;flex-direction:column}
+.orn{display:flex;flex-wrap:wrap;gap:0 22px;padding:6px 20px 0;border-bottom:1px solid var(--cz)}.orn button{min-height:46px;border:0;background:none;font:450 16px/1 var(--f);color:var(--gri);padding:0;white-space:nowrap}
+.orn button[aria-pressed=true]{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px 0 #2a8aa3}.orn button:hover{color:var(--ink)}
 .kutu{position:relative;flex:1;min-height:330px}.kutu>*{font:400 17px/1.7 var(--f);padding:18px 20px;white-space:pre-wrap;overflow-wrap:break-word;letter-spacing:0}
-#ayna{color:transparent;min-height:330px;padding-bottom:44px}#ayna mark{color:transparent;background:var(--sari);border-radius:2px;box-shadow:0 0 0 2px var(--sari)}#ayna mark.on{background:var(--t);box-shadow:0 0 0 3px var(--t)}
-#ilan{position:absolute;inset:0;width:100%;height:100%;border:0;background:none;color:var(--ink);resize:none;overflow:hidden;display:block}#ilan:focus{outline:0}.kutu:focus-within{box-shadow:inset 0 0 0 3px var(--pet)}
-.sag{background:var(--pet);color:#fff;padding:20px 22px;display:flex;flex-direction:column}
+#ayna{color:transparent;min-height:330px;padding-bottom:44px}#ayna mark{color:transparent;background:var(--sari);border-radius:2px;box-shadow:0 0 0 2px var(--sari)}#ayna mark.on{background:#a9dcea;box-shadow:0 0 0 3px #a9dcea}
+#ilan{position:absolute;inset:0;width:100%;height:100%;border:0;background:none;color:var(--ink);resize:none;overflow:hidden;display:block}#ilan:focus{outline:0}.kutu:focus-within{box-shadow:inset 0 0 0 2px #2a8aa3}
+.sag{background:#e3ecef;padding:20px 22px;display:flex;flex-direction:column}
 .sag h2{font-size:23px;margin-bottom:10px}#liste{flex:1}
-#liste li{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:4px 12px;align-items:baseline;padding:8px 0;border-top:1px solid #ffffff33}
-#liste b{font-weight:650}#liste span{color:#bcd3da}#liste i{font-style:normal;color:#bcd3da;font-size:14px;font-variant-numeric:tabular-nums}
-#yok{color:#bcd3da;font-size:15px;line-height:1.5;padding-top:10px;border-top:1px solid #ffffff33}#sure{font-size:15px;margin-top:14px;color:var(--sari)}
-.dip{font-size:15px;margin-top:12px}
-@media(max-width:820px){.bas,.dene{grid-template-columns:minmax(0,1fr)}.sol{border-right:0;border-bottom:3px solid var(--ink)}.kutu,#ayna{min-height:250px}.giris{padding-top:26px}.orn button{flex-basis:50%;border-bottom:2px solid var(--ink)}.orn button:nth-child(2n){border-right:0}.orn button:nth-child(n+3){border-bottom:0}.kutu>*{padding:14px 16px;font-size:16px}.sag{padding:16px}#liste li{grid-template-columns:92px minmax(0,1fr) auto;gap:4px 8px}}
+#liste li{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:4px 12px;align-items:baseline;padding:8px 0;border-top:1px solid #c5d4d9}
+#liste b{font-weight:650}#liste span{color:#4a5f68}#liste i{font-style:normal;color:#4a5f68;font-size:14px;font-variant-numeric:tabular-nums}
+#yok{color:#4a5f68;font-size:15px;line-height:1.5;padding-top:10px;border-top:1px solid #c5d4d9}#sure{font-size:15px;margin-top:14px;font-weight:600;color:#0b6078}
+.dip{font-size:15px;margin-top:14px;color:#c3d6dc}
+@media(max-width:820px){.bas,.dene{grid-template-columns:minmax(0,1fr)}.kutu,#ayna{min-height:250px}.giris{padding-top:12px}.ust{margin-bottom:16px}.orn{padding:4px 16px 0;gap:0 18px}.orn button{font-size:15.5px;min-height:42px}.kutu>*{padding:14px 16px;font-size:16px}.sag{padding:16px}#liste li{grid-template-columns:92px minmax(0,1fr) auto;gap:4px 8px}}
 </style>
 <section class="giris"><div class="ic">
+<nav class="ust"><a href="../">Baran Kaplan</a><a href="../projeler/">Bütün projeler</a></nav>
 <div class="bas"><h1>Küçük Okur</h1><p>İş ilanını okuyup şartları çıkaran Türkçe bir yapay zekâ modeli. Bir fotoğraftan küçük, tarayıcının içinde çalışıyor. Yazdığın ilan cihazından çıkmıyor.</p></div>
 <div class="dene"><div class="sol"><div class="orn" id="orn"></div><div class="kutu"><div id="ayna" aria-hidden="true"></div><textarea id="ilan" spellcheck="false" aria-label="İlan metni"></textarea></div></div>
 <div class="sag"><h2>Bulduğu şartlar</h2><ul id="liste" aria-live="polite"><li><span>Model</span><b id="yuk">Yükleniyor…</b></li></ul><p id="yok"></p><p id="sure"></p></div></div>
@@ -49,7 +48,7 @@ h1{font-size:clamp(76px,12vw,148px);line-height:.72;margin-left:-.03em;padding-b
 <style>
 section.b{padding:72px 0 0}.b h2,.koyu h2{font-size:clamp(34px,4.600vw,56px);margin-bottom:16px}.b .ic>p{max-width:66ch;font-size:18px}
 .cub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px;margin-top:34px}.cub h3{font:650 18px/1.35 var(--f);margin-bottom:4px}.cub small{display:block;font-size:15px;color:var(--gri);margin-bottom:14px;line-height:1.45}
-.s{display:grid;grid-template-columns:minmax(0,1fr) 70px;align-items:center;gap:0 12px;margin-bottom:12px}.s span{grid-column:1/-1;font-size:16px}.s div{background:#f1ece4;height:30px}.s i{display:block;height:100%;background:#b9b0a5}.s b{font:700 21px/1 var(--f);letter-spacing:-.02em;text-align:right}
+.s{display:grid;grid-template-columns:minmax(0,1fr) 70px;align-items:center;gap:0 12px;margin-bottom:12px}.s span{grid-column:1/-1;font-size:16px}.s div{background:#edf1f3;height:22px;border-radius:0 4px 4px 0;overflow:hidden}.s i{display:block;height:100%;background:#a9b7bd}.s b{font:700 21px/1 var(--f);letter-spacing:-.02em;text-align:right}
 .s.biz i{background:var(--t)}.s.biz span{font-weight:650}
 .kiyas{width:100%;border-collapse:collapse;margin-top:44px;font-size:17px}.kiyas th,.kiyas td{text-align:left;padding:13px 14px 13px 0;border-top:1px solid var(--cz);vertical-align:top}.kiyas thead :is(th,td){border-top:0;border-bottom:2px solid var(--ink);font-weight:650}.kiyas tbody th{font-weight:400;color:var(--gri);width:30%}.kiyas td:nth-child(2){font-weight:650}
 .dipn{font-size:15px!important;color:var(--gri);margin-top:18px!important}
@@ -68,8 +67,8 @@ section.b{padding:72px 0 0}.b h2,.koyu h2{font-size:clamp(34px,4.600vw,56px);mar
 <p class="dipn">210 ilan küçük bir sınav. Başka ilanlarla tekrar yapılsa Küçük Okur’un puanının 94 ile 97, Gemini’ninkinin 90 ile 94 arasında çıkması beklenir. Hatasız okudukları: 185 ve 162 ilan.</p>
 </div></section>
 <style>
-.alan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 56px;margin-top:30px}.a{display:grid;grid-template-columns:112px minmax(0,1fr) 34px;gap:3px 14px;align-items:center;padding:11px 0;border-top:1px solid var(--cz);font-size:16px}.a span{grid-row:1/3}.a small{display:block;font-size:13px;line-height:1.3;color:var(--gri)}.a div{height:11px;background:#f1ece4}.a i{display:block;height:100%;background:#b9b0a5}.a .biz i{background:var(--t)}.a b{font-size:15px;line-height:1;text-align:right;font-variant-numeric:tabular-nums;font-weight:500;color:var(--gri)}.a b.biz{font-weight:700;color:var(--ink)}
-.isa{display:flex;gap:22px;font-size:15px;margin-top:22px}.isa i{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-2px;background:#b9b0a5}.isa .biz i{background:var(--t)}
+.alan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 56px;margin-top:30px}.a{display:grid;grid-template-columns:112px minmax(0,1fr) 34px;gap:3px 14px;align-items:center;padding:11px 0;border-top:1px solid var(--cz);font-size:16px}.a span{grid-row:1/3}.a small{display:block;font-size:13px;line-height:1.3;color:var(--gri)}.a div{height:11px;background:#edf1f3}.a i{display:block;height:100%;background:#a9b7bd}.a .biz i{background:var(--t)}.a b{font-size:15px;line-height:1;text-align:right;font-variant-numeric:tabular-nums;font-weight:500;color:var(--gri)}.a b.biz{font-weight:700;color:var(--ink)}
+.isa{display:flex;gap:22px;font-size:15px;margin-top:22px}.isa i{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-2px;background:#a9b7bd}.isa .biz i{background:var(--t)}
 @media(max-width:760px){.alan{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="b"><div class="ic"><h2>Hangi bilgide kim iyi</h2><p>En büyük fark ehliyette ve cinsiyette. Gemini forklift belgesini ehliyet sayıyor, “erkek adaylar için askerliğini yapmış” yazınca da sadece erkek arandığını sanıyor. Servis bilgisinde ise Gemini biraz önde.</p>
@@ -87,7 +86,7 @@ section.b{padding:72px 0 0}.b h2,.koyu h2{font-size:clamp(34px,4.600vw,56px);mar
 <p class="not">Model metnin tamamına bakıp karar vermiyor. “Servis”, “ehliyet”, “vardiya” gibi kelimeleri tek tek buluyor ve çevresindeki altışar kelimeye bakıp soruyor: bu gerçekten bir şart mı? “Servisimiz var” ile “forklift satış ve servis firması” arasındaki farkı böyle anlıyor. Az rastlanan kalıplar için eğitime 686 kısa örnek cümle de eklendi.</p>
 </div></section>
 <style>
-.uyg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;margin-top:32px}.uyg div{border-top:2px solid var(--ink);padding-top:12px}.uyg b{display:block;font-size:34px;font-weight:750;letter-spacing:-.03em;line-height:1.1}.uyg span{display:block;font-size:16px;line-height:1.4}.uyg small{font-size:15px;color:var(--gri)}
+.uyg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;margin-top:32px}.uyg div{border-top:1px solid var(--cz);padding-top:12px}.uyg b{display:block;font-size:34px;font-weight:700;letter-spacing:-.03em;line-height:1.1}.uyg span{display:block;font-size:16px;line-height:1.4}.uyg small{font-size:15px;color:var(--gri)}
 @media(max-width:900px){.uyg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="b"><div class="ic"><h2>Güzel İşim’de çalışıyor</h2>
@@ -95,8 +94,8 @@ section.b{padding:72px 0 0}.b h2,.koyu h2{font-size:clamp(34px,4.600vw,56px);mar
 <div class="uyg" id="uyg"></div>
 <p class="dipn">Yaş ya da cinsiyet bir ilanı tamamen eleyebildiği için, model çok emin değilse uygulama ilanı saklamıyor, “kontrol et” diyor.</p></div></section>
 <style>
-.h{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:28px}.h li{border-top:2px solid var(--ink);padding-top:14px}.h q{font-weight:650}.h p{color:var(--gri);margin-top:4px}
-footer{margin-top:72px;background:var(--t);padding:30px 0 34px}footer .ic{display:grid;grid-template-columns:auto minmax(0,66ch);gap:14px 48px;justify-content:space-between}footer a{font:700 21px/1.2 var(--f);color:inherit}footer p{font-size:15px}
+.h{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:28px}.h li{border-top:1px solid var(--cz);padding-top:14px}.h q{font-weight:650}.h p{color:var(--gri);margin-top:4px}
+footer{margin-top:72px;border-top:1px solid var(--cz);padding:30px 0 34px}footer .ic{display:grid;grid-template-columns:auto minmax(0,66ch);gap:14px 48px;justify-content:space-between}footer a{font:700 21px/1.2 var(--f);color:inherit}footer p{font-size:15px}
 @media(max-width:760px){.h,footer .ic{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="b"><div class="ic"><h2>Nerede yanılıyor</h2><p>Bunlar son sınavdaki gerçek hataları.</p><ul class="h">
