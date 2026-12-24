@@ -1,19 +1,18 @@
 {
- "basla": "2026-12-24T06:45:28.571Z",
+ "basla": "2026-12-24T15:13:33.271Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
  "hatalar": [],
  "iskurOzel": {
   "İzmir": {
-   "listelenen": 988,
-   "okunan": 3,
-   "yarim": "belki",
-   "metin": 988,
-   "tamMetin": 988,
-   "toplam": 988,
+   "listelenen": 1011,
+   "okunan": 48,
+   "metin": 1011,
+   "tamMetin": 1011,
+   "toplam": 1011,
    "eksik": 0
   }
  },
- "bitir": "2026-12-24T06:57:01.138Z"
+ "bitir": "2026-12-24T15:32:11.517Z"
 }
