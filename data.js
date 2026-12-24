@@ -939,6 +939,16 @@ window.PORTFOLIO_DATA = {
         ]
       },
       {
+        org: 'BTK Akademi',
+        role: 'Çevrim içi eğitim sertifikaları',
+        cvKisa: 'Çevrim içi eğitim sertifikaları: Yapay Zekâ Etiği (sınav puanı 100 üzerinden 100), Oyun Pazarlama Temelleri.',
+        period: 'Aralık 2026',
+        points: [
+          'Yapay Zekâ Etiği (sınav puanı 100 üzerinden 100).',
+          'Oyun Pazarlama Temelleri.'
+        ]
+      },
+      {
         org: 'Teknik lise, bilişim teknolojileri',
         role: '12. sınıf öğrencisi, İzmir',
         period: 'Devam ediyor',
@@ -964,8 +974,18 @@ window.PORTFOLIO_DATA = {
         period: '2026 – now',
         points: [
           'Put about 40 GB of lessons, 77 in total, into one app that works offline. It is in active use on 24 computers there.',
-          'Developing the Yarışma Merkezi web portal for project tracking, parent links, and QR-powered TV Exhibition Mode.',
+          'Developing the Yarışma Merkezi portal: student and parent tracking plus a TV Exhibition Mode.',
           'Designed Devre Doktoru, based on an Arduino UNO, after seeing the same circuit faults again and again in class.'
+        ]
+      },
+      {
+        org: 'BTK Akademi',
+        role: 'Online course certificates',
+        cvKisa: 'Online course certificates: AI Ethics (exam score 100 out of 100), Game Marketing Basics.',
+        period: 'December 2026',
+        points: [
+          'Yapay Zekâ Etiği (AI Ethics), exam score 100 out of 100.',
+          'Oyun Pazarlama Temelleri (Game Marketing Basics).'
         ]
       },
       {
@@ -973,7 +993,7 @@ window.PORTFOLIO_DATA = {
         role: '12th grade student, İzmir',
         period: 'Ongoing',
         points: [
-          'Hands-on technical curriculum focused on software development, web technologies, embedded electronics, and applied AI.',
+          'Technical training in software, web, embedded systems and AI.',
           'Certified in HTML & CSS.'
         ]
       }

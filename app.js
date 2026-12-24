@@ -542,10 +542,10 @@
                 <strong>${escapeHtml(e.org)}</strong>
                 <span>${escapeHtml(e.period)}</span>
               </div>
-              <div class="cv-sheet-sub">${escapeHtml(e.role)}</div>
-              <ul>
+              <div class="cv-sheet-sub">${escapeHtml(e.cvKisa || e.role)}</div>
+              ${e.cvKisa ? '' : `<ul>
                 ${e.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join('')}
-              </ul>
+              </ul>`}
             </div>`
           )
           .join('')}
