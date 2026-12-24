@@ -773,7 +773,7 @@
       printBtn.addEventListener('click', () => {
         // PDF'ler hazır durur (cv/). CV metni değişince yeniden üretilmeli.
         const a = document.createElement('a');
-        a.href = `${KOK}cv/Baran-Kaplan-CV${lang === 'en' ? '-EN' : ''}.pdf?v=5`;
+        a.href = `${KOK}cv/Baran-Kaplan-CV${lang === 'en' ? '-EN' : ''}.pdf?v=6`;
         a.download = lang === 'en' ? 'Baran-Kaplan-CV-EN.pdf' : 'Baran-Kaplan-CV.pdf';
         document.body.append(a);
         a.click();

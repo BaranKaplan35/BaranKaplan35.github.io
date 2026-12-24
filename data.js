@@ -880,32 +880,32 @@ window.PORTFOLIO_DATA = {
 
   games: [
     {
-      id: 'cinar',
-      url: 'https://raintigerstudio.com/oyunlar/cinar-apartmani/',
+      id: 'fener',
+      url: 'https://raintigerstudio.com/oyunlar/sekizinci-fener/',
       mediaType: 'image',
-      src: 'img/oyun-cinar.webp',
+      src: 'img/oyun-fener.webp',
       tr: {
-        title: 'Çınar Apartmanı',
-        desc: 'Dedenden bir kulübe ve sayfaları eksik bir defter kalıyor. Gündüz kapıya bak, gece boşlukları doldur.'
+        title: 'Sekizinci Fener',
+        desc: 'Çizgi roman gibi bir korsan aksiyonu. Fırtınada denize atılıyorsun, omzunda bir ahtapotla dönüp altı gemiyi tek tek buluyorsun.'
       },
       en: {
-        title: 'Çınar Apartmanı',
-        desc: 'You inherit a caretaker’s booth and a notebook with missing pages. Watch the door by day, uncover the gaps by night.'
+        title: 'Sekizinci Fener',
+        desc: 'A comic-book style pirate action game (The Eighth Lantern). You are thrown overboard in a storm, come back with an octopus on your shoulder and hunt down six ships.'
       }
     },
     {
       id: 'buzul',
       url: 'https://raintigerstudio.com/oyunlar/buzul-dalisi/',
       mediaType: 'video',
-      src: 'vid/buzul.mp4',
-      poster: 'img/oyun-buzul.webp',
+      src: 'vid/buzul-2.mp4',
+      poster: 'img/oyun-buzul-2.webp',
       tr: {
         title: 'Buzul Dalışı',
-        desc: 'Penguen Pıtır’la karlı yamaçlardan kay, buzul suyuna torpido gibi dal.'
+        desc: 'Penguen Pıtır’la karlı yamaçlardan kay, buzul suyuna torpido gibi dal, kuzey ışıklarının arasında uç.'
       },
       en: {
         title: 'Buzul Dalışı',
-        desc: 'Slide down snowy slopes with Pıtır the penguin and plunge like a torpedo into icy waters.'
+        desc: 'Slide down snowy slopes with Pıtır the penguin, torpedo into glacier water and fly through the northern lights.'
       }
     },
     {
@@ -955,7 +955,7 @@ window.PORTFOLIO_DATA = {
         period: 'Aralık 2026 – bugün',
         points: [
           'Bağımsız oyun stüdyomu kurdum, ücretsiz iş ilanı uygulamam Güzel İşim’i bu çatı altında yayınladım.',
-          'Godot ve GDScript ile üç Android oyunu (Çınar Apartmanı, Buzul Dalışı, Gevrek ve Çay Büfe) geliştiriyorum.'
+          'Godot ve GDScript ile üç Android oyunu (Sekizinci Fener, Buzul Dalışı, Gevrek ve Çay Büfe) geliştiriyorum.'
         ]
       },
       {
@@ -985,7 +985,7 @@ window.PORTFOLIO_DATA = {
         period: 'December 2026 – now',
         points: [
           'Founded an independent game studio and published the free job app Güzel İşim under it.',
-          'Developing three Android titles (Çınar Apartmanı, Buzul Dalışı, Gevrek ve Çay Büfe) with Godot and GDScript.'
+          'Developing three Android titles (Sekizinci Fener, Buzul Dalışı, Gevrek ve Çay Büfe) with Godot and GDScript.'
         ]
       },
       {
