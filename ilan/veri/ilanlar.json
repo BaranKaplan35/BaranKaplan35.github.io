@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T21:45:01.390Z",
+ "guncelleme": "2026-12-24T06:49:54.781Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -274,32 +274,32 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 986
+   "adet": 989
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 527
+   "adet": 518
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 2578
+   "adet": 2568
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1228
+   "adet": 1235
   },
   {
    "il": "Bursa",
    "dosya": "ozel-bursa.json",
-   "adet": 1148
+   "adet": 1113
   },
   {
    "il": "Kocaeli",
    "dosya": "ozel-kocaeli.json",
-   "adet": 852
+   "adet": 833
   }
  ],
  "ilanlar": [
@@ -3080,6 +3080,58 @@
    "eklendi": "2026-12-21"
   },
   {
+   "id": "2336853",
+   "url": "https://www.ilan.gov.tr/ilan/2336853/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cevre-%C2%A0sehircilik%C2%A0ve%C2%A0iklim%C2%A0degisikligi%C2%A0bakanligi-cevre-ve-sehircilik-uzman-yardimcisi-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "ÇEVRE ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAŞKANLIĞI",
+   "ilanNo": "DPB845699",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-24",
+   "baslik": "Çevre ve Şehircilik Uzman Yardımcısı Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 30,
+   "kadrolar": [
+    {
+     "unvan": "Çevre ve Şehircilik Uzman Yardımcısı",
+     "sayi": 30,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Çevre Mühendisliği, İnşaat Mühendisliği, Mimarlık, Şehir ve Bölge Planlama, Harita Mühendisliği, Orman Mühendisliği, Maliye, İktisat, İşletme, Kamu Yönetimi, Çalışma Ekonomisi ve Endüstri İlişkileri, Uluslararası İlişkiler",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P14",
+     "P19",
+     "P24",
+     "P29",
+     "P34",
+     "P39"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-24",
+   "sonBasvuru": "2026-12-31",
+   "iptal": false,
+   "ekSartlar": [
+    "2025 veya 2026 yılı KPSS'den en az 70 puan almış olmak",
+    "Yazılı sınav için 1.500 TL sınav ücreti ödemek",
+    "01.01.1992 ve daha sonra doğmuş olmak"
+   ],
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı merkez teşkilatına farklı lisans bölümlerinden toplam 30 Çevre ve Şehircilik Uzman Yardımcısı alınacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-24"
+  },
+  {
    "id": "2332192",
    "url": "https://www.ilan.gov.tr/ilan/2332192/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-trabzon-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -3304,6 +3356,124 @@
    "ozet": "Balıkesir Üniversitesi Rektörlüğü, hastanesinde istihdam edilmek üzere 2 erkek ön lisans mezunu koruma ve güvenlik görevlisi alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
    "v": 3,
    "eklendi": "2026-12-23"
+  },
+  {
+   "id": "2336848",
+   "url": "https://www.ilan.gov.tr/ilan/2336848/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-haci-bayram-veli-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845698",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-24",
+   "baslik": "Ankara Hacı Bayram Veli Üniversitesi 4/B Sözleşmeli Personel Alımı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 13,
+   "kadrolar": [
+    {
+     "unvan": "Büro Personeli",
+     "sayi": 3,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Büro Yönetimi ve Yönetici Asistanlığı, Ofis Teknolojileri ve Yönetimi, Büro Hizmetleri ve Yönetici Asistanlığı",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Büro Personeli",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Çalışma Ekonomisi ve Endüstri İlişkileri, Ekonometri, İktisat, İşletme, Maliye, Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İlişkiler",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Destek Personeli",
+     "sayi": 6,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    },
+    {
+     "unvan": "Destek Personeli",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "kadin"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P93",
+     "P94"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": null,
+   "ozelGrup": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-24",
+   "sonBasvuru": "2027-01-07",
+   "iptal": false,
+   "ekSartlar": [
+    "Yükseköğretim Kurumlarında örgün öğretim öğrencisi olarak aktif veya pasif kaydı bulunmamak",
+    "Destek personeli için temizlik alanında en az 1 yıl mesleki tecrübeye sahip olmak ve SGK hizmet dökümüyle belgelendirmek",
+    "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almamak"
+   ],
+   "ozet": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü büro ve destek personeli olmak üzere toplam 13 sözleşmeli personel alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-24"
+  },
+  {
+   "id": "2336844",
+   "url": "https://www.ilan.gov.tr/ilan/2336844/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-samsun%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "SAMSUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845697",
+   "sehir": "SAMSUN",
+   "yayim": "2026-12-24",
+   "baslik": "Samsun Üniversitesi 4/B Sözleşmeli Büro Personeli Alımı",
+   "il": "Samsun",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Büro Personeli",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Büro Yönetimi ve Yönetici Asistanlığı, Büro Hizmetleri ve Sekreterlik, Büro Hizmetleri ve Yönetici Asistanlığı",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P93"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": 30,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-24",
+   "sonBasvuru": "2027-01-07",
+   "iptal": false,
+   "ekSartlar": [
+    "Erkek adaylar için askerlikle ilişkisi bulunmamak",
+    "İlanın son başvuru tarihi itibarıyla 30 yaşını doldurmamış olmak",
+    "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak"
+   ],
+   "ozet": "Samsun Üniversitesi Rektörlüğü, KPSS P93 puan türünden en az 60 puan almış 1 ön lisans mezunu büro personeli alacak. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-24"
   },
   {
    "id": "2307835",
