@@ -1,18 +1,109 @@
 {
- "basla": "2026-12-25T10:43:45.498Z",
+ "basla": "2026-12-25T17:50:05.784Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
- "hatalar": [],
+ "hatalar": [
+  {
+   "id": "iskur-00009949164",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Z9KzJ65k1Wnu7C%2fIhtsM3Q%3d%3d&isyeriTuru=%C3%96zel"
+  },
+  {
+   "id": "iskur-00009949169",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=jpJHouFLoZXUeG8M2cLu1Q%3d%3d&isyeriTuru=%C3%96zel\nC"
+  },
+  {
+   "id": "iskur-00009949377",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wxChynZhNyrctrkmJk1fyQ%3d%3d&isyeriTuru=%C3%96zel\nC"
+  },
+  {
+   "id": "iskur-00009949503",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=rZxE5A4K0xHrZvI5X3UaFg%3d%3d&isyeriTuru=%C3%96zel\nC"
+  },
+  {
+   "id": "iskur-00009949504",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=vPwyMC9C2%2b%2f4WGRvQ%2fozQg%3d%3d&isyeriTuru=%C3%9"
+  },
+  {
+   "id": "iskur-00009949506",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DE%2fdUTD2%2fZBYYR%2b2767Syg%3d%3d&isyeriTuru=%C3%9"
+  },
+  {
+   "id": "iskur-00009949514",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=r4SuPUUmoHUVwR9cbK40wg%3d%3d&isyeriTuru=%C3%96zel\nC"
+  },
+  {
+   "id": "iskur-00009949574",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=aORNt%2b9eh%2fCt7bPNt0sOnQ%3d%3d&isyeriTuru=%C3%96z"
+  },
+  {
+   "id": "iskur-00009949602",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=rot4gIpq%2b1185kdIMFSuog%3d%3d&isyeriTuru=%C3%96zel"
+  },
+  {
+   "id": "iskur-00009949730",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Nbm0%2bdXn0Msk7BPJB5tAig%3d%3d&isyeriTuru=%C3%96zel"
+  },
+  {
+   "id": "iskur-00009949835",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=FBTQl5AORfVab8njWIrH4w%3d%3d&isyeriTuru=%C3%96zel\nC"
+  },
+  {
+   "id": "iskur-00009949896",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=mAqWReqpDsh4bK0pvKrD3w%3d%3d&isyeriTuru=%C3%96zel\nC"
+  },
+  {
+   "id": "iskur-00009949973",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=gBmBY2c%2bI1IjDEeypY%2bEtg%3d%3d&isyeriTuru=%C3%96z"
+  },
+  {
+   "id": "iskur-00009949980",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=U1ZYjlJNK47YF8Gsoic6ww%3d%3d&isyeriTuru=%C3%96zel\nC"
+  },
+  {
+   "id": "iskur-00009949989",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=VrTqO%2bgzJjGzJ9TqfyTnNg%3d%3d&isyeriTuru=%C3%96zel"
+  },
+  {
+   "id": "iskur-00009950103",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ig8CUpWRBhvjw6D2Gqev4w%3d%3d&isyeriTuru=%C3%96zel\nC"
+  },
+  {
+   "id": "iskur-00009950104",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YocVLDQ8rL2BcvkmA9o5fA%3d%3d&isyeriTuru=%C3%96zel\nC"
+  },
+  {
+   "id": "iskur-00009950133",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xsP1liXwxj7xTl2ZUfFOSw%3d%3d&isyeriTuru=%C3%96zel\nC"
+  },
+  {
+   "id": "iskur-00009950152",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=%2fXQ64iO0%2bZClaR43s4vx%2fw%3d%3d&isyeriTuru=%C3%9"
+  },
+  {
+   "id": "iskur-00009950163",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ZjD3kTx1c138%2f8dYOdGVQA%3d%3d&isyeriTuru=%C3%96zel"
+  },
+  {
+   "id": "iskur-00009950212",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hTPD2tLBJkjeMT1Gx30KrA%3d%3d&isyeriTuru=%C3%96zel\nC"
+  },
+  {
+   "id": "iskur-00009950219",
+   "hata": "Error: page.goto: net::ERR_CONNECTION_RESET at https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=XiIZfeA1vBJwbEvhSVP7Ew%3d%3d&isyeriTuru=%C3%96zel\nC"
+  }
+ ],
  "iskurOzel": {
   "İzmir": {
-   "listelenen": 977,
-   "okunan": 9,
+   "listelenen": 30,
+   "okunan": 0,
+   "yarim": "kesin",
+   "korunan": 964,
    "metin": 972,
    "tamMetin": 972,
    "toplam": 972,
    "eksik": 0
   }
  },
- "bitir": "2026-12-25T10:52:13.441Z"
+ "bitir": "2026-12-25T18:19:25.924Z"
 }
