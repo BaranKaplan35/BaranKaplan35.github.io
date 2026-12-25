@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T10:24:01.600Z",
+ "guncelleme": "2026-12-25T17:43:31.388Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -274,32 +274,32 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 1012
+   "adet": 972
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 519
+   "adet": 499
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 2628
+   "adet": 2577
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1229
+   "adet": 1238
   },
   {
    "il": "Bursa",
    "dosya": "ozel-bursa.json",
-   "adet": 1144
+   "adet": 1092
   },
   {
    "il": "Kocaeli",
    "dosya": "ozel-kocaeli.json",
-   "adet": 839
+   "adet": 847
   }
  ],
  "ilanlar": [
@@ -6276,7 +6276,7 @@
    "ekSartlar": [
     "Şoför için en az D1 sınıfı sürücü belgesi",
     "Destek personeli için ilgili meslek kodlarında en az 90 gün SGK kaydı",
-    "Mühendis için arıtma tesisi alanında en az 1 yıl deneyim"
+    "Mühendis için arıtma tesisi alanında 1 yıl deneyim"
    ],
    "ozet": "Kültür ve Turizm Bakanlığı Ankara ve İstanbul'da istihdam edilmek üzere lise ve lisans mezunu 7 sözleşmeli personel alacaktır.",
    "v": 3,
