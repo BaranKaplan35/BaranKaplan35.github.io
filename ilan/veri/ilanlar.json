@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T22:49:48.183Z",
+ "guncelleme": "2026-12-26T09:50:04.518Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -274,32 +274,32 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 972
+   "adet": 962
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 509
+   "adet": 483
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 2613
+   "adet": 2516
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1270
+   "adet": 1209
   },
   {
    "il": "Bursa",
    "dosya": "ozel-bursa.json",
-   "adet": 1112
+   "adet": 1072
   },
   {
    "il": "Kocaeli",
    "dosya": "ozel-kocaeli.json",
-   "adet": 860
+   "adet": 815
   }
  ],
  "ilanlar": [
