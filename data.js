@@ -926,11 +926,15 @@ window.PORTFOLIO_DATA = {
 
   sertifikalar: {
     tr: [
+      { ad: 'Gemini Certified Student (University)', bilgi: 'Google for Education, sınav %91', tarih: 'Aralık 2026' },
+      { ad: 'Üretken Yapay Zekâ ve Büyük Dil Modelleri', bilgi: 'Google Cloud, 2 tamamlama rozeti', tarih: 'Aralık 2026' },
       { ad: 'Grafik ve Animasyon Tabanlı Web Sayfası Hazırlama', bilgi: 'MEB onaylı, 288 saat', tarih: 'Temmuz – Ağustos 2025' },
       { ad: 'Yapay Zekâ Etiği', bilgi: 'Çevrimiçi eğitim, sınav puanı 100/100', tarih: 'Aralık 2026' },
       { ad: 'Oyun Pazarlama Temelleri', bilgi: 'Çevrimiçi eğitim', tarih: 'Aralık 2026' }
     ],
     en: [
+      { ad: 'Gemini Certified Student (University)', bilgi: 'Google for Education, exam 91%', tarih: 'December 2026' },
+      { ad: 'Generative AI and Large Language Models', bilgi: 'Google Cloud, 2 badges', tarih: 'December 2026' },
       { ad: 'Web Page Design with Graphics and Animation', bilgi: 'State-certified, 288 hours', tarih: 'July – August 2025' },
       { ad: 'AI Ethics', bilgi: 'Online course, exam score 100/100', tarih: 'December 2026' },
       { ad: 'Game Marketing Basics', bilgi: 'Online course', tarih: 'December 2026' }
@@ -942,7 +946,7 @@ window.PORTFOLIO_DATA = {
       {
         org: 'Aliağa Robotik',
         role: 'Bilişim stajyeri',
-        period: 'Yaz 2026 – bugün',
+        period: 'Temmuz 2026 – bugün',
         points: [
           'Yaklaşık 40 GB’lık 77 dersi internetsiz çalışan tek uygulamada topladım, 24 bilgisayarda aktif kullanılıyor.',
           'Öğretmen, öğrenci ve veli takibi ile TV Sergi Modu sunan Yarışma Merkezi portalını geliştiriyorum.',
@@ -954,8 +958,8 @@ window.PORTFOLIO_DATA = {
         role: 'Kurucu ve geliştirici',
         period: 'Aralık 2026 – bugün',
         points: [
-          'Bağımsız oyun stüdyomu kurdum, ücretsiz iş ilanı uygulamam Güzel İşim’i bu çatı altında yayınladım.',
-          'Godot ve GDScript ile üç Android oyunu (Sekizinci Fener, Buzul Dalışı, Gevrek ve Çay Büfe) geliştiriyorum.'
+          'Oyun ve uygulama stüdyomu kurdum. İlk bilgisayar oyunum Good Night, Nuri Microsoft Store’da, iş ilanı uygulamam Güzel İşim de yayında.',
+          'Godot ile üç Android oyunu (Sekizinci Fener, Buzul Dalışı, Gevrek ve Çay Büfe) geliştiriyorum.'
         ]
       },
       {
@@ -972,7 +976,7 @@ window.PORTFOLIO_DATA = {
       {
         org: 'Aliağa Robotik',
         role: 'IT intern',
-        period: 'Summer 2026 – now',
+        period: 'July 2026 – now',
         points: [
           'Put about 40 GB of lessons, 77 in total, into one app that works offline. It is in active use on 24 computers there.',
           'Developing the Yarışma Merkezi portal: student and parent tracking plus a TV Exhibition Mode.',
@@ -984,8 +988,8 @@ window.PORTFOLIO_DATA = {
         role: 'Founder and developer',
         period: 'December 2026 – now',
         points: [
-          'Founded an independent game studio and published the free job app Güzel İşim under it.',
-          'Developing three Android titles (Sekizinci Fener, Buzul Dalışı, Gevrek ve Çay Büfe) with Godot and GDScript.'
+          'Founded a game and app studio. My first PC game, Good Night, Nuri, is on the Microsoft Store, and my free job app Güzel İşim is out too.',
+          'Developing three Android titles (Sekizinci Fener, Buzul Dalışı, Gevrek ve Çay Büfe) with Godot.'
         ]
       },
       {
@@ -1004,7 +1008,7 @@ window.PORTFOLIO_DATA = {
     tr: [
       {
         group: 'Programlama dilleri',
-        items: ['Python', 'JavaScript', 'C++', 'Java', 'HTML ve CSS', 'GDScript']
+        items: ['Python', 'JavaScript', 'C++', 'Java', 'HTML ve CSS']
       },
       {
         group: 'Yapay zekâ',
@@ -1022,7 +1026,7 @@ window.PORTFOLIO_DATA = {
     en: [
       {
         group: 'Programming languages',
-        items: ['Python', 'JavaScript', 'C++', 'Java', 'HTML and CSS', 'GDScript']
+        items: ['Python', 'JavaScript', 'C++', 'Java', 'HTML and CSS']
       },
       {
         group: 'AI',
@@ -1070,32 +1074,85 @@ window.PORTFOLIO_DATA = {
     ]
   },
 
-  cvMeta: {
+  // CV penceresi ve cv/ klasöründeki PDF'ler aynı metni kullanır. Biri değişince öbürü de değişmeli.
+  cv: {
     tr: {
-      role: 'Yapay zekâ, yazılım ve gömülü sistem geliştiricisi',
-      location: 'İzmir, Türkiye',
-      summaryTitle: 'Profil',
-      summary:
-        'Teknik lisede bilişim okuyorum, 12. sınıftayım ve Aliağa Robotik’te stajyerim. İş ilanlarını okuyan 100 KB’lık kendi modelimi (Küçük Okur) eğittim, onu kullanan Android uygulamam Güzel İşim’i yayınladım, kurumun 77 dersini internetsiz çalışan ve 24 bilgisayarda kullanılan bir uygulamada topladım. 288 saatlik, MEB belgeli web tasarımı kursunu bitirdim. Arduino ve ESP32 ile donanım prototipleri geliştiriyorum. Haziran 2027’de mezun olunca bir yazılım ya da yapay zekâ ekibinde çalışmak istiyorum.',
-      expTitle: 'Deneyim ve eğitim',
-      certTitle: 'Sertifikalar',
-      projTitle: 'Projeler',
-      skillsTitle: 'Beceriler',
-      dilAd: 'Yabancı dil',
-      dil: 'İngilizce, okuma ve anlama B1-B2, konuşma orta seviye'
+      rol: 'Yazılım ve yapay zekâ geliştiricisi',
+      yer: 'İzmir, Türkiye',
+      basliklar: ['Profil', 'Deneyim', 'Projeler', 'Eğitim', 'Sertifikalar', 'Beceriler'],
+      profil: 'Teknik lisede bilişim okuyorum, son sınıftayım. Gördüğüm sorunları insanların kullandığı ürünlere çevirmeyi seviyorum. İlk oyunum Microsoft Store’da, ders uygulamam 24 bilgisayarda. Haziran 2027’de mezun olunca bir yazılım ya da yapay zekâ ekibinde çalışmak istiyorum.',
+      deneyim: [
+        { ad: 'Aliağa Robotik', rol: 'bilişim stajyeri', tarih: 'Temmuz 2026 – bugün', url: null, isler: [
+          '77 dersi (40 GB) internetsiz çalışan tek uygulamada topladım, 24 bilgisayarda kullanılıyor.',
+          'Öğretmenlerin yarışma projelerini ve öğrencileri takip ettiği Yarışma Merkezi’ni geliştiriyorum.'
+        ] },
+        { ad: 'Raintiger Studio', rol: 'kurucu', tarih: 'Aralık 2026 – bugün', url: 'https://raintigerstudio.com/', isler: [
+          'Oyun ve uygulama stüdyomu kurdum, ilk bilgisayar oyunumu Microsoft Store’da yayınladım.',
+          'Godot ile üç Android oyunu geliştiriyorum: Sekizinci Fener, Buzul Dalışı, Gevrek ve Çay Büfe.'
+        ] }
+      ],
+      projeler: [
+        { ad: 'Good Night, Nuri', tur: 'bilgisayar oyunu', durum: 'Microsoft Store’da yayında', url: 'https://apps.microsoft.com/detail/9NH6423LJMCP', metin: 'Gece canlanan bir müzede geçen gizlilik oyunu. Ücretsiz, Türkçe ve İngilizce.', araclar: 'Godot' },
+        { ad: 'Çırak', tur: 'Windows programı', durum: 'Microsoft Store incelemesinde', url: 'https://raintigerstudio.com/cirak/', metin: 'Bilgisayarı Türkçe konuşarak kullanmanı sağlıyor: düğmelere basıyor, pencereleri diziyor, yazı yazıyor. İnternetsiz çalışıyor, ses bilgisayardan çıkmıyor.', araclar: 'JavaScript, Electron, C#' },
+        { ad: 'Yetişir miyim?', tur: 'Android ve web uygulaması', durum: 'Yayında', url: 'https://barankaplan35.github.io/izmir-gecikme/', metin: 'İzmir’de evden kaçta çıkman gerektiğini söylüyor. 448 otobüs hattını, raylı sistemi ve vapuru birlikte hesaplıyor, tahmin modeli her gece yeniden eğitiliyor.', araclar: 'Python, JavaScript, Kotlin' },
+        { ad: 'Güzel İşim', tur: 'Android uygulaması', durum: 'Yayında', url: 'https://barankaplan35.github.io/guzel-isim/', metin: 'İş ilanlarını okuyor, sana uygun olanları nedeniyle birlikte gösteriyor.', araclar: 'Java, Node.js' },
+        { ad: 'Küçük Okur', tur: 'yapay zekâ modeli', durum: '', url: 'https://barankaplan35.github.io/okur/', metin: 'İlandaki yaş, deneyim, ehliyet gibi şartları çıkaran, kendi eğittiğim 100 KB’lık model. 210 yeni ilanın 185’ini hatasız okudu, Gemini 162’de kaldı.', araclar: 'Python, scikit-learn' },
+        { ad: 'Devre Doktoru', tur: 'donanım prototipi', durum: '', url: null, metin: 'Öğrencinin kurduğu devredeki hatayı şema istemeden bulan breadboard.', araclar: 'Arduino UNO, C++' }
+      ],
+      okul: { ad: 'Erdinç Ahmet Cengiz Mesleki ve Teknik Anadolu Lisesi', metin: 'Bilişim teknolojileri, 12. sınıf, Menemen, İzmir', tarih: 'Mezuniyet: Haziran 2027' },
+      sertifikalar: [
+        { ad: 'Gemini Certified Student (University)', bilgi: 'Google for Education, sınav %91', tarih: 'Aralık 2026', url: 'https://edu.google.accredible.com/16874253-5ed3-4df5-b6de-57cd23277f90' },
+        { ad: 'Üretken Yapay Zekâ ve Büyük Dil Modelleri', bilgi: 'Google Cloud, 2 tamamlama rozeti', tarih: 'Aralık 2026', url: null },
+        { ad: 'Grafik ve Animasyon Tabanlı Web Sayfası Hazırlama', bilgi: 'MEB onaylı, 288 saat', tarih: 'Tem – Ağu 2025', url: null },
+        { ad: 'Yapay Zekâ Etiği', bilgi: 'çevrimiçi eğitim, sınav puanı 100/100', tarih: 'Aralık 2026', url: null },
+        { ad: 'Oyun Pazarlama Temelleri', bilgi: 'çevrimiçi eğitim, sertifikalı', tarih: 'Aralık 2026', url: null }
+      ],
+      beceriler: [
+        ['Diller', 'Python, JavaScript, HTML ve CSS, C++, Java'],
+        ['Yapay zekâ', 'model eğitimi, yerel dil modelleri, Gemini API, yapay zekâ araçlarıyla geliştirme'],
+        ['Araçlar', 'Godot, Android, Electron, GitHub Actions, Playwright, Cloudflare'],
+        ['Donanım', 'Arduino, ESP32, sensörler, devre kurma'],
+        ['İngilizce', 'okuma ve anlama B1-B2, konuşma orta seviye']
+      ]
     },
     en: {
-      role: 'AI, software and embedded systems developer',
-      location: 'İzmir, Turkey',
-      summaryTitle: 'Profile',
-      summary:
-        'I am a 12th grade IT student at a technical high school and an intern at Aliağa Robotik. I trained my own 100 KB model that reads job ads (Küçük Okur), published the Android app that uses it (Güzel İşim) and put 77 lessons into an offline app used on 24 computers. I completed a 288-hour, state-certified web design course and build hardware prototypes with Arduino and ESP32. I graduate in June 2027 and want to join a software or AI team.',
-      expTitle: 'Experience and education',
-      certTitle: 'Certificates',
-      projTitle: 'Projects',
-      skillsTitle: 'Skills',
-      dilAd: 'Foreign language',
-      dil: 'English, B1-B2 reading and listening, intermediate speaking'
+      rol: 'Software and AI developer',
+      yer: 'İzmir, Turkey',
+      basliklar: ['Profile', 'Experience', 'Projects', 'Education', 'Certificates', 'Skills'],
+      profil: 'I am in my last year at a technical high school, studying IT. I like turning problems I see around me into products people use. My first PC game is on the Microsoft Store and my lesson app runs on 24 computers. I graduate in June 2027 and want to join a software or AI team.',
+      deneyim: [
+        { ad: 'Aliağa Robotik', rol: 'IT intern', tarih: 'July 2026 – now', url: null, isler: [
+          'Put 77 lessons (about 40 GB) into one app that works offline. It runs on 24 computers there.',
+          'Building Yarışma Merkezi, where teachers keep track of competition projects and students.'
+        ] },
+        { ad: 'Raintiger Studio', rol: 'founder', tarih: 'December 2026 – now', url: 'https://raintigerstudio.com/', isler: [
+          'Founded a game and app studio and released my first PC game on the Microsoft Store.',
+          'Building three Android games with Godot: Sekizinci Fener, Buzul Dalışı, Gevrek ve Çay Büfe.'
+        ] }
+      ],
+      projeler: [
+        { ad: 'Good Night, Nuri', tur: 'PC game', durum: 'Out on the Microsoft Store', url: 'https://apps.microsoft.com/detail/9NH6423LJMCP', metin: 'A stealth game set in a museum that wakes up at night. Free, in Turkish and English.', araclar: 'Godot' },
+        { ad: 'Çırak', tur: 'Windows app', durum: 'In Microsoft Store review', url: 'https://raintigerstudio.com/cirak/', metin: 'Lets you use your computer by speaking Turkish: it presses buttons, arranges windows and writes emails. Works offline, and your voice never leaves the computer.', araclar: 'JavaScript, Electron, C#' },
+        { ad: 'Yetişir miyim?', tur: 'Android and web app', durum: 'Live', url: 'https://barankaplan35.github.io/izmir-gecikme/', metin: 'Tells you when to leave home in İzmir. It plans across 448 bus lines, rail and ferry, and its prediction model is retrained every night.', araclar: 'Python, JavaScript, Kotlin' },
+        { ad: 'Güzel İşim', tur: 'Android app', durum: 'Live', url: 'https://barankaplan35.github.io/guzel-isim/', metin: 'Reads job ads and shows the ones that suit you, along with the reason.', araclar: 'Java, Node.js' },
+        { ad: 'Küçük Okur', tur: 'AI model', durum: '', url: 'https://barankaplan35.github.io/okur/', metin: 'A 100 KB model I trained that reads age, experience and licence requirements from Turkish job ads. It got 185 of 210 new ads fully right, Gemini got 162.', araclar: 'Python, scikit-learn' },
+        { ad: 'Devre Doktoru', tur: 'hardware prototype', durum: '', url: null, metin: 'A breadboard that finds the fault in a student’s circuit without a diagram.', araclar: 'Arduino UNO, C++' }
+      ],
+      okul: { ad: 'Erdinç Ahmet Cengiz Mesleki ve Teknik Anadolu Lisesi', metin: 'Vocational and technical high school, information technologies, 12th grade, Menemen, İzmir', tarih: 'Graduating June 2027' },
+      sertifikalar: [
+        { ad: 'Gemini Certified Student (University)', bilgi: 'Google for Education, exam 91%', tarih: 'December 2026', url: 'https://edu.google.accredible.com/16874253-5ed3-4df5-b6de-57cd23277f90' },
+        { ad: 'Generative AI and Large Language Models', bilgi: 'Google Cloud, 2 badges', tarih: 'December 2026', url: null },
+        { ad: 'Web Page Design with Graphics and Animation', bilgi: 'state-certified, 288 hours', tarih: 'Jul – Aug 2025', url: null },
+        { ad: 'AI Ethics', bilgi: 'online course, exam score 100/100', tarih: 'December 2026', url: null },
+        { ad: 'Game Marketing Basics', bilgi: 'online course with certificate', tarih: 'December 2026', url: null }
+      ],
+      beceriler: [
+        ['Languages', 'Python, JavaScript, HTML and CSS, C++, Java'],
+        ['AI', 'training models, local language models, Gemini API, building with AI tools'],
+        ['Tools', 'Godot, Android, Electron, GitHub Actions, Playwright, Cloudflare'],
+        ['Hardware', 'Arduino, ESP32, sensors, circuit building'],
+        ['English', 'B1-B2 reading and listening, intermediate speaking']
+      ]
     }
   }
 };

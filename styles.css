@@ -425,6 +425,7 @@ html[data-theme="dark"] .kx-msg-user { background: #1D4A5A; }
 .cv-sheet-proj p { font-size: 13px; line-height: 1.45; color: #2C3F47; }
 .cv-sheet-skills { display: grid; gap: 3px; font-size: 13.5px; color: #2C3F47; }
 .cv-sheet-skills strong { font-weight: 600; color: #10242C; }
+.cv-sheet strong a { border-bottom: 1px solid #A9BEC5; }
 
 .toast { position: fixed; bottom: 24px; right: 24px; z-index: 200; padding: 12px 16px; border-radius: 8px; background: var(--btn); color: var(--btn-ink); font-size: 15px; }
 .print-root { display: none; }

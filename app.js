@@ -513,21 +513,21 @@
      Printable A4 Executive CV Sheet
      ------------------------------------------------------------------------ */
   function buildCvSheetHtml() {
-    const meta = D.cvMeta[lang];
-    const tl = D.timeline[lang];
-    const skills = D.skills[lang];
-    const keyProjects = D.featured.slice(0, 6);
-    // Virgülden sonra gelen metin küçük harfle başlasın; MEB, IT gibi kısaltmalar kalsın
-    const kucuk = (x) => (/^[A-ZÇĞİÖŞÜ]{2}/.test(x) ? x : x.charAt(0).toLocaleLowerCase(lang) + x.slice(1));
+    const c = D.cv[lang];
+    const [profil, deneyim, projeler, egitim, sertifikalar, beceriler] = c.basliklar;
+    const bag = (url, ad) => (url ? `<a href="${escapeHtml(url)}" target="_blank" rel="noopener">${escapeHtml(ad)}</a>` : escapeHtml(ad));
+    // Durum virgülden sonra gelir: küçük harfle başlasın, marka adı kalsın
+    const durum = (x) => (!x ? '' : ', ' + (/^Microsoft/.test(x) ? x : x.charAt(0).toLocaleLowerCase(lang) + x.slice(1)));
+    const satir = (sol, sag) => `<div class="cv-sheet-row"><div>${sol}</div><span>${escapeHtml(sag)}</span></div>`;
 
     return `
       <div class="cv-sheet-head">
         <div>
           <h1>Baran Kaplan</h1>
-          <div class="cv-sheet-role">${escapeHtml(meta.role)}</div>
+          <div class="cv-sheet-role">${escapeHtml(c.rol)}</div>
         </div>
         <div class="cv-sheet-contacts">
-          <span>${escapeHtml(meta.location)}</span>
+          <span>${escapeHtml(c.yer)}</span>
           <a href="mailto:barankaplan1233@gmail.com">barankaplan1233@gmail.com</a>
           <a href="https://barankaplan35.github.io/">barankaplan35.github.io</a>
           <a href="https://github.com/BaranKaplan35">github.com/BaranKaplan35</a>
@@ -536,63 +536,59 @@
       </div>
 
       <section class="cv-sheet-sec">
-        <h2>${escapeHtml(meta.summaryTitle)}</h2>
-        <p class="cv-sheet-summary">${escapeHtml(meta.summary)}</p>
+        <h2>${escapeHtml(profil)}</h2>
+        <p class="cv-sheet-summary">${escapeHtml(c.profil)}</p>
       </section>
 
       <section class="cv-sheet-sec">
-        <h2>${escapeHtml(meta.expTitle)}</h2>
-        ${tl
+        <h2>${escapeHtml(deneyim)}</h2>
+        ${c.deneyim
           .map(
             (e) => `
             <div class="cv-sheet-entry">
-              <div class="cv-sheet-row">
-                <div><strong>${escapeHtml(e.org)}</strong>, ${escapeHtml(kucuk(e.role))}</div>
-                <span>${escapeHtml(e.period)}</span>
-              </div>
-              ${e.cvSade ? '' : `<ul>
-                ${e.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join('')}
-              </ul>`}
+              ${satir(`<strong>${bag(e.url, e.ad)}</strong>, ${escapeHtml(e.rol)}`, e.tarih)}
+              <ul>
+                ${e.isler.map((x) => `<li>${escapeHtml(x)}</li>`).join('')}
+              </ul>
             </div>`
           )
           .join('')}
       </section>
 
       <section class="cv-sheet-sec">
-        <h2>${escapeHtml(meta.certTitle)}</h2>
-        <div class="cv-sheet-certs">
-          ${D.sertifikalar[lang]
-            .map((c) => `<div class="cv-sheet-row"><div><strong>${escapeHtml(c.ad)}</strong>, ${escapeHtml(kucuk(c.bilgi))}</div><span>${escapeHtml(c.tarih)}</span></div>`)
-            .join('')}
-        </div>
-      </section>
-
-      <section class="cv-sheet-sec">
-        <h2>${escapeHtml(meta.projTitle)}</h2>
+        <h2>${escapeHtml(projeler)}</h2>
         <div class="cv-sheet-projects">
-          ${keyProjects
-            .map((p) => {
-              const loc = p[lang];
-              return `
-                <div class="cv-sheet-proj">
-                  <strong>${escapeHtml(loc.title)}, ${escapeHtml(/^(Android|AI|Windows)/.test(loc.category) ? loc.category : loc.category.charAt(0).toLocaleLowerCase(lang) + loc.category.slice(1))}</strong>
-                  <p>${escapeHtml(loc.cvLead || loc.lead)} (${escapeHtml(getStack(p).slice(0, 4).join(', '))})</p>
-                </div>`;
-            })
-            .join('')}
-        </div>
-      </section>
-
-      <section class="cv-sheet-sec">
-        <h2>${escapeHtml(meta.skillsTitle)}</h2>
-        <div class="cv-sheet-skills">
-          ${skills
+          ${c.projeler
             .map(
-              (grp) =>
-                `<div><strong>${escapeHtml(grp.group)}:</strong> ${escapeHtml(grp.items.join(', '))}</div>`
+              (p) => `
+                <div class="cv-sheet-proj">
+                  <strong>${bag(p.url, p.ad)}</strong>, ${escapeHtml(p.tur + durum(p.durum))}
+                  <p>${escapeHtml(p.metin)} (${escapeHtml(p.araclar)})</p>
+                </div>`
             )
             .join('')}
-          <div><strong>${escapeHtml(meta.dilAd)}:</strong> ${escapeHtml(meta.dil)}</div>
+        </div>
+      </section>
+
+      <section class="cv-sheet-sec">
+        <h2>${escapeHtml(egitim)}</h2>
+        <div class="cv-sheet-entry">
+          ${satir(`<strong>${escapeHtml(c.okul.ad)}</strong>`, c.okul.tarih)}
+          <div>${escapeHtml(c.okul.metin)}</div>
+        </div>
+      </section>
+
+      <section class="cv-sheet-sec">
+        <h2>${escapeHtml(sertifikalar)}</h2>
+        <div class="cv-sheet-certs">
+          ${c.sertifikalar.map((s) => satir(`<strong>${bag(s.url, s.ad)}</strong>, ${escapeHtml(s.bilgi)}`, s.tarih)).join('')}
+        </div>
+      </section>
+
+      <section class="cv-sheet-sec">
+        <h2>${escapeHtml(beceriler)}</h2>
+        <div class="cv-sheet-skills">
+          ${c.beceriler.map(([ad, metin]) => `<div><strong>${escapeHtml(ad)}:</strong> ${escapeHtml(metin)}</div>`).join('')}
         </div>
       </section>`;
   }
@@ -773,7 +769,7 @@
       printBtn.addEventListener('click', () => {
         // PDF'ler hazır durur (cv/). CV metni değişince yeniden üretilmeli.
         const a = document.createElement('a');
-        a.href = `${KOK}cv/Baran-Kaplan-CV${lang === 'en' ? '-EN' : ''}.pdf?v=6`;
+        a.href = `${KOK}cv/Baran-Kaplan-CV${lang === 'en' ? '-EN' : ''}.pdf?v=7`;
         a.download = lang === 'en' ? 'Baran-Kaplan-CV-EN.pdf' : 'Baran-Kaplan-CV.pdf';
         document.body.append(a);
         a.click();
