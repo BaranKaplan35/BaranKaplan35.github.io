@@ -1,18 +1,18 @@
 {
- "basla": "2026-12-26T20:57:30.612Z",
+ "basla": "2026-12-27T10:26:37.523Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
  "hatalar": [],
  "iskurOzel": {
   "Manisa": {
-   "listelenen": 491,
+   "listelenen": 479,
    "okunan": 0,
-   "metin": 491,
-   "tamMetin": 491,
-   "toplam": 491,
+   "metin": 478,
+   "tamMetin": 478,
+   "toplam": 478,
    "eksik": 0
   }
  },
- "bitir": "2026-12-26T20:59:42.605Z"
+ "bitir": "2026-12-27T10:28:32.518Z"
 }
