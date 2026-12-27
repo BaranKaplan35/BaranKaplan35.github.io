@@ -1,18 +1,19 @@
 {
- "basla": "2026-12-26T21:05:42.992Z",
+ "basla": "2026-12-27T10:40:17.038Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
  "hatalar": [],
  "iskurOzel": {
   "Bursa": {
-   "listelenen": 1072,
-   "okunan": 0,
-   "metin": 1034,
-   "tamMetin": 1034,
-   "toplam": 1034,
+   "listelenen": 1035,
+   "okunan": 1,
+   "yarim": "belki",
+   "metin": 1035,
+   "tamMetin": 1035,
+   "toplam": 1035,
    "eksik": 0
   }
  },
- "bitir": "2026-12-26T21:11:04.937Z"
+ "bitir": "2026-12-27T10:45:43.924Z"
 }
