@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T20:52:36.109Z",
+ "guncelleme": "2026-12-27T10:09:25.015Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -274,7 +274,7 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 966
+   "adet": 937
   },
   {
    "il": "Manisa",
@@ -284,70 +284,25 @@
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 2516
+   "adet": 2440
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1215
+   "adet": 1183
   },
   {
    "il": "Bursa",
    "dosya": "ozel-bursa.json",
-   "adet": 1072
+   "adet": 1034
   },
   {
    "il": "Kocaeli",
    "dosya": "ozel-kocaeli.json",
-   "adet": 815
+   "adet": 795
   }
  ],
  "ilanlar": [
-  {
-   "id": "2304234",
-   "url": "https://www.ilan.gov.tr/ilan/2304234/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim-ve-orman-bakanligi-turkiye-su-enstitusu-baskanligi-sozlesmeli-personel-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "TÜRKİYE SU ENSTİTÜSÜ",
-   "ilanNo": "DPB845606",
-   "sehir": "İSTANBUL",
-   "yayim": "2026-11-26",
-   "baslik": "Türkiye Su Enstitüsü Sözleşmeli Mühendis Alımı",
-   "il": "İstanbul",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 1,
-   "kadrolar": [
-    {
-     "unvan": "Mühendis",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": "lisans",
-     "bolum": "Bilgisayar Mühendisliği",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P3"
-    ],
-    "tabanPuan": 70
-   },
-   "yasUst": null,
-   "ozelGrup": null,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-11-26",
-   "sonBasvuru": "2026-12-26",
-   "iptal": false,
-   "ekSartlar": [
-    "İngilizce dilinden YDS/e-YDS en az 60 puan",
-    "Erkek adaylar için askerlik durumu"
-   ],
-   "ozet": "Türkiye Su Enstitüsü, KPSS P3 puanı ile 1 Bilgisayar Mühendisi alımı için Kariyer Kapısı üzerinden başvuruları kabul etmektedir.",
-   "v": 3,
-   "eklendi": "2026-11-28"
-  },
   {
    "id": "2307880",
    "url": "https://www.ilan.gov.tr/ilan/2307880/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iski-genel-mudurlugu-mufettis-yardimcisi-alim-ilani",
