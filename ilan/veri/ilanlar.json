@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T17:01:02.283Z",
+ "guncelleme": "2026-12-27T21:32:43.920Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -279,7 +279,7 @@
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 478
+   "adet": 479
   },
   {
    "il": "İstanbul",
@@ -2511,6 +2511,3216 @@
    "ozet": "Trabzon Üniversitesi Rektörlüğü bünyesinde istihdam edilmek üzere 4 erkek Koruma ve Güvenlik Görevlisi (ön lisans mezunu) alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
    "v": 3,
    "eklendi": "2026-12-21"
+  },
+  {
+   "id": "iskur-00009941700",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wioYp3ozjFNgttn69v%2fTfg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941700",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Marangoz(İnşaat Marangozu)",
+   "il": "Ağrı",
+   "ilce": "Ağrı Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Marangoz(İnşaat Marangozu)",
+     "sayi": 3,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ağrı Merkez için 3 Marangoz(İnşaat Marangozu) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009941737",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=K9ls%2bp%2bc6Dd%2bbClqIrt8FQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941737",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Marangoz(İnşaat Marangozu)",
+   "il": "Van",
+   "ilce": "Erciş",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Marangoz(İnşaat Marangozu)",
+     "sayi": 3,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Erciş için 3 Marangoz(İnşaat Marangozu) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009941738",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=SZYcG2h6KkbgTmi0Fjqsew%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941738",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Büro İşçisi",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Büro İşçisi",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ankara Merkez için 1 Büro İşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Büro İşçisi alanında 2 yıl deneyim",
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "İlgili Yönetmelik Gereğince Açık İş Sayısının Dört Katından Fazla Geçerli Başvuru Olması Halinde Kura Çekimi 25 Şubat 2027 Tarihinde Gerçekl"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009941750",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=UokdbGoYhVeMsumBXeq9EA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941750",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Marangoz(İnşaat Marangozu)",
+   "il": "Konya",
+   "ilce": "Ilgın",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 6,
+   "kadrolar": [
+    {
+     "unvan": "Marangoz(İnşaat Marangozu)",
+     "sayi": 6,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ilgın için 6 Marangoz(İnşaat Marangozu) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009941753",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3xUe1LP8QGtdMhG%2fa3b63A%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941753",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Marangoz(İnşaat Marangozu)",
+   "il": "Kars",
+   "ilce": "Kars Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Marangoz(İnşaat Marangozu)",
+     "sayi": 3,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Kars Merkez için 3 Marangoz(İnşaat Marangozu) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009941757",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=sY2weQM9t8RcrpkQOkW9SQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941757",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Marangoz(İnşaat Marangozu)",
+   "il": "Malatya",
+   "ilce": "Malatya Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Marangoz(İnşaat Marangozu)",
+     "sayi": 3,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Malatya Merkez için 3 Marangoz(İnşaat Marangozu) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009941761",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=e8CaTxu5CHbJEeMuN4F7iA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941761",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Marangoz(İnşaat Marangozu)",
+   "il": "Yozgat",
+   "ilce": "Yozgat Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Marangoz(İnşaat Marangozu)",
+     "sayi": 3,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Yozgat Merkez için 3 Marangoz(İnşaat Marangozu) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009941821",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=IxQjJgnXUwzTELgdDE5d4A%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941821",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Marangoz(İnşaat Marangozu)",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Marangoz(İnşaat Marangozu)",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ankara Merkez için 1 Marangoz(İnşaat Marangozu) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009941825",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kq%2beSEUqbH%2bInE9PSeYiBw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941825",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Marangoz(İnşaat Marangozu)",
+   "il": "Burdur",
+   "ilce": "Burdur Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Marangoz(İnşaat Marangozu)",
+     "sayi": 5,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Burdur Merkez için 5 Marangoz(İnşaat Marangozu) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009941836",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=sUmfp8gwJPKDV6kkqsQPjw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941836",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Marangoz(İnşaat Marangozu)",
+   "il": "Konya",
+   "ilce": "Ereğli/konya",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 6,
+   "kadrolar": [
+    {
+     "unvan": "Marangoz(İnşaat Marangozu)",
+     "sayi": 6,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ereğli/konya için 6 Marangoz(İnşaat Marangozu) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009941837",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=iENz2WKuJjWjxrr%2bxZiiWQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941837",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Büro İşçisi",
+   "il": "Ağrı",
+   "ilce": "Ağrı Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Büro İşçisi",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ağrı Merkez için 1 Büro İşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Büro İşçisi alanında 2 yıl deneyim",
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "İlgili Yönetmelik Gereğince Açık İş Sayısının Dört Katından Fazla Geçerli Başvuru Olması Halinde Kura Çekimi 25 Şubat 2027 Tarihinde Gerçekl"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009941848",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=So3rS0bDvpdgUDFyo1Y2kQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941848",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Marangoz(İnşaat Marangozu)",
+   "il": "Eskişehir",
+   "ilce": "Eskişehir Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Marangoz(İnşaat Marangozu)",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Eskişehir Merkez için 2 Marangoz(İnşaat Marangozu) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009941977",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=z4OVItNnDwiF9GhLId%2b12w%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941977",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Büro İşçisi",
+   "il": "Burdur",
+   "ilce": "Burdur Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Büro İşçisi",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Burdur Merkez için 1 Büro İşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Büro İşçisi alanında 2 yıl deneyim",
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "İlgili Yönetmelik Gereğince Açık İş Sayısının Dört Katından Fazla Geçerli Başvuru Olması Halinde Kura Çekimi 25 Şubat 2027 Tarihinde Gerçekl"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009941983",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YipKnHqzJ%2bAoOrY2R14t8A%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941983",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Büro İşçisi",
+   "il": "Eskişehir",
+   "ilce": "Eskişehir Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Büro İşçisi",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Eskişehir Merkez için 2 Büro İşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Büro İşçisi alanında 2 yıl deneyim",
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "İlgili Yönetmelik Gereğince Açık İş Sayısının Dört Katından Fazla Geçerli Başvuru Olması Halinde Kura Çekimi 25 Şubat 2027 Tarihinde Gerçekl"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009941985",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=17ekFUEw1btsKI%2f2rpAZdQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941985",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Büro İşçisi",
+   "il": "Kastamonu",
+   "ilce": "Kastamonu Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Büro İşçisi",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Kastamonu Merkez için 2 Büro İşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Büro İşçisi alanında 2 yıl deneyim",
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "İlgili Yönetmelik Gereğince Açık İş Sayısının Dört Katından Fazla Geçerli Başvuru Olması Halinde Kura Çekimi 25 Şubat 2027 Tarihinde Gerçekl"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009941992",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ATescdBbfaLRJzIm2OKN%2bg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009941992",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Telefon Santral Operatörü",
+   "il": "Balıkesir",
+   "ilce": "Susurluk",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Telefon Santral Operatörü",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Susurluk için 1 Telefon Santral Operatörü alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Telefon Santral Operatörü alanında 2 yıl deneyim",
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "İlgili Yönetmelik Gereğince Açık İş Sayısının Dört Katından Fazla Geçerli Başvuru Olması Halinde Kura Çekimi 25 Şubat 2027 Tarihinde Gerçekl"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009942339",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kCpGuibiisH1%2blWj%2b2Kvrg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009942339",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Telefon Santral Operatörü",
+   "il": "Yozgat",
+   "ilce": "Yozgat Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Telefon Santral Operatörü",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": "engelli",
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Yozgat Merkez için 1 Telefon Santral Operatörü alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Telefon Santral Operatörü alanında 2 yıl deneyim",
+    "Sadece \"Engelli\" belgesi olanlar başvurabilir",
+    "İlgili Yönetmelik Gereğince Açık İş Sayısının Dört Katından Fazla Geçerli Başvuru Olması Halinde Kura Çekimi 25 Şubat 2027 Tarihinde Gerçekl"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945016",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2mjW4n9T3dGxrCN%2biPlcJQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945016",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Bilgisayarlı Makine İmalatı Teknisyeni",
+   "il": "Ağrı",
+   "ilce": "Ağrı Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Bilgisayarlı Makine İmalatı Teknisyeni",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ağrı Merkez için 4 Bilgisayarlı Makine İmalatı Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Bilgisayarlı Makine İmalatı Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945017",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Xho1tRncMaJirygRyluLmQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945017",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Bilgisayarlı Makine İmalatı Teknisyeni",
+   "il": "Burdur",
+   "ilce": "Burdur Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Bilgisayarlı Makine İmalatı Teknisyeni",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Burdur Merkez için 1 Bilgisayarlı Makine İmalatı Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Bilgisayarlı Makine İmalatı Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945018",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=4EmEAezAAGhbBbzKxlLFfg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945018",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Bilgisayarlı Makine İmalatı Teknisyeni",
+   "il": "Elazığ",
+   "ilce": "Elazığ Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 8,
+   "kadrolar": [
+    {
+     "unvan": "Bilgisayarlı Makine İmalatı Teknisyeni",
+     "sayi": 8,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Elazığ Merkez için 8 Bilgisayarlı Makine İmalatı Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Bilgisayarlı Makine İmalatı Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945019",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=5UiBwMqM8I6t%2bwpgmskTCQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945019",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Bilgisayarlı Makine İmalatı Teknisyeni",
+   "il": "Konya",
+   "ilce": "Ereğli/konya",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Bilgisayarlı Makine İmalatı Teknisyeni",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ereğli/konya için 3 Bilgisayarlı Makine İmalatı Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Bilgisayarlı Makine İmalatı Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945020",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hfEI4MO2tqOfC%2b2xaE4FTg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945020",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Bilgisayarlı Makine İmalatı Teknisyeni",
+   "il": "Kars",
+   "ilce": "Kars Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Bilgisayarlı Makine İmalatı Teknisyeni",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Kars Merkez için 2 Bilgisayarlı Makine İmalatı Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Bilgisayarlı Makine İmalatı Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945021",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DkLNWE%2fTdVsea50%2fiZkHSA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945021",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Bilgisayarlı Makine İmalatı Teknisyeni",
+   "il": "Malatya",
+   "ilce": "Malatya Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Bilgisayarlı Makine İmalatı Teknisyeni",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Malatya Merkez için 2 Bilgisayarlı Makine İmalatı Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Bilgisayarlı Makine İmalatı Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945022",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9aFL9mb69vHWuY8g4L3xGQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945022",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Elektrik Teknisyeni",
+   "il": "Ağrı",
+   "ilce": "Ağrı Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 8,
+   "kadrolar": [
+    {
+     "unvan": "Elektrik Teknisyeni",
+     "sayi": 8,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ağrı Merkez için 8 Elektrik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Elektrik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945023",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=jUbQANcEQvpEsJd0plagDg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945023",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Elektrik Teknisyeni",
+   "il": "Konya",
+   "ilce": "Ereğli/konya",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Elektrik Teknisyeni",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ereğli/konya için 3 Elektrik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Elektrik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945024",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=qTllDIWTbdH2wFfuf3pGTw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945024",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Elektrik Teknisyeni",
+   "il": "Eskişehir",
+   "ilce": "Eskişehir Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Elektrik Teknisyeni",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Eskişehir Merkez için 3 Elektrik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Elektrik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945025",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=pPkiJ5kanA4lrRZfJVVN4w%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945025",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Elektrik Teknisyeni",
+   "il": "Konya",
+   "ilce": "Ilgın",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Elektrik Teknisyeni",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ilgın için 2 Elektrik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Elektrik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945026",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=R5opXPlH2SEh25v7p5uhwA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945026",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Elektrik Teknisyeni",
+   "il": "Kars",
+   "ilce": "Kars Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Elektrik Teknisyeni",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Kars Merkez için 3 Elektrik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Elektrik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945027",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BF%2f%2b6wv7aIAJXs7Bcai1xw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945027",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Elektrik Teknisyeni",
+   "il": "Malatya",
+   "ilce": "Malatya Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Elektrik Teknisyeni",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Malatya Merkez için 3 Elektrik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Elektrik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945028",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YG%2fuMUrCDjEvaKupfpSLkw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945028",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Elektrik Teknisyeni",
+   "il": "Balıkesir",
+   "ilce": "Susurluk",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Elektrik Teknisyeni",
+     "sayi": 5,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Susurluk için 5 Elektrik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Elektrik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945029",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wGLhOiYUC7ZaHLsP9dXFSw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945029",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Elektrik Teknisyeni",
+   "il": "Yozgat",
+   "ilce": "Yozgat Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Elektrik Teknisyeni",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Yozgat Merkez için 2 Elektrik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Elektrik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945030",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=EMn51ncg%2bQ2dYPJgPWdlgA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945030",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Mekaniker-Buhar Kazanları",
+   "il": "Ağrı",
+   "ilce": "Ağrı Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Mekaniker-Buhar Kazanları",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ağrı Merkez için 3 Mekaniker-Buhar Kazanları alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Mekaniker-Buhar Kazanları alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945031",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=W4PA05rvigGowhdimSbRzg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945031",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Mekaniker-Buhar Kazanları",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Mekaniker-Buhar Kazanları",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ankara Merkez için 3 Mekaniker-Buhar Kazanları alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Mekaniker-Buhar Kazanları alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945032",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9JtOkLSQnmxRqvg3DpLYsg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945032",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Mekaniker-Buhar Kazanları",
+   "il": "Elazığ",
+   "ilce": "Elazığ Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Mekaniker-Buhar Kazanları",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Elazığ Merkez için 4 Mekaniker-Buhar Kazanları alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Mekaniker-Buhar Kazanları alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945033",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=0TS7jE5No3hgFsRkIywlKw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945033",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Mekaniker-Buhar Kazanları",
+   "il": "Kars",
+   "ilce": "Kars Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Mekaniker-Buhar Kazanları",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Kars Merkez için 3 Mekaniker-Buhar Kazanları alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Mekaniker-Buhar Kazanları alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945034",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Z8eZvtfEnuU94twvx4Zekw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945034",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Mekaniker-Buhar Kazanları",
+   "il": "Kastamonu",
+   "ilce": "Kastamonu Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Mekaniker-Buhar Kazanları",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Kastamonu Merkez için 4 Mekaniker-Buhar Kazanları alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Mekaniker-Buhar Kazanları alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945035",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Hr%2bd8vPJtpUdn0fRzI3SUw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945035",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Mekaniker-Buhar Kazanları",
+   "il": "Balıkesir",
+   "ilce": "Susurluk",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Mekaniker-Buhar Kazanları",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Susurluk için 4 Mekaniker-Buhar Kazanları alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Mekaniker-Buhar Kazanları alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945036",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3NJyXuYh0UVvWdvtWRtygg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945036",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Metal Teknolojisi Teknisyeni",
+   "il": "Kars",
+   "ilce": "Kars Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Metal Teknolojisi Teknisyeni",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Kars Merkez için 2 Metal Teknolojisi Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Metal Teknolojisi Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945037",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xMEEggl7i3L00v0b6Me4zg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945037",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Metal Teknolojisi Teknisyeni",
+   "il": "Malatya",
+   "ilce": "Malatya Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Metal Teknolojisi Teknisyeni",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Malatya Merkez için 2 Metal Teknolojisi Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Metal Teknolojisi Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945038",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QDx037mhKr%2fvRv%2bZEcSG5w%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945038",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Karbonizasyon İşçisi (Şeker Tasfiyesi)",
+   "il": "Kastamonu",
+   "ilce": "Kastamonu Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Karbonizasyon İşçisi (Şeker Tasfiyesi)",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Kastamonu Merkez için 1 Karbonizasyon İşçisi (Şeker Tasfiyesi) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Karbonizasyon İşçisi (Şeker Tasfiyesi) alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945361",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=XXFqZ16GW4oyRWN7w4ybZw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945361",
+   "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
+   "baslik": "Kıyı Emniyeti Genelmüdürlüğü · Uzakyol Birinci Zabiti",
+   "il": "İstanbul",
+   "ilce": "Üsküdar",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 24,
+   "kadrolar": [
+    {
+     "unvan": "Uzakyol Birinci Zabiti",
+     "sayi": 24,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Kıyı Emniyeti Genelmüdürlüğü, Üsküdar için 24 Uzakyol Birinci Zabiti alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945383",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=l4kHgUz5kpN6fFMukzQaMg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945383",
+   "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
+   "baslik": "Kıyı Emniyeti Genelmüdürlüğü · Gemici",
+   "il": "İstanbul",
+   "ilce": "Üsküdar",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 24,
+   "kadrolar": [
+    {
+     "unvan": "Gemici",
+     "sayi": 24,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Kıyı Emniyeti Genelmüdürlüğü, Üsküdar için 24 Gemici alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Gemici alanında 3 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009945399",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2vcn%2be0t5Dq8ToK26eNU0Q%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009945399",
+   "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
+   "baslik": "Kıyı Emniyeti Genelmüdürlüğü · Gemi Yağcısı",
+   "il": "İstanbul",
+   "ilce": "Üsküdar",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 24,
+   "kadrolar": [
+    {
+     "unvan": "Gemi Yağcısı",
+     "sayi": 24,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Kıyı Emniyeti Genelmüdürlüğü, Üsküdar için 24 Gemi Yağcısı alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Gemi Yağcısı alanında 3 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947053",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=EgJutfnenObz2juezhnrQA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947053",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · İş Makineleri Operatörü",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "İş Makineleri Operatörü",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ankara Merkez için 2 İş Makineleri Operatörü alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "İş Makineleri Operatörü alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947056",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=qrR11qpruX6R7rErcSyisA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947056",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · İş Makineleri Operatörü",
+   "il": "Konya",
+   "ilce": "Ereğli/konya",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "İş Makineleri Operatörü",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ereğli/konya için 2 İş Makineleri Operatörü alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "İş Makineleri Operatörü alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947060",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=5BeSfsJ9QNWfR8wIBUuN6A%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947060",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · İş Makineleri Operatörü",
+   "il": "Eskişehir",
+   "ilce": "Eskişehir Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "İş Makineleri Operatörü",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Eskişehir Merkez için 2 İş Makineleri Operatörü alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "İş Makineleri Operatörü alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947063",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3TDvSvbIyhrjftB3K%2fH1Dg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947063",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · İş Makineleri Operatörü",
+   "il": "Konya",
+   "ilce": "Ilgın",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "İş Makineleri Operatörü",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ilgın için 2 İş Makineleri Operatörü alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "İş Makineleri Operatörü alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947066",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=J3iEcNAkkFZhJZnXdKce8g%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947066",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · İş Makineleri Operatörü",
+   "il": "Kastamonu",
+   "ilce": "Kastamonu Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "İş Makineleri Operatörü",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Kastamonu Merkez için 2 İş Makineleri Operatörü alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "İş Makineleri Operatörü alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947072",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=A8TQ7LsC9nVu87n46wTtiQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947072",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · İş Makineleri Operatörü",
+   "il": "Balıkesir",
+   "ilce": "Susurluk",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 6,
+   "kadrolar": [
+    {
+     "unvan": "İş Makineleri Operatörü",
+     "sayi": 6,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Susurluk için 6 İş Makineleri Operatörü alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "İş Makineleri Operatörü alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947074",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=L1Qh97KqRFxBzeinpyzVLw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947074",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · İş Makineleri Operatörü",
+   "il": "Yozgat",
+   "ilce": "Yozgat Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "İş Makineleri Operatörü",
+     "sayi": 3,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Yozgat Merkez için 3 İş Makineleri Operatörü alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "İş Makineleri Operatörü alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947084",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=LFdWNyHr7T1dm6JqnjXKEA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947084",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · İnşaat Teknisyeni",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "İnşaat Teknisyeni",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ankara Merkez için 1 İnşaat Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "İnşaat Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947087",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=IvcS1k3czf%2b2fqvblKuDUQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947087",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · İnşaat Teknisyeni",
+   "il": "Konya",
+   "ilce": "Ereğli/konya",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "İnşaat Teknisyeni",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ereğli/konya için 2 İnşaat Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "İnşaat Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947089",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=A%2f1ghyhgERK41ujqC1x%2fpQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947089",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · İnşaat Teknisyeni",
+   "il": "Konya",
+   "ilce": "Ilgın",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "İnşaat Teknisyeni",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ilgın için 2 İnşaat Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "İnşaat Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947098",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ht7Jxy02dBJB%2fmSHITnLvg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947098",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · İnşaat Teknisyeni",
+   "il": "Eskişehir",
+   "ilce": "Eskişehir Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "İnşaat Teknisyeni",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Eskişehir Merkez için 1 İnşaat Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "İnşaat Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947108",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kvj9v1hg3MqwDjsUET20gw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947108",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · İnşaat Teknisyeni",
+   "il": "Kars",
+   "ilce": "Kars Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "İnşaat Teknisyeni",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Kars Merkez için 1 İnşaat Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "İnşaat Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947109",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=8q8%2f%2fHqgfh0gMGJ1v%2fuc9w%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947109",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · İnşaat Teknisyeni",
+   "il": "Malatya",
+   "ilce": "Malatya Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "İnşaat Teknisyeni",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Malatya Merkez için 2 İnşaat Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "İnşaat Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947912",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=1ZGbQgwwJa9JAUp8YIEExA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947912",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Kalorifer Ateşçisi",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Kalorifer Ateşçisi",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ankara Merkez için 1 Kalorifer Ateşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947919",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QcqsMPKspGWkJkBl%2f0%2fTkw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947919",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Şoför (Yolcu Taşıma)",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Şoför (Yolcu Taşıma)",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ankara Merkez için 1 Şoför (Yolcu Taşıma) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947945",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xw3aduAGa6edj%2bNzzr%2fUww%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947945",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Buhar Kazanı Operatörü/Kazan Ateşçisi",
+   "il": "Konya",
+   "ilce": "Ilgın",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Buhar Kazanı Operatörü/Kazan Ateşçisi",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ilgın için 3 Buhar Kazanı Operatörü/Kazan Ateşçisi alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009947995",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2UrvAUZK1gJDcdwdIbU50A%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009947995",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Şoför-Yük Taşıma",
+   "il": "Konya",
+   "ilce": "Ereğli/konya",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Şoför-Yük Taşıma",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ereğli/konya için 1 Şoför-Yük Taşıma alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009948005",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=l8nm9cBjoSgqgfVnDX0o7Q%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009948005",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Endüstriyel Mekanik Teknisyeni",
+   "il": "Ağrı",
+   "ilce": "Ağrı Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Endüstriyel Mekanik Teknisyeni",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ağrı Merkez için 3 Endüstriyel Mekanik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Endüstriyel Mekanik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009948010",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=s%2f8XD7u4kC1%2bq4WKWGDQAA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009948010",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Endüstriyel Mekanik Teknisyeni",
+   "il": "Burdur",
+   "ilce": "Burdur Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Endüstriyel Mekanik Teknisyeni",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Burdur Merkez için 1 Endüstriyel Mekanik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Endüstriyel Mekanik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009948012",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Eyl49Qg1psMpnB6Fgubnhg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009948012",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Endüstriyel Mekanik Teknisyeni",
+   "il": "Elazığ",
+   "ilce": "Elazığ Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Endüstriyel Mekanik Teknisyeni",
+     "sayi": 5,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Elazığ Merkez için 5 Endüstriyel Mekanik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Endüstriyel Mekanik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009948017",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=nmAj8bUXVKH2ep%2bI0RIFMA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009948017",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Endüstriyel Mekanik Teknisyeni",
+   "il": "Van",
+   "ilce": "Van Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 22,
+   "kadrolar": [
+    {
+     "unvan": "Endüstriyel Mekanik Teknisyeni",
+     "sayi": 22,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Van Merkez için 22 Endüstriyel Mekanik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Endüstriyel Mekanik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009948022",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BX8KazaQgdY4wkBeKfI3iA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009948022",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Endüstriyel Mekanik Teknisyeni",
+   "il": "Konya",
+   "ilce": "Konya Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 9,
+   "kadrolar": [
+    {
+     "unvan": "Endüstriyel Mekanik Teknisyeni",
+     "sayi": 9,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Konya Merkez için 9 Endüstriyel Mekanik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Endüstriyel Mekanik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009948023",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=T2VdjdN%2fZNpWvbwtgitHTw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009948023",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Endüstriyel Mekanik Teknisyeni",
+   "il": "Konya",
+   "ilce": "Konya Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 7,
+   "kadrolar": [
+    {
+     "unvan": "Endüstriyel Mekanik Teknisyeni",
+     "sayi": 7,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Konya Merkez için 7 Endüstriyel Mekanik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Endüstriyel Mekanik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009948026",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=MxwzwDhSgWaqcrTEmdkinQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009948026",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Endüstriyel Mekanik Teknisyeni",
+   "il": "Eskişehir",
+   "ilce": "Eskişehir Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 7,
+   "kadrolar": [
+    {
+     "unvan": "Endüstriyel Mekanik Teknisyeni",
+     "sayi": 7,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Eskişehir Merkez için 7 Endüstriyel Mekanik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Endüstriyel Mekanik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009948029",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9bAbdh9aBDfuPF8lYdH6pw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009948029",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Endüstriyel Mekanik Teknisyeni",
+   "il": "Kastamonu",
+   "ilce": "Kastamonu Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 7,
+   "kadrolar": [
+    {
+     "unvan": "Endüstriyel Mekanik Teknisyeni",
+     "sayi": 7,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Kastamonu Merkez için 7 Endüstriyel Mekanik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Endüstriyel Mekanik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009948032",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xZmhcCVG3f%2fYdBYOGRuQfg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009948032",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Endüstriyel Mekanik Teknisyeni",
+   "il": "Malatya",
+   "ilce": "Malatya Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 8,
+   "kadrolar": [
+    {
+     "unvan": "Endüstriyel Mekanik Teknisyeni",
+     "sayi": 8,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Malatya Merkez için 8 Endüstriyel Mekanik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Endüstriyel Mekanik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009948036",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ell2ePTw0jooPhIooHCW1Q%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009948036",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Endüstriyel Mekanik Teknisyeni",
+   "il": "Balıkesir",
+   "ilce": "Balıkesir Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 8,
+   "kadrolar": [
+    {
+     "unvan": "Endüstriyel Mekanik Teknisyeni",
+     "sayi": 8,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Balıkesir Merkez için 8 Endüstriyel Mekanik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Endüstriyel Mekanik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009948040",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Juf3PHkV9R8XmHlplDnMmA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009948040",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Endüstriyel Mekanik Teknisyeni",
+   "il": "Yozgat",
+   "ilce": "Yozgat Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 6,
+   "kadrolar": [
+    {
+     "unvan": "Endüstriyel Mekanik Teknisyeni",
+     "sayi": 6,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Yozgat Merkez için 6 Endüstriyel Mekanik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Endüstriyel Mekanik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009948042",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ZJTGTnPRd3RxPSFTDXyx%2bg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009948042",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Endüstriyel Mekanik Teknisyeni",
+   "il": "Kars",
+   "ilce": "Kars Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Endüstriyel Mekanik Teknisyeni",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Kars Merkez için 3 Endüstriyel Mekanik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Endüstriyel Mekanik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009948047",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=8BLyMMF9ntmp68qnFav11A%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009948047",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Endüstriyel Mekanik Teknisyeni",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Endüstriyel Mekanik Teknisyeni",
+     "sayi": 5,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ankara Merkez için 5 Endüstriyel Mekanik Teknisyeni alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Endüstriyel Mekanik Teknisyeni alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009948208",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=KSBTE5TIsK40Ht7l3ZEBEA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009948208",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Dökümcü",
+   "il": "Tokat",
+   "ilce": "Tokat Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 7,
+   "kadrolar": [
+    {
+     "unvan": "Dökümcü",
+     "sayi": 7,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Tokat Merkez için 7 Dökümcü alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009948483",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=U3TaKKNA2ZDpvHO8wHH4yA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009948483",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Vinç Operatörü",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Vinç Operatörü",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Ankara Merkez için 2 Vinç Operatörü alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009949684",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=%2bntFQjdh6PdH8nAvT8zpbg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009949684",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Marangoz(İnşaat Marangozu)",
+   "il": "Kastamonu",
+   "ilce": "Kastamonu Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Marangoz(İnşaat Marangozu)",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Kastamonu Merkez için 2 Marangoz(İnşaat Marangozu) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "iskur-00009949694",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=jXBz90gEPbrZyFfKF0oA6A%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009949694",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Türkiye Şeker Fabrikaları Anonim Şirketi · Marangoz(İnşaat Marangozu)",
+   "il": "Uşak",
+   "ilce": "Uşak Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Marangoz(İnşaat Marangozu)",
+     "sayi": 4,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Türkiye Şeker Fabrikaları Anonim Şirketi, Uşak Merkez için 4 Marangoz(İnşaat Marangozu) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-28"
   },
   {
    "id": "2283105",
@@ -5251,7 +8461,18 @@
    ],
    "ozet": "Kıyı Emniyeti Genel Müdürlüğü bünyesinde istihdam edilmek üzere ön lisans ve lisans mezunu toplam 12 daimi işçi alınacaktır. Başvurular Türkiye İş Kurumu (İŞKUR) üzerinden yapılmaktadır.",
    "v": 3,
-   "eklendi": "2026-12-21"
+   "eklendi": "2026-12-21",
+   "yerler": [
+    {
+     "il": "İstanbul",
+     "ilce": "Üsküdar",
+     "unvan": "Uzakyol İkinci Mühendisi/Makinisti",
+     "sayi": 24,
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2BCEubj2qmQgWO8eLn%2f46w%3d%3d&isyeriTuru=Kamu"
+    }
+   ],
+   "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2BCEubj2qmQgWO8eLn%2f46w%3d%3d&isyeriTuru=Kamu",
+   "yerlerTam": false
   },
   {
    "id": "2332189",
