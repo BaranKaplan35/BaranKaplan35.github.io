@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T21:32:43.920Z",
+ "guncelleme": "2026-12-28T11:21:29.485Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -274,32 +274,32 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 945
+   "adet": 932
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 479
+   "adet": 477
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 2441
+   "adet": 2425
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1183
+   "adet": 1179
   },
   {
    "il": "Bursa",
    "dosya": "ozel-bursa.json",
-   "adet": 1035
+   "adet": 1030
   },
   {
    "il": "Kocaeli",
    "dosya": "ozel-kocaeli.json",
-   "adet": 796
+   "adet": 790
   }
  ],
  "ilanlar": [
@@ -6487,6 +6487,212 @@
    "eklendi": "2026-12-07"
   },
   {
+   "id": "2340426",
+   "url": "https://www.ilan.gov.tr/ilan/2340426/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hakkari%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "HAKKARİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845714",
+   "sehir": "HAKKARİ",
+   "yayim": "2026-12-28",
+   "baslik": "Hakkari Üniversitesi Sözleşmeli Canlı Model Alımı",
+   "il": "Hakkari",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Canlı Model",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Şahsen/Posta",
+   "basvuruBaslangic": "2026-12-28",
+   "sonBasvuru": "2027-01-11",
+   "iptal": false,
+   "ekSartlar": [
+    "Uzun ve hareketsiz duruşlar için elverişli sağlık durumuna sahip ve dayanıklı olmak",
+    "Tam teşekküllü devlet hastanesinden sağlık raporu almak",
+    "Emeklilik veya yaşlılık aylığı almıyor olmak"
+   ],
+   "ozet": "Hakkari Üniversitesi Rektörlüğü, en az lise mezunu 1 sözleşmeli canlı model alımı yapacaktır. Başvurular şahsen Güzel Sanatlar Fakültesi Yazı İşleri Bürosuna yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "2340423",
+   "url": "https://www.ilan.gov.tr/ilan/2340423/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-strateji-ve-butce-baskanligindan-uzman-yardimcisi-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "T.C. CUMHURBAŞKANLIĞI STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+   "ilanNo": "DPB845713",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-28",
+   "baslik": "Strateji ve Bütçe Uzman Yardımcısı Alımı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 38,
+   "kadrolar": [
+    {
+     "unvan": "Strateji ve Bütçe Uzman Yardımcısı",
+     "sayi": 38,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "İktisat, Maliye, Kamu Yönetimi, Mühendislik ve diğerleri",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "P12",
+     "P13",
+     "P14",
+     "P15",
+     "P16",
+     "P19",
+     "P20",
+     "P21",
+     "P29",
+     "P30",
+     "P31",
+     "P34",
+     "P35",
+     "P36"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ozelGrup": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-12-28",
+   "sonBasvuru": "2027-01-11",
+   "iptal": false,
+   "ekSartlar": [
+    "35 yaşını doldurmamış olmak",
+    "YDS'den en az 70 puan almış olmak",
+    "2025 veya 2026 KPSS'den ilgili puan türünden en az 70 almak"
+   ],
+   "ozet": "Strateji ve Bütçe Başkanlığı, lisans mezunu 38 uzman yardımcısı alımı için kurum sitesi üzerinden başvuru almaktadır.",
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "2340395",
+   "url": "https://www.ilan.gov.tr/ilan/2340395/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-usak-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "UŞAK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845711",
+   "sehir": "UŞAK",
+   "yayim": "2026-12-28",
+   "baslik": "Uşak Üniversitesi 15 Sözleşmeli Personel Alım İlanı",
+   "il": "Uşak",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 15,
+   "kadrolar": [
+    {
+     "unvan": "Büro Personeli",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Herhangi bir lisans programı",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Destek Personeli",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": "Ortaöğretim (Lise) kurumlarının herhangi bir alanı",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Destek Personeli (Şoför)",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": "Ortaöğretim (Lise) kurumlarının herhangi bir alanı",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Sağlık Teknikeri",
+     "sayi": 5,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Ağız ve Diş Sağlığı",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Sağlık Teknikeri",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Radyoloji, Tıbbi Görüntüleme Teknikleri",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Tekniker",
+     "sayi": 2,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Bilgisayar Programcılığı, Siber Güvenlik Analistliği ve Operatörlüğü, Bilişim Güvenliği Teknolojisi, Büyük Veri Analistliği, Bilgisayar Teknolojisi veya Arka-Yüz Yazılım Geliştirme",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Teknisyen",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": "İnşaat Teknolojisi alanı",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P93",
+     "P94"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-28",
+   "sonBasvuru": "2027-01-11",
+   "iptal": false,
+   "ekSartlar": [
+    "Kazan Yakma ve Bakımı Ustalık Belgesi (Destek Personeli için)",
+    "D sınıfı sürücü belgesi ve 2 yıl şoförlük tecrübesi (Şoför için)",
+    "Vardiyalı çalışmaya engeli olmamak"
+   ],
+   "ozet": "Uşak Üniversitesi Rektörlüğü bünyesinde istihdam edilmek üzere KPSS (B) grubu puan sıralamasıyla farklı unvanlarda 15 sözleşmeli personel alınacaktır. Başvurular e-Devlet veya Kariyer Kapısı üzerinden yapılmaktadır.",
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
    "id": "2319321",
    "url": "https://www.ilan.gov.tr/ilan/2319321/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-istanbul%C2%A0ili%C2%A0zeytinburnu%C2%A0belediye%C2%A0baskanligindan-zabita-memuru-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -6539,6 +6745,77 @@
    "ozet": "Zeytinburnu Belediye Başkanlığı bünyesinde istihdam edilmek üzere önlisans mezunu 30 zabıta memuru alınacaktır. Başvurular şahsen kurum adresine yapılacaktır.",
    "v": 3,
    "eklendi": "2026-12-09"
+  },
+  {
+   "id": "2340396",
+   "url": "https://www.ilan.gov.tr/ilan/2340396/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gebze-teknik-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845712",
+   "sehir": "KOCAELİ",
+   "yayim": "2026-12-28",
+   "baslik": "Gebze Teknik Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "il": "Kocaeli",
+   "ilce": "Gebze",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 6,
+   "kadrolar": [
+    {
+     "unvan": "Destek Personeli",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "kadin"
+    },
+    {
+     "unvan": "Destek Personeli",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "erkek"
+    },
+    {
+     "unvan": "Destek Personeli (Bina Boyacısı)",
+     "sayi": 2,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "erkek"
+    },
+    {
+     "unvan": "Büro Personeli",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Uluslararası İlişkiler, Siyaset Bilimi, Siyaset Bilimi ve Uluslararası İlişkiler, Siyaset Bilimi ve Kamu Yönetimi, Kamu Yönetimi, İktisat, Ekonomi, İşletme, Maliye veya Çalışma Ekonomisi ve Endüstri İlişkileri",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P94"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": 35,
+   "ozelGrup": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-28",
+   "sonBasvuru": "2027-01-13",
+   "iptal": false,
+   "ekSartlar": [
+    "Bina boyacılığı için MEB onaylı kurs bitirme belgesi veya MYK mesleki yeterlilik belgesi",
+    "7/24 çalışmaya ve vardiyalı sisteme engel durumu olmamak",
+    "Sağlık kurulu raporu (atanmaya hak kazanıldığında)"
+   ],
+   "ozet": "Gebze Teknik Üniversitesi Rektörlüğü, lise ve lisans mezunu 6 sözleşmeli personel (destek ve büro personeli) alacak. Başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılacak.",
+   "v": 3,
+   "eklendi": "2026-12-28"
   },
   {
    "id": "2314171",
@@ -7144,6 +7421,61 @@
    "eklendi": "2026-12-21"
   },
   {
+   "id": "2340388",
+   "url": "https://www.ilan.gov.tr/ilan/2340388/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-pazar-belediye-baskanligi-zabita-memuru-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "PAZAR BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845709",
+   "sehir": "RİZE",
+   "yayim": "2026-12-27",
+   "baslik": "Pazar Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+   "il": "Rize",
+   "ilce": "Pazar",
+   "tur": "memur",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Zabıta Memuresi",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "işletme, iktisat, maliye, kamu yönetimi, siyaset bilimi ve kamu yönetimi, ekonometri, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, yönetim bilişim sistemleri",
+     "cinsiyet": "kadin"
+    },
+    {
+     "unvan": "Zabıta Memuru",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "işletme, iktisat, maliye, kamu yönetimi, siyaset bilimi ve kamu yönetimi, ekonometri, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, yönetim bilişim sistemleri",
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 30,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Şahsen/Posta",
+   "basvuruBaslangic": "2027-01-27",
+   "sonBasvuru": "2027-01-29",
+   "iptal": false,
+   "ekSartlar": [
+    "En az (B) sınıfı sürücü belgesine sahip olmak",
+    "Erkeklerde en az 1.67 m, kadınlarda en az 1.60 m boyunda olmak ve boy-kilo şartını taşımak",
+    "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+    "Şahsen başvuru esnasında boy ve kilo ölçümü yapılacaktır"
+   ],
+   "ozet": "Pazar Belediye Başkanlığı bünyesinde istihdam edilmek üzere lisans mezunu 4 zabıta memuru (1 kadın, 3 erkek) alınacaktır. Başvurular 27-29 Ocak 2027 tarihlerinde şahsen yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
    "id": "2308476",
    "url": "https://www.ilan.gov.tr/ilan/2308476/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligindan-devlet-gelir-uzman-yardimcisi-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -7193,6 +7525,169 @@
    "ozet": "Gelir İdaresi Başkanlığı merkez teşkilatına 40 Devlet Gelir Uzman Yardımcısı alınacaktır. İlgili lisans mezunları, belirtilen KPSS puan türlerinden en az 70 puan alarak ÖSYM üzerinden başvurabilirler.",
    "v": 3,
    "eklendi": "2026-11-30"
+  },
+  {
+   "id": "2340523",
+   "url": "https://www.ilan.gov.tr/ilan/2340523/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-erzurum-ili-pazaryolu-belediye-baskanligi-memur-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "PAZARYOLU BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845716",
+   "sehir": "Plancısı\tTH\t8\t1\t-Lisans düzeyinde eğitim veren fakültelerin şehir ve bölge planlama programından mezun olmak.",
+   "yayim": "2026-12-26",
+   "baslik": "Pazaryolu Belediye Başkanlığı Şehir Plancısı Alım İlanı",
+   "il": "Erzurum",
+   "ilce": "Pazaryolu",
+   "tur": "memur",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Şehir Plancısı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "şehir ve bölge planlama",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2027-02-01",
+   "sonBasvuru": "2027-02-03",
+   "iptal": false,
+   "ekSartlar": [
+    "İngilizce YDS D düzeyinde puan",
+    "En az (B) sınıfı sürücü belgesi"
+   ],
+   "ozet": "Pazaryolu Belediye Başkanlığı, 1 lisans mezunu Şehir Plancısı memur alımı yapacak. Başvurular e-posta veya şahsen/posta yoluyla kurum adresine yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "2340393",
+   "url": "https://www.ilan.gov.tr/ilan/2340393/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saraykent-belediye-baskanligi-itfaiye-eri-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "SARAYKENT BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845710",
+   "sehir": "YOZGAT",
+   "yayim": "2026-12-27",
+   "baslik": "Saraykent Belediye Başkanlığı İtfaiye Eri Alım İlanı",
+   "il": "Yozgat",
+   "ilce": "Saraykent",
+   "tur": "memur",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "İtfaiye Eri",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "siyaset bilimi ve kamu yönetimi, çalışma ekonomisi, çalışma ekonomisi ve endüstri ilişkileri",
+     "cinsiyet": "erkek"
+    },
+    {
+     "unvan": "İtfaiye Eri",
+     "sayi": 3,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "harita ve kadastro, adalet veya sivil savunma ve itfaiyecilik",
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P93"
+    ],
+    "tabanPuan": 55
+   },
+   "yasUst": 30,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Şahsen/Posta",
+   "basvuruBaslangic": "2027-02-01",
+   "sonBasvuru": "2027-02-03",
+   "iptal": false,
+   "ekSartlar": [
+    "En az B sınıfı sürücü belgesine sahip olmak",
+    "Erkeklerde en az 1.67 m boyunda olmak ve boy-kilo şartını sağlamak",
+    "30 yaşını doldurmamış olmak",
+    "Kapalı mekân, dar alan ve yükseklik fobisi olmamak",
+    "Şahsen başvuru esnasında boy ve kilo ölçümü yapılacaktır"
+   ],
+   "ozet": "Saraykent Belediye Başkanlığı, 657 sayılı Kanuna tabi olarak istihdam edilmek üzere lisans ve ön lisans mezunu 5 erkek itfaiye eri alacaktır. Başvurular 01-03 Şubat 2027 tarihlerinde şahsen yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "2340662",
+   "url": "https://www.ilan.gov.tr/ilan/2340662/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tekirdag-buyuksehir-belediye-baskanligi-memur-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845718",
+   "sehir": "TEKİRDAĞ",
+   "yayim": "2026-12-26",
+   "baslik": "Tekirdağ Büyükşehir Belediye Başkanlığı Memur Alımı",
+   "il": "Tekirdağ",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 12,
+   "kadrolar": [
+    {
+     "unvan": "Mühendis (Elektrik)",
+     "sayi": 4,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Elektrik Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Mühendis (Makine)",
+     "sayi": 4,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Makine Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Mühendis (İnşaat)",
+     "sayi": 4,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "İnşaat Mühendisliği",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2027-02-01",
+   "sonBasvuru": "2027-02-05",
+   "iptal": false,
+   "ekSartlar": [
+    "En az (B) sınıfı sürücü belgesine sahip olmak",
+    "Lisans mezunu olmak"
+   ],
+   "ozet": "Tekirdağ Büyükşehir Belediyesi, 12 mühendis kadrosuna lisans mezunu ve KPSS P3 puanı 70 olan adaylar arasından memur alacak. Başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılacak.",
+   "v": 3,
+   "eklendi": "2026-12-28"
   },
   {
    "id": "2332225",
@@ -7272,6 +7767,111 @@
    "ozet": "Konya Büyükşehir Belediyesi, KPSS puanı ile lisans ve önlisans mezunu 132 memur alımı için 9-11 Şubat 2027 tarihleri arasında internet üzerinden başvuru alacaktır.",
    "v": 3,
    "eklendi": "2026-12-21"
+  },
+  {
+   "id": "2340385",
+   "url": "https://www.ilan.gov.tr/ilan/2340385/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bilecik-il-ozel-idaresi-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "BİLECİK İL ÖZEL İDARESİ",
+   "ilanNo": "DPB845707",
+   "sehir": "BİLECİK",
+   "yayim": "2026-12-27",
+   "baslik": "Bilecik İl Özel İdaresi Sözleşmeli Personel Alımı",
+   "il": "Bilecik",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "İnşaat Mühendisi",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "İnşaat Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Elektrik-Elektronik Mühendisi",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Elektrik-Elektronik Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Mimar",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Mimarlık",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": null,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2027-02-08",
+   "sonBasvuru": "2027-02-12",
+   "iptal": false,
+   "ekSartlar": [
+    "Arazide çalışmaya engel durumu olmadığını beyan etmek"
+   ],
+   "ozet": "Bilecik İl Özel İdaresi, lisans mezunu 4 mühendis ve mimar alacak. Başvurular e-posta veya şahsen/posta yoluyla kurumun bildirdiği adreslere yapılacak.",
+   "v": 3,
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "2340387",
+   "url": "https://www.ilan.gov.tr/ilan/2340387/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-pazar-belediye-baskanligi-memur-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "PAZAR BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845708",
+   "sehir": "RİZE",
+   "yayim": "2026-12-27",
+   "baslik": "Pazar Belediye Başkanlığı Mimar Alım İlanı",
+   "il": "Rize",
+   "ilce": "Pazar",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Mimar",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "mimarlık programı",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": null,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2027-02-15",
+   "sonBasvuru": "2027-02-17",
+   "iptal": false,
+   "ekSartlar": [
+    "(B) sınıfı sürücü belgesine sahip olmak",
+    "2026 yılı KPSS'den en az 80 puan almış olmak"
+   ],
+   "ozet": "Pazar Belediye Başkanlığı, 2026 KPSS P3 puanı en az 80 olan 1 lisans mezunu mimar alımı yapacaktır. Başvurular kurumun e-posta adresine veya şahsen/posta yoluyla yapılabilir.",
+   "v": 3,
+   "eklendi": "2026-12-28"
   },
   {
    "id": "2330442",
@@ -8472,7 +9072,7 @@
     }
    ],
    "iskurUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2BCEubj2qmQgWO8eLn%2f46w%3d%3d&isyeriTuru=Kamu",
-   "yerlerTam": false
+   "yerlerTam": true
   },
   {
    "id": "2332189",
@@ -8801,6 +9401,76 @@
    "ozet": "Kültür ve Turizm Bakanlığı Ankara ve İstanbul'da istihdam edilmek üzere lise ve lisans mezunu 7 sözleşmeli personel alacaktır.",
    "v": 3,
    "eklendi": "2026-12-25"
+  },
+  {
+   "id": "2340430",
+   "url": "https://www.ilan.gov.tr/ilan/2340430/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kiyi%C2%A0emniyeti%C2%A0genel%C2%A0mudurlugu-96-kisilik-daimi-isci-statusunde-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "DPB845715",
+   "sehir": "İSTANBUL",
+   "yayim": "2026-12-28",
+   "baslik": "Kıyı Emniyeti Genel Müdürlüğü 96 Kişilik Daimi İşçi Alım İlanı",
+   "il": "Türkiye geneli",
+   "ilce": null,
+   "tur": "isci",
+   "kadroSayisi": 96,
+   "kadrolar": [
+    {
+     "unvan": "İkinci Kaptan",
+     "sayi": 24,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Denizcilikle ilgili fakültelerin güverte, deniz ulaştırma işletme mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "İkinci Mühendis",
+     "sayi": 24,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Gemi makineleri işletme mühendisliği, gemi inşaatı ve gemi makineleri mühendisliği, gemi inşaat mühendisliği, makine mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Gemici",
+     "sayi": 24,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Yağcı",
+     "sayi": 24,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP3"
+    ],
+    "tabanPuan": null
+   },
+   "yasUst": 36,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "İŞKUR",
+   "basvuruBaslangic": null,
+   "sonBasvuru": null,
+   "iptal": false,
+   "ekSartlar": [
+    "Uzakyol yeterlilik belgelerine ve stcw sertifikalarına sahip olmak",
+    "Gemici ve yağcı kadroları için en az 3 yıl deniz hizmeti tecrübesi",
+    "Güvenlik soruşturması ve arşiv araştırmasının olumlu gelmesi"
+   ],
+   "ozet": "Kıyı Emniyeti Genel Müdürlüğü bünyesinde istihdam edilmek üzere lise ve lisans mezunu toplam 96 daimi işçi (İkinci Kaptan, İkinci Mühendis, Gemici, Yağcı) alacaktır. Başvurular İŞKUR üzerinden yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-28"
   }
  ]
 }
