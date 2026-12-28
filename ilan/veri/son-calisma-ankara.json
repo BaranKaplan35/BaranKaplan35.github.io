@@ -1,18 +1,18 @@
 {
- "basla": "2026-12-27T22:29:42.026Z",
+ "basla": "2026-12-28T11:54:24.906Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
  "hatalar": [],
  "iskurOzel": {
   "Ankara": {
-   "listelenen": 1179,
-   "okunan": 0,
-   "metin": 1179,
-   "tamMetin": 1179,
-   "toplam": 1179,
+   "listelenen": 1202,
+   "okunan": 38,
+   "metin": 1202,
+   "tamMetin": 1202,
+   "toplam": 1202,
    "eksik": 0
   }
  },
- "bitir": "2026-12-27T22:35:47.477Z"
+ "bitir": "2026-12-28T12:06:27.967Z"
 }
