@@ -1,10 +1,32 @@
 {
- "guncelleme": "2026-12-29T10:50:24.889Z",
+ "guncelleme": "2026-12-29T18:48:22.670Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
  ],
  "duyurular": [
+  {
+   "id": "osym-kpss-20263-saglik-bakanl-1xklhq9",
+   "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+   "kurum": "ÖSYM",
+   "il": null,
+   "tip": "tercih",
+   "seviye": null,
+   "yayim": "2026-12-29",
+   "ozet": "Merkezi yerleştirme tercih dönemi: P94 (lise), P93 (ön lisans), P3 (lisans) kadroları. Tercih tarihlerini kaçırma.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
   {
    "id": "osym-kpss-20262-bazi-kamu-kur-w98aek",
    "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-sonuclari-aciklandi",
@@ -17,8 +39,30 @@
    "il": null,
    "tip": "sonuc",
    "seviye": null,
-   "yayim": "2026-12-28",
+   "yayim": "2026-12-29",
    "ozet": "Merkezi yerleştirme sonuçları açıklandı.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
+  {
+   "id": "osym-kpss-20263-saglik-bakanl-uka349",
+   "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+   "kurum": "ÖSYM",
+   "il": null,
+   "tip": "tercih",
+   "seviye": null,
+   "yayim": "2026-12-29",
+   "ozet": "Merkezi yerleştirme tercih dönemi: P94 (lise), P93 (ön lisans), P3 (lisans) kadroları. Tercih tarihlerini kaçırma.",
    "kadrolar": [],
    "kpss": {
     "gerekli": true,
@@ -224,82 +268,38 @@
     "tabanPuan": null
    },
    "ekSartlar": []
-  },
-  {
-   "id": "osym-kpss-20261-bazi-kamu-kur-qibr2x",
-   "url": "https://www.osym.gov.tr/kpss-20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-sonuclari-aciklandi",
-   "kaynak": "ÖSYM",
-   "tur": "kpss",
-   "sektor": "kamu",
-   "duyuru": true,
-   "baslik": "KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Sonuçları Açıklandı",
-   "kurum": "ÖSYM",
-   "il": null,
-   "tip": "sonuc",
-   "seviye": null,
-   "yayim": "2026-07-24",
-   "ozet": "Merkezi yerleştirme sonuçları açıklandı.",
-   "kadrolar": [],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "ekSartlar": []
-  },
-  {
-   "id": "osym-kpss-20261-bazi-kamu-kur-4w2bca",
-   "url": "https://www.osym.gov.tr/kpss-20261-bazi-kamu-kurum-ve-kuruluslarin-kadro-ve-pozisyonlarina-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
-   "kaynak": "ÖSYM",
-   "tur": "kpss",
-   "sektor": "kamu",
-   "duyuru": true,
-   "baslik": "KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşların Kadro ve Pozisyonlarına Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
-   "kurum": "ÖSYM",
-   "il": null,
-   "tip": "sonuc",
-   "seviye": null,
-   "yayim": "2026-07-24",
-   "ozet": "Merkezi yerleştirme sonuçları açıklandı.",
-   "kadrolar": [],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "ekSartlar": []
   }
  ],
  "ozelIller": [
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 950
+   "adet": 959
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 483
+   "adet": 484
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 2425
+   "adet": 2414
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1212
+   "adet": 1236
   },
   {
    "il": "Bursa",
    "dosya": "ozel-bursa.json",
-   "adet": 1028
+   "adet": 1050
   },
   {
    "il": "Kocaeli",
    "dosya": "ozel-kocaeli.json",
-   "adet": 799
+   "adet": 811
   }
  ],
  "ilanlar": [
