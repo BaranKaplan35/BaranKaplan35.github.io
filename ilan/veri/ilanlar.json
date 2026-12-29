@@ -1,10 +1,54 @@
 {
- "guncelleme": "2026-12-28T22:23:07.675Z",
+ "guncelleme": "2026-12-29T10:50:24.889Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
  ],
  "duyurular": [
+  {
+   "id": "osym-kpss-20262-bazi-kamu-kur-w98aek",
+   "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-sonuclari-aciklandi",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Sonuçları Açıklandı",
+   "kurum": "ÖSYM",
+   "il": null,
+   "tip": "sonuc",
+   "seviye": null,
+   "yayim": "2026-12-28",
+   "ozet": "Merkezi yerleştirme sonuçları açıklandı.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
+  {
+   "id": "osym-kpss-20262-bazi-kamu-kur-1fnd4b1",
+   "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarin-kadro-ve-pozisyonlarina-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşların Kadro ve Pozisyonlarına Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
+   "kurum": "ÖSYM",
+   "il": null,
+   "tip": "sonuc",
+   "seviye": null,
+   "yayim": "2026-12-28",
+   "ozet": "Merkezi yerleştirme sonuçları açıklandı.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
   {
    "id": "osym-kpss-20262-bazi-kamu-kur-1e5l76n",
    "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
@@ -224,82 +268,38 @@
     "tabanPuan": null
    },
    "ekSartlar": []
-  },
-  {
-   "id": "osym-kpss20261-bazi-kamu-kuru-1st25l6",
-   "url": "https://www.osym.gov.tr/kpss20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
-   "kaynak": "ÖSYM",
-   "tur": "kpss",
-   "sektor": "kamu",
-   "duyuru": true,
-   "baslik": "KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
-   "kurum": "ÖSYM",
-   "il": null,
-   "tip": "tercih",
-   "seviye": null,
-   "yayim": "2026-07-03",
-   "ozet": "Merkezi yerleştirme tercih dönemi: P94 (lise), P93 (ön lisans), P3 (lisans) kadroları. Tercih tarihlerini kaçırma.",
-   "kadrolar": [],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "ekSartlar": []
-  },
-  {
-   "id": "osym-kpss20261-bazi-kamu-kuru-17k060f",
-   "url": "https://www.osym.gov.tr/kpss20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-   "kaynak": "ÖSYM",
-   "tur": "kpss",
-   "sektor": "kamu",
-   "duyuru": true,
-   "baslik": "KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
-   "kurum": "ÖSYM",
-   "il": null,
-   "tip": "tercih",
-   "seviye": null,
-   "yayim": "2026-07-02",
-   "ozet": "Merkezi yerleştirme tercih dönemi: P94 (lise), P93 (ön lisans), P3 (lisans) kadroları. Tercih tarihlerini kaçırma.",
-   "kadrolar": [],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "ekSartlar": []
   }
  ],
  "ozelIller": [
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 945
+   "adet": 950
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 481
+   "adet": 483
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 2422
+   "adet": 2425
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1202
+   "adet": 1212
   },
   {
    "il": "Bursa",
    "dosya": "ozel-bursa.json",
-   "adet": 1022
+   "adet": 1028
   },
   {
    "il": "Kocaeli",
    "dosya": "ozel-kocaeli.json",
-   "adet": 798
+   "adet": 799
   }
  ],
  "ilanlar": [
@@ -5310,6 +5310,51 @@
    "eklendi": "2026-12-28"
   },
   {
+   "id": "2342034",
+   "url": "https://www.ilan.gov.tr/ilan/2342034/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-recep%C2%A0tayyip%C2%A0erdogan%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845719",
+   "sehir": "RİZE",
+   "yayim": "2026-12-29",
+   "baslik": "Recep Tayyip Erdoğan Üniversitesi Sözleşmeli Personel Alımı",
+   "il": "Rize",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": null,
+   "kadrolar": [
+    {
+     "unvan": "Büro Personeli / İdari Personel",
+     "sayi": null,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "İşletme, İktisat, Maliye, Kamu Yönetimi, Uluslararası İlişkiler",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-29",
+   "sonBasvuru": "2027-01-12",
+   "iptal": false,
+   "ekSartlar": [
+    "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak",
+    "657 sayılı Kanunun 4/B maddesinin ilgili bendindeki şartları taşımak"
+   ],
+   "ozet": "Recep Tayyip Erdoğan Üniversitesi Rektörlüğü, KPSS P3 puan taban şartı ile lisans mezunu sözleşmeli personel alımı için Kariyer Kapısı üzerinden başvuru kabul etmektedir.",
+   "v": 3,
+   "eklendi": "2026-12-29"
+  },
+  {
    "id": "2319321",
    "url": "https://www.ilan.gov.tr/ilan/2319321/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-istanbul%C2%A0ili%C2%A0zeytinburnu%C2%A0belediye%C2%A0baskanligindan-zabita-memuru-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -5887,6 +5932,89 @@
    "eklendi": "2026-12-21"
   },
   {
+   "id": "2342035",
+   "url": "https://www.ilan.gov.tr/ilan/2342035/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alacak",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "T.C. HAZİNE VE MALİYE BAKANLIĞI",
+   "ilanNo": "DPB845720",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-29",
+   "baslik": "Hazine ve Maliye Bakanlığı 74 Uzman Yardımcısı Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 74,
+   "kadrolar": [
+    {
+     "unvan": "Hazine ve Maliye Uzman Yardımcısı (Genel)",
+     "sayi": 36,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Hazine ve Maliye Uzman Yardımcısı (Hukuk)",
+     "sayi": 16,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Hukuk",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Hazine ve Maliye Uzman Yardımcısı (İktisat)",
+     "sayi": 9,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "İktisat",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Hazine ve Maliye Uzman Yardımcısı (Endüstri Mühendisliği/İstatistik)",
+     "sayi": 13,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Endüstri Mühendisliği veya İstatistik",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P1",
+     "P2",
+     "P4",
+     "P14",
+     "P17",
+     "P18",
+     "P22",
+     "P23",
+     "P27",
+     "P28",
+     "P32",
+     "P33",
+     "P47",
+     "P48"
+    ],
+    "tabanPuan": 75
+   },
+   "yasUst": 35,
+   "ozelGrup": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2027-01-11",
+   "sonBasvuru": "2027-01-22",
+   "iptal": false,
+   "ekSartlar": [
+    "ÖSYM YDS/e-YDS'den İngilizce dilinde en az 70 puan veya eşdeğer belge",
+    "Giriş sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak",
+    "Adaya Ait Diğer Bilgiler Formu'nu el yazısıyla doldurup imzalayarak sisteme yüklemek"
+   ],
+   "ozet": "Hazine ve Maliye Bakanlığı merkez teşkilatına 74 Uzman Yardımcısı alınacaktır. Başvurular Kariyer Kapısı üzerinden 11-22 Ocak 2027 tarihleri arasında yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-29"
+  },
+  {
    "id": "2320918",
    "url": "https://www.ilan.gov.tr/ilan/2320918/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karabuk%C2%A0ili%C2%A0safranbolu%C2%A0belediye%C2%A0baskanligindan-sozlesmeli-personel-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -6093,6 +6221,68 @@
    "eklendi": "2026-12-28"
   },
   {
+   "id": "2342071",
+   "url": "https://www.ilan.gov.tr/ilan/2342071/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-milli-saraylar-idaresi-baskanligi-uzman-yardimcisi-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "CUMHURBAŞKANLIĞI MİLLİ SARAYLAR İDARESİ BAŞKANLIĞI",
+   "ilanNo": "DPB845724",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-29",
+   "baslik": "Milli Saraylar İdaresi Başkanlığı Uzman Yardımcısı Alım İlanı",
+   "il": "İstanbul",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 10,
+   "kadrolar": [
+    {
+     "unvan": "Milli Saraylar Uzman Yardımcısı (İdari ve Mali İşler)",
+     "sayi": 4,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Ekonometri, Ekonomi, İşletme, İktisat, Maliye, Uluslararası İlişkiler, Siyaset Bilimi ve Kamu Yönetimi, Hukuk ve ilgili bölümler",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Milli Saraylar Uzman Yardımcısı (Müzecilik)",
+     "sayi": 4,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Müzecilik, Sanat Tarihi, Tarih, Arkeoloji ve ilgili bölümler",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Milli Saraylar Uzman Yardımcısı (Restorasyon)",
+     "sayi": 2,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İnşaat Mühendisliği, Mimarlık, İç Mimarlık, Kültür Varlıklarını Koruma ve Onarım ve ilgili bölümler",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P32"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-31",
+   "sonBasvuru": "2027-01-31",
+   "iptal": false,
+   "ekSartlar": [
+    "Askerlikle ilişiği olmamak",
+    "Başkanlıkça daha önce yapılan sözlü/mülakat sınavlarında başarısız olmamış olmak"
+   ],
+   "ozet": "Milli Saraylar İdaresi Başkanlığı merkez teşkilatında istihdam edilmek üzere lisans mezunu 10 uzman yardımcısı alınacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-29"
+  },
+  {
    "id": "2308476",
    "url": "https://www.ilan.gov.tr/ilan/2308476/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligindan-devlet-gelir-uzman-yardimcisi-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -6244,6 +6434,51 @@
    "ozet": "Saraykent Belediye Başkanlığı, 657 sayılı Kanuna tabi olarak istihdam edilmek üzere lisans ve ön lisans mezunu 5 erkek itfaiye eri alacaktır. Başvurular 01-03 Şubat 2027 tarihlerinde şahsen yapılacaktır.",
    "v": 3,
    "eklendi": "2026-12-28"
+  },
+  {
+   "id": "2342097",
+   "url": "https://www.ilan.gov.tr/ilan/2342097/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yozgat%C2%A0ili%C2%A0candir%C2%A0belediye%C2%A0baskanligindan-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "ÇANDIR BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "DPB845725",
+   "sehir": "YOZGAT",
+   "yayim": "2026-12-29",
+   "baslik": "Çandır Belediye Başkanlığı Sözleşmeli Mühendis Alımı",
+   "il": "Yozgat",
+   "ilce": "Çandır",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Mühendis",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "harita mühendisliği, jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık, geomatik mühendisliği veya inşaat mühendisliği",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3"
+    ],
+    "tabanPuan": 65
+   },
+   "yasUst": null,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2027-02-01",
+   "sonBasvuru": "2027-02-04",
+   "iptal": false,
+   "ekSartlar": [
+    "En az (B) sınıfı sürücü belgesine sahip olmak",
+    "2026 yılı KPSS P3 puan türünden en az 65 puan almış olmak"
+   ],
+   "ozet": "Çandır Belediye Başkanlığı, lisans mezunu 1 Mühendis alımı yapacaktır. Başvurular 01-04 Şubat 2027 tarihleri arasında kuruma e-posta veya şahsen/posta yoluyla yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-29"
   },
   {
    "id": "2340662",
