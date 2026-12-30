@@ -1,0 +1,26 @@
+{
+  "name": "Gece Kızağı",
+  "short_name": "Gece Kızağı",
+  "description": "Gece Kızağı: yılbaşı temalı, dört bölümlü VR macera oyunu. Oyuncu robot geyiklerin çektiği kızakla karlı köyün üstünde uçar, bacalara hediye atar, halkalardan geçer, kardan adamlarla kartopu oynar ve uyuyan devi gıdıklayıp uyandırır. Gözlükte ve ekranda oynanır.",
+  "lang": "tr",
+  "id": "/vr/gece-kizagi/",
+  "start_url": "./",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#120828",
+  "theme_color": "#120828",
+  "icons": [
+    {
+      "src": "../img/gece-kizagi-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../img/gece-kizagi-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="tr" data-theme="light" data-kok="../" data-sayfa="vr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VR oyunları, Baran Kaplan</title>
+  <meta name="description" content="Aliağa Robotik için yaptığım iki yılbaşı oyunu. VR gözlükte oynanıyor, gözlük yoksa telefonda ve bilgisayarda da açılıyor.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="canonical" href="https://barankaplan35.github.io/vr/">
+  <meta property="og:title" content="VR oyunları, Baran Kaplan">
+  <meta property="og:description" content="Aliağa Robotik için yaptığım iki yılbaşı oyunu. VR gözlükte oynanıyor, gözlük yoksa telefonda ve bilgisayarda da açılıyor.">
+  <meta property="og:image" content="https://barankaplan35.github.io/vr/img/gece-kizagi.jpg">
+  <meta property="og:url" content="https://barankaplan35.github.io/vr/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../img/bk.png">
+  <link rel="apple-touch-icon" href="../img/bk.png">
+  <link rel="preload" href="../font/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('bk_theme');
+        if (savedTheme === 'dark' || savedTheme === 'light') {
+          document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+        var savedLang = localStorage.getItem('bk_lang');
+        if (savedLang === 'en' || savedLang === 'tr') {
+          document.documentElement.setAttribute('lang', savedLang);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../styles.css?v=9">
+  <style>
+    .vr-kart .project-title { margin-top: 0; }
+    .vr-kart .project-media { display: block; }
+    .vr-kart .project-actions { padding-top: 16px; }
+    .vr-kart .btn { min-height: 52px; padding: 0 28px; font-size: 17px; }
+    .vr-indir { margin-top: 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 76px; padding: 14px 20px; border: 1px solid var(--border); border-radius: var(--r); background: var(--bg-subtle); }
+    .vr-indir.tamam p { color: var(--yesil); font-weight: 550; }
+    .vr-yardim { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 48px; }
+    .vr-yardim h2 { font-size: 21px; font-weight: 650; line-height: 1.3; letter-spacing: -0.01em; }
+    .vr-yardim ol, .vr-yardim ul { margin: 14px 0 0; padding-left: 20px; display: grid; gap: 10px; font-size: 15.5px; line-height: 1.5; color: var(--ink-secondary); }
+    .vr-yardim li::marker { color: var(--accent); font-weight: 650; }
+    .vr-yardim li { overflow-wrap: anywhere; }
+    @media (max-width: 900px) { .vr-yardim { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">İçeriğe geç</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="../">
+        <span>Baran Kaplan</span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Ana menü">
+        <a href="../projeler/" data-i18n="navProjects">Projeler</a>
+        <a href="./" data-i18n="navVr" aria-current="page">VR</a>
+        <a href="../hakkimda/" data-i18n="navAbout">Hakkımda</a>
+        <a href="../kaptorix/" data-i18n="navKaptorix">KAPTORIX’e sor</a>
+        <a href="#iletisim" data-i18n="navContact">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Dil seçimi">
+          <button type="button" class="lang-btn" data-lang="tr" aria-pressed="true">TR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Temayı değiştir" title="Temayı değiştir">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="btn btn-sm btn-primary header-cv-btn" data-open-cv><span data-i18n="navCv">CV</span></button>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Menüyü aç">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="../projeler/" data-i18n="navProjects" data-mobile-link>Projeler</a>
+        <a href="./" data-i18n="navVr" aria-current="page" data-mobile-link>VR</a>
+        <a href="../hakkimda/" data-i18n="navAbout" data-mobile-link>Hakkımda</a>
+        <a href="../kaptorix/" data-i18n="navKaptorix" data-mobile-link>KAPTORIX’e sor</a>
+        <a href="#iletisim" data-i18n="navContact" data-mobile-link>İletişim</a>
+        <div class="mobile-drawer-footer">
+          <button type="button" class="btn btn-primary btn-block" data-open-cv data-mobile-link data-i18n="heroCvBtn">CV’mi aç</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="sayfa" id="vr-oyunlari">
+      <div class="container">
+        <div class="section-header">
+          <h1 class="sayfa-title" data-i18n="vrTitle">VR oyunları</h1>
+          <p class="section-subtitle" data-i18n="vrSubtitle">Aliağa Robotik için yaptığım iki yılbaşı oyunu. VR gözlükte oynanıyor, gözlük yoksa telefonda ve bilgisayarda da açılıyor.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card vr-kart">
+            <a class="project-media" href="seker-kilici/" tabindex="-1" aria-hidden="true"><img src="img/seker-kilici.jpg" width="1280" height="800" alt="Şeker Kılıcı oyunundan ekran görüntüsü: dev aşçı robot Obur ve seyirci robotlar" data-i18n-alt="vr1Alt"></a>
+            <div class="project-content">
+              <h2 class="project-title" data-i18n="vr1Name">Şeker Kılıcı</h2>
+              <p class="project-lead" data-i18n="vr1Lead">Dev aşçı Obur acıktı, karnını sen doyuruyorsun.</p>
+              <p class="project-desc" data-i18n="vr1Desc">Kılıcınla şeker kesiyor, donutları dizip fırlatıyor, gelen pastaları geri yolluyor ve beyzbol oynuyorsun. Obur ne kadar doyarsa pasta o kadar büyük çıkıyor.</p>
+              <div class="project-actions"><a class="btn btn-primary" href="seker-kilici/"><span data-i18n="vrOpen">Oyunu aç</span></a></div>
+            </div>
+          </article>
+          <article class="project-card vr-kart">
+            <a class="project-media" href="gece-kizagi/" tabindex="-1" aria-hidden="true"><img src="img/gece-kizagi.jpg" width="1280" height="800" alt="Gece Kızağı oyunundan ekran görüntüsü: pijamalı dev ve saat kulesi" data-i18n-alt="vr2Alt"></a>
+            <div class="project-content">
+              <h2 class="project-title" data-i18n="vr2Name">Gece Kızağı</h2>
+              <p class="project-lead" data-i18n="vr2Lead">Uykucu Dev saat kulesine yaslanıp uyuyakalmış, yeni yıl gelemiyor.</p>
+              <p class="project-desc" data-i18n="vr2Desc">Uçan kızakla bacalara hediye atıyor, halkalardan geçiyor, kardan adamlarla kartopu oynuyorsun. Sonunda devin burnunu gıdıklayıp hapşırtıyorsun.</p>
+              <div class="project-actions"><a class="btn btn-primary" href="gece-kizagi/"><span data-i18n="vrOpen">Oyunu aç</span></a></div>
+            </div>
+          </article>
+        </div>
+        <div class="vr-indir" id="vrKutu" hidden>
+          <p id="vrDurum" role="status" data-i18n="vrNot">İki oyunu bu cihaza indirirsen internet olmadan da açılır.</p>
+          <button type="button" class="btn btn-secondary" id="vrIndir" data-i18n="vrIndir">İndir (20 MB)</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="yardim">
+      <div class="container">
+        <div class="vr-yardim">
+          <div>
+            <h2 data-i18n="vrG">Gözlükte açmak</h2>
+            <ol>
+              <li data-i18n="vrG1">Gözlükte Browser uygulamasını aç, adres satırına barankaplan35.github.io/vr yaz.</li>
+              <li data-i18n="vrG2">Oyunu aç, “VR’da oyna” düğmesine bas. İzin sorarsa kabul et.</li>
+              <li data-i18n="vrG3">Oyun sayfası açıkken Browser’ın sağ üstteki menüsünden “Add this page to your library” seç. Oyun kitaplığa eklenir, bir dahaki sefere adres yazman gerekmez.</li>
+            </ol>
+          </div>
+          <div>
+            <h2 data-i18n="vrE">Ekrana yansıtmak</h2>
+            <ol>
+              <li data-i18n="vrE1">Bilgisayarı HDMI kablosuyla projeksiyona ya da televizyona bağla.</li>
+              <li data-i18n="vrE2">Bilgisayarla gözlüğü aynı Wi-Fi ağına bağla.</li>
+              <li data-i18n="vrE3">Bilgisayarda horizon.meta.com/casting adresini aç, gözlükteki Meta hesabıyla gir.</li>
+              <li data-i18n="vrE4">Gözlükte sağ kumandanın Meta düğmesine bas, üstteki durum çubuğundan hızlı ayarları aç. Cast, Web ve Computer seç.</li>
+            </ol>
+          </div>
+          <div>
+            <h2 data-i18n="vrS">Sıradaki oyuncu</h2>
+            <ul>
+              <li data-i18n="vrS1">Oyun bitince yeni oyuncu kolay ya da zor seçip başlar.</li>
+              <li data-i18n="vrS2">Oyunu yarıda kesmek için kumandadaki A ya da X düğmesini bir buçuk saniye basılı tut.</li>
+              <li data-i18n="vrS3">Kumanda kayışlarını tak, Şeker Kılıcı için çevrede 2 metre boşluk bırak. Gece Kızağı sandalyede oturarak oynanır.</li>
+              <li data-i18n="vrS4">10 yaşından küçükler gözlük yerine ekranda oynasın, Meta’nın yaş sınırı 10.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="iletisim">
+    <div class="container">
+      <div class="contact-card">
+        <div>
+          <h2 class="contact-title" data-i18n="contactTitle">Bana yaz</h2>
+          <p class="contact-subtitle" data-i18n="contactSubtitle">Staj, junior yazılım ya da yapay zekâ işi, ortak proje: hepsi için mail atabilirsin.</p>
+          <a href="mailto:raintigerstudio@gmail.com" class="contact-email-link">raintigerstudio@gmail.com</a>
+        </div>
+        <div class="contact-actions">
+          <button type="button" class="btn btn-primary" data-copy-email id="copyEmailBtn"><span data-i18n="copyEmail">Adresi kopyala</span></button>
+          <a href="https://www.linkedin.com/in/baran-kaplan-b8147544a/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+          <a href="https://github.com/BaranKaplan35" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+        </div>
+      </div>
+      <p class="footer-copy" data-i18n="footerCopy">© 2026 Baran Kaplan, İzmir</p>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <dialog class="modal case-modal" id="projectModal" aria-labelledby="pmTitle">
+    <div class="modal-surface">
+      <header class="modal-header">
+        <div class="modal-header-title">
+          <h3 id="pmTitle"></h3>
+          <div class="modal-badges" id="pmBadges"></div>
+        </div>
+        <button type="button" class="modal-close" id="pmClose" aria-label="Kapat">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </header>
+
+      <div class="modal-body" id="pmBody"></div>
+
+      <footer class="modal-footer" id="pmFooter"></footer>
+    </div>
+  </dialog>
+
+  <!-- Printable A4 Executive CV Modal -->
+  <dialog class="modal cv-modal" id="cvModal" aria-labelledby="cvModalTitle">
+    <div class="modal-surface cv-modal-surface">
+      <header class="modal-header cv-toolbar">
+        <div class="modal-header-title">
+          <h3 id="cvModalTitle" data-i18n="cvModalTitle">CV</h3>
+        </div>
+        <div class="cv-toolbar-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="printCvBtn"><span data-i18n="printPdfBtn">PDF indir</span>
+          </button>
+          <button type="button" class="modal-close" id="cvClose" aria-label="Kapat">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="cv-modal-scroll">
+        <article class="cv-sheet" id="cvSheet"></article>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Dedicated Print Mirror (visible only in @media print) -->
+  <div class="print-root" id="printRoot" aria-hidden="true"></div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="../data.js?v=18"></script>
+  <script src="../app.js?v=15"></script>
+  <script src="oyunlar.js"></script>
+  <script src="indir.js"></script>
+</body>
+</html>

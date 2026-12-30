@@ -1,0 +1,26 @@
+{
+  "name": "Şeker Kılıcı",
+  "short_name": "Şeker Kılıcı",
+  "description": "Şeker Kılıcı: yılbaşı temalı, dört bölümlü VR parti oyunu. Oyuncu iki şeker kılıcıyla dev aşçı robot Obur'u doyurur: şeker keser, donut dizer, krema savaşı yapar, sakız toplarına vurur. Gece yarısı pastayı böler. Gözlükte ve ekranda oynanır.",
+  "lang": "tr",
+  "id": "/vr/seker-kilici/",
+  "start_url": "./",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#120828",
+  "theme_color": "#120828",
+  "icons": [
+    {
+      "src": "../img/seker-kilici-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../img/seker-kilici-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
