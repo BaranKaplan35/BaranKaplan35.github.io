@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>VR oyunları, Baran Kaplan</title>
-  <meta name="description" content="Aliağa Robotik için yaptığım yılbaşı oyunları ve arkadaşım Emre’nin oyunu. VR gözlükte oynanıyor, gözlük yoksa telefonda ve bilgisayarda da açılıyor.">
+  <meta name="description" content="Aliağa Robotik için yaptığım oyunlar ve arkadaşım Emre’nin oyunları. VR gözlükte oynanıyor, gözlük yoksa telefonda ve bilgisayarda da açılıyor.">
   <meta name="theme-color" content="#FFFFFF">
   <link rel="canonical" href="https://barankaplan35.github.io/vr/">
   <meta property="og:title" content="VR oyunları, Baran Kaplan">
-  <meta property="og:description" content="Aliağa Robotik için yaptığım yılbaşı oyunları ve arkadaşım Emre’nin oyunu. VR gözlükte oynanıyor, gözlük yoksa telefonda ve bilgisayarda da açılıyor.">
+  <meta property="og:description" content="Aliağa Robotik için yaptığım oyunlar ve arkadaşım Emre’nin oyunları. VR gözlükte oynanıyor, gözlük yoksa telefonda ve bilgisayarda da açılıyor.">
   <meta property="og:image" content="https://barankaplan35.github.io/vr/img/gece-kizagi.jpg">
   <meta property="og:url" content="https://barankaplan35.github.io/vr/">
   <meta name="twitter:card" content="summary_large_image">
@@ -31,6 +31,11 @@
   </script>
   <link rel="stylesheet" href="../styles.css?v=9">
   <style>
+    .vr-sekme { display: flex; gap: 6px; width: fit-content; max-width: 100%; margin-bottom: 36px; padding: 5px; border: 1px solid var(--border); border-radius: var(--r); background: var(--bg-subtle); }
+    .vr-sekme[hidden], .projects-grid[hidden] { display: none; }
+    .vr-sekme button { min-height: 48px; padding: 0 22px; border: 0; border-radius: calc(var(--r) - 4px); background: none; color: var(--ink-secondary); font: inherit; font-size: 17px; font-weight: 600; cursor: pointer; }
+    .vr-sekme button[aria-selected="true"] { background: var(--btn); color: var(--btn-ink); }
+    .vr-sekme button:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
     .vr-kart .project-title { margin-top: 0; }
     .vr-kart .project-media { display: block; }
     .vr-kart .project-actions { padding-top: 16px; }
@@ -113,9 +118,13 @@
       <div class="container">
         <div class="section-header">
           <h1 class="sayfa-title" data-i18n="vrTitle">VR oyunları</h1>
-          <p class="section-subtitle" data-i18n="vrSubtitle">Aliağa Robotik için yaptığım yılbaşı oyunları ve arkadaşım Emre’nin oyunu. VR gözlükte oynanıyor, gözlük yoksa telefonda ve bilgisayarda da açılıyor.</p>
+          <p class="section-subtitle" data-i18n="vrSubtitle">Aliağa Robotik için yaptığım oyunlar ve arkadaşım Emre’nin oyunları. VR gözlükte oynanıyor, gözlük yoksa telefonda ve bilgisayarda da açılıyor.</p>
         </div>
-        <div class="projects-grid">
+        <div class="vr-sekme" role="tablist" id="vrSekme" hidden>
+          <button type="button" role="tab" id="s-yilbasi" aria-controls="yilbasi" aria-selected="true" data-i18n="vrTab1">Yılbaşı oyunları</button>
+          <button type="button" role="tab" id="s-oyunlar" aria-controls="oyunlar" aria-selected="false" tabindex="-1" data-i18n="vrTab2">Oyunlar</button>
+        </div>
+        <div class="projects-grid" id="yilbasi" role="tabpanel" aria-labelledby="s-yilbasi">
           <article class="project-card vr-kart">
             <a class="project-media" href="seker-kilici/" tabindex="-1" aria-hidden="true"><img src="img/seker-kilici.jpg" width="1280" height="800" alt="Şeker Kılıcı oyunundan ekran görüntüsü: dev aşçı robot Obur ve seyirci robotlar" data-i18n-alt="vr1Alt"></a>
             <div class="project-content">
@@ -153,9 +162,39 @@
             </div>
           </article>
         </div>
+        <div class="projects-grid" id="oyunlar" role="tabpanel" aria-labelledby="s-oyunlar">
+          <article class="project-card vr-kart">
+            <a class="project-media" href="robot-tamir/" tabindex="-1" aria-hidden="true"><img src="img/robot-tamir.jpg" width="1280" height="800" alt="Robot Tamir Atölyesi oyunundan ekran görüntüsü: tezgâhta parçalar, arkada beyaz bir robot" data-i18n-alt="vr5Alt"></a>
+            <div class="project-content">
+              <h2 class="project-title" data-i18n="vr5Name">Robot Tamir Atölyesi</h2>
+              <p class="project-lead" data-i18n="vr5Lead">Arkadaşım Emre’nin oyunu.</p>
+              <p class="project-desc" data-i18n="vr5Desc">Müşterinin robotu bozulmuş: şikâyeti okuyor, arızalı parçayı söküp doğrusunu takıyorsun. Motorun, sensörün, bataryanın ne işe yaradığını da öğreniyorsun.</p>
+              <div class="project-actions"><a class="btn btn-primary" href="robot-tamir/"><span data-i18n="vrOpen">Oyunu aç</span></a></div>
+            </div>
+          </article>
+          <article class="project-card vr-kart">
+            <a class="project-media" href="okculuk/" tabindex="-1" aria-hidden="true"><img src="img/okculuk.jpg" width="1280" height="800" alt="Okçuluk oyunundan ekran görüntüsü: çimenli alanda hedef tahtaları ve balonlar" data-i18n-alt="vr6Alt"></a>
+            <div class="project-content">
+              <h2 class="project-title" data-i18n="vr6Name">Okçuluk</h2>
+              <p class="project-lead" data-i18n="vr6Lead">Arkadaşım Emre’nin oyunu.</p>
+              <p class="project-desc" data-i18n="vr6Desc">Yayı bir elinle tutuyor, ötekiyle ipi gerip bırakıyorsun. Hedef tahtası, balon avı ve usta modu var.</p>
+              <div class="project-actions"><a class="btn btn-primary" href="okculuk/"><span data-i18n="vrOpen">Oyunu aç</span></a></div>
+            </div>
+          </article>
+          <article class="project-card vr-kart">
+            <a class="project-media" href="kartopu-savasi/" tabindex="-1" aria-hidden="true"><img src="img/kartopu-savasi.jpg" width="1280" height="800" alt="Kartopu Savaşı oyununun kapağı: buz siperlerinin arkasında kardan adamlar" data-i18n-alt="vr7Alt"></a>
+            <div class="project-content">
+              <h2 class="project-title" data-i18n="vr7Name">Kartopu Savaşı</h2>
+              <p class="project-lead" data-i18n="vr7Lead">Arkadaşım Emre’nin oyunu.</p>
+              <p class="project-desc" data-i18n="vr7Desc">Buz siperinin arkasından kardan adamlara kartopu atıyor, gelenlerden eğilerek kaçıyorsun. Beş dalgada bir kardan kral çıkıyor.</p>
+              <div class="project-actions"><a class="btn btn-primary" href="kartopu-savasi/"><span data-i18n="vrOpen">Oyunu aç</span></a></div>
+            </div>
+          </article>
+        </div>
+        <script>(function(){var k=document.getElementById('vrSekme'),b=[].slice.call(k.children),ac=function(i,yaz){b.forEach(function(x,j){x.setAttribute('aria-selected',j===i);x.tabIndex=j===i?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=j!==i});if(yaz)history.replaceState(null,'','#'+b[i].getAttribute('aria-controls'))},hash=function(){ac(location.hash==='#oyunlar'?1:0)};k.hidden=false;b.forEach(function(x,i){x.onclick=function(){ac(i,1)};x.onkeydown=function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ac(1-i,1);b[1-i].focus()}}});addEventListener('hashchange',hash);hash()})()</script>
         <div class="vr-indir" id="vrKutu" hidden>
           <p id="vrDurum" role="status" data-i18n="vrNot">Oyunları bu cihaza indirirsen internet olmadan da açılır.</p>
-          <button type="button" class="btn btn-secondary" id="vrIndir" data-i18n="vrIndir">İndir (37 MB)</button>
+          <button type="button" class="btn btn-secondary" id="vrIndir" data-i18n="vrIndir">İndir (43 MB)</button>
         </div>
       </div>
     </section>
@@ -259,7 +298,7 @@
   <!-- Toast -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="../data.js?v=22"></script>
+  <script src="../data.js?v=23"></script>
   <script src="../app.js?v=15"></script>
   <script src="oyunlar.js"></script>
   <script src="indir.js"></script>

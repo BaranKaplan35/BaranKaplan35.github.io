@@ -1,0 +1,26 @@
+{
+  "name": "Kartopu Savaşı",
+  "short_name": "Kartopu Savaşı",
+  "description": "Kardan adamlara karşı VR kartopu savaşı. Yapan: Emre.",
+  "lang": "tr",
+  "id": "/vr/kartopu-savasi/",
+  "start_url": "./",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "../img/kartopu-savasi-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../img/kartopu-savasi-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
