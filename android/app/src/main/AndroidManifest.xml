@@ -8,7 +8,7 @@
       android:icon="@mipmap/ic_launcher"
       android:roundIcon="@mipmap/ic_launcher"
       android:theme="@style/Tema"
-      android:allowBackup="true"
+      android:allowBackup="false"
       android:supportsRtl="false">
     <activity android:name=".MainActivity" android:exported="true"
         android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden"

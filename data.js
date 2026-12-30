@@ -102,6 +102,7 @@ window.PORTFOLIO_DATA = {
       kxReset: 'Temizle',
       kxPlaceholder: 'Örneğin: Stajında neler yaptı?',
       kxSend: 'Gönder',
+      kxNote: 'Yazdıkların, cevap üretmek için Google’ın yapay zekâsı Gemini’ye gönderilir. Kişisel bilgi yazma.',
       kxGreeting: 'Merhaba, ben KAPTORIX. Baran’ın projelerini, stajını ya da kullandığı teknolojileri sorabilirsin.',
       kxPresets: [
         'En güçlü projesi hangisi?',
@@ -242,6 +243,7 @@ window.PORTFOLIO_DATA = {
       kxReset: 'Clear',
       kxPlaceholder: 'For example: What did he do at his internship?',
       kxSend: 'Send',
+      kxNote: 'What you type is sent to Gemini, Google’s AI, to write the answer. Please don’t enter personal information.',
       kxGreeting: 'Hi, I am KAPTORIX. You can ask about Baran’s projects, his internship or the technologies he uses.',
       kxPresets: [
         'What is his strongest project?',

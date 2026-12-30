@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://barankaplan35.github.io/sitemap.xml

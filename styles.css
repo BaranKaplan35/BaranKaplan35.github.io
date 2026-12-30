@@ -295,6 +295,7 @@ html[data-theme="dark"] .kx-msg-user { background: #1D4A5A; }
 .kx-followup-btn { border: 1px solid var(--border-strong); background: none; color: var(--ink-secondary); }
 .kx-followup-btn:hover { border-color: var(--ink); color: var(--ink); }
 .kx-form { display: flex; gap: 8px; padding: 12px; border-top: 1px solid var(--border); background: var(--bg); }
+.kx-note { margin: 0; padding: 0 12px 12px; background: var(--bg); color: var(--ink-muted); font-size: 13px; line-height: 1.5; }
 .kx-input { flex: 1; min-width: 0; height: 44px; padding: 0 12px; border: 1px solid var(--border-strong); border-radius: 8px; background: var(--bg); font-size: 16px; }
 .kx-input::placeholder { color: var(--ink-muted); opacity: 1; }
 .kx-input:focus { outline: 2px solid var(--cizgi); outline-offset: -1px; border-color: transparent; }
