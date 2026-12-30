@@ -164,6 +164,15 @@
         </div>
         <div class="projects-grid" id="oyunlar" role="tabpanel" aria-labelledby="s-oyunlar">
           <article class="project-card vr-kart">
+            <a class="project-media" href="dev-robot/" tabindex="-1" aria-hidden="true"><img src="img/dev-robot.jpg" width="1280" height="800" alt="Dev Robot oyunundan ekran görüntüsü: robotun kolları şehrin üstünde dev bir meteoru tutuyor" data-i18n-alt="vr8Alt"></a>
+            <div class="project-content">
+              <h2 class="project-title" data-i18n="vr8Name">Dev Robot</h2>
+              <p class="project-lead" data-i18n="vr8Lead">Raintiger Studio’nun imza oyunu: 50 metrelik bir robotsun ve şehir ayaklarının dibinde.</p>
+              <p class="project-desc" data-i18n="vr8Desc">Meteorları yumrukla parçalıyor, düşen uçakları elinle yakalayıp piste bırakıyor, göz lazerini açıyorsun. Sonda dev meteoru iki elinle tutup uzaya geri fırlatıyorsun.</p>
+              <div class="project-actions"><a class="btn btn-primary" href="dev-robot/"><span data-i18n="vrOpen">Oyunu aç</span></a></div>
+            </div>
+          </article>
+          <article class="project-card vr-kart">
             <a class="project-media" href="robot-tamir/" tabindex="-1" aria-hidden="true"><img src="img/robot-tamir.jpg" width="1280" height="800" alt="Robot Tamir Atölyesi oyunundan ekran görüntüsü: tezgâhta parçalar, arkada beyaz bir robot" data-i18n-alt="vr5Alt"></a>
             <div class="project-content">
               <h2 class="project-title" data-i18n="vr5Name">Robot Tamir Atölyesi</h2>
@@ -194,7 +203,7 @@
         <script>(function(){var k=document.getElementById('vrSekme'),b=[].slice.call(k.children),ac=function(i,yaz){b.forEach(function(x,j){x.setAttribute('aria-selected',j===i);x.tabIndex=j===i?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=j!==i});if(yaz)history.replaceState(null,'','#'+b[i].getAttribute('aria-controls'))},hash=function(){ac(location.hash==='#oyunlar'?1:0)};k.hidden=false;b.forEach(function(x,i){x.onclick=function(){ac(i,1)};x.onkeydown=function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ac(1-i,1);b[1-i].focus()}}});addEventListener('hashchange',hash);hash()})()</script>
         <div class="vr-indir" id="vrKutu" hidden>
           <p id="vrDurum" role="status" data-i18n="vrNot">Oyunları bu cihaza indirirsen internet olmadan da açılır.</p>
-          <button type="button" class="btn btn-secondary" id="vrIndir" data-i18n="vrIndir">İndir (43 MB)</button>
+          <button type="button" class="btn btn-secondary" id="vrIndir" data-i18n="vrIndir">İndir (49 MB)</button>
         </div>
       </div>
     </section>
@@ -298,7 +307,7 @@
   <!-- Toast -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="../data.js?v=24"></script>
+  <script src="../data.js?v=25"></script>
   <script src="../app.js?v=15"></script>
   <script src="oyunlar.js"></script>
   <script src="indir.js"></script>
