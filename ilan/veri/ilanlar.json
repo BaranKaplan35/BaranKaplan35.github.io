@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-30T00:31:56.669Z",
+ "guncelleme": "2026-12-30T10:40:38.316Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
  ],
  "duyurular": [
   {
-   "id": "osym-kpss-20263-saglik-bakanl-1xklhq9",
-   "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+   "id": "osym-kpss-20263-saglik-bakanl-1s5pjgt",
+   "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-20261230092040714",
    "kaynak": "ÖSYM",
    "tur": "kpss",
    "sektor": "kamu",
@@ -50,13 +50,35 @@
    "ekSartlar": []
   },
   {
-   "id": "osym-kpss-20263-saglik-bakanl-uka349",
-   "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+   "id": "osym-kpss-20263-saglik-bakanl-zji48q",
+   "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar-2",
    "kaynak": "ÖSYM",
    "tur": "kpss",
    "sektor": "kamu",
    "duyuru": true,
    "baslik": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+   "kurum": "ÖSYM",
+   "il": null,
+   "tip": "tercih",
+   "seviye": null,
+   "yayim": "2026-12-29",
+   "ozet": "Merkezi yerleştirme tercih dönemi: P94 (lise), P93 (ön lisans), P3 (lisans) kadroları. Tercih tarihlerini kaçırma.",
+   "kadrolar": [],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "ekSartlar": []
+  },
+  {
+   "id": "osym-kpss-20263-saglik-bakanl-1xklhq9",
+   "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "sektor": "kamu",
+   "duyuru": true,
+   "baslik": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
    "kurum": "ÖSYM",
    "il": null,
    "tip": "tercih",
@@ -246,60 +268,38 @@
     "tabanPuan": null
    },
    "ekSartlar": []
-  },
-  {
-   "id": "osym-2026-kpss-on-lisans-kila-14lf7bo",
-   "url": "https://www.osym.gov.tr/2026-kpss-on-lisans-kilavuz-ve-basvuru-bilgileri",
-   "kaynak": "ÖSYM",
-   "tur": "kpss",
-   "sektor": "kamu",
-   "duyuru": true,
-   "baslik": "2026-KPSS Ön Lisans: Kılavuz ve Başvuru Bilgileri",
-   "kurum": "ÖSYM",
-   "il": null,
-   "tip": "sinav",
-   "seviye": "onlisans",
-   "yayim": "2026-07-29",
-   "ozet": "Sınav başvuru kılavuzu ve tarihleri.",
-   "kadrolar": [],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "ekSartlar": []
   }
  ],
  "ozelIller": [
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 972
+   "adet": 942
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 485
+   "adet": 454
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 2439
+   "adet": 2342
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1251
+   "adet": 1209
   },
   {
    "il": "Bursa",
    "dosya": "ozel-bursa.json",
-   "adet": 1050
+   "adet": 1002
   },
   {
    "il": "Kocaeli",
    "dosya": "ozel-kocaeli.json",
-   "adet": 826
+   "adet": 805
   }
  ],
  "ilanlar": [
@@ -4452,6 +4452,89 @@
    "eklendi": "2026-12-24"
   },
   {
+   "id": "2343922",
+   "url": "https://www.ilan.gov.tr/ilan/2343922/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-29-061-sozlesmeli-personel-alacak",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "SAĞLIK BAKANLIĞI YÖNETİM HİZMETLERİ GENEL MÜDÜRLÜĞÜ",
+   "ilanNo": "DPB845728",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-30",
+   "baslik": "Sağlık Bakanlığı 29.061 Sözleşmeli Personel Alımı",
+   "il": "Türkiye geneli",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 29061,
+   "kadrolar": [
+    {
+     "unvan": "Hemşire",
+     "sayi": 12966,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": "Hemşirelik",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Ebe",
+     "sayi": 3246,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": "Ebelik",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Sağlık Teknikeri",
+     "sayi": 9582,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "İlgili sağlık ön lisans programları",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Sağlık Teknisyeni",
+     "sayi": 386,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": "İlgili sağlık lise bölümleri",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Büro Personeli",
+     "sayi": 982,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İlgili lisans bölümleri",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Diğer Lisans Sağlık Personeli ve Mühendis/Mimar",
+     "sayi": 1899,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "İlgili lisans bölümleri",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-30",
+   "sonBasvuru": "2027-01-07",
+   "iptal": false,
+   "ekSartlar": [
+    "KPSS puanına sahip olmak",
+    "ÖSYM üzerinden tercih yapmak"
+   ],
+   "ozet": "Sağlık Bakanlığı, ortaöğretim, ön lisans ve lisans mezunları arasından KPSS sonuçlarına göre 29.061 sözleşmeli personel alacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-30"
+  },
+  {
    "id": "2307835",
    "url": "https://www.ilan.gov.tr/ilan/2307835/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bursa-buyuksehir-belediye-baskanligi-zabita-memuru-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -5727,6 +5810,51 @@
    "eklendi": "2026-12-29"
   },
   {
+   "id": "2343928",
+   "url": "https://www.ilan.gov.tr/ilan/2343928/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ticaret-bakanligi-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TİCARET BAKANLIĞI",
+   "ilanNo": "DPB845729",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-30",
+   "baslik": "Ticaret Bakanlığı Sözleşmeli ve Kadrolu Personel Alım İlanı",
+   "il": "Türkiye geneli",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 245,
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Gümrük Muhafaza Memuru, Muayene Memuru, Destek Personeli ve Memur/Makinist",
+     "sayi": 245,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2027-01-11",
+   "sonBasvuru": "2027-01-22",
+   "iptal": false,
+   "ekSartlar": [
+    "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
+    "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak",
+    "Yurdun her yerinde görev yapmaya elverişli olmak",
+    "YÖK onaylı denklik belgesi (gerekirse)"
+   ],
+   "ozet": "Ticaret Bakanlığı merkez ve taşra teşkilatlarında istihdam edilmek üzere toplam 245 sözleşmeli ve kadrolu personel alacaktır. Başvurular 11-22 Ocak 2027 tarihleri arasında Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-30"
+  },
+  {
    "id": "2320918",
    "url": "https://www.ilan.gov.tr/ilan/2320918/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karabuk%C2%A0ili%C2%A0safranbolu%C2%A0belediye%C2%A0baskanligindan-sozlesmeli-personel-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -5933,6 +6061,76 @@
    "eklendi": "2026-12-28"
   },
   {
+   "id": "2343938",
+   "url": "https://www.ilan.gov.tr/ilan/2343938/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-patent-ve-marka-kurumu-uzman-yardimcisi-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TÜRK PATENT VE MARKA KURUMU",
+   "ilanNo": "DPB845730",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-30",
+   "baslik": "Türk Patent ve Marka Kurumu Sınai Mülkiyet Uzman Yardımcısı Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 18,
+   "kadrolar": [
+    {
+     "unvan": "Sınai Mülkiyet Uzman Yardımcısı",
+     "sayi": 11,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Bilgisayar Bilimleri, Bilgisayar Mühendisliği, Yazılım Mühendisliği ve ilgili mühendislikler",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Sınai Mülkiyet Uzman Yardımcısı",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Elektronik ve Haberleşme Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Sınai Mülkiyet Uzman Yardımcısı",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Endüstriyel Tasarım Mühendisliği, Makine Mühendisliği, Mekatronik Mühendisliği, Mekatronik Sistemler Mühendisliği",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Sınai Mülkiyet Uzman Yardımcısı",
+     "sayi": 3,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "İşletme",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "KPSSP1",
+     "KPSSP24"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": 35,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-31",
+   "sonBasvuru": "2027-01-30",
+   "iptal": false,
+   "ekSartlar": [
+    "YDS'den en az (C) düzeyinde İngilizce puanı almak",
+    "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak"
+   ],
+   "ozet": "Türk Patent ve Marka Kurumu, lisans mezunu 18 Sınai Mülkiyet Uzman Yardımcısı alacak. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-30"
+  },
+  {
    "id": "2342071",
    "url": "https://www.ilan.gov.tr/ilan/2342071/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-milli-saraylar-idaresi-baskanligi-uzman-yardimcisi-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -5993,6 +6191,58 @@
    "ozet": "Milli Saraylar İdaresi Başkanlığı merkez teşkilatında istihdam edilmek üzere lisans mezunu 10 uzman yardımcısı alınacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
    "v": 3,
    "eklendi": "2026-12-29"
+  },
+  {
+   "id": "2343881",
+   "url": "https://www.ilan.gov.tr/ilan/2343881/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-milli-savunma-bakanligi-uzman-yardimcisi-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
+   "ilanNo": "DPB845727",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-30",
+   "baslik": "Millî Savunma Bakanlığı Uzman Yardımcısı Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": null,
+   "kadrolar": [
+    {
+     "unvan": "Millî Savunma Uzman Yardımcısı",
+     "sayi": null,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Silahlı Kuvvetler Uzman Yardımcısı",
+     "sayi": null,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": 35,
+   "ozelGrup": null,
+   "ikamet": "yok",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2026-12-30",
+   "sonBasvuru": "2027-02-01",
+   "iptal": false,
+   "ekSartlar": [
+    "01.01.1992 ve sonrasında doğmuş olmak",
+    "YDS veya eşdeğer yabancı dil belgesine sahip olmak",
+    "Sınav ücreti yatırmak (600 TL)"
+   ],
+   "ozet": "Millî Savunma Bakanlığı merkez teşkilatında istihdam edilmek üzere lisans mezunu uzman yardımcısı alımı yapacaktır. Başvurular MSB'nin resmi personel temin adresi üzerinden çevrimiçi yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-30"
   },
   {
    "id": "2308476",
@@ -6446,6 +6696,97 @@
    "eklendi": "2026-12-28"
   },
   {
+   "id": "2343877",
+   "url": "https://www.ilan.gov.tr/ilan/2343877/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-guney-ege-kalkinma-ajansi-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "GÜNEY EGE KALKINMA AJANSI",
+   "ilanNo": "DPB845726",
+   "sehir": "DENİZLİ",
+   "yayim": "2026-12-30",
+   "baslik": "Güney Ege Kalkınma Ajansı Uzman Personel Alım İlanı",
+   "il": "Denizli",
+   "ilce": "Pamukkale",
+   "tur": "sozlesmeli",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Uzman Personel",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Şehir ve Bölge Planlama",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Uzman Personel",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Ekonomi, Ekonometri, İşletme, Çalışma Ekonomisi ve Endüstri İlişkileri, Siyaset Bilimi ve Kamu Yönetimi, Bankacılık, Finans ve Bankacılık",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Uzman Personel",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Endüstri Mühendisliği, Gıda Mühendisliği, İşletme Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Ziraat Mühendisliği, Yönetim Bilişim Sistemleri, Bilişim Sistemleri Mühendisliği, Enerji Sistemleri Mühendisliği, Yapay Zeka Mühendisliği",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P1",
+     "P2",
+     "P3",
+     "P6",
+     "P7",
+     "P9",
+     "P13",
+     "P14",
+     "P15",
+     "P17",
+     "P18",
+     "P22",
+     "P23",
+     "P24",
+     "P25",
+     "P26",
+     "P27",
+     "P29",
+     "P30",
+     "P31",
+     "P32",
+     "P33",
+     "P34",
+     "P35",
+     "P36",
+     "P39",
+     "P40",
+     "P41",
+     "P42",
+     "P43"
+    ],
+    "tabanPuan": 80
+   },
+   "yasUst": 50,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2027-02-01",
+   "sonBasvuru": "2027-02-15",
+   "iptal": false,
+   "ekSartlar": [
+    "İngilizce dilinden en az (C) düzeyinde YDS veya eşdeğer sınav puanına sahip olmak",
+    "İş tecrübesi ile başvuracaklar için alanında en az 5 yıl çalışmış olmak",
+    "Askerlikle ilgisi bulunmamak"
+   ],
+   "ozet": "Güney Ege Kalkınma Ajansı, Aydın, Denizli ve Muğla illerinde istihdam edilmek üzere farklı lisans bölümlerinden toplam 3 uzman personel alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-30"
+  },
+  {
    "id": "2340387",
    "url": "https://www.ilan.gov.tr/ilan/2340387/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-pazar-belediye-baskanligi-memur-alim-ilani",
    "kaynak": "ilan.gov.tr",
@@ -6535,6 +6876,51 @@
    "ozet": "Mersin Büyükşehir Belediyesi, KPSS P93 puanıyla 40 itfaiye eri alımı için 15-19 Şubat 2027 tarihleri arasında şahsen başvuru alacaktır.",
    "v": 3,
    "eklendi": "2026-12-18"
+  },
+  {
+   "id": "2341540",
+   "url": "https://www.ilan.gov.tr/ilan/2341540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mucur-belediye-baskanligi-memur-alim-duyurusu",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "MUCUR BELEDİYE BAŞKANLIĞI",
+   "ilanNo": "ILN02632665",
+   "sehir": "KIRŞEHİR",
+   "yayim": "2027-02-19",
+   "baslik": "Mucur Belediye Başkanlığı Memur Alım İlanı",
+   "il": "Kırşehir",
+   "ilce": "Mucur",
+   "tur": "memur",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Memur",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P94"
+    ],
+    "tabanPuan": 70
+   },
+   "yasUst": null,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": "2027-02-17",
+   "sonBasvuru": "2027-02-19",
+   "iptal": false,
+   "ekSartlar": [
+    "En az (B) sınıfı sürücü belgesine sahip olmak",
+    "2026 yılı KPSS P94 puan türünden en az 70 puan almış olmak"
+   ],
+   "ozet": "Mucur Belediye Başkanlığı bünyesinde istihdam edilmek üzere 1 lise mezunu memur alımı yapılacaktır. Başvurular kurumun e-hizmet mail adresi üzerinden elektronik ortamda yapılmaktadır.",
+   "v": 3,
+   "eklendi": "2026-12-30"
   },
   {
    "id": "2329129",
