@@ -1,7 +1,7 @@
 {
   "name": "Yılbaşı Bandosu",
   "short_name": "Yılbaşı Bandosu",
-  "description": "Yılbaşı Bandosu: Raintiger Studio yapımı VR davul oyunu. Oyuncu konser sahnesinde dört davul ve iki zille dört ayrı şarkı çalar: Jingle Bells, Çılgın Kankan, Kar Halayı ve Dağ Kralı. İyi çaldıkça bando uyanır, müzik büyür, seyirci coşar. Gözlükte ve ekranda oynanır.",
+  "description": "Yılbaşı Bandosu: Raintiger Studio yapımı VR davul oyunu. Oyuncu dolu bir meydanın karşısında gerçek bateri setiyle dört şarkının davulunu çalar: Jingle Bells, Çılgın Kankan, Kar Halayı ve Dağ Kralı. Işıklar ve sahne alevleri vuruşlara tepki verir. Gözlükte ve ekranda oynanır.",
   "lang": "tr",
   "id": "/vr/yilbasi-bandosu/",
   "start_url": "./",
