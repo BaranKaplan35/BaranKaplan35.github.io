@@ -1,8 +1,8 @@
 // VR oyunlarının internetsiz açılması. Oyunlar sürümüyle saklanır; yeni sürüm inemezse eskisi açılır.
-// sürüm: 5cc06db0e1 38c79ef943
+// sürüm: 5cc06db0e1 03e01f9253 26f6d63cb6 ac734e81f0
 importScripts('oyunlar.js');
 const C = self.VR_KUTU, OYUN = self.VR_OYUNLAR, KOK = new URL('./', self.location).pathname;
-const KABUK = ['./', 'oyunlar.js', 'indir.js', 'img/seker-kilici.jpg', 'img/gece-kizagi.jpg', 'img/seker-kilici-192.png', 'img/gece-kizagi-192.png', 'seker-kilici/manifest.webmanifest', 'gece-kizagi/manifest.webmanifest', '../styles.css', '../data.js', '../app.js', '../img/bk.png', '../font/onest-latin-wght-normal.woff2', '../font/onest-latin-ext-wght-normal.woff2'];
+const KABUK = ['./', 'oyunlar.js', 'indir.js', ...Object.keys(self.VR_OYUNLAR).flatMap(k => ['img/' + k + '.jpg', 'img/' + k + '-192.png', k + '/manifest.webmanifest']), '../styles.css', '../data.js', '../app.js', '../img/bk.png', '../font/onest-latin-wght-normal.woff2', '../font/onest-latin-ext-wght-normal.woff2'];
 const yalin = u => u.origin + u.pathname.replace(/index\.html$/, '');
 const hangi = u => Object.keys(OYUN).find(k => [KOK + k, KOK + k + '/', KOK + k + '/index.html'].includes(u.pathname));
 const anahtar = k => self.location.origin + KOK + k + '/?s=' + OYUN[k].surum;

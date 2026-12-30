@@ -1,0 +1,26 @@
+{
+  "name": "Havai Kaplan",
+  "short_name": "Havai Kaplan",
+  "description": "Havai Kaplan: Raintiger Studio yapımı, dört bölümlü yılbaşı VR oyunu. Oyuncu iki maytapla roketlerin fitilini yakar, noktaları birleştirip gökyüzüne şekil çizer, kollarını çırparak şemsiyeli kaplanı havada tutar ve davul çalar. Gözlükte ve ekranda oynanır.",
+  "lang": "tr",
+  "id": "/vr/havai-kaplan/",
+  "start_url": "./",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#120828",
+  "theme_color": "#120828",
+  "icons": [
+    {
+      "src": "../img/havai-kaplan-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../img/havai-kaplan-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
