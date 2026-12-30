@@ -1,16 +1,16 @@
 {
- "basla": "2026-12-30T10:37:05.235Z",
- "listelenen": 178,
- "yeni": 6,
- "okunan": 6,
+ "basla": "2026-12-30T18:25:29.393Z",
+ "listelenen": 180,
+ "yeni": 1,
+ "okunan": 1,
  "hatalar": [],
- "toplam": 164,
- "osym": 12,
+ "toplam": 165,
+ "osym": "robots.txt izin vermiyor",
  "iskurKamu": {
   "listelenen": 79,
   "okunan": 0,
   "eslesen": 1
  },
  "typ": 0,
- "bitir": "2026-12-30T10:40:38.316Z"
+ "bitir": "2026-12-30T18:27:37.893Z"
 }

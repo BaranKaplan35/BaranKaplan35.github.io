@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T10:40:38.316Z",
+ "guncelleme": "2026-12-30T18:27:37.893Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -274,32 +274,32 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 942
+   "adet": 960
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 454
+   "adet": 457
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 2342
+   "adet": 2390
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1209
+   "adet": 1226
   },
   {
    "il": "Bursa",
    "dosya": "ozel-bursa.json",
-   "adet": 1002
+   "adet": 995
   },
   {
    "il": "Kocaeli",
    "dosya": "ozel-kocaeli.json",
-   "adet": 805
+   "adet": 812
   }
  ],
  "ilanlar": [
@@ -5273,6 +5273,54 @@
    "ozet": "Gebze Teknik Üniversitesi Rektörlüğü, lise ve lisans mezunu 6 sözleşmeli personel (destek ve büro personeli) alacak. Başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılacak.",
    "v": 3,
    "eklendi": "2026-12-28"
+  },
+  {
+   "id": "2344810",
+   "url": "https://www.ilan.gov.tr/ilan/2344810/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-malatya-turgut-ozal-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "MALATYA TURGUT ÖZAL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845731",
+   "sehir": "MALATYA",
+   "yayim": "2026-12-30",
+   "baslik": "Malatya Turgut Özal Üniversitesi Sözleşmeli Personel Alımı",
+   "il": "Malatya",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Koruma ve Güvenlik Görevlisi",
+     "sayi": 3,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P93"
+    ],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-30",
+   "sonBasvuru": "2027-01-13",
+   "iptal": false,
+   "ekSartlar": [
+    "Silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak",
+    "Erkeklerde 170 cm'den kısa olmamak ve boy-kilo şartını taşımak",
+    "Özel Güvenlik Görevlisi Olarak Çalışır ibareli sağlık kurulu raporu almak",
+    "Vardiyalı çalışma sistemine uyumlu olmak",
+    "2026 KPSS P93 puanına sahip olmak"
+   ],
+   "ozet": "Malatya Turgut Özal Üniversitesi Rektörlüğü, 2026 KPSS (B) grubu P93 puan türü ile ön lisans mezunu 3 erkek Koruma ve Güvenlik Görevlisi alacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-30"
   },
   {
    "id": "2314171",
