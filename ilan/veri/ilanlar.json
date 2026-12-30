@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T18:48:22.670Z",
+ "guncelleme": "2026-12-30T00:31:56.669Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -274,22 +274,22 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 959
+   "adet": 972
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 484
+   "adet": 485
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 2414
+   "adet": 2439
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1236
+   "adet": 1251
   },
   {
    "il": "Bursa",
@@ -299,298 +299,10 @@
   {
    "il": "Kocaeli",
    "dosya": "ozel-kocaeli.json",
-   "adet": 811
+   "adet": 826
   }
  ],
  "ilanlar": [
-  {
-   "id": "2307838",
-   "url": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "SANAYİ VE TEKNOLOJİ BAKANLIĞI SANAYİ BÖLGELERİ GENEL MÜDÜRLÜĞÜ",
-   "ilanNo": "ILN02607779",
-   "sehir": "ANKARA",
-   "yayim": "2026-12-29",
-   "baslik": "Sanayi ve Teknoloji Bakanlığı Bireysel Danışmanlık Hizmeti Alımı",
-   "il": "Ankara",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 6,
-   "kadrolar": [
-    {
-     "unvan": "Elektrik Mühendisi",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "Elektrik Mühendisliği",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "İletişim ve Paydaş Katılım Uzmanı",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Sosyal Uzman",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "İş Sağlığı ve Güvenliği Uzmanı",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "İş Sağlığı ve Güvenliği",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "İzleme ve Değerlendirme Uzmanı",
-     "sayi": 2,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasUst": null,
-   "ozelGrup": null,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kurum sitesi",
-   "basvuruBaslangic": null,
-   "sonBasvuru": "2026-12-29",
-   "iptal": false,
-   "ekSartlar": [
-    "Türkçe ve İngilizce özgeçmiş istenmektedir",
-    "Başvuru formata uygun olarak PDF formatında e-posta ile gönderilmelidir",
-    "Pozisyon adı ve referans numarası belirtilmelidir"
-   ],
-   "ozet": "Sanayi ve Teknoloji Bakanlığı, Dünya Bankası finansmanlı proje kapsamında farklı branşlarda 6 bireysel danışman alımı yapacaktır. Başvurular e-posta yoluyla Kurum sitesinde belirtilen formata uygun olarak yapılmalıdır.",
-   "v": 3,
-   "eklendi": "2026-12-01"
-  },
-  {
-   "id": "2324500",
-   "url": "https://www.ilan.gov.tr/ilan/2324500/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gazi%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilanNo": "DPB845661",
-   "sehir": "ANKARA",
-   "yayim": "2026-12-14",
-   "baslik": "Gazi Üniversitesi Rektörlüğü 20 Sözleşmeli Personel Alım İlanı",
-   "il": "Ankara",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 20,
-   "kadrolar": [
-    {
-     "unvan": "Destek Personeli",
-     "sayi": 9,
-     "ogrenimMin": "lise",
-     "ogrenimMax": "lise",
-     "bolum": "Ortaöğretim kurumlarından mezun olmak",
-     "cinsiyet": "erkek"
-    },
-    {
-     "unvan": "Diğer Sağlık Personeli (Perfüzyonist)",
-     "sayi": 2,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "Perfüzyon",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Mühendis",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "Bilgisayar Mühendisliği ve ilgili bölümler",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Koruma ve Güvenlik Görevlisi",
-     "sayi": 4,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": null,
-     "bolum": "Güvenlik ve Koruma ön lisans programları",
-     "cinsiyet": "erkek"
-    },
-    {
-     "unvan": "Tekniker",
-     "sayi": 1,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": null,
-     "bolum": "İnşaat, İnşaat Teknikerliği, İnşaat Teknolojisi",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Sağlık Teknikeri",
-     "sayi": 3,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": null,
-     "bolum": "İlk ve Acil Yardım, Paramedik",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P3",
-     "P93",
-     "P94"
-    ],
-    "tabanPuan": 60
-   },
-   "yasUst": 35,
-   "ozelGrup": null,
-   "ikamet": "yok",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-14",
-   "sonBasvuru": "2026-12-29",
-   "iptal": false,
-   "ekSartlar": [
-    "Vardiyalı çalışmaya engel durumu olmamak",
-    "Güvenlik görevlisi için boy-kilo şartı ve silahsız/silahlı güvenlik kartı",
-    "Örgün eğitim öğrencisi olmamak"
-   ],
-   "ozet": "Gazi Üniversitesi bünyesinde istihdam edilmek üzere KPSS puan sıralamasıyla farklı unvanlarda 20 sözleşmeli personel alınacak olup başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 3,
-   "eklendi": "2026-12-15"
-  },
-  {
-   "id": "2326068",
-   "url": "https://www.ilan.gov.tr/ilan/2326068/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mardin-artuklu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilanNo": "DPB845666",
-   "sehir": "MARDİN",
-   "yayim": "2026-12-15",
-   "baslik": "Mardin Artuklu Üniversitesi 4/B Sözleşmeli Personel Alım İlanı",
-   "il": "Mardin",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": null,
-   "kadrolar": [
-    {
-     "unvan": "Destek Personeli (Tespihçi)",
-     "sayi": null,
-     "ogrenimMin": "lise",
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Telkari Ustası",
-     "sayi": null,
-     "ogrenimMin": null,
-     "ogrenimMax": null,
-     "bolum": null,
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "P94"
-    ],
-    "tabanPuan": null
-   },
-   "yasUst": null,
-   "ozelGrup": null,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-15",
-   "sonBasvuru": "2026-12-29",
-   "iptal": false,
-   "ekSartlar": [
-    "Tespihçilik Ustalık Yeterlilik Belgesi",
-    "Altın-gümüş işlemeciliği veya tespih imalatı alanında tecrübe",
-    "Yükseköğretim kurumlarında eğitmenlik yaptığını belgelemek",
-    "Aday Başvuru Bilgileri dokümanının şahsen elden teslim edilmesi gerekiyor"
-   ],
-   "ozet": "Mardin Artuklu Üniversitesi Rektörlüğü, Kariyer Kapısı üzerinden 4/B sözleşmeli destek personeli (tespihçi) ve telkari ustası alımı yapacaktır.",
-   "v": 3,
-   "eklendi": "2026-12-16"
-  },
-  {
-   "id": "2326061",
-   "url": "https://www.ilan.gov.tr/ilan/2326061/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-muhendis-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "ADALET BAKANLIĞI",
-   "ilanNo": "DPB845665",
-   "sehir": "ANKARA",
-   "yayim": "2026-12-15",
-   "baslik": "Adalet Bakanlığı Sözleşmeli Mühendis Alım İlanı",
-   "il": "Ankara",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 18,
-   "kadrolar": [
-    {
-     "unvan": "Mühendis (Yazılım Test Uzmanı)",
-     "sayi": null,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "İlgili mühendislik bölümleri",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Mühendis (Java Yazılım Geliştirme Uzmanı)",
-     "sayi": null,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "İlgili mühendislik bölümleri",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Mühendis (Mobil Uygulama Geliştirme Uzmanı)",
-     "sayi": null,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "İlgili mühendislik bölümleri",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Mühendis (Ağ ve Sistem Mühendisi)",
-     "sayi": null,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "İlgili mühendislik bölümleri",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": true,
-    "puanTurleri": [
-     "KPSSP3"
-    ],
-    "tabanPuan": 60
-   },
-   "yasUst": null,
-   "ozelGrup": null,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": null,
-   "sonBasvuru": "2026-12-29",
-   "iptal": false,
-   "ekSartlar": [
-    "Alanında en az 2-3 yıl mesleki tecrübe",
-    "KPSS P3 puan türünden en az 60 almak"
-   ],
-   "ozet": "Adalet Bakanlığı, 2026 KPSS P3 puanı ile 18 sözleşmeli mühendis alacaktır.",
-   "v": 3,
-   "eklendi": "2026-12-16"
-  },
   {
    "id": "2317758",
    "url": "https://www.ilan.gov.tr/ilan/2317758/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligindan-sozlesmeli-restorator-alim-ilani",
