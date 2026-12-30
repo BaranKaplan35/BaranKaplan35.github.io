@@ -1,7 +1,7 @@
 {
   "name": "Robot Tamir Atölyesi",
   "short_name": "Robot Tamir",
-  "description": "Bozuk robotun arızalı parçasını bulup değiştirdiğin VR oyunu. Yapan: Emre.",
+  "description": "Robotu kurduğun, tamir ettiğin ve spreyle boyadığın VR oyunu. Yapan: Emre.",
   "lang": "tr",
   "id": "/vr/robot-tamir/",
   "start_url": "./",

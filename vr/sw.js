@@ -1,5 +1,5 @@
 // VR oyunlarının internetsiz açılması. Oyunlar sürümüyle saklanır; yeni sürüm inemezse eskisi açılır.
-// sürüm: 5cc06db0e1 14b60815b7 ffebdf40ef 38e93d1474 ac734e81f0 003830f9c4 7ba3c246b2 667f29ba41
+// sürüm: 5cc06db0e1 14b60815b7 ffebdf40ef 38e93d1474 ac734e81f0 84587ab47c 7ba3c246b2 667f29ba41
 importScripts('oyunlar.js');
 const C = self.VR_KUTU, OYUN = self.VR_OYUNLAR, KOK = new URL('./', self.location).pathname;
 const KABUK = ['./', 'oyunlar.js', 'indir.js', ...Object.keys(self.VR_OYUNLAR).flatMap(k => ['img/' + k + '.jpg', 'img/' + k + '-192.png', k + '/manifest.webmanifest']), '../styles.css', '../data.js', '../app.js', '../img/bk.png', '../font/onest-latin-wght-normal.woff2', '../font/onest-latin-ext-wght-normal.woff2'];
