@@ -1,18 +1,18 @@
 {
- "basla": "2026-12-30T18:47:08.332Z",
+ "basla": "2026-12-31T00:47:50.575Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
  "hatalar": [],
  "iskurOzel": {
   "Kocaeli": {
-   "listelenen": 822,
-   "okunan": 20,
-   "metin": 822,
-   "tamMetin": 822,
-   "toplam": 822,
+   "listelenen": 797,
+   "okunan": 0,
+   "metin": 789,
+   "tamMetin": 789,
+   "toplam": 789,
    "eksik": 0
   }
  },
- "bitir": "2026-12-30T18:51:55.518Z"
+ "bitir": "2026-12-31T00:51:13.261Z"
 }
