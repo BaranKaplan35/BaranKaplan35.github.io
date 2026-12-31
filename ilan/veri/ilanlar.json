@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T10:42:34.197Z",
+ "guncelleme": "2026-12-31T18:41:42.871Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -274,32 +274,32 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 910
+   "adet": 919
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 438
+   "adet": 453
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 2287
+   "adet": 2348
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1174
+   "adet": 1206
   },
   {
    "il": "Bursa",
    "dosya": "ozel-bursa.json",
-   "adet": 982
+   "adet": 987
   },
   {
    "il": "Kocaeli",
    "dosya": "ozel-kocaeli.json",
-   "adet": 789
+   "adet": 804
   }
  ],
  "ilanlar": [
@@ -7344,6 +7344,122 @@
    "eklendi": "2026-12-31"
   },
   {
+   "id": "2345952",
+   "url": "https://www.ilan.gov.tr/ilan/2345952/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-trabzon-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "TRABZON ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845739",
+   "sehir": "TRABZON",
+   "yayim": "2026-12-31",
+   "baslik": "Trabzon Üniversitesi Rektörlüğü Sözleşmeli Canlı Model Alım İlanı",
+   "il": "Trabzon",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Canlı Model",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "kadin"
+    },
+    {
+     "unvan": "Canlı Model",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": null,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Şahsen/Posta",
+   "basvuruBaslangic": "2026-12-31",
+   "sonBasvuru": "2027-01-14",
+   "iptal": false,
+   "ekSartlar": [
+    "Vücut bütünlüğüne sahip olmak",
+    "Uzun ve hareketsiz duruşlar için elverişli sağlık durumuna sahip ve dayanıklı olmak",
+    "Emeklilik veya yaşlılık aylığı almıyor olmak"
+   ],
+   "ozet": "Trabzon Üniversitesi Rektörlüğü, Güzel Sanatlar ve Tasarım Fakültesi bünyesinde istihdam edilmek üzere en az lise mezunu 2 canlı model alacağını duyurdu. Başvurular şahsen yapılacak olup mülakat sonucuna göre eleman seçilecektir.",
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "2345778",
+   "url": "https://www.ilan.gov.tr/ilan/2345778/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gaziantep-islam-bilim-ve-teknoloji-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "ilanNo": "DPB845738",
+   "sehir": "GAZİANTEP",
+   "yayim": "2026-12-31",
+   "baslik": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi Sözleşmeli Personel Alımı",
+   "il": "Gaziantep",
+   "ilce": null,
+   "tur": "sozlesmeli",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Mühendis",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "lisans",
+     "bolum": "Makine Mühendisliği",
+     "cinsiyet": "erkek"
+    },
+    {
+     "unvan": "Tekniker",
+     "sayi": 1,
+     "ogrenimMin": "onlisans",
+     "ogrenimMax": "onlisans",
+     "bolum": "Bilgisayar Programcılığı",
+     "cinsiyet": "erkek"
+    },
+    {
+     "unvan": "Teknisyen",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": "İnşaat Teknolojisi Alanı ve Dalları",
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": true,
+    "puanTurleri": [
+     "P3",
+     "P93",
+     "P94"
+    ],
+    "tabanPuan": 60
+   },
+   "yasUst": 35,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kariyer Kapısı",
+   "basvuruBaslangic": "2026-12-31",
+   "sonBasvuru": "2027-01-14",
+   "iptal": false,
+   "ekSartlar": [
+    "Askerlikle ilişkisi bulunmamak",
+    "Tekniker kadrosu için mezuniyet sonrası 2 yıl tecrübe şartı",
+    "Vardiyalı çalışma düzenine uyum sağlamak"
+   ],
+   "ozet": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğü, 657 sayılı Kanunun 4/B maddesi kapsamında lisans, ön lisans ve lise mezunu 3 erkek sözleşmeli personel alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
    "id": "2330529",
    "url": "https://www.ilan.gov.tr/ilan/2330529/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-teftis-baskanligi-mufettis-yardimciligi-giris-sinav-ilani",
    "kaynak": "ilan.gov.tr",
@@ -10818,6 +10934,65 @@
     "Sınav ücretini yatırmak"
    ],
    "ozet": "Devlet Su İşleri Genel Müdürlüğü tarafından 2027 yılı içerisinde farklı illerde düzenlenecek Sondör Yeterlik Belgesi Sınavları için duyuru yayımlanmıştır. Bu bir personel alımı olmayıp yeterlik belgesi sınavına yöneliktir ve başvurular DSİ Bölge Müdürlükleri YAS Dairesi Başkanlığına şahsen veya posta yoluyla yapılmaktadır.",
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "2346039",
+   "url": "https://www.ilan.gov.tr/ilan/2346039/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-muhtelif-kadrolara-iliskin-yazili-yarisma-sinavi-ve-mulakat-yapilacaktir",
+   "kaynak": "ilan.gov.tr",
+   "kurum": "ADALET BAKANLIĞI",
+   "ilanNo": "DPB845740",
+   "sehir": "ANKARA",
+   "yayim": "2026-12-31",
+   "baslik": "Adalet Bakanlığı 1000 Hâkim ve Savcı Yardımcısı Alımı",
+   "il": "Türkiye geneli",
+   "ilce": null,
+   "tur": "memur",
+   "kadroSayisi": 1000,
+   "kadrolar": [
+    {
+     "unvan": "Adli Yargı Hâkim ve Savcı Yardımcısı",
+     "sayi": 800,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Hukuk",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "Avukatlık Mesleğinden Adli Yargı Hâkim ve Savcı Yardımcısı",
+     "sayi": 100,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Hukuk",
+     "cinsiyet": "farketmez"
+    },
+    {
+     "unvan": "İdari Yargı Hâkim Yardımcısı",
+     "sayi": 100,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": null,
+     "bolum": "Hukuk, Siyasal Bilgiler, İdari Bilimler, İktisat, Maliye",
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasUst": 35,
+   "ozelGrup": null,
+   "ikamet": "belirsiz",
+   "basvuruYolu": "Kurum sitesi",
+   "basvuruBaslangic": null,
+   "sonBasvuru": null,
+   "iptal": false,
+   "ekSartlar": [
+    "Hukuk mesleklerine giriş sınavı (HMGS) veya idari yargı ön sınavından (İYÖS) en az 70 puan almış olmak",
+    "Avukatlık mesleğinden alınacaklar için fiilen en az 3 yıl avukatlık yapmış olmak ve 45 yaşını doldurmamış olmak"
+   ],
+   "ozet": "Adalet Bakanlığı, 20-21 Şubat 2027 tarihlerinde ÖSYM tarafından yapılacak sınavla toplam 1000 hâkim ve savcı yardımcısı alacaktır. Başvuru detayları kurum tarafından ayrıca duyurulacaktır.",
    "v": 3,
    "eklendi": "2026-12-31"
   }
