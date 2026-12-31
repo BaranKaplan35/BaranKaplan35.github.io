@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T18:27:37.893Z",
+ "guncelleme": "2026-12-31T00:32:23.921Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -274,148 +274,35 @@
   {
    "il": "İzmir",
    "dosya": "ozel-izmir.json",
-   "adet": 960
+   "adet": 954
   },
   {
    "il": "Manisa",
    "dosya": "ozel-manisa.json",
-   "adet": 457
+   "adet": 458
   },
   {
    "il": "İstanbul",
    "dosya": "ozel-istanbul.json",
-   "adet": 2390
+   "adet": 2397
   },
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1226
+   "adet": 1243
   },
   {
    "il": "Bursa",
    "dosya": "ozel-bursa.json",
-   "adet": 995
+   "adet": 1012
   },
   {
    "il": "Kocaeli",
    "dosya": "ozel-kocaeli.json",
-   "adet": 812
+   "adet": 822
   }
  ],
  "ilanlar": [
-  {
-   "id": "2317758",
-   "url": "https://www.ilan.gov.tr/ilan/2317758/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligindan-sozlesmeli-restorator-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
-   "ilanNo": "DPB845646",
-   "sehir": "ANKARA",
-   "yayim": "2026-12-08",
-   "baslik": "Kültür ve Turizm Bakanlığı Sözleşmeli Restoratör Alım İlanı",
-   "il": "Türkiye geneli",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 6,
-   "kadrolar": [
-    {
-     "unvan": "Restoratör-1",
-     "sayi": 3,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": null,
-     "bolum": "Kültür Varlıklarını Koruma ve Onarım, Restorasyon ve Konservasyon, Taşınabilir Kültür Varlıklarını Koruma ve Onarım, Sanat Eserleri Konservasyonu ve Restorasyonu, Rölöve-Restorasyon, Eser Koruma veya Mimari Restorasyon",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Restoratör-2",
-     "sayi": 3,
-     "ogrenimMin": "onlisans",
-     "ogrenimMax": null,
-     "bolum": "Kültür Varlıklarını Koruma ve Onarım, Restorasyon ve Konservasyon, Taşınabilir Kültür Varlıklarını Koruma ve Onarım, Rölöve-Restorasyon, Eser Koruma veya Mimari Restorasyon",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasUst": null,
-   "ozelGrup": null,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-16",
-   "sonBasvuru": "2026-12-30",
-   "iptal": false,
-   "ekSartlar": [
-    "Mesleki uygulama deneyimi veya ilgili belge şartı",
-    "Detaylı özgeçmiş yükleme zorunluluğu",
-    "Sağlık kurulu raporu (atanma aşamasında)"
-   ],
-   "ozet": "Kültür ve Turizm Bakanlığı taşra teşkilatına 6 sözleşmeli restoratör alacaktır. Başvurular Kariyer Kapısı üzerinden yapılacaktır.",
-   "v": 3,
-   "eklendi": "2026-12-09"
-  },
-  {
-   "id": "2326128",
-   "url": "https://www.ilan.gov.tr/ilan/2326128/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hacettepe-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
-   "kaynak": "ilan.gov.tr",
-   "kurum": "HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilanNo": "DPB845668",
-   "sehir": "ANKARA",
-   "yayim": "2026-12-15",
-   "baslik": "Hacettepe Üniversitesi Sözleşmeli Bilişim Personeli Alım İlanı",
-   "il": "Ankara",
-   "ilce": null,
-   "tur": "sozlesmeli",
-   "kadroSayisi": 3,
-   "kadrolar": [
-    {
-     "unvan": "Kıdemli Yazılım Geliştirme Uzmanı (Java)",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "Bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği veya bunlara denkliği YÖK tarafından kabul edilmiş yurt dışı yükseköğretim kurumları",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Frontend Yazılım Geliştirme Uzmanı",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "Mühendislik bölümleri, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik bölümleri veya denkliği kabul edilmiş yurt dışı yükseköğretim kurumları",
-     "cinsiyet": "farketmez"
-    },
-    {
-     "unvan": "Sistem Uzmanı",
-     "sayi": 1,
-     "ogrenimMin": "lisans",
-     "ogrenimMax": null,
-     "bolum": "Mühendislik bölümleri, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik bölümleri veya denkliği kabul edilmiş yurt dışı yükseköğretim kurumları",
-     "cinsiyet": "farketmez"
-    }
-   ],
-   "kpss": {
-    "gerekli": false,
-    "puanTurleri": [],
-    "tabanPuan": null
-   },
-   "yasUst": null,
-   "ozelGrup": null,
-   "ikamet": "belirsiz",
-   "basvuruYolu": "Kariyer Kapısı",
-   "basvuruBaslangic": "2026-12-15",
-   "sonBasvuru": "2026-12-30",
-   "iptal": false,
-   "ekSartlar": [
-    "Mesleki tecrübe şartı (en az 3 veya 5 yıl)",
-    "Erkek adaylar için askerlikle ilişiği olmamak",
-    "Programlama dillerini gösterir onaylı transkript veya sertifika",
-    "CV ve mezuniyet belgeleri"
-   ],
-   "ozet": "Hacettepe Üniversitesi Rektörlüğü bünyesinde istihdam edilmek üzere 3 sözleşmeli bilişim personeli alınacaktır. Başvurular e-Devlet üzerinden Kariyer Kapısı aracılığıyla yapılacaktır.",
-   "v": 3,
-   "eklendi": "2026-12-16"
-  },
   {
    "id": "2307844",
    "url": "https://www.ilan.gov.tr/ilan/2307844/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-teftis-kurulu-baskanligi-mufettis-yardimciligi-giris-sinavi-ilani",
@@ -4050,6 +3937,1888 @@
    "nitelik": null,
    "v": 3,
    "eklendi": "2026-12-29"
+  },
+  {
+   "id": "iskur-00009952468",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=FCssKWnkP2kmPrIdzf9xZg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952468",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "İstanbul",
+   "ilce": "İstanbul Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 8,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 8,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, İstanbul Merkez için 8 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952473",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=FNWbJ0bQE%2fdYZFfr6%2beA2w%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952473",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Edirne",
+   "ilce": "Edirne Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 10,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 10,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Edirne Merkez için 10 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952477",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=weddKn5znGhjevlrPGbHIw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952477",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Edirne",
+   "ilce": "Edirne Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Edirne Merkez için 1 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952481",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=HCnN%2f9IMoH%2fCeWxf38v4vQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952481",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Eskişehir",
+   "ilce": "Eskişehir Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Eskişehir Merkez için 2 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952493",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=5cOtNzHyZf%2fD1iHuyfybew%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952493",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Yozgat",
+   "ilce": "Yozgat Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Yozgat Merkez için 1 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952497",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=k0Il5KSpv5kE%2bpC%2bOwyxuw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952497",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "İzmir",
+   "ilce": "İzmir Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, İzmir Merkez için 3 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952500",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=bDqzhNeslsnpJvP2WdXciQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952500",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Balıkesir",
+   "ilce": "Balıkesir Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Balıkesir Merkez için 2 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952502",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=%2bhRQ3PIQpqnV5Z6umnbtxA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952502",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Kayseri",
+   "ilce": "Kayseri Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 8,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 8,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Kayseri Merkez için 8 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952508",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=CLceYrG6h%2f10VVtivM7vhQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952508",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Yozgat",
+   "ilce": "Yozgat Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 11,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 11,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Yozgat Merkez için 11 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952534",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=AHifM1lIFIaeBy3i52gsaA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952534",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Kocaeli",
+   "ilce": "Kocaeli Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Kocaeli Merkez için 1 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952541",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=CKbaGKbd3FzcTBxfOVS8kw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952541",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Kırıkkale",
+   "ilce": "Kırıkkale Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Kırıkkale Merkez için 1 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952547",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=8MOKpkXH%2bapkBEfrJXb8uw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952547",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Kayseri",
+   "ilce": "Kayseri Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Kayseri Merkez için 4 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952550",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xPe5H%2brH16VJHDkTBAoYBA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952550",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "İstanbul",
+   "ilce": "İstanbul Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, İstanbul Merkez için 4 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952555",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=19oFmfy%2bq1DA1MfQFld9rw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952555",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Çankırı",
+   "ilce": "Çankırı Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Çankırı Merkez için 1 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952562",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=5IZT0fvVAyyh9dI9Otb3Og%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952562",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Zonguldak",
+   "ilce": "Zonguldak Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Zonguldak Merkez için 1 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952570",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=76OE1Xx8ZV2skNNSdOHGCw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952570",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Kırıkkale",
+   "ilce": "Kırıkkale Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 6,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 6,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Kırıkkale Merkez için 6 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952574",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=yC45nYCJz3IPAzuydhBvvA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952574",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Sivas",
+   "ilce": "Sivas Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 6,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 6,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Sivas Merkez için 6 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952582",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=1jzaF2v%2fwM3Zz0k%2blq2ipA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952582",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Kars",
+   "ilce": "Kars Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Kars Merkez için 1 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952583",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=yUMMAdyXzlZpEEPfKBCe7g%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952583",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Malatya",
+   "ilce": "Malatya Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 3,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 3,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Malatya Merkez için 3 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952587",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3MOE0ibocgwdJLi1VrBRtg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952587",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "İzmir",
+   "ilce": "İzmir Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, İzmir Merkez için 4 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952588",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=j5z%2bdPI43wU3ih9NIMJUrA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952588",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Hatay",
+   "ilce": "Hatay Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Hatay Merkez için 1 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952591",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=MQcfSwz9dMZsjceJGslq5g%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952591",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Gaziantep",
+   "ilce": "Gaziantep Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Gaziantep Merkez için 2 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952594",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3vRSCGc0GUKq1dlbfdAHDw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952594",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Afyonkarahisar",
+   "ilce": "Afyonkarahisar Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Afyonkarahisar Merkez için 2 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952596",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BxSD77g13HfxlSgiUBgneg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952596",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Konya",
+   "ilce": "Konya Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Konya Merkez için 1 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952617",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=PIf5H16klh%2bYQCI2YEfI7Q%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952617",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Mersin",
+   "ilce": "Mersin Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Mersin Merkez için 4 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952620",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Z5LyRyACNxXyZ4KPgE3Fbg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952620",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Denizli",
+   "ilce": "Denizli Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Denizli Merkez için 4 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952638",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=aLI21bPBOOL7S0%2fW87s92w%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952638",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "İzmir",
+   "ilce": "İzmir Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 7,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 7,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, İzmir Merkez için 7 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952651",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BcsWS6jgW4Btcfa8cizuDg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952651",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Manisa",
+   "ilce": "Manisa Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Manisa Merkez için 2 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952672",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Hga%2fA8U3cR8TigtnUH9d6A%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952672",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Aydın",
+   "ilce": "Aydın Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 8,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 8,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Aydın Merkez için 8 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952678",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2Q%2bl0IIHDBsOK9VIgf5zVw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952678",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "İzmir",
+   "ilce": "İzmir Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 6,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 6,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, İzmir Merkez için 6 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952680",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=%2f5lVf5TRvSwittop69bvsA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952680",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Sivas",
+   "ilce": "Sivas Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 14,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 14,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Sivas Merkez için 14 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952690",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=oyLIZQR6Fjxi1J%2bsrazzrQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952690",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Diyarbakır",
+   "ilce": "Diyarbakır Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Diyarbakır Merkez için 4 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952698",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Ta%2frMAjHdoLFEKHcPgkklQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952698",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Mersin",
+   "ilce": "Mersin Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 20,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 20,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Mersin Merkez için 20 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952715",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Frfyz4cqRX1JilrBlz%2bWLA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952715",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+   "il": "Ankara",
+   "ilce": "Ankara Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 7,
+   "kadrolar": [
+    {
+     "unvan": "Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı)",
+     "sayi": 7,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "erkek"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "il",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Ankara Merkez için 7 Nezaretçi ve Ustabaşı (Makine ve Metal Mamuller İmalatı) alacak (sadece ilde oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952720",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=jVHaR3rQoQwa14oA%2fy1E2Q%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952720",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Manisa",
+   "ilce": "Manisa Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 4,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 4,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Manisa Merkez için 4 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952730",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=KV5r2dZ3DGORnIvj%2bgW%2fzQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952730",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Uşak",
+   "ilce": "Uşak Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Uşak Merkez için 2 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952734",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ZpRYo8tRf%2f9MCT7jf048pQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952734",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "İzmir",
+   "ilce": "İzmir Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 2,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 2,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, İzmir Merkez için 2 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952735",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=c02jHjUa32M5nK%2bWli6Vgw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952735",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Erzurum",
+   "ilce": "Erzurum Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 5,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Erzurum Merkez için 5 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952739",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=UkhwujxgidNwgem69eEs9g%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952739",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Kars",
+   "ilce": "Kars Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 5,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Kars Merkez için 5 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952755",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=G6h0r4RYSma%2fy%2bSbUc193g%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952755",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Tokat",
+   "ilce": "Tokat Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 6,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 6,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Tokat Merkez için 6 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952760",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=1HZK1PopZkVqujT%2fKFU7Pw%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952760",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Malatya",
+   "ilce": "Malatya Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 18,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 18,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Malatya Merkez için 18 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952762",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=c7E8it9v%2fnC895isEQxY2Q%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952762",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Bitlis",
+   "ilce": "Bitlis Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 8,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 8,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Bitlis Merkez için 8 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952763",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=AzQP6LpLHDqldi5vMlcb%2bA%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952763",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Van",
+   "ilce": "Van Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 7,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 7,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Van Merkez için 7 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009952764",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=JeoeTWq8gMaIr9pslmXt4A%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009952764",
+   "kurum": "TCDD TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "Tcdd Taşımacılık A.ş Genel Müdürlüğü · Tren Makinisti(Demiryolu)",
+   "il": "Niğde",
+   "ilce": "Niğde Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Daimi / Tam Zamanlı",
+   "kadroSayisi": 5,
+   "kadrolar": [
+    {
+     "unvan": "Tren Makinisti(Demiryolu)",
+     "sayi": 5,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": null,
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "yok",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Tcdd Taşımacılık A.ş Genel Müdürlüğü, Niğde Merkez için 5 Tren Makinisti(Demiryolu) alacak (ikamet şartı yok). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009953213",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=F5T8DbObga%2fyXAI%2btoINDQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009953213",
+   "kurum": "KASTAMONU SULAMA BİRLİĞİ BAŞKANLIĞI",
+   "baslik": "Kastamonu Sulama Birliği Başkanlığı · Çiftçi (Tarla Ürünleri)(Zirai Sulamacı)",
+   "il": "Kastamonu",
+   "ilce": "Kastamonu Merkez",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Çiftçi (Tarla Ürünleri)(Zirai Sulamacı)",
+     "sayi": 1,
+     "ogrenimMin": "lise",
+     "ogrenimMax": "lise",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Kastamonu Sulama Birliği Başkanlığı, Kastamonu Merkez için 1 Çiftçi (Tarla Ürünleri)(Zirai Sulamacı) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [
+    "Çiftçi (Tarla Ürünleri)(Zirai Sulamacı) alanında 1 yıl deneyim"
+   ],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009953480",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=SBWZeVWSmhTNa0%2f4mXizSg%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009953480",
+   "kurum": "GEYİKLİ BELEDİYE BAŞKANLIĞI",
+   "baslik": "Geyikli Belediye Başkanlığı · Beden İşçisi (Temizlik)",
+   "il": "Çanakkale",
+   "ilce": "Ezine",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Beden İşçisi (Temizlik)",
+     "sayi": 1,
+     "ogrenimMin": "ilkokul",
+     "ogrenimMax": "onlisans",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Geyikli Belediye Başkanlığı, Ezine için 1 Beden İşçisi (Temizlik) alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "iskur-00009954169",
+   "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=vD0Hv6oGvqSGMJejLGJuPQ%3d%3d&isyeriTuru=Kamu",
+   "kaynak": "İŞKUR",
+   "ilanNo": "00009954169",
+   "kurum": "BURSA YENİŞEHİR BELEDİYE BAŞKANLIĞI",
+   "baslik": "Bursa Yenişehir Belediye Başkanlığı · Ziraat Mühendisi",
+   "il": "Bursa",
+   "ilce": "Yenişehir",
+   "tur": "isci",
+   "sektor": "kamu",
+   "calisma": "Geçici / Tam Zamanlı",
+   "kadroSayisi": 1,
+   "kadrolar": [
+    {
+     "unvan": "Ziraat Mühendisi",
+     "sayi": 1,
+     "ogrenimMin": "lisans",
+     "ogrenimMax": "yukseklisans",
+     "bolum": null,
+     "cinsiyet": "farketmez"
+    }
+   ],
+   "kpss": {
+    "gerekli": false,
+    "puanTurleri": [],
+    "tabanPuan": null
+   },
+   "yasAlt": null,
+   "yasUst": null,
+   "ikamet": "ilce",
+   "ozelGrup": null,
+   "basvuruYolu": "İŞKUR",
+   "sonBasvuru": "2027-01-04",
+   "ozet": "Bursa Yenişehir Belediye Başkanlığı, Yenişehir için 1 Ziraat Mühendisi alacak (sadece ilçede oturanlar). Başvuru İŞKUR e-Şube'den, kura ile.",
+   "ekSartlar": [],
+   "nitelik": null,
+   "v": 3,
+   "eklendi": "2026-12-31"
   },
   {
    "id": "2283105",
