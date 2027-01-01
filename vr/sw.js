@@ -2,7 +2,7 @@
 // sürüm: 5cc06db0e1 14b60815b7 ffebdf40ef 38e93d1474 ac734e81f0 84587ab47c 7ba3c246b2 667f29ba41
 importScripts('oyunlar.js');
 const C = self.VR_KUTU, OYUN = self.VR_OYUNLAR, KOK = new URL('./', self.location).pathname;
-const KABUK = ['./', 'oyunlar.js', 'indir.js', ...Object.keys(self.VR_OYUNLAR).flatMap(k => ['img/' + k + '.jpg', 'img/' + k + '-192.png', k + '/manifest.webmanifest']), '../styles.css', '../data.js', '../app.js', '../img/bk.png', '../font/onest-latin-wght-normal.woff2', '../font/onest-latin-ext-wght-normal.woff2'];
+const KABUK = ['./', 'oyunlar.js', 'indir.js', ...Object.keys(self.VR_OYUNLAR).flatMap(k => ['img/' + k + '.jpg', 'img/' + k + '-192.png', k + '/manifest.webmanifest']), ...Object.keys(self.VR_OYUNLAR).map(k => '../bk/vr/' + k + '.jpg'), ...['style.css', 'pages.css', 'kaptorix.css', 'main.js', 'ask.js', 'knowledge.js', 'assets/bk.svg', 'assets/display.woff', 'assets/regular.woff', 'assets/bold.woff'].map(d => '../bk/' + d)];
 const yalin = u => u.origin + u.pathname.replace(/index\.html$/, '');
 const hangi = u => Object.keys(OYUN).find(k => [KOK + k, KOK + k + '/', KOK + k + '/index.html'].includes(u.pathname));
 const anahtar = k => self.location.origin + KOK + k + '/?s=' + OYUN[k].surum;

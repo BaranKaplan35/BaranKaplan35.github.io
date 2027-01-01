@@ -1,0 +1,62 @@
+<svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg">
+<title>Küçük Okur, ilanı inceleyen robot</title>
+<defs>
+ <linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#e4e5ff"/><stop offset="1" stop-color="#b7b9ff"/></linearGradient>
+ <linearGradient id="face" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#404ed7"/><stop offset="1" stop-color="#25268e"/></linearGradient>
+ <linearGradient id="case" x2=".05" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#ececff"/></linearGradient>
+ <linearGradient id="paper" y2="1" x2=".2"><stop stop-color="#fffbf1"/><stop offset="1" stop-color="#fffcf6"/></linearGradient>
+ <g id="star"><path d="M0-10Q0 0 9 0Q0 0 0 10Q0 0-9 0Q0 0 0-10Z" fill="#fff" stroke="#4944d4" stroke-width="2.5"/></g>
+ <pattern id="d" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="#4a44cf"/></pattern>
+</defs>
+<style>
+ .line{stroke:#29277c;stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round}
+ .eyes{transform-origin:251px 139px;animation:blink 6s infinite}
+ @keyframes blink{0%,54%,58%,100%{transform:scaleY(1)}56%{transform:scaleY(.04)}}
+ .tag{animation:float 4s infinite ease-in-out}
+ @keyframes float{50%{transform:translateY(-4px)}}
+ @media(prefers-reduced-motion:reduce){.eyes,.tag{animation:none}}
+</style>
+<path fill="url(#bg)" d="M-60-60H580V400H-60z"/>
+<circle cx="256" cy="171" r="136" fill="#ffffff" opacity=".2"/>
+<circle cx="256" cy="171" r="150" fill="none" stroke="#fff" stroke-dasharray="2 7" opacity=".65" stroke-width="2"/>
+<ellipse cx="263" cy="297" rx="148" ry="11" fill="#6453df" opacity=".19"/>
+<g fill="none" stroke="#615cde" stroke-linecap="round" stroke-width="2.6">
+<path d="M68 196h39m-16 11h18m-30 0h4m319-12h17m-21 11h47m-20 35h12m-314-96h-11"/>
+<path d="M103 115l-12-5m19-8-8-12m20 7-2-10" stroke-width="4"/>
+</g>
+<use href="#star" transform="translate(145 54) scale(1.15)"/><use href="#star" transform="translate(414 160) scale(.85)"/><use href="#star" transform="translate(91 259) scale(.7)"/><use href="#star" transform="translate(395 269) scale(1.25)"/>
+<g class="line">
+<path d="M168 273Q157 187 193 176H318Q350 188 343 271Z" fill="#6365ef"/>
+<path d="M182 176C145 172 130 202 134 232l44 6M329 179Q378 172 377 227l-40 9" fill="#8283fa"/>
+<g transform="rotate(-5 254 131)">
+<path d="M248 87V50" fill="none" stroke-width="7"/>
+<circle cx="248" cy="48" r="12" fill="#ffc644"/><path d="M242 47q0-5 6-5" stroke="#fff6c6" fill="none" stroke-width="3"/>
+<rect x="135" y="107" width="237" height="54" rx="19" fill="#5355dc"/>
+<rect x="146" y="71" width="211" height="130" rx="56" fill="#919afa"/>
+<rect x="154" y="71" width="203" height="125" rx="54" fill="url(#case)"/>
+<rect x="174" y="94" width="165" height="84" rx="37" fill="url(#face)"/>
+<path d="M189 125q4-17 23-19" stroke="#737ced" fill="none"/>
+<g fill="#fffffc" stroke="none" class="eyes">
+ <rect x="216" y="121" rx="8" width="15" height="27"/><rect x="281" y="121" width="15" height="27" rx="8"/>
+</g>
+<path d="M246 147q9 10 19 0" fill="none" stroke="#fff" stroke-width="4"/>
+<path d="M205 151h9m85 0h9" stroke="#fca9cc" stroke-width="5"/>
+</g>
+<!-- open job listings -->
+<path d="M146 192l109 22 110-19-8 85-97 14h-11l-94-17Z" fill="#7674df"/>
+<path d="M144 181q58-4 111 27 53-33 112-24l-9 86q-48-2-103 18-48-20-103-19Z" fill="url(#paper)"/>
+<path d="M255 208v80" stroke="#a29eca" stroke-width="2"/>
+<g fill="none" stroke="#4b4ba4" stroke-width="3.4">
+<path d="M167 217l23 4m-22 4 22 4m-20 4 19 4m-17 9 60 12m-59-4 44 9m57-29 34-9m-34 17 62-14m-61 23 58-13m-58 21 46-10"/>
+<path d="M276 218l57-14" stroke="#ffd66a" stroke-width="13"/>
+<path d="M276 218l57-14M167 199l61 13" stroke-width="5"/>
+</g>
+<path d="M201 221l32 6v20l-32-6Z" fill="url(#d)" stroke-width="2.2"/>
+<path d="M144 219q-21-2-21 15 0 20 19 21l15 1q9-2 7-12 7-4 3-12 6-8-3-12zM366 219q21-2 21 15-1 20-20 21l-15 2q-10-1-8-11-7-5-3-12-6-9 3-12Z" fill="#fff"/>
+<path d="M167 232l-15-1m12 13-12-1m189-9 15-2m-12 14 12-2" fill="none" stroke-width="2.6"/>
+</g>
+<g class="tag">
+<path d="M353 44h43a14 14 0 0 1 14 14v25a14 14 0 0 1-14 14h-23l-15 11V97a15 15 0 0 1-18-14V58a14 14 0 0 1 13-14Z" class="line" fill="#fff"/>
+<path d="M362 71l9 9 17-20" stroke="#4e4ddb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+</svg>

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raintiger Studio — Baran Kaplan</title><meta name="description" content="Good Night Nuri ve geliştirmekte olduğum oyunlar.">
+<meta property="og:title" content="Raintiger Studio — Baran Kaplan"><meta property="og:description" content="Good Night Nuri ve geliştirmekte olduğum oyunlar."><meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="/bk/assets/bk.svg">
+<link rel="preload" href="/bk/assets/display.woff" as="font" type="font/woff" crossorigin>
+<script>try{let theme=localStorage.getItem('baran-tema'),hr=Number(new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',hourCycle:'h23'}).format(new Date()));document.documentElement.classList.toggle('dark',theme?theme==='koyu':hr>=20||hr<7)}catch{}</script>
+<link rel="stylesheet" href="/bk/style.css"><link rel="stylesheet" href="/bk/pages.css">
+<link rel="stylesheet" href="/bk/kaptorix.css">
+<script src="/bk/main.js" defer></script><script type="module" src="/bk/ask.js?v=6"></script></head>
+<body id="bas" class="inside"><svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 14A9 9 0 0 1 10 3.1 9 9 0 1 0 20.9 14Z"/></symbol>
+ <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+ <symbol id="envelope" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 8 6a2 2 0 0 0 2 0l8-6"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+ <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.3"/><rect x="14" y="3" width="7" height="7" rx="1.3"/><rect x="3" y="14" width="7" height="7" rx="1.3"/><rect x="14" y="14" width="7" height="7" rx="1.3"/></symbol>
+ <symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M5 4a2 2 0 0 1 2-2h7l5 5v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zm9-2v6h5M9 12h6m-6 4h4"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M2 18V6a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Zm1-8h18"/></symbol>
+<symbol id="mic" viewBox="0 0 24 24"><path d="M2 11v3m4-6v9m4-14v18m4-16v14m4-10v7m4-6v4" stroke-width="2.25"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="copyIcon" viewBox="0 0 24 24"><rect x="7" y="7" width="14" height="14" rx="3"/><path d="M16 4a2 2 0 0 0-2-2H5a3 3 0 0 0-3 3v9q0 2 2 2"/></symbol>
+<symbol id="circuit" viewBox="0 0 40 40"><rect x="8" y="8" width="24" height="24" rx="3" fill="var(--ice)"/><path d="M13 3v5m7-5v5m7-5v5M13 32v5m7-5v5m7-5v5M3 13h5m-5 7h5m-5 7h5m24-14h5m-5 7h5m-5 7h5"/><rect x="14" y="14" width="12" height="12" rx="2" fill="var(--paper)"/></symbol>
+<symbol id="bot" viewBox="0 0 40 40"><path d="M20 11V6M5 19H2v8h4m28-8h4v8h-4"/><rect x="5" y="11" width="30" height="23" rx="8" fill="var(--ice)"/><circle cx="20" cy="5" r="2.5" fill="var(--paper)"/><rect x="9" y="15" width="22" height="14" rx="5" fill="var(--paper)"/><path d="M15 20v3m10-3v3m-7 2q2 2 4 0"/></symbol>
+<symbol id="town" viewBox="0 0 40 40"><path d="M4 35V16l10-7 10 7v19ZM24 35V18h12v17Z" fill="var(--ice)"/><path d="M2 17 14 8l12 9m1-7h9v8m-5-8V5M10 18v3m8-3v3m12 2h1m-1 5h1M11 35v-8h6v8M2 35h36"/></symbol>
+<symbol id="court" viewBox="0 0 40 40"><path d="M3 13 20 4l17 9v3H3zm1 18h32v4H4z" fill="var(--ice)"/><path d="M7 17v14m5-14v14m6-14v14m5-14v14m5-14v14m5-14v14M2 35h36m-19-24h2"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="currentColor"/></symbol>
+<symbol id="shrink" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+<symbol id="north" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="M4 13l5 5L20 6" stroke-width="2.5"/></symbol>
+</defs>
+</svg><a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="bar wrap">
+ <a class="logo" href="/" aria-label="Baran Kaplan ana sayfa"><img src="/bk/assets/bk.svg" width="51" height="31" alt="bk."></a>
+ <nav id="menu" aria-label="Ana menü">
+<a href="/">Ana sayfa</a>
+<a href="/projeler/">Projeler</a>
+<a href="/studio/" aria-current="page">Raintiger Studio</a>
+<a href="/hakkimda/">Hakkımda</a>
+<a href="/iletisim/">İletişim</a>
+<span class="navslide" aria-hidden="true"></span> </nav>
+ <div class="utilities">
+   <a class="contact" href="/cv/"><svg aria-hidden="true"><use href="#file"/></svg> CV</a>
+   <button id="theme" aria-label="Koyu temaya geç" title="Koyu temaya geç"><svg aria-hidden="true"><use href="#moon"/></svg></button>
+   <button id="toggle" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç"><svg aria-hidden="true"><use href="#bars"/></svg></button>
+ </div>
+</header>
+<main class="wrap" id="icerik">
+<div class="studio-intro"><header class="lead"><h1>Raintiger Studio<span>.</span></h1><p>İlk oyunumuzda bir müzenin gece vardiyasını Nuri’ye emanet ettik. Sırada İzmir’de bir büfe, korsanlar ve bir penguen var.</p></header><a class="secondary" href="https://raintigerstudio.com/" target="_blank" rel="noopener noreferrer">Stüdyonun sitesi<svg aria-hidden="true"><use href="#north"/></svg></a></div>
+<div class="games"><a href="/studio/good-night-nuri/" class="project" data-categories="oyun"><span class="art nuri" aria-hidden="true">
+<img src="/bk/assets/nuri.jpg" alt="" width="1080" height="1920">
+<span class="title-nuri"><small>GOOD NIGHT</small>NURI</span>
+</span>
+      <span class="legend"><strong>Good Night Nuri</strong><span>Tarayıcı ve Windows · Ücretsiz</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/studio/gevrek-cay-bufe/" class="project" data-categories="oyun"><span class="art bufe" aria-hidden="true"><img alt="" width="600" height="360" src="/bk/assets/bufe.svg" loading="lazy">
+<span class="sign">Gevrek<span>&amp; Çay</span><em>BÜFE</em></span>
+</span>
+      <span class="legend"><strong>Gevrek &amp; Çay Büfe</strong><span>Mobil oyun · Geliştiriliyor</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/studio/sekizinci-fener/" class="project" data-categories="oyun"><span class="art" aria-hidden="true"><img alt="" src="/bk/assets/oyun-fener.webp" loading="lazy"></span>
+      <span class="legend"><strong>Sekizinci Fener</strong><span>Korsan macerası · Geliştiriliyor</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/studio/buzul-dalisi/" class="project" data-categories="oyun"><span class="art" aria-hidden="true"><img alt="" src="/bk/assets/oyun-buzul-2.webp" loading="lazy"></span>
+      <span class="legend"><strong>Buzul Dalışı</strong><span>Pıtır’ın buzullar arasındaki yolculuğu · Geliştiriliyor</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a></div>
+<aside class="endcap"><h2>VR gözlüğün var mı?</h2><a class="primary" href="/vr/">VR oyunlarına bak<svg aria-hidden="true"><use href="#arrow"/></svg></a></aside></main>
+<footer class="wrap"><a href="/">© Baran Kaplan</a><a class="inline" href="/kaptorix/">KAPTORIX’e sor<svg aria-hidden="true"><use href="#mic"/></svg></a><a href="/iletisim/">İletişim</a><a href="#bas">Başa dön ↑</a></footer>
+<div class="notice" role="status"></div>
+<a id="kx-launch" href="/kaptorix/" aria-label="KAPTORIX’e sor" aria-haspopup="dialog" aria-controls="kx-pop" aria-expanded="false"><span class="kx-orb" aria-hidden="true">
+ <svg viewBox="0 0 56 56" focusable="false">
+  <g class="kx-swing">
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(-30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="12" ry="22" transform="rotate(-23 28 28)"/>
+   <g fill="currentColor" stroke="none"><circle cx="10.8" cy="13.7" r="2.45"/><circle cx="47" cy="16.7" r="2.65"/><circle cx="26" cy="45" r="2.1"/></g>
+  </g>
+ </svg>
+</span>
+<span class="kx-name">KAPTORIX’e sor</span></a>
+<dialog id="kx-pop" aria-labelledby="kx-title"><div class="kx-shell">
+ <div class="kx-head">
+  <span class="kx-orb" aria-hidden="true">
+ <svg viewBox="0 0 56 56" focusable="false">
+  <g class="kx-swing">
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(-30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="12" ry="22" transform="rotate(-23 28 28)"/>
+   <g fill="currentColor" stroke="none"><circle cx="10.8" cy="13.7" r="2.45"/><circle cx="47" cy="16.7" r="2.65"/><circle cx="26" cy="45" r="2.1"/></g>
+  </g>
+ </svg>
+</span>
+  <div><strong id="kx-title">KAPTORIX</strong><span>Portföy asistanı</span></div>
+  <button type="button" class="kx-icon kx-reset" aria-label="Yeni sohbet" title="Yeni sohbet" hidden>
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12v6a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3h6M14 5l5 5M9 15l.9-4L18 2.9A2.2 2.2 0 0 1 21.1 6L13 14.1Z"/></svg>
+  </button>
+<a class="kx-icon" href="/kaptorix/" title="Sohbeti tam sayfada aç" aria-label="Sohbeti tam sayfada aç">
+     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+    </a>
+    <button type="button" class="kx-icon kx-close" aria-label="Sohbeti kapat" title="Sohbeti kapat" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+ </div>
+ <div class="kx-scroll" tabindex="0" aria-label="Sohbet geçmişi" role="region">
+  <div class="kx-welcome">
+   <strong>Merhaba! Ben KAPTORIX.</strong>
+   <p>Baran hakkında neyi merak ediyorsun?</p>
+  </div>
+  <div class="kx-log" role="log" aria-live="polite" aria-label="Mesajlar" aria-relevant="additions"></div>
+  <div class="kx-starters" role="group" aria-label="Örnek sorular"></div>
+ </div>
+ <div class="kx-compose">
+  <form class="kx-form">
+   <input name="soru" type="text" placeholder="Bir soru yaz…" aria-label="KAPTORIX’e sor" aria-describedby="kx-privacy" maxlength="320" autocomplete="off" enterkeyhint="send" required>
+   <button class="kx-submit" type="submit" aria-label="Gönder" title="Gönder">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3.3 10.1 16.6-7.2c.9-.4 1.5.3 1.2 1.2l-7.2 16.6c-.4.9-1.4.9-1.8-.1l-2.2-6.5-6.5-2.2c-1-.4-1-1.4-.1-1.8Z"/><path d="m10 14 6-6"/></svg>
+   </button>
+  </form>
+  <small id="kx-privacy">Sık sorulan soruları cihazında yanıtlarım. Diğer soruları KAPTORIX sunucusuna iletirim.</small>
+ </div>
+</div>
+</dialog></body></html>

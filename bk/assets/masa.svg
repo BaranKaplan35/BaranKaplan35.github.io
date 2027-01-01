@@ -1,0 +1,78 @@
+<svg viewBox="0 0 490 280" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<title>Kod yazılan bir çalışma masası, uyuyan kedi ve elektronik devre</title>
+<defs>
+ <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><path d="M0 0v5" stroke="#4778f5" stroke-width="1.4"/></pattern>
+ <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#3465e9"/></pattern>
+ <linearGradient id="beam" x2=".8" y2=".5"><stop stop-color="#cddfff"/><stop offset="1" stop-color="#f2f6ff" stop-opacity=".05"/></linearGradient>
+ <g id="key"><path d="M0 0h7" stroke-width="2.5"/></g>
+</defs>
+<style>.line{stroke:#2457e8;stroke-width:2.3;fill:#fff;stroke-linecap:round;stroke-linejoin:round}
+.fine{stroke-width:1.45}.blue{fill:#2557e8}.tint{fill:#dfeaff}.air{fill:none}
+@keyframes sleep{50%{transform:translateY(-2px)}}
+@keyframes puff{0%{transform:translateY(4px);opacity:0}25%{opacity:1}100%{transform:translateY(-8px);opacity:0}}
+@keyframes led{0%,45%{opacity:1}50%,98%{opacity:.1}}
+.led{animation:led 2s infinite}.puff{animation:puff 4s ease-out infinite}.cat{animation:sleep 3.6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.led,.puff,.cat{animation:none}}
+</style>
+<g class="line">
+<path d="M64 216H445M13 231h464M32 239h163m13 0h16m40 0h149m-86 7h84m10-7h17M103 250h41m-14 7h45" class="air"/>
+<path fill="url(#beam)" stroke="none" d="M101 75l46-32 256 180-189-9z"/>
+<!-- hinged lamp -->
+<path d="M52 213l-8-101L118 45l5 7-69 65 9 96Z" class="tint"/>
+<path d="M39 214q1-9 17-10t25 10z"/>
+<path d="M32 216h58l-4-6H36Z" class="blue"/>
+<circle cx="49" cy="114" r="10"/><circle cx="49" cy="114" r="4" class="blue"/>
+<path d="M60 204l2-78q0-10 12-18l31-27M42 125l4 60m16-48-10 11m10-5-10 11m10-5-10 11" class="air fine"/>
+<g transform="translate(112 56) rotate(-32)">
+<circle cx="0" cy="26" r="13" class="tint"/>
+<path d="M-11 -3v-13h22V0Z"/><path d="M-29 23q2-23 20-29h18q18 6 20 29Z" class="tint"/>
+<path d="M3-5q14 8 14 26h10Q25 3 3-5" fill="url(#hatch)" stroke="none"/>
+<path d="M-31 22h62v6h-62z" class="blue"/><path d="M-21 14l5-9" class="air"/>
+<path class="air" d="M-20 34l-8 9m41-5 6 11M-4 45l-1 12"/>
+</g>
+<!-- print on wall -->
+<g transform="rotate(4 371 67)">
+<rect x="342" y="24" width="63" height="75"/>
+<path class="tint" d="M349 31h49v52h-49z"/>
+<circle cx="365" cy="46" r="6" fill="white" stroke="none"/>
+<path class="fine" d="M349 69l24-8 9 2 16-4v24h-49zM356 73h23m-12 5h8m6-5h11M363 91h19M377 49l6 3 5-6"/>
+<path d="M360 20h25v8h-25Z" class="blue"/>
+</g>
+<!-- potted plant -->
+<path class="air" d="M422 176q10-48 27-66m-27 63q-9-45 0-79m2 66q10-15 32-16m-36 29q-7-22-31-37"/>
+<path d="M420 135q-16-37 4-54 16 21-4 54zm15 0q3-32 32-40-3 30-32 40zm-26 17q-31-3-34-31 26 4 34 31zm27-2q22-21 40-9-13 17-40 9Z" class="tint"/>
+<path d="M421 130l3-35m13 36 20-25m-51 43-22-20m57 20 24-6" class="fine"/>
+<path d="M394 173h58l-8 42h-42Z"/><path d="M428 175h23l-7 39h-10Z" fill="url(#hatch)" stroke="none"/>
+<path d="M390 166h66v10h-66Z" class="tint"/>
+<!-- monitor -->
+<rect x="146" y="66" width="186" height="132" rx="9" class="blue"/>
+<rect x="142" y="66" width="185" height="129" rx="8"/><rect x="150" y="74" width="169" height="103" rx="4" class="tint"/>
+<rect x="158" y="81" width="154" height="88" rx="5"/>
+<path d="M158 94h154m-122 0v74m-25-66h17m-17 7h9m-9 7h14m-14 7h11" class="fine"/>
+<path class="air" stroke-width="3" d="M201 104h21m8 0h18m-39 8h18m8 0h32m-58 8h11m8 0h32m-59 9h14m-6 8h40m-34 9h14m6 0h21m-55 9h14"/>
+<path d="M165 88h1m6 0h1m6 0h1" stroke-width="3.7"/><path d="M170 155h10" class="fine"/>
+<circle cx="234" cy="186" r="2" class="blue"/><path d="M221 195l-4 20h36l-4-20z" class="tint"/><path d="M207 215l4-4h47l5 4Z"/>
+<path class="tint" d="M206 218h85l10 9H194Z"/><path class="fine" d="M195 227v4h106v-4m-94-5h12m4 0h5m3 0h19m3 0h8m3 0h4m4 0h12"/>
+<!-- mug and steam -->
+<path d="M94 174h-8c-16 0-16 29 4 29h6v-7h-6c-10 0-12-15-3-15h7Z"/>
+<path d="M90 168h41l-4 40q-1 8-17 8t-16-7Z"/><ellipse cx="110.5" cy="168" rx="20.5" ry="4" class="tint"/>
+<path class="air" d="m105 184-6 6 6 5m11-11 6 5-6 6m-4-13-4 15"/>
+<path d="M101 155c4-9-11-12-1-23m11 25c9-10-10-14 2-27m7 27q5-8 0-15" class="air fine puff"/>
+<!-- sleepy cat -->
+<g class="cat">
+<path d="M294 216q0-24 16-45 28-36 65-20 27 12 30 41 0 11-5 18-5 6-19 6z" class="tint"/>
+<path class="blue" d="M340 149l-3 14 11-16zm13-1-2 18 10-18zm13 1-1 13 8-11Z"/>
+<path d="M330 203q32-9 48 0m-20-5q-3-15 12-19" class="air fine"/>
+<path d="M401 189q7 16-4 25-8 6-28 6h-36c-8 0-9-11 0-12l43-2q14-1 13-12" class="tint"/>
+<path d="M377 208q4 5 1 11m-11-11q3 5 0 10m-29-9q-4 5-1 10" stroke-width="5" class="air"/>
+<path d="M270 181l4-27 18 14q10-3 21 0l18-13-1 30q12 28-30 30-42-1-30-34Z"/>
+<path d="m274 173 2-12 9 10m35 1 8-10-1 14M299 168v9m-7-8 2 6m12-6-2 6" class="tint"/>
+<path d="M281 190q6 7 11 0m15 0q6 7 10 0m-22 9q4 4 5-1 2 5 6 1m-8-3h4m-26 0-15-3m16 8-14 2m60-7 14-3m-14 7 15 2" class="air"/>
+<path d="M278 216q-3-8 8-8 11 0 10 8h-18m27 0q-1-8 10-8 8 0 9 8z"/>
+</g>
+<!-- electronics -->
+<path d="M137 216h50l8 10h-62zm-4 10v5h62v-5m-50-5h18m10 0h3" class="tint"/>
+<path d="M144 218q-8-18 3-18 5 0 7 8m5 10v-13q0-6 6-6 6 0 9 6m9 13q9-15 17-14 8 1 10 12" class="air fine"/>
+<circle cx="181" cy="210" r="4" class="blue led"/>
+<path class="air" d="M288 140l11-2-8 12 11-2m3-21 8-1-6 8 8-1m2-17h5l-4 5h6"/>
+</g></svg>

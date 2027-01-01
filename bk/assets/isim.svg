@@ -1,0 +1,46 @@
+<svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg">
+<title>Güzel İşim, İzmir’deki iş fırsatları</title>
+<defs>
+ <linearGradient id="bg" x2="0.8" y2="1"><stop stop-color="#d3f5ed"/><stop offset="1" stop-color="#8fd9cc"/></linearGradient>
+ <linearGradient id="case" x2=".42" y2="1"><stop stop-color="#228e88"/><stop offset="1" stop-color="#103b40"/></linearGradient>
+ <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e2f6ec"/></linearGradient>
+ <pattern id="windows" patternUnits="userSpaceOnUse" width="10" height="12"><rect x="2" y="1" width="4" height="6" fill="#46aa99"/></pattern>
+ <g id="tick"><circle r="12" fill="#c6f6df"/><path d="m-5 0 3 3 7-7" stroke="#0e7a61" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</defs>
+<path fill="url(#bg)" d="M-60-60h640v460H-60z"/>
+<circle cx="367" cy="138" r="66" fill="#fff6cf"/>
+<g stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" stroke="#439f96" fill="none">
+<path d="M28 112h105m-91-8q7-9 19-7c3-24 35-26 43-7q15-3 21 14h21m-44 19h20m245 17h110m-46-8h34m-6-12h30" stroke="#f6fffc" stroke-width="3.4"/>
+<path d="m109 60q11-1 16 7 3-10 13-12m6 23q7-5 13-1 0-7 7-12m197-4q9-3 15 5 1-9 11-11" stroke="#127367" stroke-width="3"/>
+<path d="M10 257h23v-36h31v20h16v-76h37v37h15v-21h23v-51h55v146h86v-62h59v-39h42v-14h30v72h18v-37h38v43h14v30H10" fill="#a1dfd1" stroke="none"/>
+<path d="M79 172h29v68H79zm79-39h43v58h-43zm239 34h24v91h-24zm50 40h29v41h-29z" fill="url(#windows)" stroke="none"/>
+<path d="M14 270h36v-32h36v16h17v-52h49v38h21v-23h148v37h25v-47h47v39h25v-23h46v34h26v13h15" fill="#d2f4e7"/>
+<path d="M115 214h29m-29 9h29m-29 9h29m-29 9h29m-29 9h29m214-31h24m-24 7h24m-24 7h24M64 249v8m9-8v8m357-24v13m10-13v13m10-13v13M27 272h464m-417 9h85m233 0h67"/>
+</g>
+<g transform="rotate(-8 256 180)">
+<rect x="146" y="42" width="216" height="395" fill="#1c7972" opacity=".16" rx="34"/>
+<rect x="151" y="35" width="216" height="392" rx="34" fill="url(#case)" stroke="#143c41" stroke-width="3"/>
+<rect x="158" y="35" width="210" height="392" rx="34" fill="#0b353b" stroke="#143c41" stroke-width="3"/>
+<rect x="167" y="44" width="192" height="380" rx="26" fill="url(#screen)"/>
+<path d="M150 116v15m0 13v29m219-41v41" stroke="#173c42" stroke-width="5" stroke-linecap="round"/>
+<rect x="234" y="49" width="56" height="13" rx="7" fill="#0d3439"/>
+<g font-family="Arial, sans-serif" fill="#143c41" font-weight="bold">
+<text x="183" y="102" font-size="26" letter-spacing="-1.2">Güzel İşim</text>
+<rect x="182" y="117" width="163" height="30" rx="15" fill="#d4f2e8"/>
+<circle cx="198" cy="130" r="5" stroke="#26796e" stroke-width="2.5" fill="none"/><path d="m202 134 5 5" stroke="#26796e" stroke-width="2.5" stroke-linecap="round"/>
+<text x="214" y="137" font-size="14" fill="#28776b">İzmir</text>
+<g fill="white" stroke="#c6e9df" stroke-width="1.5"><rect x="180" y="161" width="167" height="61" rx="10"/><rect x="180" y="231" width="167" height="61" rx="10"/><rect x="180" y="301" width="167" height="61" rx="10"/></g>
+<g font-size="14"><text x="190" y="185">Web geliştirici</text><text x="190" y="255">Teknik destek</text><text x="190" y="325">Yazılım stajyeri</text></g>
+<path d="M192 200h46m10 0h26m-82 70h37m10 0h28m-75 71h47" stroke-width="6" stroke-linecap="round" stroke="#b2d8cd"/>
+<use href="#tick" x="324" y="190"/><use href="#tick" x="324" y="260"/>
+</g></g>
+<g transform="rotate(10 360 215)" stroke="#113f42" stroke-linejoin="round">
+<circle cx="371" cy="205" r="45" fill="#155654" stroke-width="4"/>
+<circle cx="371" cy="205" r="39" fill="#fbfff8" stroke-width="3"/>
+<rect x="360" y="183" width="22" height="17" rx="5" stroke-width="4" fill="none"/>
+<rect x="347" y="191" width="48" height="34" rx="5" fill="#ffb53c" stroke-width="3"/>
+<path d="M347 202l24 9 24-9v-6q0-5-5-5h-38q-5 0-5 5Z" fill="#ffdc76" stroke-width="3"/>
+<rect x="367" y="204" width="8" height="10" rx="1.5" fill="#fff" stroke-width="2.5"/>
+</g>
+<path d="M424 183l14-5m-12 18 11 3m-24-29 7-10M98 137l-8-9m19 4v-12" fill="none" stroke="#156958" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

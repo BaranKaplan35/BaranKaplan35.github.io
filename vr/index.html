@@ -1,321 +1,108 @@
 <!doctype html>
-<html lang="tr" data-theme="light" data-kok="../" data-sayfa="vr">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VR oyunları, Baran Kaplan</title>
-  <meta name="description" content="Aliağa Robotik için yaptığım oyunlar ve arkadaşım Emre’nin oyunları. VR gözlükte oynanıyor, gözlük yoksa telefonda ve bilgisayarda da açılıyor.">
-  <meta name="theme-color" content="#FFFFFF">
-  <link rel="canonical" href="https://barankaplan35.github.io/vr/">
-  <meta property="og:title" content="VR oyunları, Baran Kaplan">
-  <meta property="og:description" content="Aliağa Robotik için yaptığım oyunlar ve arkadaşım Emre’nin oyunları. VR gözlükte oynanıyor, gözlük yoksa telefonda ve bilgisayarda da açılıyor.">
-  <meta property="og:image" content="https://barankaplan35.github.io/vr/img/gece-kizagi.jpg">
-  <meta property="og:url" content="https://barankaplan35.github.io/vr/">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="../img/bk.png">
-  <link rel="apple-touch-icon" href="../img/bk.png">
-  <link rel="preload" href="../font/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script>
-    (function () {
-      try {
-        var savedTheme = localStorage.getItem('bk_theme');
-        if (savedTheme === 'dark' || savedTheme === 'light') {
-          document.documentElement.setAttribute('data-theme', savedTheme);
-        }
-        var savedLang = localStorage.getItem('bk_lang');
-        if (savedLang === 'en' || savedLang === 'tr') {
-          document.documentElement.setAttribute('lang', savedLang);
-        }
-      } catch (e) {}
-    })();
-  </script>
-  <link rel="stylesheet" href="../styles.css?v=10">
-  <style>
-    .vr-sekme { display: flex; gap: 6px; width: fit-content; max-width: 100%; margin-bottom: 36px; padding: 5px; border: 1px solid var(--border); border-radius: var(--r); background: var(--bg-subtle); }
-    .vr-sekme[hidden], .projects-grid[hidden] { display: none; }
-    .vr-sekme button { min-height: 48px; padding: 0 22px; border: 0; border-radius: calc(var(--r) - 4px); background: none; color: var(--ink-secondary); font: inherit; font-size: 17px; font-weight: 600; cursor: pointer; }
-    .vr-sekme button[aria-selected="true"] { background: var(--btn); color: var(--btn-ink); }
-    .vr-sekme button:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
-    .vr-kart .project-title { margin-top: 0; }
-    .vr-kart .project-media { display: block; }
-    .vr-kart .project-actions { padding-top: 16px; }
-    .vr-kart .btn { min-height: 52px; padding: 0 28px; font-size: 17px; }
-    .vr-indir { margin-top: 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 76px; padding: 14px 20px; border: 1px solid var(--border); border-radius: var(--r); background: var(--bg-subtle); }
-    .vr-emek + .vr-indir { margin-top: 16px; }
-    .vr-emre { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
-    .vr-indir.tamam p { color: var(--yesil); font-weight: 550; }
-    .vr-yardim { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 48px; }
-    .vr-yardim h2 { font-size: 21px; font-weight: 650; line-height: 1.3; letter-spacing: -0.01em; }
-    .vr-yardim ol, .vr-yardim ul { margin: 14px 0 0; padding-left: 20px; display: grid; gap: 10px; font-size: 15.5px; line-height: 1.5; color: var(--ink-secondary); }
-    .vr-yardim li::marker { color: var(--accent); font-weight: 650; }
-    .vr-yardim li { overflow-wrap: anywhere; }
-    @media (max-width: 900px) { .vr-yardim { grid-template-columns: minmax(0, 1fr); } }
-  </style>
-</head>
-<body>
-  <a class="skip-link" href="#main" data-i18n="skip">İçeriğe geç</a>
-
-  <header class="site-header" id="siteHeader">
-    <div class="container header-inner">
-      <a class="brand" href="../">
-        <span>Baran Kaplan</span>
-      </a>
-
-      <nav class="site-nav" id="siteNav" aria-label="Ana menü">
-        <a href="../projeler/" data-i18n="navProjects">Projeler</a>
-        <a href="./" data-i18n="navVr" aria-current="page">VR</a>
-        <a href="../hakkimda/" data-i18n="navAbout">Hakkımda</a>
-        <a href="../kaptorix/" data-i18n="navKaptorix">KAPTORIX’e sor</a>
-        <a href="#iletisim" data-i18n="navContact">İletişim</a>
-      </nav>
-
-      <div class="header-actions">
-        <div class="lang-switch" role="group" aria-label="Dil seçimi">
-          <button type="button" class="lang-btn" data-lang="tr" aria-pressed="true">TR</button>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-        </div>
-
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="Temayı değiştir" title="Temayı değiştir">
-          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
-
-        <button type="button" class="btn btn-sm btn-primary header-cv-btn" data-open-cv><span data-i18n="navCv">CV</span></button>
-
-        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Menüyü aç">
-          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-            <line x1="4" y1="7" x2="20" y2="7"></line>
-            <line x1="4" y1="12" x2="20" y2="12"></line>
-            <line x1="4" y1="17" x2="20" y2="17"></line>
-          </svg>
-          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-            <path d="M18 6 6 18"></path>
-            <path d="m6 6 12 12"></path>
-          </svg>
-        </button>
-      </div>
-    </div>
-
-    <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <div class="container mobile-drawer-inner">
-        <a href="../projeler/" data-i18n="navProjects" data-mobile-link>Projeler</a>
-        <a href="./" data-i18n="navVr" aria-current="page" data-mobile-link>VR</a>
-        <a href="../hakkimda/" data-i18n="navAbout" data-mobile-link>Hakkımda</a>
-        <a href="../kaptorix/" data-i18n="navKaptorix" data-mobile-link>KAPTORIX’e sor</a>
-        <a href="#iletisim" data-i18n="navContact" data-mobile-link>İletişim</a>
-        <div class="mobile-drawer-footer">
-          <button type="button" class="btn btn-primary btn-block" data-open-cv data-mobile-link data-i18n="heroCvBtn">CV’mi aç</button>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="sayfa" id="vr-oyunlari">
-      <div class="container">
-        <div class="section-header">
-          <h1 class="sayfa-title" data-i18n="vrTitle">VR oyunları</h1>
-          <p class="section-subtitle" data-i18n="vrSubtitle">Aliağa Robotik için yaptığım oyunlar ve arkadaşım Emre’nin oyunları. VR gözlükte oynanıyor, gözlük yoksa telefonda ve bilgisayarda da açılıyor.</p>
-        </div>
-        <div class="vr-sekme" role="tablist" id="vrSekme" hidden>
-          <button type="button" role="tab" id="s-yilbasi" aria-controls="yilbasi" aria-selected="true" data-i18n="vrTab1">Yılbaşı oyunları</button>
-          <button type="button" role="tab" id="s-oyunlar" aria-controls="oyunlar" aria-selected="false" tabindex="-1" data-i18n="vrTab2">Oyunlar</button>
-        </div>
-        <div class="projects-grid" id="yilbasi" role="tabpanel" aria-labelledby="s-yilbasi">
-          <article class="project-card vr-kart">
-            <a class="project-media" href="seker-kilici/" tabindex="-1" aria-hidden="true"><img src="img/seker-kilici.jpg" width="1280" height="800" alt="Şeker Kılıcı oyunundan ekran görüntüsü: dev aşçı robot Obur ve seyirci robotlar" data-i18n-alt="vr1Alt"></a>
-            <div class="project-content">
-              <h2 class="project-title" data-i18n="vr1Name">Şeker Kılıcı</h2>
-              <p class="project-lead" data-i18n="vr1Lead">Dev aşçı Obur acıktı, karnını sen doyuruyorsun.</p>
-              <p class="project-desc" data-i18n="vr1Desc">Kılıcınla şeker kesiyor, donutları dizip fırlatıyor, gelen pastaları geri yolluyor ve beyzbol oynuyorsun. Obur ne kadar doyarsa pasta o kadar büyük çıkıyor.</p>
-              <div class="project-actions"><a class="btn btn-primary" href="seker-kilici/"><span data-i18n="vrOpen">Oyunu aç</span></a></div>
-            </div>
-          </article>
-          <article class="project-card vr-kart">
-            <a class="project-media" href="yilbasi-bandosu/" tabindex="-1" aria-hidden="true"><img src="img/yilbasi-bandosu.jpg" width="1280" height="800" alt="Yılbaşı Bandosu oyunundan ekran görüntüsü: bateri setinin arkasından kalabalık bir konser meydanı" data-i18n-alt="vr3Alt"></a>
-            <div class="project-content">
-              <h2 class="project-title" data-i18n="vr3Name">Yılbaşı Bandosu</h2>
-              <p class="project-lead" data-i18n="vr3Lead">Konser sahnesindesin ve baterinin başındasın: dört şarkının davulunu sen çalıyorsun.</p>
-              <p class="project-desc" data-i18n="vr3Desc">Gerçek bir bateri seti ve önünde dolu bir meydan var. Ritmi tutuyor, geçişleri ve davul solosunu çalıyorsun. İyi çaldıkça müzik büyüyor, ışıklar ve sahne alevleri vuruşuna tepki veriyor.</p>
-              <div class="project-actions"><a class="btn btn-primary" href="yilbasi-bandosu/"><span data-i18n="vrOpen">Oyunu aç</span></a></div>
-            </div>
-          </article>
-          <article class="project-card vr-kart">
-            <a class="project-media" href="gece-kizagi/" tabindex="-1" aria-hidden="true"><img src="img/gece-kizagi.jpg" width="1280" height="800" alt="Gece Kızağı oyunundan ekran görüntüsü: pijamalı dev ve saat kulesi" data-i18n-alt="vr2Alt"></a>
-            <div class="project-content">
-              <h2 class="project-title" data-i18n="vr2Name">Gece Kızağı</h2>
-              <p class="project-lead" data-i18n="vr2Lead">Uykucu Dev saat kulesine yaslanıp uyuyakalmış, yeni yıl gelemiyor.</p>
-              <p class="project-desc" data-i18n="vr2Desc">Uçan kızakla bacalara hediye atıyor, halkalardan geçiyor, kardan adamlarla kartopu oynuyorsun. Sonunda devin burnunu gıdıklayıp hapşırtıyorsun.</p>
-              <div class="project-actions"><a class="btn btn-primary" href="gece-kizagi/"><span data-i18n="vrOpen">Oyunu aç</span></a></div>
-            </div>
-          </article>
-          <article class="project-card vr-kart">
-            <a class="project-media" href="noel-baba/" tabindex="-1" aria-hidden="true"><img src="img/noel-baba.jpg" width="1280" height="800" alt="Noel Baba Hediye Kesme oyununun kapağı: Noel Baba hediye fırlatıyor" data-i18n-alt="vr4Alt"></a>
-            <div class="project-content">
-              <h2 class="project-title" data-i18n="vr4Name">Noel Baba Hediye Kesme</h2>
-              <p class="project-lead"><a class="vr-emre" href="https://github.com/emre54523emre-ai" target="_blank" rel="noopener noreferrer" data-i18n="vr4Lead">Arkadaşım Emre’nin oyunu.</a></p>
-              <p class="project-desc" data-i18n="vr4Desc">Noel Baba müziğin ritmiyle hediye fırlatıyor, yeşili sol, maviyi sağ, turkuazı iki elinle kesiyorsun. Kendi şarkınla da oynanıyor.</p>
-              <div class="project-actions"><a class="btn btn-primary" href="noel-baba/"><span data-i18n="vrOpen">Oyunu aç</span></a></div>
-            </div>
-          </article>
-        </div>
-        <div class="projects-grid" id="oyunlar" role="tabpanel" aria-labelledby="s-oyunlar">
-          <article class="project-card vr-kart">
-            <a class="project-media" href="dev-robot/" tabindex="-1" aria-hidden="true"><img src="img/dev-robot.jpg" width="1280" height="800" alt="Dev Robot oyunundan ekran görüntüsü: robotun kolları şehrin üstünde dev bir meteoru tutuyor" data-i18n-alt="vr8Alt"></a>
-            <div class="project-content">
-              <h2 class="project-title" data-i18n="vr8Name">Dev Robot</h2>
-              <p class="project-lead" data-i18n="vr8Lead">Raintiger Studio’nun imza oyunu: 50 metrelik bir robotsun ve şehir ayaklarının dibinde.</p>
-              <p class="project-desc" data-i18n="vr8Desc">Meteorları yumrukla parçalıyor, düşen uçakları elinle yakalayıp piste bırakıyor, göz lazerini açıyorsun. Sonda dev meteoru iki elinle tutup uzaya geri fırlatıyorsun.</p>
-              <div class="project-actions"><a class="btn btn-primary" href="dev-robot/"><span data-i18n="vrOpen">Oyunu aç</span></a></div>
-            </div>
-          </article>
-          <article class="project-card vr-kart">
-            <a class="project-media" href="robot-tamir/" tabindex="-1" aria-hidden="true"><img src="img/robot-tamir.jpg" width="1280" height="800" alt="Robot Tamir Atölyesi oyunundan ekran görüntüsü: tezgâhta parçalar, arkada beyaz bir robot" data-i18n-alt="vr5Alt"></a>
-            <div class="project-content">
-              <h2 class="project-title" data-i18n="vr5Name">Robot Tamir Atölyesi</h2>
-              <p class="project-lead"><a class="vr-emre" href="https://github.com/emre54523emre-ai" target="_blank" rel="noopener noreferrer" data-i18n="vr5Lead">Arkadaşım Emre’nin oyunu.</a></p>
-              <p class="project-desc" data-i18n="vr5Desc">Üç modu var: robotu baştan kuruyor, bozulanı tamir ediyor ya da spreyle boyuyorsun. Bozuk parçayı tokatla fırlatıp yenisini takıyor, vidasını matkapla sıkıyorsun.</p>
-              <div class="project-actions"><a class="btn btn-primary" href="robot-tamir/"><span data-i18n="vrOpen">Oyunu aç</span></a></div>
-            </div>
-          </article>
-          <article class="project-card vr-kart">
-            <a class="project-media" href="okculuk/" tabindex="-1" aria-hidden="true"><img src="img/okculuk.jpg" width="1280" height="800" alt="Okçuluk oyunundan ekran görüntüsü: çimenli alanda hedef tahtaları ve balonlar" data-i18n-alt="vr6Alt"></a>
-            <div class="project-content">
-              <h2 class="project-title" data-i18n="vr6Name">Okçuluk</h2>
-              <p class="project-lead"><a class="vr-emre" href="https://github.com/emre54523emre-ai" target="_blank" rel="noopener noreferrer" data-i18n="vr6Lead">Arkadaşım Emre’nin oyunu.</a></p>
-              <p class="project-desc" data-i18n="vr6Desc">Yayı bir elinle tutuyor, ötekiyle ipi gerip bırakıyorsun. Hedef tahtası, balon avı ve usta modu var.</p>
-              <div class="project-actions"><a class="btn btn-primary" href="okculuk/"><span data-i18n="vrOpen">Oyunu aç</span></a></div>
-            </div>
-          </article>
-          <article class="project-card vr-kart">
-            <a class="project-media" href="kartopu-savasi/" tabindex="-1" aria-hidden="true"><img src="img/kartopu-savasi.jpg" width="1280" height="800" alt="Kartopu Savaşı oyununun kapağı: buz siperlerinin arkasında kardan adamlar" data-i18n-alt="vr7Alt"></a>
-            <div class="project-content">
-              <h2 class="project-title" data-i18n="vr7Name">Kartopu Savaşı</h2>
-              <p class="project-lead"><a class="vr-emre" href="https://github.com/emre54523emre-ai" target="_blank" rel="noopener noreferrer" data-i18n="vr7Lead">Arkadaşım Emre’nin oyunu.</a></p>
-              <p class="project-desc" data-i18n="vr7Desc">Buz siperinin arkasından kardan adamlara kartopu atıyor, gelenlerden eğilerek kaçıyorsun. Beş dalgada bir kardan kral çıkıyor.</p>
-              <div class="project-actions"><a class="btn btn-primary" href="kartopu-savasi/"><span data-i18n="vrOpen">Oyunu aç</span></a></div>
-            </div>
-          </article>
-        </div>
-        <script>(function(){var k=document.getElementById('vrSekme'),b=[].slice.call(k.children),ac=function(i,yaz){b.forEach(function(x,j){x.setAttribute('aria-selected',j===i);x.tabIndex=j===i?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=j!==i});if(yaz)history.replaceState(null,'','#'+b[i].getAttribute('aria-controls'))},hash=function(){ac(location.hash==='#oyunlar'?1:0)};k.hidden=false;b.forEach(function(x,i){x.onclick=function(){ac(i,1)};x.onkeydown=function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ac(1-i,1);b[1-i].focus()}}});addEventListener('hashchange',hash);hash()})()</script>
-        <div class="vr-indir vr-emek">
-          <p data-i18n="vrEmre">Noel Baba, Robot Tamir, Okçuluk ve Kartopu Savaşı’nı arkadaşım Emre yaptı.</p>
-          <a class="btn btn-secondary" href="https://github.com/emre54523emre-ai" target="_blank" rel="noopener noreferrer" data-i18n="vrEmreGit">Emre’nin GitHub’ı</a>
-        </div>
-        <div class="vr-indir" id="vrKutu" hidden>
-          <p id="vrDurum" role="status" data-i18n="vrNot">Oyunları bu cihaza indirirsen internet olmadan da açılır.</p>
-          <button type="button" class="btn btn-secondary" id="vrIndir" data-i18n="vrIndir">İndir (49 MB)</button>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="yardim">
-      <div class="container">
-        <div class="vr-yardim">
-          <div>
-            <h2 data-i18n="vrG">Gözlükte açmak</h2>
-            <ol>
-              <li data-i18n="vrG1">Gözlükte Browser uygulamasını aç, adres satırına barankaplan35.github.io/vr yaz.</li>
-              <li data-i18n="vrG2">Oyunu aç, “VR’da oyna” düğmesine bas. İzin sorarsa kabul et.</li>
-              <li data-i18n="vrG3">Oyun sayfası açıkken Browser’ın sağ üstteki menüsünden “Add this page to your library” seç. Oyun kitaplığa eklenir, bir dahaki sefere adres yazman gerekmez.</li>
-            </ol>
-          </div>
-          <div>
-            <h2 data-i18n="vrE">Ekrana yansıtmak</h2>
-            <ol>
-              <li data-i18n="vrE1">Bilgisayarı HDMI kablosuyla projeksiyona ya da televizyona bağla.</li>
-              <li data-i18n="vrE2">Bilgisayarla gözlüğü aynı Wi-Fi ağına bağla.</li>
-              <li data-i18n="vrE3">Bilgisayarda horizon.meta.com/casting adresini aç, gözlükteki Meta hesabıyla gir.</li>
-              <li data-i18n="vrE4">Gözlükte sağ kumandanın Meta düğmesine bas, üstteki durum çubuğundan hızlı ayarları aç. Cast, Web ve Computer seç.</li>
-            </ol>
-          </div>
-          <div>
-            <h2 data-i18n="vrS">Sıradaki oyuncu</h2>
-            <ul>
-              <li data-i18n="vrS1">Oyun bitince yeni oyuncu kolay ya da zor seçip başlar. Yılbaşı Bandosu’nda şarkıyı davula, zorluğu zile vurarak seçer.</li>
-              <li data-i18n="vrS2">Benim oyunlarımı yarıda kesmek için kumandadaki A ya da X düğmesini bir buçuk saniye basılı tut.</li>
-              <li data-i18n="vrS3">Kumanda kayışlarını tak, ayakta oynanan oyunlar için çevrede 2 metre boşluk bırak. Gece Kızağı sandalyede oturarak oynanır.</li>
-              <li data-i18n="vrS4">10 yaşından küçükler gözlük yerine ekranda oynasın, Meta’nın yaş sınırı 10.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer" id="iletisim">
-    <div class="container">
-      <div class="contact-card">
-        <div>
-          <h2 class="contact-title" data-i18n="contactTitle">Bana yaz</h2>
-          <p class="contact-subtitle" data-i18n="contactSubtitle">Staj, junior yazılım ya da yapay zekâ işi, ortak proje: hepsi için mail atabilirsin.</p>
-          <a href="mailto:raintigerstudio@gmail.com" class="contact-email-link">raintigerstudio@gmail.com</a>
-        </div>
-        <div class="contact-actions">
-          <button type="button" class="btn btn-primary" data-copy-email id="copyEmailBtn"><span data-i18n="copyEmail">Adresi kopyala</span></button>
-          <a href="https://www.linkedin.com/in/baran-kaplan-b8147544a/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
-          <a href="https://github.com/BaranKaplan35" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-        </div>
-      </div>
-      <p class="footer-copy" data-i18n="footerCopy">© 2026 Baran Kaplan, İzmir</p>
-    </div>
-  </footer>
-
-  <!-- Case Study Modal -->
-  <dialog class="modal case-modal" id="projectModal" aria-labelledby="pmTitle">
-    <div class="modal-surface">
-      <header class="modal-header">
-        <div class="modal-header-title">
-          <h3 id="pmTitle"></h3>
-          <div class="modal-badges" id="pmBadges"></div>
-        </div>
-        <button type="button" class="modal-close" id="pmClose" aria-label="Kapat">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-        </button>
-      </header>
-
-      <div class="modal-body" id="pmBody"></div>
-
-      <footer class="modal-footer" id="pmFooter"></footer>
-    </div>
-  </dialog>
-
-  <!-- Printable A4 Executive CV Modal -->
-  <dialog class="modal cv-modal" id="cvModal" aria-labelledby="cvModalTitle">
-    <div class="modal-surface cv-modal-surface">
-      <header class="modal-header cv-toolbar">
-        <div class="modal-header-title">
-          <h3 id="cvModalTitle" data-i18n="cvModalTitle">CV</h3>
-        </div>
-        <div class="cv-toolbar-actions">
-          <button type="button" class="btn btn-primary btn-sm" id="printCvBtn"><span data-i18n="printPdfBtn">PDF indir</span>
-          </button>
-          <button type="button" class="modal-close" id="cvClose" aria-label="Kapat">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-          </button>
-        </div>
-      </header>
-
-      <div class="cv-modal-scroll">
-        <article class="cv-sheet" id="cvSheet"></article>
-      </div>
-    </div>
-  </dialog>
-
-  <!-- Dedicated Print Mirror (visible only in @media print) -->
-  <div class="print-root" id="printRoot" aria-hidden="true"></div>
-
-  <!-- Toast -->
-  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-
-  <script src="../data.js?v=28"></script>
-  <script src="../app.js?v=15"></script>
-  <script src="oyunlar.js"></script>
-  <script src="indir.js"></script>
-</body>
-</html>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VR oyunları — Baran Kaplan</title><meta name="description" content="Aliağa Robotik için hazırladığım oyunlar ve arkadaşım Emre’nin çalışmaları.">
+<meta property="og:title" content="VR oyunları — Baran Kaplan"><meta property="og:description" content="Aliağa Robotik için hazırladığım oyunlar ve arkadaşım Emre’nin çalışmaları."><meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="/bk/assets/bk.svg">
+<link rel="preload" href="/bk/assets/display.woff" as="font" type="font/woff" crossorigin>
+<script>try{let theme=localStorage.getItem('baran-tema'),hr=Number(new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',hourCycle:'h23'}).format(new Date()));document.documentElement.classList.toggle('dark',theme?theme==='koyu':hr>=20||hr<7)}catch{}</script>
+<link rel="stylesheet" href="/bk/style.css"><link rel="stylesheet" href="/bk/pages.css">
+<link rel="stylesheet" href="/bk/kaptorix.css">
+<script src="/bk/main.js" defer></script><script type="module" src="/bk/ask.js?v=6"></script></head>
+<body id="bas" class="inside"><svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 14A9 9 0 0 1 10 3.1 9 9 0 1 0 20.9 14Z"/></symbol>
+ <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+ <symbol id="envelope" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 8 6a2 2 0 0 0 2 0l8-6"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+ <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.3"/><rect x="14" y="3" width="7" height="7" rx="1.3"/><rect x="3" y="14" width="7" height="7" rx="1.3"/><rect x="14" y="14" width="7" height="7" rx="1.3"/></symbol>
+ <symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M5 4a2 2 0 0 1 2-2h7l5 5v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zm9-2v6h5M9 12h6m-6 4h4"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M2 18V6a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Zm1-8h18"/></symbol>
+<symbol id="mic" viewBox="0 0 24 24"><path d="M2 11v3m4-6v9m4-14v18m4-16v14m4-10v7m4-6v4" stroke-width="2.25"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="copyIcon" viewBox="0 0 24 24"><rect x="7" y="7" width="14" height="14" rx="3"/><path d="M16 4a2 2 0 0 0-2-2H5a3 3 0 0 0-3 3v9q0 2 2 2"/></symbol>
+<symbol id="circuit" viewBox="0 0 40 40"><rect x="8" y="8" width="24" height="24" rx="3" fill="var(--ice)"/><path d="M13 3v5m7-5v5m7-5v5M13 32v5m7-5v5m7-5v5M3 13h5m-5 7h5m-5 7h5m24-14h5m-5 7h5m-5 7h5"/><rect x="14" y="14" width="12" height="12" rx="2" fill="var(--paper)"/></symbol>
+<symbol id="bot" viewBox="0 0 40 40"><path d="M20 11V6M5 19H2v8h4m28-8h4v8h-4"/><rect x="5" y="11" width="30" height="23" rx="8" fill="var(--ice)"/><circle cx="20" cy="5" r="2.5" fill="var(--paper)"/><rect x="9" y="15" width="22" height="14" rx="5" fill="var(--paper)"/><path d="M15 20v3m10-3v3m-7 2q2 2 4 0"/></symbol>
+<symbol id="town" viewBox="0 0 40 40"><path d="M4 35V16l10-7 10 7v19ZM24 35V18h12v17Z" fill="var(--ice)"/><path d="M2 17 14 8l12 9m1-7h9v8m-5-8V5M10 18v3m8-3v3m12 2h1m-1 5h1M11 35v-8h6v8M2 35h36"/></symbol>
+<symbol id="court" viewBox="0 0 40 40"><path d="M3 13 20 4l17 9v3H3zm1 18h32v4H4z" fill="var(--ice)"/><path d="M7 17v14m5-14v14m6-14v14m5-14v14m5-14v14m5-14v14M2 35h36m-19-24h2"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="currentColor"/></symbol>
+<symbol id="shrink" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+<symbol id="north" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="M4 13l5 5L20 6" stroke-width="2.5"/></symbol>
+</defs>
+</svg><a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="bar wrap">
+ <a class="logo" href="/" aria-label="Baran Kaplan ana sayfa"><img src="/bk/assets/bk.svg" width="51" height="31" alt="bk."></a>
+ <nav id="menu" aria-label="Ana menü">
+<a href="/">Ana sayfa</a>
+<a href="/projeler/">Projeler</a>
+<a href="/studio/" class="active">Raintiger Studio</a>
+<a href="/hakkimda/">Hakkımda</a>
+<a href="/iletisim/">İletişim</a>
+<span class="navslide" aria-hidden="true"></span> </nav>
+ <div class="utilities">
+   <a class="contact" href="/cv/"><svg aria-hidden="true"><use href="#file"/></svg> CV</a>
+   <button id="theme" aria-label="Koyu temaya geç" title="Koyu temaya geç"><svg aria-hidden="true"><use href="#moon"/></svg></button>
+   <button id="toggle" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç"><svg aria-hidden="true"><use href="#bars"/></svg></button>
+ </div>
+</header>
+<main class="wrap" id="icerik"><header class="lead"><h1>VR oyunları<span>.</span></h1><p>Aliağa Robotik için hazırladığım oyunlardan ve arkadaşım Emre’nin çalışmalarından kareler.</p></header><section class="vr"><h2>Benim oyunlarım</h2><div class="vr-list"><article class="vr-item"><img width="1280" height="800" src="/bk/vr/seker-kilici.jpg" alt="Şeker Kılıcı oyunundan bir kare" loading="lazy"><h3>Şeker Kılıcı</h3><p>Şekerleri kes, donutları diz ve sana doğru gelen pastaları geri gönder.</p><a class="inline" href="/vr/seker-kilici/">Oyunu aç</a></article><article class="vr-item"><img width="1280" height="800" src="/bk/vr/yilbasi-bandosu.jpg" alt="Yılbaşı Bandosu oyunundan bir kare" loading="lazy"><h3>Yılbaşı Bandosu</h3><p>Konser meydanında baterinin başına geçip ritmi sen tutuyorsun.</p><a class="inline" href="/vr/yilbasi-bandosu/">Oyunu aç</a></article><article class="vr-item"><img width="1280" height="800" src="/bk/vr/gece-kizagi.jpg" alt="Gece Kızağı oyunundan bir kare" loading="lazy"><h3>Gece Kızağı</h3><p>Yeni yılı başlatmak için kızağınla saat kulesindeki devi uyandır.</p><a class="inline" href="/vr/gece-kizagi/">Oyunu aç</a></article><article class="vr-item"><img width="1280" height="800" src="/bk/vr/dev-robot.jpg" alt="Dev Robot oyunundan bir kare" loading="lazy"><h3>Dev Robot</h3><p>Dev bir robot olarak meteorları parçala, düşen uçakları yakala.</p><a class="inline" href="/vr/dev-robot/">Oyunu aç</a></article></div></section><section class="vr"><h2>Emre’nin oyunları</h2><div class="vr-list"><article class="vr-item"><img width="1280" height="800" src="/bk/vr/noel-baba.jpg" alt="Noel Baba Hediye Kesme oyunundan bir kare" loading="lazy"><h3>Noel Baba Hediye Kesme</h3><p>Hediyenin rengine göre doğru elini seçip ritmi yakala.</p><a class="inline" href="/vr/noel-baba/">Oyunu aç</a></article><article class="vr-item"><img width="1280" height="800" src="/bk/vr/robot-tamir.jpg" alt="Robot Tamir Atölyesi oyunundan bir kare" loading="lazy"><h3>Robot Tamir Atölyesi</h3><p>Robotu kendin kur, arızalı parçaları değiştir ve boyamaya başla.</p><a class="inline" href="/vr/robot-tamir/">Oyunu aç</a></article><article class="vr-item"><img width="1280" height="800" src="/bk/vr/okculuk.jpg" alt="Okçuluk oyunundan bir kare" loading="lazy"><h3>Okçuluk</h3><p>Yayını ger ve hedef tahtalarını ya da balonları vur.</p><a class="inline" href="/vr/okculuk/">Oyunu aç</a></article><article class="vr-item"><img width="1280" height="800" src="/bk/vr/kartopu-savasi.jpg" alt="Kartopu Savaşı oyunundan bir kare" loading="lazy"><h3>Kartopu Savaşı</h3><p>Bir kar topu al ve kış mücadelesine katıl.</p><a class="inline" href="/vr/kartopu-savasi/">Oyunu aç</a></article></div><a class="inline" href="https://github.com/emre54523emre-ai" target="_blank" rel="noopener noreferrer">Emre’nin GitHub profili<svg aria-hidden="true"><use href="#north"/></svg></a></section><aside class="endcap" id="vrKutu" hidden><p id="vrDurum" role="status">Oyunları bu cihaza indirirsen internet olmadan da açılır.</p><button type="button" class="primary" id="vrIndir">İndir (49 MB)</button></aside></main>
+<footer class="wrap"><a href="/">© Baran Kaplan</a><a class="inline" href="/kaptorix/">KAPTORIX’e sor<svg aria-hidden="true"><use href="#mic"/></svg></a><a href="/iletisim/">İletişim</a><a href="#bas">Başa dön ↑</a></footer>
+<div class="notice" role="status"></div>
+<a id="kx-launch" href="/kaptorix/" aria-label="KAPTORIX’e sor" aria-haspopup="dialog" aria-controls="kx-pop" aria-expanded="false"><span class="kx-orb" aria-hidden="true">
+ <svg viewBox="0 0 56 56" focusable="false">
+  <g class="kx-swing">
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(-30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="12" ry="22" transform="rotate(-23 28 28)"/>
+   <g fill="currentColor" stroke="none"><circle cx="10.8" cy="13.7" r="2.45"/><circle cx="47" cy="16.7" r="2.65"/><circle cx="26" cy="45" r="2.1"/></g>
+  </g>
+ </svg>
+</span>
+<span class="kx-name">KAPTORIX’e sor</span></a>
+<dialog id="kx-pop" aria-labelledby="kx-title"><div class="kx-shell">
+ <div class="kx-head">
+  <span class="kx-orb" aria-hidden="true">
+ <svg viewBox="0 0 56 56" focusable="false">
+  <g class="kx-swing">
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(-30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="12" ry="22" transform="rotate(-23 28 28)"/>
+   <g fill="currentColor" stroke="none"><circle cx="10.8" cy="13.7" r="2.45"/><circle cx="47" cy="16.7" r="2.65"/><circle cx="26" cy="45" r="2.1"/></g>
+  </g>
+ </svg>
+</span>
+  <div><strong id="kx-title">KAPTORIX</strong><span>Portföy asistanı</span></div>
+  <button type="button" class="kx-icon kx-reset" aria-label="Yeni sohbet" title="Yeni sohbet" hidden>
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12v6a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3h6M14 5l5 5M9 15l.9-4L18 2.9A2.2 2.2 0 0 1 21.1 6L13 14.1Z"/></svg>
+  </button>
+<a class="kx-icon" href="/kaptorix/" title="Sohbeti tam sayfada aç" aria-label="Sohbeti tam sayfada aç">
+     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+    </a>
+    <button type="button" class="kx-icon kx-close" aria-label="Sohbeti kapat" title="Sohbeti kapat" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+ </div>
+ <div class="kx-scroll" tabindex="0" aria-label="Sohbet geçmişi" role="region">
+  <div class="kx-welcome">
+   <strong>Merhaba! Ben KAPTORIX.</strong>
+   <p>Baran hakkında neyi merak ediyorsun?</p>
+  </div>
+  <div class="kx-log" role="log" aria-live="polite" aria-label="Mesajlar" aria-relevant="additions"></div>
+  <div class="kx-starters" role="group" aria-label="Örnek sorular"></div>
+ </div>
+ <div class="kx-compose">
+  <form class="kx-form">
+   <input name="soru" type="text" placeholder="Bir soru yaz…" aria-label="KAPTORIX’e sor" aria-describedby="kx-privacy" maxlength="320" autocomplete="off" enterkeyhint="send" required>
+   <button class="kx-submit" type="submit" aria-label="Gönder" title="Gönder">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3.3 10.1 16.6-7.2c.9-.4 1.5.3 1.2 1.2l-7.2 16.6c-.4.9-1.4.9-1.8-.1l-2.2-6.5-6.5-2.2c-1-.4-1-1.4-.1-1.8Z"/><path d="m10 14 6-6"/></svg>
+   </button>
+  </form>
+  <small id="kx-privacy">Sık sorulan soruları cihazında yanıtlarım. Diğer soruları KAPTORIX sunucusuna iletirim.</small>
+ </div>
+</div>
+</dialog><script>window.PORTFOLIO_DATA={ui:{tr:{vrIniyor:'Oyunlar bu cihaza iniyor:',vrIndi:'Oyunların hepsi bu cihazda, internet olmadan da açılır.',vrInmedi:'Oyunlar inmedi. İnternet bağlantını kontrol edip tekrar dene.'}}}</script><script src="/vr/oyunlar.js"></script><script src="/vr/indir.js"></script></body></html>

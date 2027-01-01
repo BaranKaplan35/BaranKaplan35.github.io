@@ -1,0 +1,34 @@
+<svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg">
+<title>Yetişir miyim? İzmir’de evden çıkma vaktini söyleyen uygulama</title>
+<defs>
+ <linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#fff3c9"/><stop offset="1" stop-color="#ffd46f"/></linearGradient>
+ <linearGradient id="kasa" x2=".42" y2="1"><stop stop-color="#2c5078"/><stop offset="1" stop-color="#14283f"/></linearGradient>
+</defs>
+<path fill="url(#bg)" d="M-60-60h640v460H-60z"/>
+<circle cx="120" cy="112" r="58" fill="#fffbe9"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M18 78h86m-70-9q7-9 19-7c3-21 31-23 39-6m318 2h92m-68-9q8-10 19-7c3-20 30-22 37-5" stroke="#fffdf3" stroke-width="3.4"/>
+ <path d="m70 34q10-1 14 6 3-9 12-10m290 74q9-3 14 4 2-9 11-10" stroke="#17324d" stroke-width="3"/>
+</g>
+<path d="M-10 262q32-10 64 0t64 0 64 0 64 0 64 0 64 0 64 0 64 0 64 0v90H-10z" fill="#6cc3d8"/>
+<path d="M-10 286q32-10 64 0t64 0 64 0 64 0 64 0 64 0 64 0 64 0 64 0v70H-10z" fill="#3fa3bf"/>
+<g stroke="#17324d" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M384 206h20v-24h16v24h28l12 24H372z" fill="#fff"/><path d="M404 182v-12h16v12" fill="#e8553c"/>
+ <path d="M352 232h146l-20 42H374z" fill="#17324d"/><path d="M360 244h130" stroke="#ffd46f"/>
+ <path d="M386 218h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1" stroke-width="7" stroke="#2a8fb0"/>
+ <path d="M412 158q-6-9 4-15t4-15" fill="none" stroke="#fffdf3" stroke-width="5"/>
+ <path d="M58 300V176" stroke-width="7"/><rect x="28" y="140" width="62" height="46" rx="11" fill="#1f5fd0"/>
+ <rect x="42" y="150" width="34" height="23" rx="5" fill="#fff" stroke="none"/><path d="M43 163h32" stroke-width="2.6"/><path d="M50 177h.1m18 0h.1" stroke="#fff" stroke-width="7"/>
+</g>
+<g transform="rotate(-7 258 190)">
+ <rect x="150" y="38" width="222" height="400" rx="34" fill="#a66f12" opacity=".18"/>
+ <rect x="152" y="28" width="216" height="400" rx="34" fill="url(#kasa)" stroke="#14283f" stroke-width="3"/>
+ <rect x="163" y="39" width="194" height="380" rx="25" fill="#0e7c4c"/><path d="M163 250h194v169H163z" fill="#fff"/>
+ <rect x="232" y="46" width="56" height="13" rx="7" fill="#14283f"/>
+ <g font-family="Arial Narrow, Arial, sans-serif" font-weight="bold" fill="#fff"><text x="180" y="86" font-size="14" font-weight="normal">Konak’tan Karşıyaka’ya</text><text x="179" y="124" font-size="37" textLength="118" lengthAdjust="spacingAndGlyphs">12 dk</text><text x="179" y="160" font-size="37" textLength="162" lengthAdjust="spacingAndGlyphs">sonra çık</text></g>
+ <rect x="174" y="176" width="172" height="62" rx="8" fill="#171717"/><path d="M174 184q0-8 8-8v31h-8z" fill="#ffad33"/><g font-family="Courier New, monospace" font-weight="bold" fill="#ffad33"><text x="182" y="199" font-size="18">12.12</text><text x="243" y="199" font-size="13">VAPUR</text><text x="294" y="199" font-size="15">12.37</text></g><g font-family="Courier New, monospace" font-weight="bold" fill="#ffad33"><text x="182" y="228" font-size="18">12.42</text><text x="243" y="228" font-size="13">VAPUR</text><text x="294" y="228" font-size="15">13.07</text></g>
+ <rect x="180" y="264" width="160" height="34" rx="9" fill="#17324d"/><text x="260" y="286" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#fff">Vakti gelince uyar</text>
+ <path d="M192 318v60" stroke="#17324d" stroke-width="4" stroke-dasharray="1 9" stroke-linecap="round"/><rect x="184" y="310" width="16" height="16" rx="4" fill="#ffad33" stroke="#17324d" stroke-width="3"/><path d="M214 318h84" stroke="#cfd8e3" stroke-width="7" stroke-linecap="round"/>
+</g>
+<g transform="translate(398 92)" stroke="#17324d" stroke-width="4" stroke-linecap="round"><circle r="33" fill="#fff"/><path d="M0-17V0l12 8" fill="none"/><path d="M-22-33-31-25M22-33l9 8" /></g>
+</svg>

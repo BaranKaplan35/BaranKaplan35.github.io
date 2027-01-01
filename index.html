@@ -1,229 +1,217 @@
 <!doctype html>
-<html lang="tr" data-theme="light" data-kok="" data-sayfa="ana">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Baran Kaplan: yazılım, yapay zekâ ve donanım</title>
-  <meta name="description" content="Teknik lisede bilişim okuyorum. Devre kuruyorum, içine yapay zekâ koyuyorum, oyun yapıyorum.">
-  <meta name="theme-color" content="#FFFFFF">
-  <link rel="canonical" href="https://barankaplan35.github.io/">
-  <meta property="og:title" content="Baran Kaplan: yazılım, yapay zekâ ve donanım">
-  <meta property="og:description" content="Teknik lisede bilişim okuyorum. Devre kuruyorum, içine yapay zekâ koyuyorum, oyun yapıyorum.">
-  <meta property="og:image" content="https://barankaplan35.github.io/img/og-baran.png">
-  <meta property="og:url" content="https://barankaplan35.github.io/">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="img/bk.png">
-  <link rel="apple-touch-icon" href="img/bk.png">
-  <link rel="preload" href="font/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script>
-    (function () {
-      try {
-        var savedTheme = localStorage.getItem('bk_theme');
-        if (savedTheme === 'dark' || savedTheme === 'light') {
-          document.documentElement.setAttribute('data-theme', savedTheme);
-        }
-        var savedLang = localStorage.getItem('bk_lang');
-        if (savedLang === 'en' || savedLang === 'tr') {
-          document.documentElement.setAttribute('lang', savedLang);
-        }
-      } catch (e) {}
-    })();
-  </script>
-  <link rel="stylesheet" href="styles.css?v=10">
-</head>
-<body>
-  <a class="skip-link" href="#main" data-i18n="skip">İçeriğe geç</a>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baran Kaplan — Yazılım, yapay zekâ ve donanım</title><meta name="description" content="İzmir’de geliştirdiğim yazılımlar, robotik projelerim ve Raintiger Studio oyunları.">
+<meta property="og:title" content="Baran Kaplan — Yazılım, yapay zekâ ve donanım"><meta property="og:description" content="İzmir’de geliştirdiğim yazılımlar, robotik projelerim ve Raintiger Studio oyunları."><meta property="og:type" content="website"><link rel="canonical" href="https://barankaplan35.github.io/"><meta property="og:image" content="https://barankaplan35.github.io/img/og-baran.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/bk/assets/bk.svg">
+<link rel="preload" href="/bk/assets/display.woff" as="font" type="font/woff" crossorigin>
+<script>try{let theme=localStorage.getItem('baran-tema'),hr=Number(new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',hourCycle:'h23'}).format(new Date()));document.documentElement.classList.toggle('dark',theme?theme==='koyu':hr>=20||hr<7)}catch{}</script>
+<link rel="stylesheet" href="/bk/style.css"><link rel="stylesheet" href="/bk/pages.css">
+<link rel="stylesheet" href="/bk/kaptorix.css">
+<script src="/bk/main.js" defer></script><script type="module" src="/bk/ask.js?v=6"></script></head>
+<body id="bas" class="home"><svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 14A9 9 0 0 1 10 3.1 9 9 0 1 0 20.9 14Z"/></symbol>
+ <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+ <symbol id="envelope" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 8 6a2 2 0 0 0 2 0l8-6"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+ <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.3"/><rect x="14" y="3" width="7" height="7" rx="1.3"/><rect x="3" y="14" width="7" height="7" rx="1.3"/><rect x="14" y="14" width="7" height="7" rx="1.3"/></symbol>
+ <symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M5 4a2 2 0 0 1 2-2h7l5 5v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zm9-2v6h5M9 12h6m-6 4h4"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M2 18V6a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Zm1-8h18"/></symbol>
+<symbol id="mic" viewBox="0 0 24 24"><path d="M2 11v3m4-6v9m4-14v18m4-16v14m4-10v7m4-6v4" stroke-width="2.25"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="copyIcon" viewBox="0 0 24 24"><rect x="7" y="7" width="14" height="14" rx="3"/><path d="M16 4a2 2 0 0 0-2-2H5a3 3 0 0 0-3 3v9q0 2 2 2"/></symbol>
+<symbol id="circuit" viewBox="0 0 40 40"><rect x="8" y="8" width="24" height="24" rx="3" fill="var(--ice)"/><path d="M13 3v5m7-5v5m7-5v5M13 32v5m7-5v5m7-5v5M3 13h5m-5 7h5m-5 7h5m24-14h5m-5 7h5m-5 7h5"/><rect x="14" y="14" width="12" height="12" rx="2" fill="var(--paper)"/></symbol>
+<symbol id="bot" viewBox="0 0 40 40"><path d="M20 11V6M5 19H2v8h4m28-8h4v8h-4"/><rect x="5" y="11" width="30" height="23" rx="8" fill="var(--ice)"/><circle cx="20" cy="5" r="2.5" fill="var(--paper)"/><rect x="9" y="15" width="22" height="14" rx="5" fill="var(--paper)"/><path d="M15 20v3m10-3v3m-7 2q2 2 4 0"/></symbol>
+<symbol id="town" viewBox="0 0 40 40"><path d="M4 35V16l10-7 10 7v19ZM24 35V18h12v17Z" fill="var(--ice)"/><path d="M2 17 14 8l12 9m1-7h9v8m-5-8V5M10 18v3m8-3v3m12 2h1m-1 5h1M11 35v-8h6v8M2 35h36"/></symbol>
+<symbol id="court" viewBox="0 0 40 40"><path d="M3 13 20 4l17 9v3H3zm1 18h32v4H4z" fill="var(--ice)"/><path d="M7 17v14m5-14v14m6-14v14m5-14v14m5-14v14m5-14v14M2 35h36m-19-24h2"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="currentColor"/></symbol>
+<symbol id="shrink" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+<symbol id="north" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="M4 13l5 5L20 6" stroke-width="2.5"/></symbol>
+</defs>
+</svg><a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="bar wrap">
+ <a class="logo" href="/" aria-label="Baran Kaplan ana sayfa"><img src="/bk/assets/bk.svg" width="51" height="31" alt="bk."></a>
+ <nav id="menu" aria-label="Ana menü">
+<a href="/" aria-current="page">Ana sayfa</a>
+<a href="/projeler/">Projeler</a>
+<a href="/studio/">Raintiger Studio</a>
+<a href="/hakkimda/">Hakkımda</a>
+<a href="/iletisim/">İletişim</a>
+<span class="navslide" aria-hidden="true"></span> </nav>
+ <div class="utilities">
+   <a class="contact" href="/cv/"><svg aria-hidden="true"><use href="#file"/></svg> CV</a>
+   <button id="theme" aria-label="Koyu temaya geç" title="Koyu temaya geç"><svg aria-hidden="true"><use href="#moon"/></svg></button>
+   <button id="toggle" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç"><svg aria-hidden="true"><use href="#bars"/></svg></button>
+ </div>
+</header>
+<main class="wrap" id="icerik"><div class="intro">
+<div class="hello">
+<div class="location"><svg aria-hidden="true"><use href="#pin"/></svg>İzmir, Türkiye <span></span> <time id="time" aria-label="İzmir saati"></time></div>
+<h1>Baran Kaplan<span>.</span></h1><div class="specialty" aria-label="Yazılım, yapay zekâ ve donanım"><span aria-hidden="true">Yazılım geliştiriyorum.</span></div>
+<p>Aliağa Robotik’te bilişim stajyeriyim. Raintiger Studio’nun kurucusuyum.</p>
+<div class="intro-actions"><a class="primary" href="/projeler/"><svg aria-hidden="true"><use href="#folder"/></svg>Projelerimi gör</a><a class="ask" href="/hakkimda/">Hikâyemi oku <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+</div>
+<svg class="scene" role="img" aria-labelledby="sehir" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 560 320">
+<title id="sehir">Konak Saat Kulesi ve İzmir Körfezi'nde vapur</title>
+<defs><radialGradient id="moonlit"><stop stop-color="#f7c976" stop-opacity=".26"/><stop offset="1" stop-color="#ffcb7d" stop-opacity="0"/></radialGradient>
+ <g id="gull" class="a" stroke-width="2.5"><path d="M0 0 Q9 -2 14 6 Q15 -3 25 -6" /></g>
+ <g id="arc"><path class="c" d="M-9 0v-24q0-6 9-13 9 7 9 13V0Z"/><path d="M-5 0v-23q0-6 6-10M-10-18h4m12 0h4"/></g>
+ <g id="gazebo" class="a">
+ <path class="b" d="M-15 0v-29h30V0m-30-27h30m-26 1V0m22-26V0"/>
+ <path class="b" d="M-14-32q1-10 14-14 13 4 14 14z"/><path class="c" d="M0-46q7 6 6 14h8Q13-41 0-46"/>
+ <path d="M0-46v-6m-2 3h4M-11-9v-6q0-5 4-6l7-4 7 4q4 1 4 6v6M-16-22h6m20 0h6M-16-5h6m20 0h6"/>
+ <path class="c" d="M-18-33h36v5h-36zM-17-3h34v3h-34z"/>
+ <path d="M-8-8H8l-3 3h-10zM0-9v-5m-3 1h6"/>
+ </g>
+ <g id="palm" class="a">
+ <path class="c" d="M-4 0Q4-43 0-91q7 40 3 91z"/>
+ <path class="e" d="m-2-7 5-2m-4-8 5-2m-4-8 4-2m-3-8 3-1m-3-9 3-2m-3-8 3-1m-3-9 2-1"/>
+ <g transform="translate(0 -87)">
+ <path class="d" d="M0 0Q-22-15-42 1Q-24-23-2-6Q-16-29-36-21Q-15-36 2-9Q-5-28 5-38Q2-21 6-10Q19-32 35-21Q17-22 8-4Q28-18 41 1Q26-10 5 1Q32 0 28 26Q22 6 5 5Q18 15 9 31Q11 13 1 6Q-14 11-14 31Q-22 13-4 4Q-25 7-30 24Q-31 5 0 0Z"/>
+ <path d="M1-5q-3-20-20-27m22 26q5-22 19-25M1 2q-15-6-29 6m30-7q22-4 33 10M1 0q17 1 20 15"/>
+ </g></g>
+ <pattern id="ports" width="10" height="9" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="6" height="7" rx="1" stroke="none" fill="var(--port)"/></pattern>
+ <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" stroke="none" fill="#6c95fe"/></pattern>
+</defs>
+<g class="a">
+<g class="night" fill="#ffda87" stroke="none">
+  <circle cx="175" cy="101" r="55" fill="url(#moonlit)"/>
+  <path d="M177 72a27 27 0 1 0 23 40 26 26 0 0 1-23-40" fill="#ffdf9b"/>
+  <g id="glints"><defs><path id="shine" d="m0-6 1.3 4.7L6 0 1.3 1.3 0 6l-1.3-4.7L-6 0l4.7-1.3Z"/></defs>
+   <use href="#shine" x="253" y="76"/><use href="#shine" x="76" y="94"/>
+   <use href="#shine" x="411" y="45"/><use href="#shine" x="142" y="51"/><use href="#shine" x="220" y="143"/>
+   <use href="#shine" x="500" y="129"/></g>
+  <g fill="#c6dbff"><circle cx="98" cy="68" r="1.45"/><circle cx="119" cy="106" r="1.45"/><circle cx="56" cy="112" r="1.45"/><circle cx="262" cy="117" r="1.45"/><circle cx="291" cy="39" r="1.45"/><circle cx="211" cy="44" r="1.45"/><circle cx="219" cy="94" r="1.45"/><circle cx="389" cy="97" r="1.45"/><circle cx="429" cy="69" r="1.45"/><circle cx="283" cy="153" r="1.45"/><circle cx="413" cy="153" r="1.45"/><circle cx="540" cy="175" r="1.45"/><circle cx="476" cy="64" r="1.45"/><circle cx="463" cy="33" r="1.45"/><circle cx="282" cy="89" r="1.45"/><circle cx="172" cy="142" r="1.45"/><circle cx="134" cy="165" r="1.45"/><circle cx="38" cy="167" r="1.45"/></g></g>
+<circle class="daylight" cx="201" cy="177" r="49" fill="#d7e6ff" stroke="none"/>
+<path d="M9 231Q34 223 48 222L83 206l21 1 24-11 19 3 43-18 12 4 15-2 27 14 19-2 15 3 21-9 35 5 50-13 65 8 32 11 17-2 33 15 15 2v32H9Z" class="f" stroke="none"/>
+<path d="M38 225l45-19 21 1 24-11 19 3 43-18 12 4 15-2 27 14 19-2 15 3 21-9 24 4m90-6 35 3 31 11 15-2 43 17" stroke="#8aafff" class="e"/>
+<path stroke="#80a7fe" class="e" d="M62 228h45l41-18 12 1 25-11 34 3 9 4 32 1 21 4 52-13m110 13 33-2 37 9"/>
+<path d="M20 146h104m-87-6h-7m8 0c5-7 13-9 20-7 2-21 32-23 38-3 12-3 22 2 25 10h16m8 6h10M400 109h105m-96-6h8c3-8 9-10 15-8 5-20 34-21 40 1 10-3 16 6 16 6h6M76 89h32m8 0h10" stroke="#90b3ff" class="e"/>
+<g class="birds"><use xlink:href="#gull" transform="translate(183 76) rotate(-8) scale(1.16)"/><use xlink:href="#gull" transform="translate(236 52) rotate(10) scale(.75)"/><use xlink:href="#gull" transform="translate(251 98) rotate(26) scale(.62)"/><use xlink:href="#gull" transform="translate(402 57) rotate(10) scale(.7)"/><use xlink:href="#gull" transform="translate(75 173) scale(.5)"/></g>
+<!-- shoreline -->
+<g class="e" stroke="#608ffc">
+<path class="b" d="M12 243h28v-5h10v-6h14v7h9v-4h12v-7h13v5h17v6h16v-9h10v-5h16v8h6v-15h10v13h12v-9h10v3h21v6h9v-12h14v-4h9v13h10v-8h11v-19h9v10h8v13h16v-11h11v28h114v-19h22v-5h10v-9h15v12h12v-7h13v12h9v-5h12v13h17"/>
+<path d="M29 248h248M40 252h46m128 0h82m-104-11h108M224 236h11m11-1h30m-43-11v2m41-19v11m-2 10v7m-10-9v4m-94-6v5m295-4h55m-49-13v3m-6-3v3m28 2v3m-262 7v-3"/>
+</g>
+<path class="c" stroke="none" d="M38 265h408l-46 9-149 6-40 9-138-10z"/>
+<path d="M4 262h34m-12 6h52m-29 7h42m38 9h72m17 7h-39m56-7h56m-91-16h21m-11 6h61m-15-13h44m-157 37h23m-70-7h39m-64-5h15m145 12h18m-24-21h15m-110-8h55m-86 7h48m27 0h17M17 257h48m128 0h46" class="e"/>
+<g class="night" stroke="#ffd685" stroke-width="1.9"><path d="M45 241h2m126-5h3m16-6h5m13 4h7m14-9h2m-1 6h2m47 1h3m-33-3h3m214-7h3m-5 7h3m29-9h3m19 8h2M68 264h19m4 6h14m13-5h8m47-1h27m-56 7h13m8 3h17m-55 8h16m177-15h13m28 5h11m-12 6h8"/></g>
+<g class="cruise">
+<g class="boat">
+<path class="b" d="M43 236h17l9-16h13v-14h36v5h45v9h21l8 13 25 1-16 19H57Z"/>
+<path class="c" d="M44 235h99l76-4-11 15-9 9H65l-10-5z"/>
+<path class="d" d="M53 246l154-2-8 10H65Z"/>
+<path class="b" d="M72 220h128l-10 14-131 1zM76 205h96l8 13H76zM143 193h27v12h-27z"/>
+<path d="M74 218h120m-120-13h104m-37-13h33m-11 0v-23m-9 10h17m-22 13v-7m-56 15v-26m-7 8h15m-7-7 46 29m-60 0 13-30M164 172l27 44m-30-45-40 31" class="e"/>
+<path class="d" d="m94 173 12-3v7l-12-1zm20 31-4-18h14l4 18z"/>
+<path d="M111 191h14" stroke="white"/>
+<path fill="url(#ports)" stroke="none" d="M81 208h90v8H81zM70 225h118v8H70zM144 196h23v7h-23z"/>
+<circle class="b" cx="73" cy="240" r="4"/><circle class="b" cx="172" cy="240" r="4"/><path d="M56 257h147m-127 5h99m9 0h20"/>
+</g>
+</g>
+<path class="b" d="M234 251h311v17H252Z" stroke="none"/>
+<use xlink:href="#palm" transform="translate(446 253) scale(1.07)"/><use xlink:href="#palm" transform="translate(494 253) scale(.66)"/><use xlink:href="#palm" transform="translate(277 253) scale(.56)"/>
+<path d="M239 252h294m-302 5h313m-293 7h271m-229 5h199m-166 9h49m20-1h62m-123 8h29m46 2h28M267 245h27m109 0h41m8 0h30m-71-8h39m-24 2v13m37-7v7m-205-14v14" class="e"/>
+<!-- Clock tower -->
+<g transform="translate(351 251)">
+<path class="b" d="M-44-1v-9h11v-42h8v-59h4v-28h-6v-7h5v-40h6v-22h32v22h6v40h5v7h-6v28h4v59h8v42h11v9z"/>
+<path class="c" stroke="none" d="M8-207h7v22h6v46h-4v32h7v55h-11v-53H8ZM-19-104h33v5h-33zM-23-137h44v6h-44z"/>
+<path class="b" d="M-20-205q3-13 20-15 17 2 20 15zM0-220v-12m-3 7h6"/>
+<path d="M-6-206q0-9 6-13 6 4 6 13M-20-204h40M-18-186h36M-26-184h52v4h-52zM-19-203v18m38-18v18"/>
+<path d="M-10-188v-8q0-4 4-4t4 4v8zm12 0v-8q0-4 4-4t4 4v8Z" class="lit"/>
+<path class="b" d="M-23-177h46v31h-46z"/>
+<circle cx="0" cy="-162" r="13" class="c"/><circle cx="0" cy="-162" r="10.5" class="dial"/>
+<g transform="translate(0 -162)" stroke="var(--ink)"><path id="hour" d="M0 0V-5.4" stroke-width="2.5"/><path id="minute" d="M0 0V-8"/></g>
+<path d="M-17-174v25m34-25v25M-27-142h54m-53 5h52m-46 2v25m40-25v25"/>
+<path d="M-14-114v-11q0-5 4-7 5 2 5 7v11zm19 0v-11q0-5 5-7 4 2 4 7v11z" class="c"/>
+<path class="b" d="M-28-111h56v6h-56zm-2 53h60v7h-60z"/>
+<path d="M-20-105v46m6-46v46m28-46v46m6-46v46m-40-38h6m-6 30h6m28-30h6m-6 30h6"/>
+<path d="M-12-103h24v43h-24z" stroke="none" fill="url(#dots)"/>
+<path class="b" d="M0-97l10 15-10 15-10-15Z"/><path d="M0-89l4 7-4 7-4-7Z" class="c"/>
+<use xlink:href="#arc" transform="translate(0 -3) scale(1.27 1.2)"/>
+<path d="M-39-50h78m-78 4h78m-59 0v41m40-41v41m-16-11v12M-60 0H60"/>
+<use xlink:href="#gazebo" transform="translate(-36 -1)"/><use xlink:href="#gazebo" transform="translate(36 -1)"/>
+<path d="M-58 0H58v5H-58Z" class="c"/>
+</g>
+<path d="M246 262h248m-200 11h68m23-1h46m-72 8h29m-45 12h19" />
+</g></svg>
 
-  <header class="site-header" id="siteHeader">
-    <div class="container header-inner">
-      <a class="brand" href="./">
-        <span>Baran Kaplan</span>
-      </a>
-
-      <nav class="site-nav" id="siteNav" aria-label="Ana menü">
-        <a href="projeler/" data-i18n="navProjects">Projeler</a>
-        <a href="vr/" data-i18n="navVr">VR</a>
-        <a href="hakkimda/" data-i18n="navAbout">Hakkımda</a>
-        <a href="kaptorix/" data-i18n="navKaptorix">KAPTORIX’e sor</a>
-        <a href="#iletisim" data-i18n="navContact">İletişim</a>
-      </nav>
-
-      <div class="header-actions">
-        <div class="lang-switch" role="group" aria-label="Dil seçimi">
-          <button type="button" class="lang-btn" data-lang="tr" aria-pressed="true">TR</button>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-        </div>
-
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="Temayı değiştir" title="Temayı değiştir">
-          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
-
-        <button type="button" class="btn btn-sm btn-primary header-cv-btn" data-open-cv><span data-i18n="navCv">CV</span></button>
-
-        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Menüyü aç">
-          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-            <line x1="4" y1="7" x2="20" y2="7"></line>
-            <line x1="4" y1="12" x2="20" y2="12"></line>
-            <line x1="4" y1="17" x2="20" y2="17"></line>
-          </svg>
-          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-            <path d="M18 6 6 18"></path>
-            <path d="m6 6 12 12"></path>
-          </svg>
-        </button>
-      </div>
-    </div>
-
-    <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <div class="container mobile-drawer-inner">
-        <a href="projeler/" data-i18n="navProjects" data-mobile-link>Projeler</a>
-        <a href="vr/" data-i18n="navVr" data-mobile-link>VR</a>
-        <a href="hakkimda/" data-i18n="navAbout" data-mobile-link>Hakkımda</a>
-        <a href="kaptorix/" data-i18n="navKaptorix" data-mobile-link>KAPTORIX’e sor</a>
-        <a href="#iletisim" data-i18n="navContact" data-mobile-link>İletişim</a>
-        <div class="mobile-drawer-footer">
-          <button type="button" class="btn btn-primary btn-block" data-open-cv data-mobile-link data-i18n="heroCvBtn">CV’mi aç</button>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero" id="giris">
-      <div class="container hero-layout">
-        <h1 class="hero-title">Baran Kaplan</h1>
-
-        <div class="hero-metin">
-          <p class="hero-role" data-i18n="heroRole">Yapay zekâ, yazılım ve gömülü sistem geliştiricisi</p>
-          <p class="hero-summary" data-i18n="heroSummary">Teknik lisede bilişim okuyorum, Aliağa Robotik’te stajdayım. Devre kuruyorum, içine yapay zekâ koyuyorum, oyun yapıyorum.</p>
-
-          <div class="hero-actions">
-            <a href="projeler/" class="btn btn-acik" data-i18n="heroProjectsBtn">Projelerimi gör</a>
-            <button type="button" class="btn btn-cizgi" data-open-cv data-i18n="heroCvBtn">CV’mi aç</button>
-          </div>
-        </div>
-
-        <figure class="okuma">
-          <div class="okuma-pano">
-            <div class="okuma-ilan" lang="tr">
-              <b>Servis Şoförü</b>
-              <p>Personel servisinde çalışacak, en az <mark style="--i:0">3</mark> yıl <mark style="--i:0">deneyimli</mark> şoför aranıyor.</p>
-              <p><mark style="--i:1">D</mark> sınıfı ehliyet, SRC 2 ve psikoteknik belgesi şarttır.</p>
-              <p><mark style="--i:2">55</mark> yaşını aşmamış olmalı.</p>
-              <p>Hafta içi çalışılır, <mark style="--i:3">hafta sonu</mark> tatildir.</p>
-              <p><mark style="--i:4">Yemek</mark> kartı verilir.</p>
-            </div>
-            <dl class="okuma-sonuc">
-              <div style="--i:0"><dt data-i18n="okDeneyim">Deneyim</dt><dd data-i18n="okDeneyimV">En az 3 yıl</dd></div>
-              <div style="--i:1"><dt data-i18n="okEhliyet">Ehliyet</dt><dd data-i18n="okEhliyetV">D sınıfı</dd></div>
-              <div style="--i:2"><dt data-i18n="okYas">Yaş</dt><dd data-i18n="okYasV">En fazla 55</dd></div>
-              <div style="--i:3"><dt data-i18n="okTatil">Tatil</dt><dd data-i18n="okTatilV">Hafta sonu</dd></div>
-              <div style="--i:4"><dt data-i18n="okYemek">Yemek</dt><dd data-i18n="okYemekV">Var</dd></div>
-            </dl>
-          </div>
-          <figcaption><span data-i18n="okAlt">Kendi eğittiğim model Küçük Okur, iş ilanını böyle okuyor.</span> <a href="okur/" data-i18n="okLink">Kendi ilanınla dene</a></figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="section" id="one-cikan">
-      <div class="container">
-        <div class="section-header section-header-row">
-          <h2 class="section-title" data-i18n="homeTitle">En çok emek verdiklerim</h2>
-          <a href="projeler/" class="yazi-link" data-i18n="homeAll">Bütün projeler</a>
-        </div>
-        <div class="uclu" id="homeProjects"></div>
-      </div>
-    </section>
-
-    <section class="section-studio" id="oyunlar">
-      <div class="container studio-kisa">
-        <div class="studio-ad">
-          <img src="img/kaplan.png" alt="" width="68" height="64">
-          <div>
-            <h2 class="studio-title">Raintiger Studio</h2>
-            <p class="studio-subtitle" data-i18n="studioSubtitle">Kurduğum oyun stüdyosu. Sırada üç mobil oyun var.</p>
-            <a href="https://raintigerstudio.com" target="_blank" rel="noopener noreferrer" class="btn btn-studio" data-i18n="studioBtn">Stüdyonun sitesi</a>
-          </div>
-        </div>
-        <div class="games-grid" id="gamesGrid"></div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer" id="iletisim">
-    <div class="container">
-      <div class="contact-card">
-        <div>
-          <h2 class="contact-title" data-i18n="contactTitle">Bana yaz</h2>
-          <p class="contact-subtitle" data-i18n="contactSubtitle">Staj, junior yazılım ya da yapay zekâ işi, ortak proje: hepsi için mail atabilirsin.</p>
-          <a href="mailto:raintigerstudio@gmail.com" class="contact-email-link">raintigerstudio@gmail.com</a>
-        </div>
-        <div class="contact-actions">
-          <button type="button" class="btn btn-primary" data-copy-email id="copyEmailBtn"><span data-i18n="copyEmail">Adresi kopyala</span></button>
-          <a href="https://www.linkedin.com/in/baran-kaplan-b8147544a/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
-          <a href="https://github.com/BaranKaplan35" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-        </div>
-      </div>
-      <p class="footer-copy" data-i18n="footerCopy">© 2026 Baran Kaplan, İzmir</p>
-    </div>
-  </footer>
-
-  <!-- Case Study Modal -->
-  <dialog class="modal case-modal" id="projectModal" aria-labelledby="pmTitle">
-    <div class="modal-surface">
-      <header class="modal-header">
-        <div class="modal-header-title">
-          <h3 id="pmTitle"></h3>
-          <div class="modal-badges" id="pmBadges"></div>
-        </div>
-        <button type="button" class="modal-close" id="pmClose" aria-label="Kapat">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-        </button>
-      </header>
-
-      <div class="modal-body" id="pmBody"></div>
-
-      <footer class="modal-footer" id="pmFooter"></footer>
-    </div>
-  </dialog>
-
-  <!-- Printable A4 Executive CV Modal -->
-  <dialog class="modal cv-modal" id="cvModal" aria-labelledby="cvModalTitle">
-    <div class="modal-surface cv-modal-surface">
-      <header class="modal-header cv-toolbar">
-        <div class="modal-header-title">
-          <h3 id="cvModalTitle" data-i18n="cvModalTitle">CV</h3>
-        </div>
-        <div class="cv-toolbar-actions">
-          <button type="button" class="btn btn-primary btn-sm" id="printCvBtn"><span data-i18n="printPdfBtn">PDF indir</span>
-          </button>
-          <button type="button" class="modal-close" id="cvClose" aria-label="Kapat">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-          </button>
-        </div>
-      </header>
-
-      <div class="cv-modal-scroll">
-        <article class="cv-sheet" id="cvSheet"></article>
-      </div>
-    </div>
-  </dialog>
-
-  <!-- Dedicated Print Mirror (visible only in @media print) -->
-  <div class="print-root" id="printRoot" aria-hidden="true"></div>
-
-  <!-- Toast -->
-  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-
-  <script src="data.js?v=28"></script>
-  <script src="app.js?v=15"></script>
-</body>
-</html>
+</div>
+<section id="projeler"><div class="section-head"><h2>Öne çıkan projeler</h2><a class="inline" href="/projeler/">Tüm projeler<svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+<div id="projects"><a href="/projeler/ders-kutuphanesi/" class="project" data-categories="uygulama"><span class="art ders" aria-hidden="true"><span class="snap"><img src="/bk/assets/ders.webp" width="1157" height="1536" alt=""></span>
+ <svg viewBox="0 0 520 340" class="accents">
+  <path stroke="white" stroke-width="9" d="M49 76 25 64m37-3L47 36M78 50 76 23m391 247 24 8m-34 7 15 20m-33-13 2 25"/>
+ </svg></span>
+      <span class="legend"><strong>Ders Kütüphanesi</strong><span>24 bilgisayarda çalışan çevrimdışı ders arşivi.</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/projeler/cirak/" class="project" data-categories="uygulama yapay"><span class="art isim" aria-hidden="true"><img width="520" height="340" src="/bk/assets/cirak.svg" alt=""></span>
+      <span class="legend"><strong>Çırak</strong><span>Windows’u Türkçe konuşarak kullanma programı. Microsoft Store’da.</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/projeler/yetisir-miyim/" class="project" data-categories="uygulama yapay"><span class="art isim" aria-hidden="true"><img width="520" height="340" src="/bk/assets/yetisir.svg" alt=""></span>
+      <span class="legend"><strong>Yetişir miyim?</strong><span>İzmir’de evden kaçta çıkacağını hesaplayan uygulama.</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/projeler/kucuk-okur/" class="project" data-categories="yapay"><span class="art okur" aria-hidden="true"><img width="520" height="340" src="/bk/assets/okur.svg" alt=""></span>
+      <span class="legend"><strong>Küçük Okur</strong><span>Türkçe iş ilanlarındaki şartları ayıklayan yapay zekâ modelim.</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/projeler/guzel-isim/" class="project" data-categories="uygulama yapay"><span class="art isim" aria-hidden="true"><img width="520" height="340" src="/bk/assets/isim.svg" alt=""></span>
+      <span class="legend"><strong>Güzel İşim</strong><span>Hangi ilanlara neden uygun olduğunu gösteren Android uygulaması.</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/projeler/devre-doktoru/" class="project" data-categories="donanim"><span class="art" aria-hidden="true"><img alt="" src="/bk/assets/devre.jpg" loading="lazy"></span>
+      <span class="legend"><strong>Devre Doktoru</strong><span>Öğrencilerin kurduğu devrede bağlantı hatalarını arayan deney kartı.</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a></div></section></main>
+<footer class="wrap"><a href="/">© Baran Kaplan</a><a class="inline" href="/kaptorix/">KAPTORIX’e sor<svg aria-hidden="true"><use href="#mic"/></svg></a><a href="/iletisim/">İletişim</a><a href="#bas">Başa dön ↑</a></footer>
+<div class="notice" role="status"></div>
+<a id="kx-launch" href="/kaptorix/" aria-label="KAPTORIX’e sor" aria-haspopup="dialog" aria-controls="kx-pop" aria-expanded="false"><span class="kx-orb" aria-hidden="true">
+ <svg viewBox="0 0 56 56" focusable="false">
+  <g class="kx-swing">
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(-30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="12" ry="22" transform="rotate(-23 28 28)"/>
+   <g fill="currentColor" stroke="none"><circle cx="10.8" cy="13.7" r="2.45"/><circle cx="47" cy="16.7" r="2.65"/><circle cx="26" cy="45" r="2.1"/></g>
+  </g>
+ </svg>
+</span>
+<span class="kx-name">KAPTORIX’e sor</span></a>
+<dialog id="kx-pop" aria-labelledby="kx-title"><div class="kx-shell">
+ <div class="kx-head">
+  <span class="kx-orb" aria-hidden="true">
+ <svg viewBox="0 0 56 56" focusable="false">
+  <g class="kx-swing">
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(-30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="12" ry="22" transform="rotate(-23 28 28)"/>
+   <g fill="currentColor" stroke="none"><circle cx="10.8" cy="13.7" r="2.45"/><circle cx="47" cy="16.7" r="2.65"/><circle cx="26" cy="45" r="2.1"/></g>
+  </g>
+ </svg>
+</span>
+  <div><strong id="kx-title">KAPTORIX</strong><span>Portföy asistanı</span></div>
+  <button type="button" class="kx-icon kx-reset" aria-label="Yeni sohbet" title="Yeni sohbet" hidden>
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12v6a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3h6M14 5l5 5M9 15l.9-4L18 2.9A2.2 2.2 0 0 1 21.1 6L13 14.1Z"/></svg>
+  </button>
+<a class="kx-icon" href="/kaptorix/" title="Sohbeti tam sayfada aç" aria-label="Sohbeti tam sayfada aç">
+     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+    </a>
+    <button type="button" class="kx-icon kx-close" aria-label="Sohbeti kapat" title="Sohbeti kapat" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+ </div>
+ <div class="kx-scroll" tabindex="0" aria-label="Sohbet geçmişi" role="region">
+  <div class="kx-welcome">
+   <strong>Merhaba! Ben KAPTORIX.</strong>
+   <p>Baran hakkında neyi merak ediyorsun?</p>
+  </div>
+  <div class="kx-log" role="log" aria-live="polite" aria-label="Mesajlar" aria-relevant="additions"></div>
+  <div class="kx-starters" role="group" aria-label="Örnek sorular"></div>
+ </div>
+ <div class="kx-compose">
+  <form class="kx-form">
+   <input name="soru" type="text" placeholder="Bir soru yaz…" aria-label="KAPTORIX’e sor" aria-describedby="kx-privacy" maxlength="320" autocomplete="off" enterkeyhint="send" required>
+   <button class="kx-submit" type="submit" aria-label="Gönder" title="Gönder">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3.3 10.1 16.6-7.2c.9-.4 1.5.3 1.2 1.2l-7.2 16.6c-.4.9-1.4.9-1.8-.1l-2.2-6.5-6.5-2.2c-1-.4-1-1.4-.1-1.8Z"/><path d="m10 14 6-6"/></svg>
+   </button>
+  </form>
+  <small id="kx-privacy">Sık sorulan soruları cihazında yanıtlarım. Diğer soruları KAPTORIX sunucusuna iletirim.</small>
+ </div>
+</div>
+</dialog></body></html>

@@ -1,193 +1,136 @@
 <!doctype html>
-<html lang="tr" data-theme="light" data-kok="../" data-sayfa="projeler">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projeler, Baran Kaplan</title>
-  <meta name="description" content="Kendi eğittiğim yapay zekâ modeli, 24 bilgisayarda kullanılan ders uygulaması, iş ilanı uygulaması ve diğer projelerim.">
-  <meta name="theme-color" content="#FFFFFF">
-  <link rel="canonical" href="https://barankaplan35.github.io/projeler/">
-  <meta property="og:title" content="Projeler, Baran Kaplan">
-  <meta property="og:description" content="Kendi eğittiğim yapay zekâ modeli, 24 bilgisayarda kullanılan ders uygulaması, iş ilanı uygulaması ve diğer projelerim.">
-  <meta property="og:image" content="https://barankaplan35.github.io/img/og-baran.png">
-  <meta property="og:url" content="https://barankaplan35.github.io/projeler/">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="../img/bk.png">
-  <link rel="apple-touch-icon" href="../img/bk.png">
-  <link rel="preload" href="../font/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script>
-    (function () {
-      try {
-        var savedTheme = localStorage.getItem('bk_theme');
-        if (savedTheme === 'dark' || savedTheme === 'light') {
-          document.documentElement.setAttribute('data-theme', savedTheme);
-        }
-        var savedLang = localStorage.getItem('bk_lang');
-        if (savedLang === 'en' || savedLang === 'tr') {
-          document.documentElement.setAttribute('lang', savedLang);
-        }
-      } catch (e) {}
-    })();
-  </script>
-  <link rel="stylesheet" href="../styles.css?v=10">
-</head>
-<body>
-  <a class="skip-link" href="#main" data-i18n="skip">İçeriğe geç</a>
-
-  <header class="site-header" id="siteHeader">
-    <div class="container header-inner">
-      <a class="brand" href="../">
-        <span>Baran Kaplan</span>
-      </a>
-
-      <nav class="site-nav" id="siteNav" aria-label="Ana menü">
-        <a href="../projeler/" data-i18n="navProjects" aria-current="page">Projeler</a>
-        <a href="../vr/" data-i18n="navVr">VR</a>
-        <a href="../hakkimda/" data-i18n="navAbout">Hakkımda</a>
-        <a href="../kaptorix/" data-i18n="navKaptorix">KAPTORIX’e sor</a>
-        <a href="#iletisim" data-i18n="navContact">İletişim</a>
-      </nav>
-
-      <div class="header-actions">
-        <div class="lang-switch" role="group" aria-label="Dil seçimi">
-          <button type="button" class="lang-btn" data-lang="tr" aria-pressed="true">TR</button>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-        </div>
-
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="Temayı değiştir" title="Temayı değiştir">
-          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
-
-        <button type="button" class="btn btn-sm btn-primary header-cv-btn" data-open-cv><span data-i18n="navCv">CV</span></button>
-
-        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Menüyü aç">
-          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-            <line x1="4" y1="7" x2="20" y2="7"></line>
-            <line x1="4" y1="12" x2="20" y2="12"></line>
-            <line x1="4" y1="17" x2="20" y2="17"></line>
-          </svg>
-          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-            <path d="M18 6 6 18"></path>
-            <path d="m6 6 12 12"></path>
-          </svg>
-        </button>
-      </div>
-    </div>
-
-    <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <div class="container mobile-drawer-inner">
-        <a href="../projeler/" data-i18n="navProjects" aria-current="page" data-mobile-link>Projeler</a>
-        <a href="../vr/" data-i18n="navVr" data-mobile-link>VR</a>
-        <a href="../hakkimda/" data-i18n="navAbout" data-mobile-link>Hakkımda</a>
-        <a href="../kaptorix/" data-i18n="navKaptorix" data-mobile-link>KAPTORIX’e sor</a>
-        <a href="#iletisim" data-i18n="navContact" data-mobile-link>İletişim</a>
-        <div class="mobile-drawer-footer">
-          <button type="button" class="btn btn-primary btn-block" data-open-cv data-mobile-link data-i18n="heroCvBtn">CV’mi aç</button>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="sayfa" id="projeler">
-      <div class="container">
-        <div class="section-header section-header-row">
-          <div>
-            <h1 class="sayfa-title" data-i18n="navProjects">Projeler</h1>
-            <p class="section-subtitle" data-i18n="projectsSubtitle">Çoğu günlük hayatta ya da stajda karşıma çıkan bir sorundan doğdu.</p>
-          </div>
-          <div class="filter-bar" role="tablist" aria-label="Proje filtresi" id="projectFilters"></div>
-        </div>
-        <div class="projects-grid" id="featuredGrid"></div>
-      </div>
-    </section>
-
-    <section class="section" id="diger">
-      <div class="container">
-        <div class="section-header section-header-row">
-          <div>
-            <h2 class="section-title" data-i18n="archiveTitle">Diğer projeler</h2>
-            <p class="section-subtitle" data-i18n="archiveSubtitle">Bir satıra dokununca ayrıntısı açılıyor.</p>
-          </div>
-        </div>
-        <div class="archive-list" id="archiveList"></div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer" id="iletisim">
-    <div class="container">
-      <div class="contact-card">
-        <div>
-          <h2 class="contact-title" data-i18n="contactTitle">Bana yaz</h2>
-          <p class="contact-subtitle" data-i18n="contactSubtitle">Staj, junior yazılım ya da yapay zekâ işi, ortak proje: hepsi için mail atabilirsin.</p>
-          <a href="mailto:raintigerstudio@gmail.com" class="contact-email-link">raintigerstudio@gmail.com</a>
-        </div>
-        <div class="contact-actions">
-          <button type="button" class="btn btn-primary" data-copy-email id="copyEmailBtn"><span data-i18n="copyEmail">Adresi kopyala</span></button>
-          <a href="https://www.linkedin.com/in/baran-kaplan-b8147544a/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
-          <a href="https://github.com/BaranKaplan35" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-        </div>
-      </div>
-      <p class="footer-copy" data-i18n="footerCopy">© 2026 Baran Kaplan, İzmir</p>
-    </div>
-  </footer>
-
-  <!-- Case Study Modal -->
-  <dialog class="modal case-modal" id="projectModal" aria-labelledby="pmTitle">
-    <div class="modal-surface">
-      <header class="modal-header">
-        <div class="modal-header-title">
-          <h3 id="pmTitle"></h3>
-          <div class="modal-badges" id="pmBadges"></div>
-        </div>
-        <button type="button" class="modal-close" id="pmClose" aria-label="Kapat">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-        </button>
-      </header>
-
-      <div class="modal-body" id="pmBody"></div>
-
-      <footer class="modal-footer" id="pmFooter"></footer>
-    </div>
-  </dialog>
-
-  <!-- Printable A4 Executive CV Modal -->
-  <dialog class="modal cv-modal" id="cvModal" aria-labelledby="cvModalTitle">
-    <div class="modal-surface cv-modal-surface">
-      <header class="modal-header cv-toolbar">
-        <div class="modal-header-title">
-          <h3 id="cvModalTitle" data-i18n="cvModalTitle">CV</h3>
-        </div>
-        <div class="cv-toolbar-actions">
-          <button type="button" class="btn btn-primary btn-sm" id="printCvBtn"><span data-i18n="printPdfBtn">PDF indir</span>
-          </button>
-          <button type="button" class="modal-close" id="cvClose" aria-label="Kapat">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-          </button>
-        </div>
-      </header>
-
-      <div class="cv-modal-scroll">
-        <article class="cv-sheet" id="cvSheet"></article>
-      </div>
-    </div>
-  </dialog>
-
-  <!-- Dedicated Print Mirror (visible only in @media print) -->
-  <div class="print-root" id="printRoot" aria-hidden="true"></div>
-
-  <!-- Toast -->
-  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-
-  <script src="../data.js?v=28"></script>
-  <script src="../app.js?v=15"></script>
-</body>
-</html>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projeler — Baran Kaplan</title><meta name="description" content="Yapay zekâ modelleri, uygulamalar, donanım ve simülasyonlar.">
+<meta property="og:title" content="Projeler — Baran Kaplan"><meta property="og:description" content="Yapay zekâ modelleri, uygulamalar, donanım ve simülasyonlar."><meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="/bk/assets/bk.svg">
+<link rel="preload" href="/bk/assets/display.woff" as="font" type="font/woff" crossorigin>
+<script>try{let theme=localStorage.getItem('baran-tema'),hr=Number(new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',hourCycle:'h23'}).format(new Date()));document.documentElement.classList.toggle('dark',theme?theme==='koyu':hr>=20||hr<7)}catch{}</script>
+<link rel="stylesheet" href="/bk/style.css"><link rel="stylesheet" href="/bk/pages.css">
+<link rel="stylesheet" href="/bk/kaptorix.css">
+<script src="/bk/main.js" defer></script><script type="module" src="/bk/ask.js?v=6"></script></head>
+<body id="bas" class="inside"><svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 14A9 9 0 0 1 10 3.1 9 9 0 1 0 20.9 14Z"/></symbol>
+ <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+ <symbol id="envelope" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 8 6a2 2 0 0 0 2 0l8-6"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+ <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.3"/><rect x="14" y="3" width="7" height="7" rx="1.3"/><rect x="3" y="14" width="7" height="7" rx="1.3"/><rect x="14" y="14" width="7" height="7" rx="1.3"/></symbol>
+ <symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M5 4a2 2 0 0 1 2-2h7l5 5v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zm9-2v6h5M9 12h6m-6 4h4"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M2 18V6a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Zm1-8h18"/></symbol>
+<symbol id="mic" viewBox="0 0 24 24"><path d="M2 11v3m4-6v9m4-14v18m4-16v14m4-10v7m4-6v4" stroke-width="2.25"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="copyIcon" viewBox="0 0 24 24"><rect x="7" y="7" width="14" height="14" rx="3"/><path d="M16 4a2 2 0 0 0-2-2H5a3 3 0 0 0-3 3v9q0 2 2 2"/></symbol>
+<symbol id="circuit" viewBox="0 0 40 40"><rect x="8" y="8" width="24" height="24" rx="3" fill="var(--ice)"/><path d="M13 3v5m7-5v5m7-5v5M13 32v5m7-5v5m7-5v5M3 13h5m-5 7h5m-5 7h5m24-14h5m-5 7h5m-5 7h5"/><rect x="14" y="14" width="12" height="12" rx="2" fill="var(--paper)"/></symbol>
+<symbol id="bot" viewBox="0 0 40 40"><path d="M20 11V6M5 19H2v8h4m28-8h4v8h-4"/><rect x="5" y="11" width="30" height="23" rx="8" fill="var(--ice)"/><circle cx="20" cy="5" r="2.5" fill="var(--paper)"/><rect x="9" y="15" width="22" height="14" rx="5" fill="var(--paper)"/><path d="M15 20v3m10-3v3m-7 2q2 2 4 0"/></symbol>
+<symbol id="town" viewBox="0 0 40 40"><path d="M4 35V16l10-7 10 7v19ZM24 35V18h12v17Z" fill="var(--ice)"/><path d="M2 17 14 8l12 9m1-7h9v8m-5-8V5M10 18v3m8-3v3m12 2h1m-1 5h1M11 35v-8h6v8M2 35h36"/></symbol>
+<symbol id="court" viewBox="0 0 40 40"><path d="M3 13 20 4l17 9v3H3zm1 18h32v4H4z" fill="var(--ice)"/><path d="M7 17v14m5-14v14m6-14v14m5-14v14m5-14v14m5-14v14M2 35h36m-19-24h2"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="currentColor"/></symbol>
+<symbol id="shrink" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+<symbol id="north" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="M4 13l5 5L20 6" stroke-width="2.5"/></symbol>
+</defs>
+</svg><a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="bar wrap">
+ <a class="logo" href="/" aria-label="Baran Kaplan ana sayfa"><img src="/bk/assets/bk.svg" width="51" height="31" alt="bk."></a>
+ <nav id="menu" aria-label="Ana menü">
+<a href="/">Ana sayfa</a>
+<a href="/projeler/" aria-current="page">Projeler</a>
+<a href="/studio/">Raintiger Studio</a>
+<a href="/hakkimda/">Hakkımda</a>
+<a href="/iletisim/">İletişim</a>
+<span class="navslide" aria-hidden="true"></span> </nav>
+ <div class="utilities">
+   <a class="contact" href="/cv/"><svg aria-hidden="true"><use href="#file"/></svg> CV</a>
+   <button id="theme" aria-label="Koyu temaya geç" title="Koyu temaya geç"><svg aria-hidden="true"><use href="#moon"/></svg></button>
+   <button id="toggle" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç"><svg aria-hidden="true"><use href="#bars"/></svg></button>
+ </div>
+</header>
+<main class="wrap" id="icerik"><header class="lead"><h1>Projeler<span>.</span></h1><p>Bazen bir derste internet kesiliyor. Bazen de yüzlerce iş ilanını tek tek okumak gerekiyor. Projelerimin çoğu böyle başladı.</p></header>
+<div class="section-head filterbar"><div class="filters" role="group" aria-label="Proje kategorisi"><button data-filter="hepsi" aria-pressed="true">Tümü</button><button data-filter="uygulama" aria-pressed="false">Uygulama</button><button data-filter="yapay" aria-pressed="false">Yapay zekâ</button><button data-filter="donanim" aria-pressed="false">Donanım</button><button data-filter="simulasyon" aria-pressed="false">Simülasyon</button></div><span id="amount" role="status">9 proje</span><div class="switch" role="group" aria-label="Proje görünümü">
+<button aria-label="Izgara görünümü" title="Izgara görünümü" aria-pressed="true" data-mode="grid"><svg aria-hidden="true"><use href="#grid"/></svg></button>
+<button aria-label="Liste görünümü" title="Liste görünümü" aria-pressed="false" data-mode="list"><svg aria-hidden="true"><use href="#list"/></svg></button>
+</div></div>
+<div id="projects" data-view="grid"><a href="/projeler/ders-kutuphanesi/" class="project" data-categories="uygulama"><span class="art ders" aria-hidden="true"><span class="snap"><img src="/bk/assets/ders.webp" width="1157" height="1536" alt=""></span>
+ <svg viewBox="0 0 520 340" class="accents">
+  <path stroke="white" stroke-width="9" d="M49 76 25 64m37-3L47 36M78 50 76 23m391 247 24 8m-34 7 15 20m-33-13 2 25"/>
+ </svg></span>
+      <span class="legend"><strong>Ders Kütüphanesi</strong><span>24 bilgisayarda çalışan çevrimdışı ders arşivi.</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/projeler/cirak/" class="project" data-categories="uygulama yapay"><span class="art isim" aria-hidden="true"><img width="520" height="340" src="/bk/assets/cirak.svg" alt=""></span>
+      <span class="legend"><strong>Çırak</strong><span>Windows’u Türkçe konuşarak kullanma programı. Microsoft Store’da.</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/projeler/yetisir-miyim/" class="project" data-categories="uygulama yapay"><span class="art isim" aria-hidden="true"><img width="520" height="340" src="/bk/assets/yetisir.svg" alt=""></span>
+      <span class="legend"><strong>Yetişir miyim?</strong><span>İzmir’de evden kaçta çıkacağını hesaplayan uygulama.</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/projeler/kucuk-okur/" class="project" data-categories="yapay"><span class="art okur" aria-hidden="true"><img width="520" height="340" src="/bk/assets/okur.svg" alt=""></span>
+      <span class="legend"><strong>Küçük Okur</strong><span>Türkçe iş ilanlarındaki şartları ayıklayan yapay zekâ modelim.</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/projeler/guzel-isim/" class="project" data-categories="uygulama yapay"><span class="art isim" aria-hidden="true"><img width="520" height="340" src="/bk/assets/isim.svg" alt=""></span>
+      <span class="legend"><strong>Güzel İşim</strong><span>Hangi ilanlara neden uygun olduğunu gösteren Android uygulaması.</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/projeler/devre-doktoru/" class="project" data-categories="donanim"><span class="art" aria-hidden="true"><img alt="" src="/bk/assets/devre.jpg" loading="lazy"></span>
+      <span class="legend"><strong>Devre Doktoru</strong><span>Öğrencilerin kurduğu devrede bağlantı hatalarını arayan deney kartı.</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/projeler/kaptorix/" class="project" data-categories="yapay uygulama"><span class="art" aria-hidden="true"><img alt="" src="/bk/assets/kaptorix-kart.jpg" loading="lazy"></span>
+      <span class="legend"><strong>KAPTORIX</strong><span>Bilgisayarımı ve akıllı prizimi sesle yönettiğim kişisel asistanım.</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/projeler/mahalle-arena/" class="project" data-categories="yapay simulasyon"><span class="art" aria-hidden="true"><img alt="" src="/bk/assets/arena-kahve.jpg" loading="lazy"></span>
+      <span class="legend"><strong>Mahalle Arena</strong><span>Sekiz komşunun kendi kararlarını verdiği bir 3D mahalle.</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a><a href="/projeler/mahkeme-simulatoru/" class="project" data-categories="yapay simulasyon"><span class="art" aria-hidden="true"><img alt="" src="/bk/assets/mahkeme-itiraz.jpg" loading="lazy"></span>
+      <span class="legend"><strong>Mahkeme Simülatörü</strong><span>Yazdığın bir davayı sanal bir duruşma salonunda canlandıran simülasyon.</span></span>
+      <span class="more"><svg aria-hidden="true"><use href="#arrow"/></svg></span></a></div>
+<section id="archive"><h2>Diğer çalışmalar</h2><details><summary><svg aria-hidden="true"><use href="#circuit"/></svg><span>Nabız</span><small>Donanım</small></summary><p>Arduino ve ESP32 projelerini telefondan yönetmek için geliştirdim. Kart Röntgeni ve Pin Doktoru ile bağlantı sorunlarını bulmaya yardımcı oluyor.</p></details><details><summary><svg aria-hidden="true"><use href="#town"/></svg><span>AgentOffice</span><small>Yapay zekâ</small></summary><p>Farklı yapay zekâ modellerini üç boyutlu bir ofiste kendi masalarına yerleştirdim. Birlikte çalışırken kimin ne yaptığını izleyebiliyorsun.</p><a class="inline" href="https://github.com/BaranKaplan35/agent-office" target="_blank" rel="noopener noreferrer">GitHub’da incele<svg aria-hidden="true"><use href="#north"/></svg></a></details><details><summary><svg aria-hidden="true"><use href="#bot"/></svg><span>Emanet</span><small>Web uygulaması</small></summary><p>Kayıp ve bulunan eşya ilanlarını yapay zekâyla eşleştiriyor. İlan sahipleri site üzerinden birbirine mesaj gönderebiliyor.</p></details><details><summary><svg aria-hidden="true"><use href="#circuit"/></svg><span>Lab Asistanı</span><small>Elektronik</small></summary><p>Bir elektronik parçanın fotoğrafını çekip ne olduğunu öğrenmek ve kurduğun devreyi kontrol etmek için hazırladığım web uygulaması.</p></details><details><summary><svg aria-hidden="true"><use href="#town"/></svg><span>Yarışma Merkezi</span><small>Aliağa Robotik</small></summary><p>Öğretmenler yarışma projelerini takip edebiliyor. Veliler kendilerine gönderilen bağlantıdan ilerlemeyi görebiliyor. Sergi modu da projeleri televizyonda gösteriyor.</p></details><details><summary><svg aria-hidden="true"><use href="#circuit"/></svg><span>Ağ Atıcı</span><small>Hareket algılama</small></summary><p>Bilekteki sensör savurma hareketini algılıyor. Kamera parmak işaretini de yakaladığında ekrana bir ağ fırlıyor.</p></details><details><summary><svg aria-hidden="true"><use href="#town"/></svg><span>İZİNDE ve Gizli Rota</span><small>Web oyunları</small></summary><p>10 Kasım için yaptığım iki oyun. Birinde üç boyutlu bir hatıra galerisini geziyorsun. Diğerinde gece denizinde Bandırma Vapuru’na yol gösteriyorsun.</p></details><details><summary><svg aria-hidden="true"><use href="#circuit"/></svg><span>Akıllı Saksı</span><small>Donanım</small></summary><p>Arduino UNO’ya bağladığım sensörlerle toprağın nemini ve bitkinin bulunduğu ortamı takip ediyorum.</p></details><details><summary><svg aria-hidden="true"><use href="#bot"/></svg><span>Biyonik Kelebek</span><small>Robotik</small></summary><p>ESP32 ile kanat çırpan hafif bir kelebek robot için farklı kanat mekanizmalarını araştırıyorum.</p></details></section>
+<aside class="endcap"><h2>Oyunlara da göz at</h2><a class="primary" href="/studio/">Raintiger Studio<svg aria-hidden="true"><use href="#arrow"/></svg></a></aside></main>
+<footer class="wrap"><a href="/">© Baran Kaplan</a><a class="inline" href="/kaptorix/">KAPTORIX’e sor<svg aria-hidden="true"><use href="#mic"/></svg></a><a href="/iletisim/">İletişim</a><a href="#bas">Başa dön ↑</a></footer>
+<div class="notice" role="status"></div>
+<a id="kx-launch" href="/kaptorix/" aria-label="KAPTORIX’e sor" aria-haspopup="dialog" aria-controls="kx-pop" aria-expanded="false"><span class="kx-orb" aria-hidden="true">
+ <svg viewBox="0 0 56 56" focusable="false">
+  <g class="kx-swing">
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(-30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="12" ry="22" transform="rotate(-23 28 28)"/>
+   <g fill="currentColor" stroke="none"><circle cx="10.8" cy="13.7" r="2.45"/><circle cx="47" cy="16.7" r="2.65"/><circle cx="26" cy="45" r="2.1"/></g>
+  </g>
+ </svg>
+</span>
+<span class="kx-name">KAPTORIX’e sor</span></a>
+<dialog id="kx-pop" aria-labelledby="kx-title"><div class="kx-shell">
+ <div class="kx-head">
+  <span class="kx-orb" aria-hidden="true">
+ <svg viewBox="0 0 56 56" focusable="false">
+  <g class="kx-swing">
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(-30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="25" ry="9.6" transform="rotate(30 28 28)"/>
+   <ellipse cx="28" cy="28" rx="12" ry="22" transform="rotate(-23 28 28)"/>
+   <g fill="currentColor" stroke="none"><circle cx="10.8" cy="13.7" r="2.45"/><circle cx="47" cy="16.7" r="2.65"/><circle cx="26" cy="45" r="2.1"/></g>
+  </g>
+ </svg>
+</span>
+  <div><strong id="kx-title">KAPTORIX</strong><span>Portföy asistanı</span></div>
+  <button type="button" class="kx-icon kx-reset" aria-label="Yeni sohbet" title="Yeni sohbet" hidden>
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12v6a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3h6M14 5l5 5M9 15l.9-4L18 2.9A2.2 2.2 0 0 1 21.1 6L13 14.1Z"/></svg>
+  </button>
+<a class="kx-icon" href="/kaptorix/" title="Sohbeti tam sayfada aç" aria-label="Sohbeti tam sayfada aç">
+     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+    </a>
+    <button type="button" class="kx-icon kx-close" aria-label="Sohbeti kapat" title="Sohbeti kapat" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+ </div>
+ <div class="kx-scroll" tabindex="0" aria-label="Sohbet geçmişi" role="region">
+  <div class="kx-welcome">
+   <strong>Merhaba! Ben KAPTORIX.</strong>
+   <p>Baran hakkında neyi merak ediyorsun?</p>
+  </div>
+  <div class="kx-log" role="log" aria-live="polite" aria-label="Mesajlar" aria-relevant="additions"></div>
+  <div class="kx-starters" role="group" aria-label="Örnek sorular"></div>
+ </div>
+ <div class="kx-compose">
+  <form class="kx-form">
+   <input name="soru" type="text" placeholder="Bir soru yaz…" aria-label="KAPTORIX’e sor" aria-describedby="kx-privacy" maxlength="320" autocomplete="off" enterkeyhint="send" required>
+   <button class="kx-submit" type="submit" aria-label="Gönder" title="Gönder">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3.3 10.1 16.6-7.2c.9-.4 1.5.3 1.2 1.2l-7.2 16.6c-.4.9-1.4.9-1.8-.1l-2.2-6.5-6.5-2.2c-1-.4-1-1.4-.1-1.8Z"/><path d="m10 14 6-6"/></svg>
+   </button>
+  </form>
+  <small id="kx-privacy">Sık sorulan soruları cihazında yanıtlarım. Diğer soruları KAPTORIX sunucusuna iletirim.</small>
+ </div>
+</div>
+</dialog></body></html>
