@@ -1,5 +1,5 @@
 {
- "basla": "2027-01-01T11:28:09.700Z",
+ "basla": "2027-01-01T19:09:51.802Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
@@ -7,12 +7,12 @@
  "iskurOzel": {
   "Bursa": {
    "listelenen": 909,
-   "okunan": 6,
+   "okunan": 0,
    "metin": 909,
    "tamMetin": 909,
    "toplam": 909,
    "eksik": 0
   }
  },
- "bitir": "2027-01-01T11:35:01.629Z"
+ "bitir": "2027-01-01T19:16:44.425Z"
 }
