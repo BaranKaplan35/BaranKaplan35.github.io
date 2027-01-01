@@ -1,5 +1,5 @@
 {
- "basla": "2027-01-01T00:51:48.639Z",
+ "basla": "2027-01-01T11:22:08.006Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
@@ -7,12 +7,12 @@
  "iskurOzel": {
   "Ankara": {
    "listelenen": 1101,
-   "okunan": 0,
-   "metin": 1084,
-   "tamMetin": 1084,
-   "toplam": 1084,
+   "okunan": 17,
+   "metin": 1101,
+   "tamMetin": 1101,
+   "toplam": 1101,
    "eksik": 0
   }
  },
- "bitir": "2027-01-01T00:57:38.594Z"
+ "bitir": "2027-01-01T11:27:06.138Z"
 }
