@@ -1,20 +1,16 @@
 {
- "basla": "2027-01-01T10:56:06.094Z",
+ "basla": "2027-01-01T18:50:15.638Z",
  "listelenen": 180,
  "yeni": 0,
  "okunan": 0,
- "hatalar": [
-  {
-   "kaynak": "osym",
-   "hata": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.osym.gov.tr/\", waiting until \"domcontentloaded\"\n"
-  }
- ],
+ "hatalar": [],
  "toplam": 215,
+ "osym": 2,
  "iskurKamu": {
   "listelenen": 126,
   "okunan": 0,
   "eslesen": 1
  },
  "typ": 0,
- "bitir": "2027-01-01T10:59:05.140Z"
+ "bitir": "2027-01-01T18:52:55.249Z"
 }
