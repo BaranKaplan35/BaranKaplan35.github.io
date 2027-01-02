@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T18:52:55.250Z",
+ "guncelleme": "2027-01-02T00:41:11.767Z",
  "kaynaklar": [
   "ilan.gov.tr",
   "İŞKUR"
@@ -69,7 +69,7 @@
   {
    "il": "Ankara",
    "dosya": "ozel-ankara.json",
-   "adet": 1101
+   "adet": 1107
   },
   {
    "il": "Bursa",
@@ -79,7 +79,7 @@
   {
    "il": "Kocaeli",
    "dosya": "ozel-kocaeli.json",
-   "adet": 710
+   "adet": 709
   }
  ],
  "ilanlar": [
