@@ -1,5 +1,5 @@
 {
- "basla": "2027-01-02T00:51:21.095Z",
+ "basla": "2027-01-02T10:33:41.393Z",
  "listelenen": 0,
  "yeni": 0,
  "okunan": 0,
@@ -7,12 +7,12 @@
  "iskurOzel": {
   "İstanbul": {
    "listelenen": 1952,
-   "okunan": 1,
-   "metin": 1943,
-   "tamMetin": 1943,
-   "toplam": 1943,
+   "okunan": 9,
+   "metin": 1952,
+   "tamMetin": 1952,
+   "toplam": 1952,
    "eksik": 0
   }
  },
- "bitir": "2027-01-02T01:00:55.616Z"
+ "bitir": "2027-01-02T10:44:29.800Z"
 }
