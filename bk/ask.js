@@ -1,4 +1,4 @@
-import {topics,matchTopic,suggestions,localTopic,notes} from './knowledge.js?v=6';
+import {topics,matchTopic,suggestions,localTopic,notes} from './knowledge.js?v=7';
 
 const shell=document.querySelector('.kx-shell');
 const get=s=>shell.querySelector(s);

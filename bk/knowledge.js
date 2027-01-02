@@ -17,13 +17,14 @@ const items=[
  ['assistant','KAPTORIX neler yapabiliyor?','Baran’ın bilgisayarındaki sürüm sesle çalışıyor. Gemini Live ile 32 araç arasından seçim yaparak örneğin takvime bakıyor veya akıllı prizi kapatıyor. Burada sana portföyü gezdirebilirim.','KAPTORIX’in hikâyesi','/projeler/kaptorix/','mic',/kaptorix|asistan|sesli|sen kimsin|ne yapabiliyorsun|gemini live/],
  ['arena','Mahalle Arena nasıl işliyor?','Mahallede sekiz yapay zekâ komşu yaşıyor. Her biri önceki konuşmalarını hatırlıyor ve ne zaman çalışacağına ya da kahvehaneye gideceğine kendisi karar veriyor.','Mahalle Arena','/projeler/mahalle-arena/','town',/mahalle|arena|komsu|satranc/],
  ['court','Mahkemede kimler konuşuyor?','Mahkeme Simülatörü’nde yazdığın bir kurgu üzerine savcı, avukat, tanık ve hâkim sırayla konuşuyor. Her biri kendi rolünü ve önceki konuşmaları dikkate alıyor.','Mahkeme Simülatörü','/projeler/mahkeme-simulatoru/','folder',/mahkeme|durusma/],
- ['skills','Hangi teknolojileri kullanıyor?','Baran model eğitirken Python ve scikit-learn, mobil uygulamalarda Java, oyunlarında Godot kullanıyor. Web tarafında JavaScript, donanımda C++ ve Arduino ile çalışıyor.','Özgeçmişe bak','/cv/','file',/teknoloji|beceri|hangi dil|programlama|python|javascript|godot|ozgecmis|\bcv\b|sertifika/],
+ ['skills','Hangi teknolojileri kullanıyor?','Baran model eğitirken Python ve scikit-learn, mobil uygulamalarda Java, oyunlarında Godot kullanıyor. Web tarafında JavaScript, donanımda C++ ve Arduino ile çalışıyor.','Özgeçmişe bak','/cv/','file',/teknoloji|beceri|hangi dil|programlama|python|javascript|godot|ozgecmis|\bcv\b/],
+ ['cert','Hangi sertifikaları var?','Baran Ocak 2027’de Microsoft’un yapay zekâ ajanı kurma sınavını %100 ile geçti. Google’ın Gemini öğrenci sınavından %91 aldı, üç de Google Cloud rozeti var. 288 saatlik MEB onaylı web tasarımı kursunu da bitirdi.','Sertifikalara bak','/cv/','file',/sertifika|belge|rozet|microsoft applied|sinav/],
  ['reach','Baran’a nasıl ulaşırım?','Baran’a raintigerstudio@gmail.com adresinden yazabilirsin. İletişim sayfasında GitHub ve LinkedIn bağlantılarını da bulabilirsin.','İletişim bilgileri','/iletisim/','envelope',/iletisim|ulas|posta|mail|linkedin|github|teklif|mesaj|is birligi/],
  ['projects','Hangi projeleri inceleyebilirim?','Microsoft Store’daki Çırak’a, İzmir ulaşımı için Yetişir miyim?’e, sınıfta kullanılan Ders Kütüphanesi’ne ya da bir model denemek için Küçük Okur’a bakabilirsin.','Tüm projeleri gör','/projeler/','folder',/projeler|yazilim|calismalari/],
  ['about','Baran kim?','Baran Kaplan İzmir’de teknik lisede bilişim okuyor. Aliağa Robotik’te staj yapıyor ve kendi oyunlarını Raintiger Studio adıyla geliştiriyor. Haziran 2027’de mezun olmayı planlıyor.','Hikâyesini oku','/hakkimda/','file',/kim|baran|egitim|izmir|okul|lise|mezun|hikaye|tanit/]
 ];
 export const topics=Object.fromEntries(items.map(([key,q,text,link,href,icon,pattern])=>[key,{key,q,text,link,href,icon,pattern}]));
-const first=['reach','cirak','yetisir','class','pirate','vr','cafe','ice','games','arena','court','assistant','job','hardware','model','skills','staj','studio','next','projects','about'];
+const first=['reach','cirak','yetisir','class','pirate','vr','cafe','ice','games','arena','court','assistant','job','hardware','model','cert','skills','staj','studio','next','projects','about'];
 const fold=q=>q.toLocaleLowerCase('tr-TR').replaceAll('ı','i').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[?!.,]+/g,' ').replace(/\s+/g,' ').trim();
 export function matchTopic(q){
  const normalized=fold(q);
@@ -42,6 +43,7 @@ const familiar={
  job:/guzel isim|is ilan/,hardware:/devre|arduino/,
  assistant:/kaptorix|asistan|sesli|sen kimsin/,
  arena:/mahalle|arena/,court:/mahkeme|durusma/,
+ cert:/sertifika|belge|rozet|sinav/,
  skills:/teknoloji|yazilim dil|programlama|hangi dil|ozgecmis|beceri|\bcv\b/,reach:/iletisim|eposta|ulas|mail|e-posta|linkedin|github/,
  projects:/proje|calisma/,about:/kim|egitim|okul|mezun|nerede|ne zaman|ne yapiyor|tanit/
 };
@@ -74,4 +76,4 @@ export function suggestions(path){
  const ids=path==='/kaptorix/'?['about','staj','assistant']:starts[route]||['staj','games','skills'];
  return [...new Set([...ids,'reach','projects'])].slice(0,4);
 }
-export const notes=['about','skills','projects','staj','games','next','model','cirak','yetisir','assistant','reach'].map(key=>topics[key].text).join('\n');
+export const notes=['about','skills','cert','projects','staj','games','next','model','cirak','yetisir','assistant','reach'].map(key=>topics[key].text).join('\n');
